@@ -761,10 +761,10 @@ Les essais du lot55 restent historiques. La traduction ne constitue pas une nouv
 
 ### CODE-01E / I18N-01F — Fabrication du paquet et notices installées
 
-- [ ] **CODE-01E.1** Relire la fabrication du paquet, les aperçus, les fichiers ajoutés et le manifeste.
-- [ ] **CODE-01E.2** Commenter les décisions en français et en anglais ; conserver le refus d’écrasement.
-- [ ] **I18N-01F.1** Fournir une notice anglaise complète et des liens entre les deux langues dans le paquet.
-- [ ] **I18N-01F.2** Inclure la notice anglaise dans le manifeste et la protection contre l’écrasement.
-- [ ] **CODE-01E.3** Vérifier un paquet neuf, ses deux notices et les contrôles existants ; documenter puis publier.
+- [x] **CODE-01E.1** Relire la fabrication du paquet, les aperçus, les fichiers ajoutés et le manifeste.
+- [x] **CODE-01E.2** Commenter les décisions en français et en anglais ; conserver le refus d’écrasement.
+- [x] **I18N-01F.1** Fournir une notice anglaise complète et des liens entre les deux langues dans le paquet.
+- [x] **I18N-01F.2** Inclure la notice anglaise dans le manifeste et la protection contre l’écrasement.
+- [x] **CODE-01E.3** Vérifier un paquet neuf, ses deux notices et les contrôles existants ; documenter puis publier.
 
 Le paquet reste une préparation alpha.4. Aucune nouvelle publication de version n’est prévue.

@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0-alpha.4",
+  "source_revision": "c479373ce1e41bb3792ea5560f0293c10d9ace73",
+  "focused_tests_passed": 11,
+  "launcher_check_exit_code": 0,
+  "new_flightgear_session": false,
+  "notices": {
+    "LIRE-MOI.txt": "8a2eb25ec0d14527aafbb2dc6d6242a52cd1d166a00898ff0993650af8efb53b",
+    "README.en.txt": "0be6a818d80780b0ba88eeb5d5f64fc1a26c50084f9eb5542b559ce17eb0a625"
+  }
+}

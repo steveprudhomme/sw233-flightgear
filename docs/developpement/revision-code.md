@@ -74,7 +74,7 @@ A comment should explain a decision or operation. Keep both language versions to
 | [tools/maneuvers.py](../../tools/maneuvers.py) | 92 | À réviser / Pending |
 | [tools/occupants_bench.py](../../tools/occupants_bench.py) | 64 | À réviser / Pending |
 | [tools/occupants_precision.py](../../tools/occupants_precision.py) | 45 | À réviser / Pending |
-| [tools/package.py](../../tools/package.py) | 98 | À réviser / Pending |
+| [tools/package.py](../../tools/package.py) | 148 | Révisé CODE-01E / Reviewed CODE-01E |
 | [tools/panel.py](../../tools/panel.py) | 289 | À réviser / Pending |
 | [tools/panel_bench.py](../../tools/panel_bench.py) | 59 | À réviser / Pending |
 | [tools/parts_atlas.py](../../tools/parts_atlas.py) | 134 | À réviser / Pending |
@@ -261,3 +261,30 @@ The six axes and XML are checked for structure. These checks do not validate fli
 
 La mention DCO est une déclaration de contribution, pas une signature cryptographique. Aucun fichier de simulation ne change.
 The DCO trailer is a contribution statement, not a cryptographic signature. No simulation file changes.
+
+
+## Lot CODE-01E et I18N-01F / CODE-01E and I18N-01F batch
+
+Le paquet fournit maintenant `LIRE-MOI.txt` et `README.en.txt`. Chaque notice nomme les prérequis, la commande, le résultat et la correction à faire.
+The package now provides `LIRE-MOI.txt` and `README.en.txt`. Each notice states prerequisites, the command, expected result and corrective action.
+
+Les deux notices ont la même commande. Elles sont incluses dans le manifeste et protégées contre l’écrasement.
+Both notices use the same command. They are included in the manifest and protected against overwriting.
+
+La fabrication explique ses copies, ressources, aperçus et empreintes dans les deux langues. Le modèle ne change pas.
+Packaging explains copies, resources, previews and fingerprints in both languages. The model is unchanged.
+
+Onze tests ciblés passent : quatre du paquet, cinq du lanceur et deux de l’aperçu.
+Eleven focused tests pass: four packaging tests, five launcher tests and two preview tests.
+
+```powershell
+python -m unittest discover -s tests -p test_package.py -v
+python -m unittest discover -s tests -p test_launch.py -v
+python -m unittest discover -s tests -p test_preview.py -v
+```
+
+Un paquet neuf passe le contrôle du lanceur avec l’installation locale. Les [empreintes des notices](../validation/code01e-notices.json) identifient les fichiers vérifiés.
+A fresh package passes the launcher check with the local installation. The [notice fingerprints](../validation/code01e-notices.json) identify the verified files.
+
+Le lancement graphique n’a pas été répété pour cette modification de notice. Les messages du lanceur restent partiellement français et doivent encore être traduits.
+Graphical startup was not repeated for this notice change. Launcher messages remain partly French and still need translation.

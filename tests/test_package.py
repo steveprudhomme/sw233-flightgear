@@ -1,5 +1,6 @@
 """Verify packaging cannot overwrite an existing installation."""
 
+import hashlib
 import json
 import shutil
 import unittest
@@ -11,6 +12,18 @@ from tools.versioning import project_version, validate
 
 
 class PackageTests(unittest.TestCase):
+    def test_existing_english_notice_is_not_overwritten(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as folder:
+            output = Path(folder)
+            notice = output / "README.en.txt"
+            notice.write_text("User notes", encoding="utf-8")
+            with self.assertRaises(FileExistsError):
+                package(output)
+            self.assertEqual(notice.read_text(encoding="utf-8"), "User notes")
+            self.assertFalse((output / "Aircraft").exists())
+
     def test_semver_rejects_ambiguous_versions(self):
         for value in ("0.1.0-alpha.1", "1.2.3", "1.2.3+001", "1.2.3-0"):
             self.assertEqual(validate(value), value)
@@ -82,6 +95,15 @@ class PackageTests(unittest.TestCase):
             self.assertEqual((output / "VERSION").read_text().strip(), project_version())
             manifest = json.loads((output / "manifest.json").read_text())
             self.assertEqual(manifest["project_version"], project_version())
+            # FR : Chaque langue livrée doit être couverte par le manifeste.
+            # EN: Every shipped language must be covered by the manifest.
+            commands = []
+            for notice in ("LIRE-MOI.txt", "README.en.txt"):
+                data = (output / notice).read_bytes()
+                self.assertEqual(manifest["files"][notice], hashlib.sha256(data).hexdigest())
+                commands.append(next(line for line in data.decode("utf-8").splitlines()
+                                     if line.startswith("python launch.py")))
+            self.assertEqual(commands[0], commands[1])
             config = ET.parse(aircraft / "sw233-set.xml").getroot()
             self.assertTrue((output / config.findtext("sim/model/path")).is_file())
             self.assertTrue((aircraft / (config.findtext("sim/aero") + ".xml")).is_file())
