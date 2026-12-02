@@ -748,3 +748,12 @@ Cette étape traduit la politique du projet. Elle ne certifie pas les pages publ
 Les données de l’appareil et les dimensions ne changent pas. Un nouvel essai graphique FlightGear n’est pas requis pour ce contrôleur.
 
 CODE-01D : 112 tests locaux réussis ; contrôles des sources, du formatage et des traductions réussis.
+
+
+### I18N-01E — Roulage en pente dans les deux langues
+
+- [ ] **I18N-01E.1** Traduire l’atelier34 et le rapport du lot55 en conservant les mesures et leurs limites.
+- [ ] **I18N-01E.2** Relire les images natives et la référence A12 ; conserver la commande exécutable sans modification.
+- [ ] **I18N-01E.3** Relier les versions et leurs preuves ; vérifier les liens et les empreintes avant publication.
+
+Les essais du lot55 restent historiques. La traduction ne constitue pas une nouvelle validation de l’appareil actuel.
