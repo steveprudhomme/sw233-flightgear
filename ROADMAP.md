@@ -486,3 +486,30 @@ Bilan DIM-53c : [atelier 33](docs/construction/33-pneu-pentes.md) et [preuves du
 Sept rampes natives sont vérifiées en pose imposée ; le roulage physique est vérifié à CYJN.
 La déformation du caoutchouc reste une amélioration possible, sans nécessité démontrée sur ces plans.
 Les surfaces irrégulières et le roulage dynamique sur forte pente restent à explorer.
+
+
+### Session autonome du 2 décembre 2026
+
+Quota initial relevé : 100 % restant. Arrêter au premier contrôle à 75 % restant ou moins.
+Vérifier le quota et enregistrer un commit à chaque étape achevée.
+Les limites sont partagées avec les autres travaux du compte ; le compteur peut être retardé.
+Conserver les validations utilisateur ouvertes et la version 0.1.0-alpha.4 non publiée.
+
+#### DIM-53d — roulage sur pente
+
+- [ ] **DIM-53d.1** Préparer une scène native et un relevé synchronisé du contact, de la pente, du déplacement et de la vitesse.
+- [ ] **DIM-53d.2** Exécuter des essais physiques en montée, en descente et en travers ; distinguer contact, glissement et perte de contact.
+- [ ] **DIM-53d.3** Examiner les transitions et les rebonds ; corriger un défaut démontré, puis vérifier le cas concerné.
+- [ ] **DIM-53d.4** Ajouter les preuves et un atelier illustré selon le guide ; reconstruire et vérifier le paquet.
+- [ ] **DIM-53d.5** Mettre à jour GitHub et vérifier les contrôles automatiques.
+
+#### Suite autorisée, selon le quota disponible
+
+1. Relever les deux roues d’aile et leurs supports dans les photos et le manuel (EXT-47b).
+2. Construire les pièces, documenter les dimensions estimées et comparer les deux côtés dans FlightGear (EXT-47b/c).
+3. Ajuster les appuis latéraux et vérifier leur roulage (DIM-53b).
+4. Poursuivre les petits équipements documentés du lot EXT-47, une pièce à la fois.
+5. Laisser la silhouette de verrière et les fonctions non identifiées en attente de confirmation.
+
+Chaque nouveau lot reçoit ses sous-étapes et un commit de plan avant modification.
+Si une dépendance exige une décision du mainteneur, consigner le blocage et poursuivre une tâche indépendante autorisée.
