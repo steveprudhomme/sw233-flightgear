@@ -51,6 +51,8 @@ python -m tools.rolling_session --executable "C:/Program Files/FlightGear 2024.1
 
 Le **port** est le numéro utilisé pour communiquer avec cette séance FlightGear.
 Le lanceur refuse un port déjà occupé, pour protéger les autres séances.
+Il vérifie aussi l’identifiant unique de sa séance avant de lui envoyer une commande.
+Le [contrôle CODE-01B](../developpement/revision-code.md#lot-code-01b--code-01b-batch) décrit les essais de fermeture.
 
 5. Attendre la fin du test et la fermeture de sa fenêtre.
 6. Ouvrir `measure/fin.jpg` et `measure/results.json` dans le dossier choisi.

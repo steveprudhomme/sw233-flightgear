@@ -643,7 +643,7 @@ Conserver ces tests et corriger le modèle physique avant publication.
 - [x] **DIM-53b.5** Reconstruire le paquet, exécuter les contrôles puis publier les commits sur GitHub.
 
 Les tests géométriques des roues vérifient la symétrie, les dimensions,
-la fermeture du pneu et la jonction avec l'aile. Le contact physique reste ouvert.
+la fermeture du pneu et la jonction avec l'aile. Le contact physique est traité dans DIM-53b.
 
 Contacts DIM-53b.1–3 : les trois essais de sol passent sans modifier leurs seuils.
 Les coordonnées et les coefficients restent des estimations ; H18–H19 ne les cotent pas.
@@ -673,9 +673,9 @@ La révision CODE-01A ultérieure ne change pas le contenu de l’appareil.
 
 ### CODE-01B — Lanceur des essais FlightGear
 
-- [ ] **CODE-01B.1** Examiner le chargement, l’identité de la séance et la fermeture après erreur.
-- [ ] **CODE-01B.2** Ajouter les commentaires français–anglais et vérifier l’identité avant toute commande.
-- [ ] **CODE-01B.3** Tester l’échec du chargement, une séance étrangère et la fermeture forcée ; documenter les résultats.
-- [ ] **CODE-01B.4** Exécuter un essai natif court, fermer la séance, puis publier le commit et ses preuves.
+- [x] **CODE-01B.1** Examiner le chargement, l’identité de la séance et la fermeture après erreur.
+- [x] **CODE-01B.2** Ajouter les commentaires français–anglais et vérifier l’identité avant toute commande.
+- [x] **CODE-01B.3** Tester l’échec du chargement, une séance étrangère et la fermeture forcée ; documenter les résultats.
+- [x] **CODE-01B.4** Exécuter un essai natif court, fermer la séance, puis publier le commit et ses preuves.
 
 Fichiers concernés : `tools/rolling_session.py` et ses tests. Les dimensions et les angles du planeur ne changent pas.

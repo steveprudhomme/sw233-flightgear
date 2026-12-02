@@ -89,7 +89,7 @@ A comment should explain a decision or operation. Keep both language versions to
 | [tools/reference_frames.py](../../tools/reference_frames.py) | 86 | À réviser / Pending |
 | [tools/reference_survey.py](../../tools/reference_survey.py) | 104 | À réviser / Pending |
 | [tools/rolling_bench.py](../../tools/rolling_bench.py) | 168 | À réviser / Pending |
-| [tools/rolling_session.py](../../tools/rolling_session.py) | 105 | À réviser / Pending |
+| [tools/rolling_session.py](../../tools/rolling_session.py) | 147 | Révisé CODE-01B / Reviewed CODE-01B |
 | [tools/root_junction_bench.py](../../tools/root_junction_bench.py) | 77 | À réviser / Pending |
 | [tools/scenery.py](../../tools/scenery.py) | 53 | À réviser / Pending |
 | [tools/slope_bench.py](../../tools/slope_bench.py) | 169 | À réviser / Pending |
@@ -177,3 +177,34 @@ Model dimensions remain unchanged. Conversions are unit identities, not measurem
 
 Le calcul du dégagement reste limité à un plan horizontal et au maillage sans animation.
 Clearance calculation remains limited to a horizontal plane and the unanimated mesh.
+
+## Lot CODE-01B / CODE-01B batch
+
+Le lanceur vérifie l’identifiant de sa séance avant toute commande. Un port libre seul ne suffit pas si un autre processus le prend ensuite.
+The launcher checks its session identifier before sending any command. A free port alone is insufficient if another process later claims it.
+
+La fermeture attend la fin du processus créé. Elle force son arrêt seulement si le délai normal expire.
+Shutdown waits for the owned process to exit. Forced termination is used only when the normal timeout expires.
+
+Neuf tests ciblés passent : entrées invalides, mesures, succès, erreur, délai dépassé, séance étrangère et arrêt forcé.
+Nine focused tests pass: invalid inputs, measurements, success, failure, loading timeout, foreign session and forced termination.
+
+Commande / Command:
+
+```powershell
+python -m unittest discover -s tests -p test_rolling.py
+```
+
+L’essai FlightGear 2024.1.7 a produit 172 relevés sur trois secondes : 147 avec contact, 25 sans contact, aucun recours au sol de secours.
+The FlightGear 2024.1.7 trial produced 172 samples over three seconds: 147 with contact, 25 airborne, with no fallback surface.
+
+![Roue principale sur la surface horizontale à la fin de l’essai / Main wheel on the horizontal surface at the end of the test.](../images/code01b/fin.jpg)
+
+*Capture native de CODE-01B. Le lanceur a fermé sa séance ; aucun processus FlightGear ne restait après le contrôle.*
+*Native CODE-01B capture. The launcher closed its session; no FlightGear process remained at the subsequent check.*
+
+Les [relevés natifs](../validation/code01b-natif.json) conservent les mesures. Ce test vérifie le lanceur, pas de nouvelles dimensions.
+The [native samples](../validation/code01b-natif.json) preserve the measurements. This test verifies the launcher, not new dimensions.
+
+Les commentaires expliquent les unités, l’horloge monotone et la fermeture en français et en anglais.
+Comments explain units, the monotonic clock and shutdown in French and English.
