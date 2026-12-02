@@ -768,3 +768,12 @@ Les essais du lot55 restent historiques. La traduction ne constitue pas une nouv
 - [x] **CODE-01E.3** Vérifier un paquet neuf, ses deux notices et les contrôles existants ; documenter puis publier.
 
 Le paquet reste une préparation alpha.4. Aucune nouvelle publication de version n’est prévue.
+
+
+### I18N-01G — Aide et messages du lanceur
+
+- [ ] **I18N-01G.1** Relever les messages propres au lanceur et les distinguer des erreurs de Python ou du système.
+- [ ] **I18N-01G.2** Afficher les textes français et anglais côte à côte ; conserver les options et les chemins.
+- [ ] **I18N-01G.3** Vérifier l’aide, le contrôle sans lancement et une erreur ; mettre à jour les notices et le bilan.
+
+Les messages produits par FlightGear, Python et le système ne sont pas traduits par ce lot.
