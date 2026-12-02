@@ -1,5 +1,7 @@
 # Fabrique ton Schweizer, du cahier de mesures au film
 
+[English](../en/construction/README.md) · Français
+
 **Tu commences avec un dossier vide.** À la fin tu auras fabriqué les deux ailes, assis le pilote à la bonne place dans la maquette, branché quatre aiguilles et vu *ton* planeur dans FlightGear. N’essaie pas de tout faire en une fois : chaque fiche a un point d’arrêt. Tu peux fermer l’ordinateur à cet endroit et reprendre demain.
 
 **Avant de commencer.** Sur Windows, prépare Python 3.11 ou 3.13, FlightGear avec ses données et, pour la dernière séance seulement, FFmpeg. Les [instructions d’installation avec les liens](../atelier.md#1-prépare-ton-établi) restent disponibles. Les blocs gris se copient sans les trois accents graves. Le texte après un `#` en Python est une note pour toi. Respecte les espaces au début des lignes. Un point dans le code veut dire une virgule dans un nombre : écris `0.50`, pas `0,50`.
@@ -15,26 +17,17 @@
 | [7. Essayer, filmer, partager](07-essais.md) | Assembler le paquet, charger CYJN, lire la télémétrie et refaire le film | Un vol que quelqu’un d’autre peut refaire |
 | [8. Examiner le centrage](08-centrage.md) | Calculer les moments, vérifier les masses dans FlightGear, expliquer la réserve de profondeur | Calcul manuel, captures et résultats, y compris les échecs du solveur |
 | [9. Comprendre les repères](09-reperes.md) | Séparer datum, dessin et référence des moments ; tester une translation | Un schéma, une capture native et quatre expériences comparables |
-
 | [10. Animer la profondeur](10-profondeur.md) | Lire les 23°, découper la gouverne et vérifier les butées dans FlightGear | Captures natives et équilibre avant/après |
-
 | [11. Régler les occupants](11-occupants.md) | Relier une fenêtre aux masses et lire le CG effectif | Calcul indépendant, captures solo/biplace et restauration |
-
 | [12. Installer et lancer](12-installation.md) | Fabriquer un paquet contrôlé, le déplacer et lancer la bonne copie | Chemins avec espaces, manifeste et captures natives |
-
 | [13. Présenter le planeur](13-selecteur.md) | Préparer les métadonnées, la capture et la miniature | Fiche et aperçu vérifiés dans le lanceur |
-
 | [14. Fermer le cockpit](14-enveloppe.md) | Réparer les flancs et vérifier les raccords | Comparaisons natives, mesures et limites |
-
-[Atlas illustré de chaque pièce](atlas-pieces.md) : 49 objets, 147 projections.
-
 | [15. Délimiter les panneaux](15-panneaux.md) | Incliner le pare-brise et identifier les vitrages et contours fixes | Captures comparées et atlas actualisé |
-
 | [16. Comparer les proportions](16-proportions.md) | Mesurer des rapports et distinguer écart au dessin et erreur réelle | Figure, tableau de décisions et protocole de relevé |
-
 | [17. Vérifier les références](17-references.md) | Identifier la variante, séparer cote et station de masse, préparer un relevé | Registre sourcé, schéma original et formulaire |
-
 | [18. Préparer les relevés](18-releves.md) | Produire les vues et limites de dix pièces, préparer la comparaison avec un vrai appareil | Dossier reproductible ; mesures réelles encore attendues |
+
+[Atlas illustré des pièces](atlas-pieces.md). Les nombres d’animations et de pièces cités dans les premières séances sont des repères historiques.
 
 **Ouvre ton établi.** Crée dans Documents un dossier *Mon-Schweizer* vide. Ouvre-le dans l’Explorateur ; dans sa barre d’adresse, écris `powershell` puis Entrée. Toutes les commandes de ce livre partent de là. Colle ces lignes une par une :
 
@@ -83,7 +76,7 @@ Pour créer un fichier indiqué sur une fiche, ouvre le Bloc-notes, colle le pre
 
 - [34. Observer le pneu pendant un déplacement sur pente](34-roulage-pentes.md) : relevés image par image et fermeture des séances de test.
 
-- [35. Reconnaître les roues sous les ailes](35-roues-aile.md) : ressorts, vues natives et contacts provisoires.
+- [35. Reconnaître les roues sous les ailes](35-roues-aile.md) : ressorts, vues natives et contacts recalés, avec les limites des pneus rigides.
 
 ## Règles des prochains ateliers
 

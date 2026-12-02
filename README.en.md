@@ -188,7 +188,7 @@ Native FlightGear 2024.1.4 capture: spoilers extend and retract from the cockpit
 a second cycle is seen from above (29–43 s), then a sideslip from inside and outside (46–73 s).
 The inset enlarges the filmed yaw string; β measures the relative wind’s lateral angle in the model.
 
-**To build from scratch:** [eighteen construction sheets and their measurement workbook](docs/construction/README.md).
+**To build from scratch:** [eighteen construction sheets and their measurement workbook](docs/en/construction/README.md).
 
 **To get started:** [step-by-step workshop, from age 10](docs/atelier.md) ·
 [cockpit and Cadet-livery roadmap](ROADMAP.md) ·

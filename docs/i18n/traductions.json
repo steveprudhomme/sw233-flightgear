@@ -55,6 +55,11 @@
       "source": "docs/architecture.md",
       "translation": "docs/en/architecture.md",
       "source_sha256": "691a424135e264d7db76b7f9704b349676dfaae24a17c90ca1bba19a542c1285"
+    },
+    {
+      "source": "docs/construction/README.md",
+      "translation": "docs/en/construction/README.md",
+      "source_sha256": "0e1da9e01f94ee3e04b95aaecd9cfadaa967d562629cbcab108e0db63b5263d2"
     }
   ]
 }

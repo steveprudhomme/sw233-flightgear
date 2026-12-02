@@ -29,6 +29,7 @@ Keep identifiers, paths, properties and commands unchanged. Translate explanatio
 | Versionnage / Versioning | [SemVer](../../VERSIONING.md) | [SemVer](../../VERSIONING.en.md) |
 | Architecture / Architecture | [Architecture](../architecture.md) | [Architecture](../en/architecture.md) |
 | Rédaction / Writing | [Guide](../guide-redaction.md) | [Guide](../en/guide-redaction.md) |
+| Sommaire du tutoriel / Tutorial contents | [Sommaire](../construction/README.md) | [Contents](../en/construction/README.md) |
 | Roulage en pente / Slope rolling | [Atelier34](../construction/34-roulage-pentes.md) | [Workshop34](../en/construction/34-roulage-pentes.md) |
 | Résultats du roulage / Rolling results | [Rapport55](../validation/roulage-pentes-lot55.md) | [Report55](../en/validation/roulage-pentes-lot55.md) |
 | Roues d’aile / Wing-tip wheels | [Atelier35](../construction/35-roues-aile.md) | [Workshop35](../en/construction/35-roues-aile.md) |

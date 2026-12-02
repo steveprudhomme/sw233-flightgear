@@ -809,6 +809,6 @@ Bilan de la reprise : [travaux, commits et preuves du 2 décembre](docs/developp
 
 ### I18N-01J — Sommaire du tutoriel
 
-- [ ] **I18N-01J.1** Réparer les lignes séparées du tableau français et signaler les anciens nombres comme historiques.
-- [ ] **I18N-01J.2** Traduire tout le sommaire, ses préparatifs et ses liens ; identifier les chapitres encore français.
-- [ ] **I18N-01J.3** Conserver les commandes, vérifier les liens et le suivi, puis publier.
+- [x] **I18N-01J.1** Réparer les lignes séparées du tableau français et signaler les anciens nombres comme historiques.
+- [x] **I18N-01J.2** Traduire tout le sommaire, ses préparatifs et ses liens ; identifier les chapitres encore français.
+- [x] **I18N-01J.3** Conserver les commandes, vérifier les liens et le suivi, puis publier.
