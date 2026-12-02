@@ -26,6 +26,10 @@
 - CODE-01C : lanceur commenté en français et en anglais ; modes et ports invalides refusés, paquet neuf vérifié.
 - I18N-01A–C : accueil, installation, contribution, versionnage et atelier35 traduits ; glossaire du train et schéma anglais.
 - Contrôle automatique des sources traduites, des commandes et des liens locaux ; qualité linguistique et accessibilité publiée encore à relire.
+- CODE-01D–F : chemins Git accentués corrigés, fabrication commentée et chemins de recettes validés avant écriture.
+- I18N-01D–I : guide de rédaction, dossier de roulage, gouvernance et architecture bilingues ; onze traductions suivies au total.
+- Paquet avec deux notices protégées par le manifeste ; aide et diagnostics propres au lanceur bilingues.
+- 117 tests locaux et reconstruction réelle réussis ; bilan détaillé de la reprise dans `docs/developpement/session-2026-12-02.md`.
 - CODE-01A : banc de contact commenté en français et en anglais ; entrées invalides refusées et dernier état fractionnaire conservé.
 - Antenne blanche et deux roues d’aile ajoutées au ROADMAP pour EXT-47.
 

@@ -803,3 +803,5 @@ Les blocs Python restent du code de projet exécuté volontairement. Le contrôl
 - [x] **I18N-01I.3** Ajouter un schéma de fonctionnement, les liens de preuve et le suivi de traduction ; vérifier puis publier.
 
 Cette étape explique l’existant. Elle ne modifie pas les dimensions ni les coefficients aérodynamiques.
+
+Bilan de la reprise : [travaux, commits et preuves du 2 décembre](docs/developpement/session-2026-12-02.md).
