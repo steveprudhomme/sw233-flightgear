@@ -602,7 +602,7 @@ Les photographies déterminent les formes visibles ; leurs mesures restent estim
 - [x] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
 - [x] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
 - [x] **EXT-47c.1** Comparer les deux côtés dans FlightGear avec des captures natives ; fermer chaque séance après le test.
-- [ ] **EXT-47c.2** Ajouter l'atelier illustré, les références et les limites ; actualiser le ROADMAP et GitHub après vérification.
+- [x] **EXT-47c.2** Ajouter l'atelier illustré, les références et les limites ; actualiser le ROADMAP et GitHub après vérification.
 
 DIM-53b recevra ensuite son propre plan pour raccorder les contacts physiques aux roues construites.
 Si le manuel ne fournit pas une cote, la nommer comme estimation avant toute construction.
@@ -660,8 +660,8 @@ La révision complète et la traduction de tous les commentaires restent à réa
 
 ### CODE-01A — Banc d’essai du contact au sol
 
-- [ ] **CODE-01A.1** Relire les unités, la durée, les conditions initiales et le calcul du dégagement ; consigner les limites.
-- [ ] **CODE-01A.2** Commenter les fonctions et les calculs en français et en anglais ; refuser les durées et valeurs non valides.
-- [ ] **CODE-01A.3** Vérifier le refus des entrées erronées et les essais physiques existants ; documenter puis envoyer le commit.
+- [x] **CODE-01A.1** Relire les unités, la durée, les conditions initiales et le calcul du dégagement ; consigner les limites.
+- [x] **CODE-01A.2** Commenter les fonctions et les calculs en français et en anglais ; refuser les durées et valeurs non valides.
+- [x] **CODE-01A.3** Vérifier le refus des entrées erronées et les essais physiques existants ; documenter puis envoyer le commit.
 
 Cette révision porte sur `tools/ground_bench.py`. Elle ne modifie pas les pièces ni les coefficients de vol.

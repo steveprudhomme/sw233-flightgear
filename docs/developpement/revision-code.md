@@ -67,7 +67,7 @@ A comment should explain a decision or operation. Keep both language versions to
 | [tools/flightgear.py](../../tools/flightgear.py) | 24 | À réviser / Pending |
 | [tools/glass_bench.py](../../tools/glass_bench.py) | 173 | À réviser / Pending |
 | [tools/glide.py](../../tools/glide.py) | 95 | À réviser / Pending |
-| [tools/ground_bench.py](../../tools/ground_bench.py) | 98 | À réviser / Pending |
+| [tools/ground_bench.py](../../tools/ground_bench.py) | 145 | Révisé CODE-01A / Reviewed CODE-01A |
 | [tools/installation_bench.py](../../tools/installation_bench.py) | 73 | À réviser / Pending |
 | [tools/launch.py](../../tools/launch.py) | 160 | À réviser / Pending |
 | [tools/livery.py](../../tools/livery.py) | 415 | À réviser / Pending |
@@ -154,3 +154,26 @@ First priority: `tools/ground_bench.py`, whose conversions and assumptions need 
 
 Documentation : liens et tableau relus ; essai avec le public et audit de la page publiée non réalisés.
 Documentation: links and table reviewed; audience testing and published-page audit not performed.
+
+## Lot CODE-01A / CODE-01A batch
+
+Le banc au sol explique maintenant ses unités, ses axes, sa stabilisation et ses limites en français et en anglais.
+The ground bench now explains its units, axes, settling phase and limitations in French and English.
+
+Deux défauts corrigés : entrées non valides acceptées et dernier état omis lors d’une durée fractionnaire.
+Two defects fixed: invalid inputs were accepted and the last state was omitted for fractional durations.
+
+Vérification : cinq tests ciblés réussis, dont le repos des deux côtés et le déplacement initial.
+Validation: five focused tests passed, including rest on both sides and an initial speed impulse.
+
+Commande / Command:
+
+```powershell
+python -m unittest discover -s tests -p test_ground.py
+```
+
+Les dimensions du modèle restent inchangées. Les conversions sont des identités d’unités, pas des mesures tirées du manuel.
+Model dimensions remain unchanged. Conversions are unit identities, not measurements taken from the manual.
+
+Le calcul du dégagement reste limité à un plan horizontal et au maillage sans animation.
+Clearance calculation remains limited to a horizontal plane and the unanimated mesh.

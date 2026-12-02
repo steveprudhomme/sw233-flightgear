@@ -22,6 +22,7 @@
 - DIM-53d : actualisation du pneu à chaque image ; sept essais physiques sur rampes, 90 tests et atelier34 illustré.
 - Lanceur de test avec fermeture automatique ; chantiers de traduction et de révision du code ajoutés au ROADMAP.
 - Lot56 : deux ensembles de roues d’aile, ressorts et supports ; contacts recalés et atelier35 illustré. Dimensions estimées, 93 tests et appui droit vérifié dans FlightGear ; ressort visuel rigide.
+- CODE-01A : banc de contact commenté en français et en anglais ; entrées invalides refusées et dernier état fractionnaire conservé.
 - Antenne blanche et deux roues d’aile ajoutées au ROADMAP pour EXT-47.
 
 

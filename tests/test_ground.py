@@ -10,6 +10,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class GroundContactTests(unittest.TestCase):
+    def test_rejects_invalid_scenarios_before_loading(self):
+        # FR : Un chemin absent confirme que le refus précède le chargement.
+        # EN: A missing path confirms rejection happens before model loading.
+        for args in ((0, 0, 0), (90, 0, 1), (0, -1, 1),
+                     (float('nan'), 0, 1), (0, 0, float('inf'))):
+            with self.subTest(args=args), self.assertRaises(ValueError):
+                run_case(Path('missing-aircraft'), *args)
+
+    def test_fractional_duration_retains_actual_final_state(self):
+        result = run_case(ROOT/'src/SW233', -1, seconds=1.5)
+        self.assertEqual(len(result['samples']), 3)
+        self.assertEqual(result['final'], result['samples'][-1])
+
     def test_wheel_contacts_match_unloaded_mesh_bottoms(self):
         _, objects = read_mesh(ROOT/'src/SW233/Models/sw233.ac')
         xml = ET.parse(ROOT/'src/SW233/sw233.xml')
