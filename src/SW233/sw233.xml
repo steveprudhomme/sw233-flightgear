@@ -98,29 +98,35 @@
             <brake_group>NONE</brake_group>
             <retractable>0</retractable>
         </contact>
-        <contact type="STRUCTURE" name="left-wing">
+        <contact type="BOGEY" name="left-wing">
             <location name="CONTACT" unit="IN">
-                <x>93.48031496</x>
-                <y>-306.0</y>
-                <z>35.87086614</z>
+                <x>102.16535433</x>
+                <y>-295.5511811</y>
+                <z>19.88188976</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
-            <rolling_friction>0.5</rolling_friction>
+            <rolling_friction>0.05</rolling_friction>
             <spring_coeff unit="LBS/FT">1000</spring_coeff>
             <damping_coeff unit="LBS/FT/SEC">250</damping_coeff>
+            <max_steer unit="DEG">0</max_steer>
+            <brake_group>NONE</brake_group>
+            <retractable>0</retractable>
         </contact>
-        <contact type="STRUCTURE" name="right-wing">
+        <contact type="BOGEY" name="right-wing">
             <location name="CONTACT" unit="IN">
-                <x>93.48031496</x>
-                <y>306.0</y>
-                <z>35.87086614</z>
+                <x>102.16535433</x>
+                <y>295.5511811</y>
+                <z>19.88188976</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
-            <rolling_friction>0.5</rolling_friction>
+            <rolling_friction>0.05</rolling_friction>
             <spring_coeff unit="LBS/FT">1000</spring_coeff>
             <damping_coeff unit="LBS/FT/SEC">250</damping_coeff>
+            <max_steer unit="DEG">0</max_steer>
+            <brake_group>NONE</brake_group>
+            <retractable>0</retractable>
         </contact>
         <contact type="STRUCTURE" name="skid-rear">
             <location name="CONTACT" unit="IN">

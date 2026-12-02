@@ -600,7 +600,7 @@ Les photographies déterminent les formes visibles ; leurs mesures restent estim
 - [x] **EXT-47b.1** Rechercher les installations de roues de bout d'aile dans le manuel ; relever les pages, références et cotes disponibles.
 - [x] **EXT-47b.2** Comparer les deux côtés et leurs supports aux photos ; séparer cotes constructeur, dimensions déduites et estimations.
 - [x] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
-- [ ] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
+- [x] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
 - [ ] **EXT-47c.1** Comparer les deux côtés dans FlightGear avec des captures natives ; fermer chaque séance après le test.
 - [ ] **EXT-47c.2** Ajouter l'atelier illustré, les références et les limites ; actualiser le ROADMAP et GitHub après vérification.
 
@@ -636,11 +636,14 @@ Les 93 essais du lot56 révèlent deux échecs de contact au repos.
 La roue d'aile descend environ 0,316 m sous le sol avec les anciens points.
 Conserver ces tests et corriger le modèle physique avant publication.
 
-- [ ] **DIM-53b.1** Rapprocher les contacts des roues construites ; consulter H18–H19 et distinguer les estimations.
-- [ ] **DIM-53b.2** Corriger les deux contacts dans la recette ; expliquer les axes, unités et coefficients en français et en anglais.
-- [ ] **DIM-53b.3** Vérifier les deux inclinaisons au repos et le roulage ; conserver les seuils de pénétration.
+- [x] **DIM-53b.1** Rapprocher les contacts des roues construites ; consulter H18–H19 et distinguer les estimations.
+- [x] **DIM-53b.2** Corriger les deux contacts dans la recette ; expliquer les axes, unités et coefficients en français et en anglais.
+- [x] **DIM-53b.3** Vérifier les deux inclinaisons au repos et le roulage ; conserver les seuils de pénétration.
 - [ ] **DIM-53b.4** Vérifier le rendu dans FlightGear, fermer la séance et ajouter les preuves au tutoriel.
 - [ ] **DIM-53b.5** Reconstruire le paquet, exécuter les contrôles puis publier les commits sur GitHub.
 
 Les tests géométriques des roues vérifient la symétrie, les dimensions,
 la fermeture du pneu et la jonction avec l'aile. Le contact physique reste ouvert.
+
+Contacts DIM-53b.1–3 : les trois essais de sol passent sans modifier leurs seuils.
+Les coordonnées et les coefficients restent des estimations ; H18–H19 ne les cotent pas.

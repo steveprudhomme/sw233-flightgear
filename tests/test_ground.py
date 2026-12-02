@@ -13,12 +13,17 @@ class GroundContactTests(unittest.TestCase):
     def test_wheel_contacts_match_unloaded_mesh_bottoms(self):
         _, objects = read_mesh(ROOT/'src/SW233/Models/sw233.ac')
         xml = ET.parse(ROOT/'src/SW233/sw233.xml')
-        for contact, name in [('main-wheel', 'roue'), ('tail', 'roulette')]:
+        for contact, name in [('main-wheel', 'roue'), ('tail', 'roulette'),
+                              ('left-wing', 'roue-aile-1'), ('right-wing', 'roue-aile1')]:
             point = xml.find(f"ground_reactions/contact[@name='{contact}']/location")
+            # FR : Vérifier le contact contre le pneu réellement construit.
+            # EN: Check the contact against the actual generated tyre.
             box = bounds(objects[name])
             self.assertAlmostEqual(float(point.findtext('x'))*.0254,
                                    sum(box[0])/2, places=5)
             self.assertAlmostEqual(float(point.findtext('z'))*.0254, box[2][0], places=5)
+            self.assertAlmostEqual(float(point.findtext('y'))*.0254,
+                                   sum(box[1])/2, places=5)
 
     def test_settles_on_either_wing_without_floating_or_large_penetration(self):
         for roll in [-1, 1]:
