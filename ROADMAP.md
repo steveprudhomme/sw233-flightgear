@@ -805,3 +805,10 @@ Les blocs Python restent du code de projet exécuté volontairement. Le contrôl
 Cette étape explique l’existant. Elle ne modifie pas les dimensions ni les coefficients aérodynamiques.
 
 Bilan de la reprise : [travaux, commits et preuves du 2 décembre](docs/developpement/session-2026-12-02.md).
+
+
+### I18N-01J — Sommaire du tutoriel
+
+- [ ] **I18N-01J.1** Réparer les lignes séparées du tableau français et signaler les anciens nombres comme historiques.
+- [ ] **I18N-01J.2** Traduire tout le sommaire, ses préparatifs et ses liens ; identifier les chapitres encore français.
+- [ ] **I18N-01J.3** Conserver les commandes, vérifier les liens et le suivi, puis publier.
