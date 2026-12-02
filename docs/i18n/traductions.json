@@ -20,6 +20,11 @@
       "source": "docs/construction/35-roues-aile.md",
       "translation": "docs/en/construction/35-roues-aile.md",
       "source_sha256": "9b4759d580cbca76bf683aa8579d38fee7dbd6b41892c41fb7cfd8b41f2f9489"
+    },
+    {
+      "source": "README.md",
+      "translation": "README.en.md",
+      "source_sha256": "ed5a23a1e620f51e26a0f6988d5e03d3877958c62d5f40608700e331bf4b2476"
     }
   ]
 }

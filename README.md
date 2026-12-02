@@ -1,5 +1,7 @@
 # Schweizer SGS 2-33 aux couleurs Cadets de l’aviation royale du Canada
 
+[English](README.en.md) · Français
+
 [Guides français et anglais — traduction en cours / French and English guides — translation in progress](docs/i18n/README.md)
 
 Construire une reproduction documentée, testable et progressivement fidèle du
@@ -8,6 +10,20 @@ désignation constructeur. La livrée actuelle des Cadets est un objectif : les 
 
 Projet **libre et open source**, sous [licence GPL-3.0-only](LICENSE.md). Les anciennes
 ressources FlightGear/JSBSim ne sont pas redistribuées ni relicenciées ici. Les versions déjà diffusées sous MIT conservent leur [notice historique](LICENSES/MIT-historical.txt).
+
+Les tutoriels historiques liés et certaines annotations des vidéos restent en français.
+
+## État actuel et lecture de l’historique
+
+La version en préparation est indiquée dans [VERSION](VERSION) ; alpha.4 reste non publiée.
+Les deux roues d’aile et leurs contacts sont construits ; leurs dimensions restent estimées.
+L’[atelier35](docs/construction/35-roues-aile.md) présente les images natives, les essais et les limites.
+La [révision bilingue du code](docs/developpement/revision-code.md) et la [traduction du projet](docs/i18n/README.md) avancent par lots.
+La silhouette de la verrière reste à faire accepter. Les terrains irréguliers et la déformation visuelle des ressorts ne sont pas validés.
+
+Les sections numérotées ci-dessous décrivent l’état atteint lors de chaque lot.
+Leurs anciens nombres de tests et versions servent de repères historiques, pas de bilan du code actuel.
+Consulter [CHANGELOG](CHANGELOG.md) et le [ROADMAP](ROADMAP.md) pour suivre les changements.
 
 **Revue visuelle après le lot40 :** le rendu reste trop simplifié. La reprise des courbes, de la verrière, des ailes et de la livrée est prioritaire dans [VIS-05](ROADMAP.md#priorité-actuelle--vis-05--reprise-de-la-fidélité-visuelle). [Analyse des dix nouvelles références](docs/references/analyse-exterieur-lot-01.md).
 
@@ -138,7 +154,7 @@ Ce projet n'est pas un outil d'instruction au vol réel.
 
 <video id="vario" controls playsinline preload="none" width="960" style="max-width:100%" poster="https://github.com/steveprudhomme/sw233-flightgear/releases/download/variometre-07/rentres.jpg" src="https://github.com/steveprudhomme/sw233-flightgear/releases/download/variometre-07/variometre-cyjn.mp4"></video>
 
-[▶ Lire les 17 secondes](https://steveprudhomme.github.io/sw233-flightgear/#vario) · [MP4](https://github.com/steveprudhomme/sw233-flightgear/releases/download/variometre-07/variometre-cyjn.mp4) · [Banc, courbes et procédure](docs/construction/07-essais.md#banc-variometre) · [Commande pour piloter soi-même](INSTALL.md#essai-manuel-sur-windows).
+[▶ Lire les 17 secondes](https://steveprudhomme.github.io/sw233-flightgear/#vario) · [MP4](https://github.com/steveprudhomme/sw233-flightgear/releases/download/variometre-07/variometre-cyjn.mp4) · [Banc, courbes et procédure](docs/construction/07-essais.md#banc-variometre) · [Commande pour piloter soi-même](INSTALL.md#démarrer).
 
 ## Essai du compas en virage à CYJN
 
@@ -276,7 +292,7 @@ La rose reçoit une bande originale de 4 096 × 256 pixels. Les lettres en petit
 
 [Tutoriel pas à pas : l’étiquette autour du tambour](docs/construction/06-peinture.md#p--des-lettres-plus-nettes-pour-le-compas) · [Paquet compas-texture-32](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/compas-texture-32).
 
-Version du projet : **0.1.0-alpha.1**. Consulter la [politique SemVer](VERSIONING.md).
+Repère historique : **0.1.0-alpha.1**. La version en préparation figure dans [VERSION](VERSION). Consulter la [politique SemVer](VERSIONING.md).
 
 ## Raccords et dossier — 0.1.0-alpha.3
 
