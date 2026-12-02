@@ -719,3 +719,11 @@ Cette traduction ne constitue pas un nouvel essai FlightGear ; elle décrit les 
 
 I18N-01B : premier glossaire du train fondé sur A12 et H18–H19 ; atelier35 traduit avec schéma anglais.
 Le glossaire général et les autres ateliers restent à réaliser.
+
+
+### I18N-01C — Accueil complet dans les deux langues
+
+- [ ] **I18N-01C.1** Distinguer l’état actuel des bilans historiques dans README, sans perdre les liens des anciens lots.
+- [ ] **I18N-01C.2** Traduire README intégralement, y compris les légendes et les limites ; conserver les références de publication.
+- [ ] **I18N-01C.3** Relier les accueils et contrôler leurs fichiers locaux ainsi que leur synchronisation.
+- [ ] **I18N-01C.4** Publier les traductions vérifiées et consigner les pages encore françaises.
