@@ -669,3 +669,13 @@ Cette révision porte sur `tools/ground_bench.py`. Elle ne modifie pas les pièc
 Contrôles GitHub du lot56 (11cc042) : réussis sur les deux exécutions.
 Paquet de l’essai natif au sol : manifeste vérifié.
 La révision CODE-01A ultérieure ne change pas le contenu de l’appareil.
+
+
+### CODE-01B — Lanceur des essais FlightGear
+
+- [ ] **CODE-01B.1** Examiner le chargement, l’identité de la séance et la fermeture après erreur.
+- [ ] **CODE-01B.2** Ajouter les commentaires français–anglais et vérifier l’identité avant toute commande.
+- [ ] **CODE-01B.3** Tester l’échec du chargement, une séance étrangère et la fermeture forcée ; documenter les résultats.
+- [ ] **CODE-01B.4** Exécuter un essai natif court, fermer la séance, puis publier le commit et ses preuves.
+
+Fichiers concernés : `tools/rolling_session.py` et ses tests. Les dimensions et les angles du planeur ne changent pas.
