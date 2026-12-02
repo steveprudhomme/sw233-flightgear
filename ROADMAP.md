@@ -812,3 +812,13 @@ Bilan de la reprise : [travaux, commits et preuves du 2 décembre](docs/developp
 - [x] **I18N-01J.1** Réparer les lignes séparées du tableau français et signaler les anciens nombres comme historiques.
 - [x] **I18N-01J.2** Traduire tout le sommaire, ses préparatifs et ses liens ; identifier les chapitres encore français.
 - [x] **I18N-01J.3** Conserver les commandes, vérifier les liens et le suivi, puis publier.
+
+
+### Point d’arrêt — quota demandé
+
+Le 2 décembre 2026, le compteur indique 25 % utilisés, soit 75 % restants.
+Arrêt des nouveaux travaux à ce seuil ; douze traductions suivies et 117 tests locaux réussis.
+Les séances FlightGear créées sont fermées ; aucun processus `fgfs` ne reste au contrôle.
+
+Reprise proposée : traduire le relevé dimensionnel A2/A12, poursuivre les autres ateliers et la révision des modules encore marqués « À réviser ».
+La silhouette de verrière reste à faire accepter. La version alpha.4 reste non publiée.
