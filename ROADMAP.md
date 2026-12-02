@@ -547,7 +547,7 @@ Prévoir un commit de plan avant chaque lot de traduction, puis un commit pour c
 Demande du mainteneur du 2 décembre 2026. Réviser progressivement tout le code du projet.
 Public : contributeurs francophones et anglophones. Coordination avec I18N-01.
 
-- [ ] **CODE-01.1** Inventorier les modules, scripts, fichiers de simulation et recettes du tutoriel ; déterminer leur ordre de révision.
+- [x] **CODE-01.1** Inventorier les modules, scripts, fichiers de simulation et recettes du tutoriel ; déterminer leur ordre de révision.
 - [ ] **CODE-01.2** Réviser les calculs, les unités, les conversions et les axes ; rapprocher les dimensions du manuel de maintenance.
 - [ ] **CODE-01.3** Examiner les animations, les contacts, les états manquants et les transitions ; relever les défauts avec un cas reproductible.
 - [ ] **CODE-01.4** Ajouter des commentaires français–anglais détaillés aux fonctions, paramètres et passages complexes.
@@ -653,3 +653,6 @@ Ils valident la visibilité des pièces, pas leur appui sur le terrain.
 
 Lot56 : 93 tests réussis, reconstruction fidèle et appui droit observé dans FlightGear.
 Le résidu théorique du pneu d’aile rigide est de 4,7 mm ; ressort visuel non animé.
+
+CODE-01.1 : [inventaire bilingue et ordre de révision](docs/developpement/revision-code.md).
+La révision complète et la traduction de tous les commentaires restent à réaliser.

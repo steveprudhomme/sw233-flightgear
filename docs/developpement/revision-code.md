@@ -1,0 +1,156 @@
+# Réviser le code et ses commentaires / Review code and comments
+
+**Public :** personnes qui contribuent au projet. **But :** suivre une révision complète, par petits lots vérifiables.
+**Audience:** project contributors. **Goal:** track a complete review in small, verifiable batches.
+
+## Ordre de travail / Work order
+
+1. Vérifier les unités, les axes et les contacts. / Check units, axes and contacts.
+2. Examiner les animations et leurs changements d’état. / Review animations and state transitions.
+3. Revoir la construction des pièces et les recettes. / Review geometry generation and workbook recipes.
+4. Vérifier les outils, les erreurs et la fermeture des séances. / Check tools, errors and session cleanup.
+5. Relire les tests et vérifier leur utilité. / Review tests and their relevance.
+
+Pour chaque lot, expliquer les entrées, les sorties, les unités et les raisons des choix dans les deux langues.
+For each batch, explain inputs, outputs, units and design reasons in both languages.
+
+Citer le manuel pour les cotes disponibles. Nommer toute estimation et sa limite.
+Cite the manual for available dimensions. Identify each estimate and its limitations.
+
+Synchroniser les blocs du tutoriel après toute modification de leur code source.
+Synchronize workbook blocks after any change to their source code.
+
+Un commentaire doit aider à comprendre une décision ou une opération. Garder les deux versions voisines.
+A comment should explain a decision or operation. Keep both language versions together.
+
+**État :** inventaire seulement. Une ligne ci-dessous ne signifie pas que le fichier a été révisé.
+**Status:** inventory only. A listed file has not necessarily been reviewed.
+
+## Calcul du vol et animations / Flight calculations and animations
+
+| Fichier / File | Lignes / Lines | État / Status |
+|---|---:|---|
+| [src/SW233/Nasal/canopy.nas](../../src/SW233/Nasal/canopy.nas) | 59 | À réviser / Pending |
+| [src/SW233/Nasal/gear.nas](../../src/SW233/Nasal/gear.nas) | 84 | À réviser / Pending |
+| [src/SW233/Nasal/language.nas](../../src/SW233/Nasal/language.nas) | 76 | À réviser / Pending |
+| [src/SW233/Nasal/occupants.nas](../../src/SW233/Nasal/occupants.nas) | 40 | À réviser / Pending |
+| [src/SW233/Nasal/radio.nas](../../src/SW233/Nasal/radio.nas) | 20 | À réviser / Pending |
+| [src/SW233/sw233.xml](../../src/SW233/sw233.xml) | 398 | À réviser / Pending |
+
+## Construction et outils / Build and support tools
+
+| Fichier / File | Lignes / Lines | État / Status |
+|---|---:|---|
+| [tools/__init__.py](../../tools/__init__.py) | 1 | À réviser / Pending |
+| [tools/airframe_bench.py](../../tools/airframe_bench.py) | 127 | À réviser / Pending |
+| [tools/airframe_geometry.py](../../tools/airframe_geometry.py) | 421 | À réviser / Pending |
+| [tools/airspeed_bench.py](../../tools/airspeed_bench.py) | 81 | À réviser / Pending |
+| [tools/altimeter_bench.py](../../tools/altimeter_bench.py) | 122 | À réviser / Pending |
+| [tools/annotate.py](../../tools/annotate.py) | 61 | À réviser / Pending |
+| [tools/balance.py](../../tools/balance.py) | 141 | À réviser / Pending |
+| [tools/balance_native.py](../../tools/balance_native.py) | 65 | À réviser / Pending |
+| [tools/canopy_bench.py](../../tools/canopy_bench.py) | 70 | À réviser / Pending |
+| [tools/capture_preview.py](../../tools/capture_preview.py) | 54 | À réviser / Pending |
+| [tools/check.py](../../tools/check.py) | 68 | À réviser / Pending |
+| [tools/check_workbook.py](../../tools/check_workbook.py) | 49 | À réviser / Pending |
+| [tools/checklist_bench.py](../../tools/checklist_bench.py) | 173 | À réviser / Pending |
+| [tools/cockpit.py](../../tools/cockpit.py) | 148 | À réviser / Pending |
+| [tools/cockpit_survey.py](../../tools/cockpit_survey.py) | 50 | À réviser / Pending |
+| [tools/compass_bench.py](../../tools/compass_bench.py) | 84 | À réviser / Pending |
+| [tools/compass_report.py](../../tools/compass_report.py) | 171 | À réviser / Pending |
+| [tools/crew.py](../../tools/crew.py) | 777 | À réviser / Pending |
+| [tools/dimension_audit.py](../../tools/dimension_audit.py) | 75 | À réviser / Pending |
+| [tools/elevator_bench.py](../../tools/elevator_bench.py) | 68 | À réviser / Pending |
+| [tools/enclosure_bench.py](../../tools/enclosure_bench.py) | 63 | À réviser / Pending |
+| [tools/finishing_bench.py](../../tools/finishing_bench.py) | 92 | À réviser / Pending |
+| [tools/finishing_gallery.py](../../tools/finishing_gallery.py) | 72 | À réviser / Pending |
+| [tools/flightgear.py](../../tools/flightgear.py) | 24 | À réviser / Pending |
+| [tools/glass_bench.py](../../tools/glass_bench.py) | 173 | À réviser / Pending |
+| [tools/glide.py](../../tools/glide.py) | 95 | À réviser / Pending |
+| [tools/ground_bench.py](../../tools/ground_bench.py) | 98 | À réviser / Pending |
+| [tools/installation_bench.py](../../tools/installation_bench.py) | 73 | À réviser / Pending |
+| [tools/launch.py](../../tools/launch.py) | 160 | À réviser / Pending |
+| [tools/livery.py](../../tools/livery.py) | 415 | À réviser / Pending |
+| [tools/maneuvers.py](../../tools/maneuvers.py) | 92 | À réviser / Pending |
+| [tools/occupants_bench.py](../../tools/occupants_bench.py) | 64 | À réviser / Pending |
+| [tools/occupants_precision.py](../../tools/occupants_precision.py) | 45 | À réviser / Pending |
+| [tools/package.py](../../tools/package.py) | 98 | À réviser / Pending |
+| [tools/panel.py](../../tools/panel.py) | 289 | À réviser / Pending |
+| [tools/panel_bench.py](../../tools/panel_bench.py) | 59 | À réviser / Pending |
+| [tools/parts_atlas.py](../../tools/parts_atlas.py) | 134 | À réviser / Pending |
+| [tools/placard_bench.py](../../tools/placard_bench.py) | 70 | À réviser / Pending |
+| [tools/pressure_window_bench.py](../../tools/pressure_window_bench.py) | 82 | À réviser / Pending |
+| [tools/proportions.py](../../tools/proportions.py) | 95 | À réviser / Pending |
+| [tools/radio_bench.py](../../tools/radio_bench.py) | 73 | À réviser / Pending |
+| [tools/radio_tuning_bench.py](../../tools/radio_tuning_bench.py) | 93 | À réviser / Pending |
+| [tools/record_compass.py](../../tools/record_compass.py) | 69 | À réviser / Pending |
+| [tools/record_variometer.py](../../tools/record_variometer.py) | 56 | À réviser / Pending |
+| [tools/reference_bench.py](../../tools/reference_bench.py) | 57 | À réviser / Pending |
+| [tools/reference_frames.py](../../tools/reference_frames.py) | 86 | À réviser / Pending |
+| [tools/reference_survey.py](../../tools/reference_survey.py) | 104 | À réviser / Pending |
+| [tools/rolling_bench.py](../../tools/rolling_bench.py) | 168 | À réviser / Pending |
+| [tools/rolling_session.py](../../tools/rolling_session.py) | 105 | À réviser / Pending |
+| [tools/root_junction_bench.py](../../tools/root_junction_bench.py) | 77 | À réviser / Pending |
+| [tools/scenery.py](../../tools/scenery.py) | 53 | À réviser / Pending |
+| [tools/slope_bench.py](../../tools/slope_bench.py) | 169 | À réviser / Pending |
+| [tools/slope_scene.py](../../tools/slope_scene.py) | 72 | À réviser / Pending |
+| [tools/tire_bench.py](../../tools/tire_bench.py) | 58 | À réviser / Pending |
+| [tools/variometer_bench.py](../../tools/variometer_bench.py) | 85 | À réviser / Pending |
+| [tools/variometer_report.py](../../tools/variometer_report.py) | 128 | À réviser / Pending |
+| [tools/versioning.py](../../tools/versioning.py) | 28 | À réviser / Pending |
+| [tools/video.py](../../tools/video.py) | 160 | À réviser / Pending |
+| [tools/visual_demo.py](../../tools/visual_demo.py) | 133 | À réviser / Pending |
+| [tools/visuals_bench.py](../../tools/visuals_bench.py) | 166 | À réviser / Pending |
+| [tools/wingtip_bench.py](../../tools/wingtip_bench.py) | 63 | À réviser / Pending |
+| [tools/canopy-tests.nas](../../tools/canopy-tests.nas) | 19 | À réviser / Pending |
+| [tools/compass-turn.nas](../../tools/compass-turn.nas) | 81 | À réviser / Pending |
+| [tools/native-demo.nas](../../tools/native-demo.nas) | 85 | À réviser / Pending |
+| [tools/variometer-flight.nas](../../tools/variometer-flight.nas) | 72 | À réviser / Pending |
+
+## Vérifications / Tests
+
+| Fichier / File | Lignes / Lines | État / Status |
+|---|---:|---|
+| [tests/test_balance.py](../../tests/test_balance.py) | 33 | À réviser / Pending |
+| [tests/test_canopy.py](../../tests/test_canopy.py) | 57 | À réviser / Pending |
+| [tests/test_checklist_languages.py](../../tests/test_checklist_languages.py) | 24 | À réviser / Pending |
+| [tests/test_crew_visuals.py](../../tests/test_crew_visuals.py) | 322 | À réviser / Pending |
+| [tests/test_dimensions.py](../../tests/test_dimensions.py) | 24 | À réviser / Pending |
+| [tests/test_elevator.py](../../tests/test_elevator.py) | 36 | À réviser / Pending |
+| [tests/test_enclosure.py](../../tests/test_enclosure.py) | 103 | À réviser / Pending |
+| [tests/test_fdm.py](../../tests/test_fdm.py) | 70 | À réviser / Pending |
+| [tests/test_glass_bench.py](../../tests/test_glass_bench.py) | 132 | À réviser / Pending |
+| [tests/test_ground.py](../../tests/test_ground.py) | 50 | À réviser / Pending |
+| [tests/test_launch.py](../../tests/test_launch.py) | 69 | À réviser / Pending |
+| [tests/test_livery_surfaces.py](../../tests/test_livery_surfaces.py) | 261 | À réviser / Pending |
+| [tests/test_occupants.py](../../tests/test_occupants.py) | 20 | À réviser / Pending |
+| [tests/test_package.py](../../tests/test_package.py) | 92 | À réviser / Pending |
+| [tests/test_preview.py](../../tests/test_preview.py) | 48 | À réviser / Pending |
+| [tests/test_reference_frames.py](../../tests/test_reference_frames.py) | 22 | À réviser / Pending |
+| [tests/test_rolling.py](../../tests/test_rolling.py) | 67 | À réviser / Pending |
+| [tests/test_root_junction.py](../../tests/test_root_junction.py) | 51 | À réviser / Pending |
+| [tests/test_slope.py](../../tests/test_slope.py) | 31 | À réviser / Pending |
+| [tests/test_tire.py](../../tests/test_tire.py) | 33 | À réviser / Pending |
+| [tests/test_visual_demo.py](../../tests/test_visual_demo.py) | 111 | À réviser / Pending |
+| [tests/test_visual_resources.py](../../tests/test_visual_resources.py) | 82 | À réviser / Pending |
+| [tests/test_wingtips.py](../../tests/test_wingtips.py) | 42 | À réviser / Pending |
+| [tests/test_yarn.py](../../tests/test_yarn.py) | 36 | À réviser / Pending |
+
+## Fichiers associés / Related files
+
+Inclure les fichiers XML de configuration et d’animation, les effets, les recettes Markdown et les actions GitHub dans chaque lot concerné.
+Include related XML configuration and animation files, effects, Markdown recipes and GitHub actions in each relevant batch.
+
+Les images et les fichiers AC3D produits ne reçoivent pas de commentaires artificiels. Documenter leur recette et leur provenance.
+Generated images and AC3D files do not need artificial comments. Document their recipe and provenance.
+
+## Preuves / Evidence
+
+Consigner les fichiers relus, les défauts trouvés, les tests exécutés et le commit de chaque lot.
+Record reviewed files, detected defects, executed tests and the commit for each batch.
+
+Première priorité : `tools/ground_bench.py`, dont les conversions et les hypothèses doivent être expliquées.
+First priority: `tools/ground_bench.py`, whose conversions and assumptions need explanation.
+
+Documentation : liens et tableau relus ; essai avec le public et audit de la page publiée non réalisés.
+Documentation: links and table reviewed; audience testing and published-page audit not performed.
