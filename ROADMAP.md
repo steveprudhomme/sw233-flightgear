@@ -679,3 +679,15 @@ La révision CODE-01A ultérieure ne change pas le contenu de l’appareil.
 - [x] **CODE-01B.4** Exécuter un essai natif court, fermer la séance, puis publier le commit et ses preuves.
 
 Fichiers concernés : `tools/rolling_session.py` et ses tests. Les dimensions et les angles du planeur ne changent pas.
+
+
+### I18N-01A — Organisation des traductions et premiers guides
+
+- [ ] **I18N-01A.1** Inventorier les fichiers de texte suivis et distinguer documentation, interface et outils.
+- [ ] **I18N-01A.2** Définir les emplacements anglais et le suivi des sources traduites, sans doubler les recettes exécutées.
+- [ ] **I18N-01A.3** Traduire intégralement INSTALL, CONTRIBUTING et VERSIONING ; ajouter les liens réciproques.
+- [ ] **I18N-01A.4** Contrôler les liens locaux et détecter les traductions périmées ; tester ces contrôles.
+- [ ] **I18N-01A.5** Vérifier les commandes conservées, documenter les limites et publier les commits.
+
+Les autres pages, l’interface et les illustrations annotées restent dans le plan I18N-01.
+Les fichiers techniques gardent leurs noms. Les recettes de construction françaises restent les sources exécutables pendant cette première étape.
