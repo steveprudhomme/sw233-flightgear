@@ -798,8 +798,8 @@ Les blocs Python restent du code de projet exécuté volontairement. Le contrôl
 
 ### I18N-01I — Architecture actuelle et repères
 
-- [ ] **I18N-01I.1** Relire le chargement, les scripts et les unités dans les sources actuelles.
-- [ ] **I18N-01I.2** Actualiser la page française et rédiger son équivalent anglais ; distinguer géométrie, paramètres de vol et cotes du manuel.
-- [ ] **I18N-01I.3** Ajouter un schéma de fonctionnement, les liens de preuve et le suivi de traduction ; vérifier puis publier.
+- [x] **I18N-01I.1** Relire le chargement, les scripts et les unités dans les sources actuelles.
+- [x] **I18N-01I.2** Actualiser la page française et rédiger son équivalent anglais ; distinguer géométrie, paramètres de vol et cotes du manuel.
+- [x] **I18N-01I.3** Ajouter un schéma de fonctionnement, les liens de preuve et le suivi de traduction ; vérifier puis publier.
 
 Cette étape explique l’existant. Elle ne modifie pas les dimensions ni les coefficients aérodynamiques.

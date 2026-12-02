@@ -27,6 +27,7 @@ Keep identifiers, paths, properties and commands unchanged. Translate explanatio
 | Responsables / Maintainers | [Responsables](../../MAINTAINERS.md) | [Maintainers](../../MAINTAINERS.en.md) |
 | Contribution / Contribution | [Contribuer](../../CONTRIBUTING.md) | [Contribute](../../CONTRIBUTING.en.md) |
 | Versionnage / Versioning | [SemVer](../../VERSIONING.md) | [SemVer](../../VERSIONING.en.md) |
+| Architecture / Architecture | [Architecture](../architecture.md) | [Architecture](../en/architecture.md) |
 | Rédaction / Writing | [Guide](../guide-redaction.md) | [Guide](../en/guide-redaction.md) |
 | Roulage en pente / Slope rolling | [Atelier34](../construction/34-roulage-pentes.md) | [Workshop34](../en/construction/34-roulage-pentes.md) |
 | Résultats du roulage / Rolling results | [Rapport55](../validation/roulage-pentes-lot55.md) | [Report55](../en/validation/roulage-pentes-lot55.md) |

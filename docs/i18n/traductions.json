@@ -50,6 +50,11 @@
       "source": "MAINTAINERS.md",
       "translation": "MAINTAINERS.en.md",
       "source_sha256": "2960c62928a5860d93605e61a13e63672d4596e88c63bdd031a758b9666972ad"
+    },
+    {
+      "source": "docs/architecture.md",
+      "translation": "docs/en/architecture.md",
+      "source_sha256": "691a424135e264d7db76b7f9704b349676dfaae24a17c90ca1bba19a542c1285"
     }
   ]
 }
