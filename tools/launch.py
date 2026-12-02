@@ -18,7 +18,8 @@ def required(root, relative):
     """
     target = (root / relative).resolve()
     if not target.is_relative_to(root.resolve()) or not target.is_file():
-        raise ValueError(f"Fichier absent ou chemin invalide : {relative}")
+        raise ValueError("Fichier absent ou chemin invalide / "
+                         f"Missing file or invalid path: {relative}")
     return target
 
 
@@ -36,7 +37,8 @@ def validate_model_resources(root, model):
         target = ((root / reference) if reference.startswith('Aircraft/')
                   else (owner.parent / reference)).resolve()
         if not target.is_relative_to(air) or not target.is_file():
-            raise ValueError(f'Fichier absent ou chemin invalide : {reference}')
+            raise ValueError('Fichier absent ou chemin invalide / '
+                             f'Missing file or invalid path: {reference}')
         return target
 
     # FR : Éviter les boucles d’inclusion sans ignorer une ressource manquante.
@@ -72,7 +74,8 @@ def validate_model_resources(root, model):
 
     model = model.resolve()
     if not model.is_relative_to(air) or not model.is_file():
-        raise ValueError(f'Fichier absent ou chemin invalide : {model}')
+        raise ValueError('Fichier absent ou chemin invalide / '
+                         f'Missing file or invalid path: {model}')
     visit(model)
 
 
@@ -106,17 +109,19 @@ def verify(root):
     """
     manifest = json.loads(required(root, 'manifest.json').read_text(encoding='utf-8'))
     if manifest.get('format') != 1 or not manifest.get('files'):
-        raise ValueError('Manifeste absent ou incompatible ; reconstruire le paquet.')
+        raise ValueError('Manifeste absent ou incompatible / Missing or incompatible manifest. '
+                         'Reconstruire le paquet / Rebuild the package.')
     for relative, expected in manifest['files'].items():
         actual = hashlib.sha256(required(root, relative).read_bytes()).hexdigest()
         if actual != expected:
-            raise ValueError(f'Fichier modifie : {relative}. Reconstruire un paquet neuf.')
+            raise ValueError(f'Fichier modifié / Modified file: {relative}. '
+                             'Reconstruire un paquet neuf / Build a fresh package.')
     air = validate_resources(root)
     # FR : Refuser aussi les ajouts non répertoriés dans le dossier de l’appareil.
     # EN: Also reject unlisted additions within the aircraft directory.
     for path in air.rglob('*'):
         if path.is_file() and path.relative_to(root).as_posix() not in manifest['files']:
-            raise ValueError(f'Fichier non repertorie : {path.name}')
+            raise ValueError(f'Fichier non répertorié / Unlisted file: {path.name}')
     return manifest
 
 
@@ -135,7 +140,7 @@ def command(root, fgfs, fgroot, scenery, mode='ground', http_port=None):
         raise ValueError('Port entier de 1024 à 65535 / Integer port from 1024 to 65535')
     verify(root)
     if not fgfs.is_file():
-        raise ValueError(f'Programme FlightGear introuvable : {fgfs}')
+        raise ValueError(f'Programme FlightGear introuvable / FlightGear program not found: {fgfs}')
     required(fgroot, 'defaults.xml')
     required(fgroot, 'version')
     required(scenery, 'Airports/C/Y/J/CYJN.threshold.xml')
@@ -143,7 +148,8 @@ def command(root, fgfs, fgroot, scenery, mode='ground', http_port=None):
     # EN: A present terrain tile does not guarantee complete visual coverage.
     terrain = scenery / 'Terrain/w080n40/w074n45'
     if not terrain.is_dir() or not any(terrain.glob('*.btg*')):
-        raise ValueError('Terrain CYJN absent : installer la zone dans le dossier scenery indique.')
+        raise ValueError('Terrain CYJN absent / CYJN terrain missing. '
+                         'Installer la zone dans scenery / Install the area in scenery.')
     # FR : Ne pas joindre ces arguments pour les exécuter dans un interpréteur de commandes.
     # EN: Do not join these arguments for execution through a command shell.
     args = [str(fgfs.resolve()), f'--fg-root={fgroot.resolve()}',
@@ -163,20 +169,29 @@ def main():
     EN: Display verification or open the session requested by the user.
     """
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--package', type=Path, default=Path(__file__).resolve().parent)
-    parser.add_argument('--fgfs', type=Path, required=True)
-    parser.add_argument('--fg-root', type=Path, required=True)
-    parser.add_argument('--scenery', type=Path, required=True)
-    parser.add_argument('--mode', choices=['ground', 'air'], default='ground')
-    parser.add_argument('--check', action='store_true', help='Verifier sans lancer FlightGear')
-    parser.add_argument('--http-port', type=int, help='Interface de test ; desactivee par defaut')
+    parser.add_argument('--package', type=Path, default=Path(__file__).resolve().parent,
+                        help='Dossier du paquet / Package folder')
+    parser.add_argument('--fgfs', type=Path, required=True,
+                        help='Programme FlightGear / FlightGear executable')
+    parser.add_argument('--fg-root', type=Path, required=True,
+                        help='Données FlightGear / FlightGear data folder')
+    parser.add_argument('--scenery', type=Path, required=True,
+                        help='Dossier du décor / Scenery folder')
+    parser.add_argument('--mode', choices=['ground', 'air'], default='ground',
+                        help='Départ au sol ou en vol / Start on the ground or in flight')
+    parser.add_argument('--check', action='store_true',
+                        help='Vérifier sans lancer / Check without starting FlightGear')
+    parser.add_argument('--http-port', type=int,
+                        help='Port de test facultatif / Optional test port')
     args = parser.parse_args()
     try:
         root = args.package.resolve()
         argv = command(root, args.fgfs, args.fg_root, args.scenery, args.mode, args.http_port)
-        revision = verify(root).get('source_revision', 'inconnue')
-        print(f'Paquet verifie : {root}\nRevision source : {revision}')
-        print('Scene CYJN detectee ; couverture visuelle a verifier dans FlightGear.')
+        revision = verify(root).get('source_revision', 'inconnue / unknown')
+        print(f'Paquet vérifié / Package verified: {root}\n'
+              f'Révision source / Source revision: {revision}')
+        print('Scène CYJN détectée / CYJN scenery detected. '
+              'Vérifier la couverture dans FlightGear / Check coverage in FlightGear.')
         print(subprocess.list2cmdline(argv) if sys.platform == 'win32' else shlex.join(argv))
         if not args.check:
             options = {}
@@ -188,10 +203,10 @@ def main():
                 startup.wShowWindow = 1
                 options['startupinfo'] = startup
             process = subprocess.Popen(argv, cwd=root, **options)
-            print(f'FlightGear lance, PID {process.pid}. Mode : {args.mode}.')
+            print(f'FlightGear lancé / FlightGear started, PID {process.pid}. Mode: {args.mode}.')
         return 0
     except (OSError, ValueError, KeyError, TypeError, AttributeError, ET.ParseError) as exc:
-        print(f'Erreur : {exc}', file=sys.stderr)
+        print(f'Erreur / Error: {exc}', file=sys.stderr)
         return 2
 
 

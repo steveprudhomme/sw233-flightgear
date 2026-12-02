@@ -286,5 +286,20 @@ python -m unittest discover -s tests -p test_preview.py -v
 Un paquet neuf passe le contrôle du lanceur avec l’installation locale. Les [empreintes des notices](../validation/code01e-notices.json) identifient les fichiers vérifiés.
 A fresh package passes the launcher check with the local installation. The [notice fingerprints](../validation/code01e-notices.json) identify the verified files.
 
-Le lancement graphique n’a pas été répété pour cette modification de notice. Les messages du lanceur restent partiellement français et doivent encore être traduits.
-Graphical startup was not repeated for this notice change. Launcher messages remain partly French and still need translation.
+Le lancement graphique n’a pas été répété pour cette modification de notice. Les messages du lanceur ont ensuite été traduits dans I18N-01G.
+Graphical startup was not repeated for this notice change. Launcher messages were subsequently translated in I18N-01G.
+
+
+## Lot I18N-01G / I18N-01G batch
+
+Les messages propres au lanceur et l’aide de ses options sont affichés en français et en anglais. Les options gardent leurs noms.
+Launcher-owned messages and option help are displayed in French and English. Option names are unchanged.
+
+Dans un paquet neuf, l’aide et le contrôle retournent le code 0. Un paquet absent retourne le code 2 avec un message bilingue.
+In a fresh package, help and verification return code 0. A missing package returns code 2 with a bilingual message.
+
+Les [sorties enregistrées](../validation/i18n01g-lanceur.json) conservent ces trois contrôles. Les cinq tests du lanceur passent.
+The [recorded output](../validation/i18n01g-lanceur.json) preserves these three checks. All five launcher tests pass.
+
+Aucune séance graphique n’a été ouverte. Les erreurs natives de Python, du système et de FlightGear conservent leur langue d’origine.
+No graphical session was opened. Native Python, system and FlightGear errors retain their original language.

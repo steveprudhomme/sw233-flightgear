@@ -49,7 +49,7 @@ class LaunchTests(unittest.TestCase):
         texture = self.moved / 'Aircraft/SW233/Models/panel.png'
         original = texture.read_bytes()
         texture.write_bytes(b'broken')
-        with self.assertRaisesRegex(ValueError, 'modifie'):
+        with self.assertRaisesRegex(ValueError, 'modifié'):
             verify(self.moved)
         texture.write_bytes(original)
         texture.unlink()
