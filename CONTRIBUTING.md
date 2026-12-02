@@ -1,5 +1,7 @@
 # Contribuer
 
+[English](CONTRIBUTING.en.md) · Français
+
 Merci de discuter les changements importants dans une Issue avant de coder.
 Créer une branche courte, proposer une pull request et expliquer le problème,
 le comportement obtenu et les vérifications effectuées. Français et anglais
@@ -9,6 +11,8 @@ sont acceptés ; les échanges doivent respecter CODE_OF_CONDUCT.md.
 
 - XML et Python : quatre espaces ; YAML : deux espaces ; UTF-8, fins de ligne LF.
 - Conserver les unités et conventions de signe explicites.
+- Commenter les calculs, les hypothèses et les passages complexes en français et en anglais.
+  Expliquer les raisons des choix, puis synchroniser les recettes du tutoriel.
 - Chaque nouveau coefficient doit avoir une source, un statut (mesuré, dérivé,
   historique ou hypothèse) et une justification dans docs/sources.md.
 - Ne pas copier de code, texture ou modèle dont la licence est inconnue.
@@ -43,7 +47,7 @@ Ne signer que des contributions que l'on est autorisé à soumettre sous GPL-3.0
 La CI vérifie le trailer de chaque commit proposé ; le mainteneur examine
 également la provenance. Éviter le squash qui effacerait les attestations.
 
-Version du projet : **0.1.0-alpha.1**. Consulter la [politique SemVer](VERSIONING.md).
+Le fichier [VERSION](VERSION) indique la version en préparation. Consulter la [politique SemVer](VERSIONING.md).
 
 ## Rédiger la documentation
 

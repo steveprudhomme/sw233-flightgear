@@ -1,5 +1,7 @@
 # Schweizer SGS 2-33 aux couleurs Cadets de l’aviation royale du Canada
 
+[Guides français et anglais — traduction en cours / French and English guides — translation in progress](docs/i18n/README.md)
+
 Construire une reproduction documentée, testable et progressivement fidèle du
 planeur biplace Schweizer **SGS 2-33**. SW233 est le nom du projet, pas la
 désignation constructeur. La livrée actuelle des Cadets est un objectif : les anciennes vidéos montrent la livrée jaune de développement ; les nouvelles captures montrent la variante provisoire C-FYLP.

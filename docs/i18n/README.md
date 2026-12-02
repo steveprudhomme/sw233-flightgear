@@ -17,6 +17,17 @@ Executable recipes remain in `docs/construction/`. Do not place translated copie
 Les identifiants, chemins, propriétés et commandes restent inchangés. Traduire les explications, les légendes et les textes alternatifs.
 Keep identifiers, paths, properties and commands unchanged. Translate explanations, captions and alternative text.
 
+## Guides disponibles / Available guides
+
+| Sujet / Subject | Français | English |
+|---|---|---|
+| Installation / Installation | [Installer](../../INSTALL.md) | [Install](../../INSTALL.en.md) |
+| Contribution / Contribution | [Contribuer](../../CONTRIBUTING.md) | [Contribute](../../CONTRIBUTING.en.md) |
+| Versionnage / Versioning | [SemVer](../../VERSIONING.md) | [SemVer](../../VERSIONING.en.md) |
+
+Les autres pages et le tutoriel complet ne sont pas encore traduits.
+The remaining pages and the complete tutorial are not yet translated.
+
 ## Inventaire / Inventory
 
 L’[inventaire](inventaire.json) recense les fichiers suivis qui peuvent contenir du texte. Il ne prouve pas que chaque message a été examiné.

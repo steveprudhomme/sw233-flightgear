@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "translations": [
+    {
+      "source": "INSTALL.md",
+      "translation": "INSTALL.en.md",
+      "source_sha256": "4d9329866adb9c0459f57706ee568846c622112b5b21b1f4e9ec0abf59633a1d"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "translation": "CONTRIBUTING.en.md",
+      "source_sha256": "380be2316e45569bdf61f4fde364cafeac288a1d7d61b9cb0c5d68b2b4bee6b8"
+    },
+    {
+      "source": "VERSIONING.md",
+      "translation": "VERSIONING.en.md",
+      "source_sha256": "88d0bd8328ff97e77ae33918258ee86edf3481516b90cce484fc674f9a8234f7"
+    }
+  ]
+}

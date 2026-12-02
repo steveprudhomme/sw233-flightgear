@@ -531,7 +531,7 @@ But : permettre de comprendre et d'utiliser tout le projet dans les deux langues
 - [ ] **I18N-01.8** Adapter les contrôles de langage clair à chaque langue et vérifier l'accessibilité des deux parcours.
 - [ ] **I18N-01.9** Vérifier les liens, les commandes et la reconstruction du projet depuis les deux versions du tutoriel.
 - [ ] **I18N-01.10** Vérifier les deux langues dans FlightGear ; conserver des captures et faire relire les traductions.
-- [ ] **I18N-01.11** Définir le suivi des traductions : chaque changement signale les pages correspondantes à actualiser.
+- [x] **I18N-01.11** Définir le suivi des traductions : chaque changement signale les pages correspondantes à actualiser.
 - [ ] **I18N-01.12** Mettre à jour GitHub et les documents de publication dans les deux langues, selon SemVer.
 
 Conserver les identifiants techniques nécessaires au fonctionnement : chemins attendus, propriétés, commandes et noms d'API.
@@ -685,11 +685,14 @@ Fichiers concernés : `tools/rolling_session.py` et ses tests. Les dimensions et
 
 - [x] **I18N-01A.1** Inventorier les fichiers de texte suivis et distinguer documentation, interface et outils.
 - [x] **I18N-01A.2** Définir les emplacements anglais et le suivi des sources traduites, sans doubler les recettes exécutées.
-- [ ] **I18N-01A.3** Traduire intégralement INSTALL, CONTRIBUTING et VERSIONING ; ajouter les liens réciproques.
-- [ ] **I18N-01A.4** Contrôler les liens locaux et détecter les traductions périmées ; tester ces contrôles.
-- [ ] **I18N-01A.5** Vérifier les commandes conservées, documenter les limites et publier les commits.
+- [x] **I18N-01A.3** Traduire intégralement INSTALL, CONTRIBUTING et VERSIONING ; ajouter les liens réciproques.
+- [x] **I18N-01A.4** Contrôler les liens locaux et détecter les traductions périmées ; tester ces contrôles.
+- [x] **I18N-01A.5** Vérifier les commandes conservées, documenter les limites et publier les commits.
 
 Les autres pages, l’interface et les illustrations annotées restent dans le plan I18N-01.
 Les fichiers techniques gardent leurs noms. Les recettes de construction françaises restent les sources exécutables pendant cette première étape.
 
 Organisation I18N : [règles et inventaire](docs/i18n/README.md). L’inventaire des fichiers précède la revue de chaque message et des images annotées.
+
+I18N-01A : INSTALL, CONTRIBUTING et VERSIONING traduits ; six tests contrôlent le suivi, les liens et les blocs de commandes.
+Les textes visibles de FlightGear et les autres pages restent à traduire.

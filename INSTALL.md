@@ -1,5 +1,7 @@
 # Installer et lancer SW233
 
+[English](INSTALL.en.md) · Français
+
 ## Préparer
 
 Installer FlightGear et ses données, Python 3.11 ou plus récent, puis les scènes de CYJN (Saint-Jean-sur-Richelieu). Le paquet n’inclut ni FlightGear ni le décor. Windows et FlightGear 2024.1.7 ont été vérifiés ; l’essai natif Linux reste à faire.
