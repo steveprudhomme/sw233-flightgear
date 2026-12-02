@@ -498,7 +498,7 @@ Conserver les validations utilisateur ouvertes et la version 0.1.0-alpha.4 non p
 #### DIM-53d — roulage sur pente
 
 - [x] **DIM-53d.1** Préparer une scène native et un relevé synchronisé du contact, de la pente, du déplacement et de la vitesse.
-- [ ] **DIM-53d.2** Exécuter des essais physiques en montée, en descente et en travers ; distinguer contact, glissement et perte de contact.
+- [x] **DIM-53d.2** Exécuter des essais physiques en montée, en descente et en travers ; distinguer contact, glissement et perte de contact.
 - [ ] **DIM-53d.3** Examiner les transitions et les rebonds ; corriger un défaut démontré, puis vérifier le cas concerné.
 - [ ] **DIM-53d.4** Ajouter les preuves et un atelier illustré selon le guide ; reconstruire et vérifier le paquet.
 - [ ] **DIM-53d.5** Mettre à jour GitHub et vérifier les contrôles automatiques.
@@ -570,3 +570,10 @@ Les premiers essais montrent un retard temporaire du pneu à la reprise de conta
 La page PDF 20 / A12 du manuel a été relue : l'entraxe principal–roulette est de 196,25 pouces.
 Les angles des rampes sont des conditions d'essai, sans valeur de réglage constructeur.
 Fermer chaque instance FlightGear créée pour un essai, y compris après une erreur.
+
+
+Point de contrôle DIM-53d.2 : sept rampes parcourues avec JSBSim, relevé à chaque image.
+La reprise de contact présente un retard sur l'ancien paquet ; les mesures distinguent les pertes de contact.
+Le relevé reste à moins de 15,36 m du centre de chaque rampe, loin de ses bords à 25 m.
+L'horloge est arrêtée avant chaque capture ; le lanceur ferme ensuite sa propre instance FlightGear.
+Les mesures brutes sont conservées dans `docs/validation/roulage-pentes-lot55.json`.

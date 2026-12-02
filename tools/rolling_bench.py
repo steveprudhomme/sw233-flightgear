@@ -39,35 +39,42 @@ def script(seconds, speed_fps):
         raise ValueError("Duration must be between 1 and 60 seconds")
     if not math.isfinite(speed_fps) or not 0 <= speed_fps <= 30:
         raise ValueError("Impulse must be between 0 and 30 feet per second")
+    # FR : Le signal de début d'image observe l'état de l'image terminée.
+    # EN: The start-of-frame signal observes the completed frame's state.
     # FR : Lire toutes les propriétés dans le même rappel, sans corriger l'animation.
     # EN: Read every property in the same callback without correcting the animation.
     terms = [f'(getprop("{p}") == nil ? "" : getprop("{p}"))' for p in FIELDS.values()]
     terms += [f'(p == nil ? "" : p[{i}])' for i in range(3)]
     row = '~","~'.join(terms)
     return f'''
-var rolling_bench = {{count:0, text:"", active:1}};
+var rolling_bench = {{count:0, text:"", active:1,
+    start:getprop("/sim/time/elapsed-sec"), impulse:0, listener:nil}};
 var rolling_tick = func {{
     if (!rolling_bench.active) return;
+    var now=getprop("/sim/time/elapsed-sec");
+
     var p=sw233_gear.plane(sw233_gear.ground_height(0,0),
         sw233_gear.ground_height(.25,0),sw233_gear.ground_height(-.25,0),
         sw233_gear.ground_height(0,.25),sw233_gear.ground_height(0,-.25));
     rolling_bench.text ~= {row} ~ "\\n";
     rolling_bench.count += 1;
-    if (rolling_bench.count == 10) {{
+    if (!rolling_bench.impulse and now-rolling_bench.start >= .5) {{
+        rolling_bench.impulse=1;
         setprop("/velocities/uBody-fps",{speed_fps});
         setprop("/velocities/wBody-fps",0);
     }}
-    if (rolling_bench.count >= {round(seconds * 20)}) {{
+    if (now-rolling_bench.start >= {seconds}) {{
         rolling_bench.active=0;
+        removelistener(rolling_bench.listener);
         setprop("{BASE}csv",rolling_bench.text);
         setprop("{BASE}done",1);
-        setprop("/sim/freeze/master",1);
-    }} else settimer(rolling_tick,.05);
+        setprop("/sim/freeze/master",1);setprop("/sim/freeze/clock",1);
+    }}
 }};
 setprop("{BASE}done",0);
 setprop("/sim/freeze/master",0);
 setprop("/sim/freeze/clock",0);
-settimer(rolling_tick,.05);
+rolling_bench.listener=setlistener("/sim/signals/frame",rolling_tick);
 '''
 
 
@@ -110,7 +117,10 @@ def record(port, output, seconds=15, speed_fps=8.4):
     deadline = time.monotonic() + seconds * 4 + 30
     while not s.get(BASE + "done"):
         if time.monotonic() > deadline:
-            execute('rolling_bench.active=0;setprop("/sim/freeze/master",1);', port)
+            execute(
+                'rolling_bench.active=0;removelistener(rolling_bench.listener);setprop("/sim/freeze/master",1);setprop("/sim/freeze/clock",1);',
+                port,
+            )
             raise TimeoutError("Native sampling did not finish")
         time.sleep(0.5)
     raw = s.get(BASE + "csv")
@@ -126,17 +136,19 @@ def record(port, output, seconds=15, speed_fps=8.4):
         aircraft=s.get("/sim/aircraft-dir"),
         duration_requested_s=seconds,
         impulse_fps=speed_fps,
-        impulse_sample=10,
+        impulse_time_s=0.5,
+        sample_phase="start of frame, completed previous frame",
         summary=summarize(rows),
         samples=rows,
     )
     (output / "results.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     execute('setprop("/sim/current-view/view-number",1);', port)
     time.sleep(0.3)
+    heading = 90 if rows[-1]["roll_deg"] < -5 else 270
     execute(
-        'setprop("/sim/current-view/heading-offset-deg",270);'
+        f'setprop("/sim/current-view/heading-offset-deg",{heading});'
         'setprop("/sim/current-view/pitch-offset-deg",0);'
-        'setprop("/sim/current-view/field-of-view",15);'
+        'setprop("/sim/current-view/field-of-view",7);'
         'setprop("/sim/view[1]/config/target-z-offset-m",2.559214);'
         'setprop("/sim/view[1]/config/target-y-offset-m",-.6);',
         port,
