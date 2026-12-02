@@ -706,3 +706,13 @@ Les textes visibles de FlightGear et les autres pages restent à traduire.
 - [x] **CODE-01C.4** Fabriquer un paquet neuf, vérifier ses chemins sans lancement et documenter les résultats avant publication.
 
 Les options de lancement valides et le modèle de l’appareil restent identiques. La validation native du lanceur d’essais demeure celle de CODE-01B.
+
+
+### I18N-01B — Glossaire et premier atelier anglais
+
+- [ ] **I18N-01B.1** Revenir aux pages A12 et H18–H19 du manuel ; établir un premier glossaire avec les limites des termes.
+- [ ] **I18N-01B.2** Traduire intégralement l’atelier35, ses légendes et ses textes alternatifs ; conserver les images natives et les commandes.
+- [ ] **I18N-01B.3** Relier les deux langues, suivre la traduction dans le manifeste et vérifier la reconstruction française.
+- [ ] **I18N-01B.4** Documenter ce qui reste à traduire et publier le lot vérifié.
+
+Cette traduction ne constitue pas un nouvel essai FlightGear ; elle décrit les preuves du lot56.
