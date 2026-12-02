@@ -40,6 +40,16 @@
       "source": "docs/validation/roulage-pentes-lot55.md",
       "translation": "docs/en/validation/roulage-pentes-lot55.md",
       "source_sha256": "31fdc6576c41a9ecf3c0599d5a363871d0b069d6eabb07bb9ce8c0d6c3367d80"
+    },
+    {
+      "source": "CODE_OF_CONDUCT.md",
+      "translation": "CODE_OF_CONDUCT.en.md",
+      "source_sha256": "aed9bbec3caaf803e2d8680cc7c821736f26e200a356c52eaccb6d88ea0928a0"
+    },
+    {
+      "source": "MAINTAINERS.md",
+      "translation": "MAINTAINERS.en.md",
+      "source_sha256": "2960c62928a5860d93605e61a13e63672d4596e88c63bdd031a758b9666972ad"
     }
   ]
 }

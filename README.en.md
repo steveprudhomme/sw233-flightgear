@@ -224,7 +224,7 @@ See [INSTALL.en.md](INSTALL.en.md) for the launcher and tests.
 
 - [Issues](https://github.com/steveprudhomme/sw233-flightgear/issues): bugs, data and ideas.
 - [Pull requests](https://github.com/steveprudhomme/sw233-flightgear/pulls): technical contributions.
-- [Contribute](CONTRIBUTING.en.md), [conduct](CODE_OF_CONDUCT.md), [maintainers](MAINTAINERS.md), [history](CHANGELOG.md).
+- [Contribute](CONTRIBUTING.en.md), [conduct](CODE_OF_CONDUCT.en.md), [maintainers](MAINTAINERS.en.md), [history](CHANGELOG.md).
 
 The first files were written with AI assistance. Their origin and limits are explicit;
 human aviation review remains necessary.

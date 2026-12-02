@@ -23,6 +23,8 @@ Keep identifiers, paths, properties and commands unchanged. Translate explanatio
 |---|---|---|
 | Accueil / Project overview | [Accueil](../../README.md) | [Overview](../../README.en.md) |
 | Installation / Installation | [Installer](../../INSTALL.md) | [Install](../../INSTALL.en.md) |
+| Conduite / Conduct | [Conduite](../../CODE_OF_CONDUCT.md) | [Conduct](../../CODE_OF_CONDUCT.en.md) |
+| Responsables / Maintainers | [Responsables](../../MAINTAINERS.md) | [Maintainers](../../MAINTAINERS.en.md) |
 | Contribution / Contribution | [Contribuer](../../CONTRIBUTING.md) | [Contribute](../../CONTRIBUTING.en.md) |
 | Versionnage / Versioning | [SemVer](../../VERSIONING.md) | [SemVer](../../VERSIONING.en.md) |
 | Rédaction / Writing | [Guide](../guide-redaction.md) | [Guide](../en/guide-redaction.md) |

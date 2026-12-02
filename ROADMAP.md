@@ -791,6 +791,6 @@ Les blocs Python restent du code de projet exécuté volontairement. Le contrôl
 
 ### I18N-01H — Conduite et responsables
 
-- [ ] **I18N-01H.1** Traduire CODE_OF_CONDUCT et MAINTAINERS sans modifier les règles ou les responsabilités.
-- [ ] **I18N-01H.2** Relier les pages et le parcours anglais ; conserver l’absence de canal confidentiel dédié.
-- [ ] **I18N-01H.3** Vérifier les liens et les traductions suivies, puis publier.
+- [x] **I18N-01H.1** Traduire CODE_OF_CONDUCT et MAINTAINERS sans modifier les règles ou les responsabilités.
+- [x] **I18N-01H.2** Relier les pages et le parcours anglais ; conserver l’absence de canal confidentiel dédié.
+- [x] **I18N-01H.3** Vérifier les liens et les traductions suivies, puis publier.
