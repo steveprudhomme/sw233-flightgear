@@ -656,3 +656,12 @@ Le résidu théorique du pneu d’aile rigide est de 4,7 mm ; ressort visuel non
 
 CODE-01.1 : [inventaire bilingue et ordre de révision](docs/developpement/revision-code.md).
 La révision complète et la traduction de tous les commentaires restent à réaliser.
+
+
+### CODE-01A — Banc d’essai du contact au sol
+
+- [ ] **CODE-01A.1** Relire les unités, la durée, les conditions initiales et le calcul du dégagement ; consigner les limites.
+- [ ] **CODE-01A.2** Commenter les fonctions et les calculs en français et en anglais ; refuser les durées et valeurs non valides.
+- [ ] **CODE-01A.3** Vérifier le refus des entrées erronées et les essais physiques existants ; documenter puis envoyer le commit.
+
+Cette révision porte sur `tools/ground_bench.py`. Elle ne modifie pas les pièces ni les coefficients de vol.
