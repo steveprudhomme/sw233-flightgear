@@ -499,7 +499,7 @@ Conserver les validations utilisateur ouvertes et la version 0.1.0-alpha.4 non p
 
 - [x] **DIM-53d.1** Préparer une scène native et un relevé synchronisé du contact, de la pente, du déplacement et de la vitesse.
 - [x] **DIM-53d.2** Exécuter des essais physiques en montée, en descente et en travers ; distinguer contact, glissement et perte de contact.
-- [ ] **DIM-53d.3** Examiner les transitions et les rebonds ; corriger un défaut démontré, puis vérifier le cas concerné.
+- [x] **DIM-53d.3** Examiner les transitions et les rebonds ; corriger un défaut démontré, puis vérifier le cas concerné.
 - [ ] **DIM-53d.4** Ajouter les preuves et un atelier illustré selon le guide ; reconstruire et vérifier le paquet.
 - [ ] **DIM-53d.5** Mettre à jour GitHub et vérifier les contrôles automatiques.
 
@@ -577,3 +577,9 @@ La reprise de contact présente un retard sur l'ancien paquet ; les mesures dist
 Le relevé reste à moins de 15,36 m du centre de chaque rampe, loin de ses bords à 25 m.
 L'horloge est arrêtée avant chaque capture ; le lanceur ferme ensuite sa propre instance FlightGear.
 Les mesures brutes sont conservées dans `docs/validation/roulage-pentes-lot55.json`.
+
+
+Point de contrôle DIM-53d.3 : le pneu est actualisé à chaque image, au lieu d'un intervalle de 0,05 seconde.
+Sur les sept rampes, l'écart au calcul indépendant reste inférieur à 0,001 mm pendant les contacts mesurés.
+La roue revient à son repos visuel sans contact. Les 90 tests locaux et la reconstruction du tutoriel passent.
+Le résidu numérique ne mesure pas la fidélité d'un pneu réel. Les surfaces irrégulières restent à étudier.

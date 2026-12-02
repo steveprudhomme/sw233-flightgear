@@ -1,5 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-only
-# Visual suspension for the 20-sided main wheel, not a tyre elasticity model.
+# FR : Suspension visuelle du pneu à 20 côtés ; aucune élasticité du caoutchouc.
+# EN: Visual suspension of the 20-sided tyre; no rubber elasticity.
+# FR : Position x : aile + (88,75 - 66,34) pouces, manuel PDF 20 / A12.
+# EN: Position x: wing + (88.75 - 66.34) inches, manual PDF 20 / A12.
+# FR : Rayon 0,245 m et demi-largeur 0,075 m estimés ; aucune cote constructeur.
+# EN: Radius 0.245 m and half-width 0.075 m are estimates, not manufacturer dimensions.
 var base = "/sim/sw233/gear/";
 var offset = func(compression, pitch, roll, wow) {
     if (wow != 1 or compression == nil or pitch == nil or roll == nil) return 0;
@@ -18,8 +23,10 @@ var offset = func(compression, pitch, roll, wow) {
     support += 0.075 * abs(ny);
     return math.max(0, compression * 0.3048 + (support - 0.245 * nz) / nz);
 };
-# Five rays parallel to model-up define a local plane under the main tyre.
-# aircraftToCart uses forward/right/down; mesh coordinates use aft/right/up.
+# FR : Cinq rayons parallèles à l'axe haut du modèle donnent le plan local.
+# EN: Five rays parallel to model-up define the local plane.
+# FR : aircraftToCart : avant/droite/bas ; maillage : arrière/droite/haut.
+# EN: aircraftToCart: forward/right/down; mesh: aft/right/up.
 var ground_height = func(dx, dy) {
     var o = aircraftToCart({x:-(2.559214+dx), y:dy, z:0.845});
     var a = aircraftToCart({x:-(2.559214+dx), y:dy, z:-1.155});
@@ -37,7 +44,8 @@ var plane = func(h, xp, xm, yp, ym) {
     var sx = (xp-xm)/0.5;
     var sy = (yp-ym)/0.5;
     if (abs(sx) > 2 or abs(sy) > 2) return nil;
-    # Reject steps/edges instead of inventing a plane across discontinuities.
+    # FR : Rejeter un saut de hauteur pour éviter un faux plan sur une arête.
+    # EN: Reject height jumps to avoid inventing a plane across an edge.
     if (abs((xp+xm)/2-h) > 0.01 or abs((yp+ym)/2-h) > 0.01) return nil;
     return [h,sx,sy];
 };
@@ -66,7 +74,11 @@ var update = func {
     }
     setprop(base ~ "main-offset-m", p == nil ? fallback : terrain_offset(p,wow));
 };
-var loop = func { update(); settimer(loop, 0.05); };
+# FR : Une mise à jour par image réduit le retard après une reprise de contact.
+# EN: One update per frame reduces lag after contact resumes.
+# FR : Lancer une seule boucle ; le délai nul signifie l'image suivante.
+# EN: Start one loop only; a zero delay means the next frame.
+var loop = func { update(); settimer(loop, 0); };
 setprop(base ~ "main-offset-m", 0);
 setprop(base ~ "terrain-valid", 0);
-settimer(loop, 0.05);
+settimer(loop, 0);
