@@ -727,3 +727,12 @@ Le glossaire général et les autres ateliers restent à réaliser.
 - [x] **I18N-01C.2** Traduire README intégralement, y compris les légendes et les limites ; conserver les références de publication.
 - [x] **I18N-01C.3** Relier les accueils et contrôler leurs fichiers locaux ainsi que leur synchronisation.
 - [x] **I18N-01C.4** Publier les traductions vérifiées et consigner les pages encore françaises.
+
+
+### I18N-01D — Guide de rédaction anglais
+
+- [ ] **I18N-01D.1** Traduire le guide complet et distinguer les règles françaises de leur adaptation anglaise.
+- [ ] **I18N-01D.2** Conserver les références, l’exemple illustré et les limites ; relier les deux versions.
+- [ ] **I18N-01D.3** Contrôler les liens, les commandes et le suivi ; publier le résultat relu.
+
+Cette étape traduit la politique du projet. Elle ne certifie pas les pages publiées ni le niveau de lecture du public.
