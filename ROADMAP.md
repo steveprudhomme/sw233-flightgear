@@ -740,9 +740,11 @@ Cette étape traduit la politique du projet. Elle ne certifie pas les pages publ
 
 ### CODE-01D — Contrôleur des sources et noms de fichiers
 
-- [ ] **CODE-01D.1** Vérifier le traitement des chemins accentués, des fichiers suivis et des mentions DCO.
-- [ ] **CODE-01D.2** Lire les chemins Git sans échappement et ajouter les explications françaises–anglaises.
-- [ ] **CODE-01D.3** Reproduire le cas accentué dans un dépôt temporaire ; contrôler les sources réelles et les commits.
-- [ ] **CODE-01D.4** Documenter le résultat, exécuter les tests utiles et publier le lot.
+- [x] **CODE-01D.1** Vérifier le traitement des chemins accentués, des fichiers suivis et des mentions DCO.
+- [x] **CODE-01D.2** Lire les chemins Git sans échappement et ajouter les explications françaises–anglaises.
+- [x] **CODE-01D.3** Reproduire le cas accentué dans un dépôt temporaire ; contrôler les sources réelles et les commits.
+- [x] **CODE-01D.4** Documenter le résultat, exécuter les tests utiles et publier le lot.
 
 Les données de l’appareil et les dimensions ne changent pas. Un nouvel essai graphique FlightGear n’est pas requis pour ce contrôleur.
+
+CODE-01D : 112 tests locaux réussis ; contrôles des sources, du formatage et des traductions réussis.

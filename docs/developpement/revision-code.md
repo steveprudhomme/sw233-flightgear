@@ -51,7 +51,7 @@ A comment should explain a decision or operation. Keep both language versions to
 | [tools/balance_native.py](../../tools/balance_native.py) | 65 | À réviser / Pending |
 | [tools/canopy_bench.py](../../tools/canopy_bench.py) | 70 | À réviser / Pending |
 | [tools/capture_preview.py](../../tools/capture_preview.py) | 54 | À réviser / Pending |
-| [tools/check.py](../../tools/check.py) | 68 | À réviser / Pending |
+| [tools/check.py](../../tools/check.py) | 95 | Révisé CODE-01D / Reviewed CODE-01D |
 | [tools/check_workbook.py](../../tools/check_workbook.py) | 49 | À réviser / Pending |
 | [tools/checklist_bench.py](../../tools/checklist_bench.py) | 173 | À réviser / Pending |
 | [tools/cockpit.py](../../tools/cockpit.py) | 148 | À réviser / Pending |
@@ -232,3 +232,32 @@ The [package evidence](../validation/code01c-verification.json) records the test
 
 Les dimensions, les angles et les fichiers de simulation restent inchangés. Les empreintes détectent une différence ; elles ne prouvent pas l’authenticité.
 Dimensions, angles and simulation files remain unchanged. Fingerprints detect a difference; they do not establish authenticity.
+
+
+## Lot CODE-01D / CODE-01D batch
+
+Git pouvait renvoyer un nom accentué sous forme échappée. Le contrôleur cherchait alors un fichier qui n’existait pas.
+Git could return an accented filename in escaped form. The checker then looked for a file that did not exist.
+
+Les noms sont maintenant séparés par un caractère NUL et lus en UTF-8. Les commentaires expliquent les limites du contrôle dans les deux langues.
+Names are now separated by a NUL character and read as UTF-8. Comments explain the check’s limits in both languages.
+
+Quatre essais avec un index Git temporaire vérifient les accents, les fins de ligne et les fichiers générés suivis ou non suivis.
+Four tests with a temporary Git index check accents, final newlines and tracked or untracked generated files.
+
+```powershell
+python -m unittest discover -s tests -p test_sources.py -v
+python tools/check.py --dco HEAD
+```
+
+**Résultat attendu :** quatre essais réussis, sources vérifiées et mention DCO présente dans le commit.
+**Expected result:** four passing tests, checked sources and a DCO sign-off in the commit.
+
+En cas d’échec, lire le chemin indiqué. Corriger le fichier ou retirer les fichiers générés du suivi selon le cas.
+On failure, read the reported path. Correct the file or remove generated files from tracking as appropriate.
+
+Les six axes et le XML sont contrôlés pour leur structure. Ces contrôles ne valident pas les coefficients de vol ni les dimensions.
+The six axes and XML are checked for structure. These checks do not validate flight coefficients or dimensions.
+
+La mention DCO est une déclaration de contribution, pas une signature cryptographique. Aucun fichier de simulation ne change.
+The DCO trailer is a contribution statement, not a cryptographic signature. No simulation file changes.
