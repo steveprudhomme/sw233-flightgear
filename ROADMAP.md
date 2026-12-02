@@ -787,3 +787,10 @@ Les messages produits par FlightGear, Python et le système ne sont pas traduits
 - [x] **CODE-01F.4** Reconstruire le vrai tutoriel, documenter les résultats et publier le lot vérifié.
 
 Les blocs Python restent du code de projet exécuté volontairement. Le contrôle des chemins ne transforme pas ces recettes en code isolé.
+
+
+### I18N-01H — Conduite et responsables
+
+- [ ] **I18N-01H.1** Traduire CODE_OF_CONDUCT et MAINTAINERS sans modifier les règles ou les responsabilités.
+- [ ] **I18N-01H.2** Relier les pages et le parcours anglais ; conserver l’absence de canal confidentiel dédié.
+- [ ] **I18N-01H.3** Vérifier les liens et les traductions suivies, puis publier.
