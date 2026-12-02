@@ -52,7 +52,7 @@ A comment should explain a decision or operation. Keep both language versions to
 | [tools/canopy_bench.py](../../tools/canopy_bench.py) | 70 | À réviser / Pending |
 | [tools/capture_preview.py](../../tools/capture_preview.py) | 54 | À réviser / Pending |
 | [tools/check.py](../../tools/check.py) | 95 | Révisé CODE-01D / Reviewed CODE-01D |
-| [tools/check_workbook.py](../../tools/check_workbook.py) | 49 | À réviser / Pending |
+| [tools/check_workbook.py](../../tools/check_workbook.py) | 83 | Révisé CODE-01F / Reviewed CODE-01F |
 | [tools/checklist_bench.py](../../tools/checklist_bench.py) | 173 | À réviser / Pending |
 | [tools/cockpit.py](../../tools/cockpit.py) | 148 | À réviser / Pending |
 | [tools/cockpit_survey.py](../../tools/cockpit_survey.py) | 50 | À réviser / Pending |
@@ -303,3 +303,35 @@ The [recorded output](../validation/i18n01g-lanceur.json) preserves these three 
 
 Aucune séance graphique n’a été ouverte. Les erreurs natives de Python, du système et de FlightGear conservent leur langue d’origine.
 No graphical session was opened. Native Python, system and FlightGear errors retain their original language.
+
+
+## Lot CODE-01F / CODE-01F batch
+
+Le reconstructeur vérifie tous les chemins des fragments avant sa première écriture. Il refuse les sorties du dossier d’exercice et les noms Windows non portables.
+The reconstructor checks all fragment paths before its first write. It rejects paths outside the practice folder and nonportable Windows names.
+
+Un dossier déjà présent reste intact. Un tutoriel sans recette est refusé. Les fragments suivent l’ordre des pages puis des blocs.
+An existing folder remains untouched. Lessons without recipes are rejected. Fragments follow page order, then block order.
+
+Quatre essais ciblés passent. La reconstruction réelle du tutoriel reproduit les sources de l’appareil et les quatre recettes comparées.
+Four focused tests pass. The actual workbook rebuild reproduces aircraft sources and the four compared recipes.
+
+```powershell
+python -m unittest discover -s tests -p test_workbook.py -v
+python -m tools.check_workbook build/exercice-code01f
+```
+
+**Avant la commande :** choisir un dossier qui n’existe pas. **Résultat :** « Reconstruction vérifiée ».
+**Before running:** choose a folder that does not exist. **Result:** “Reconstruction verified”.
+
+Si un chemin est refusé, corriger le marqueur `atelier-fichier` de la leçon. Si le dossier existe, choisir un nouveau nom.
+If a path is rejected, correct the lesson’s `atelier-fichier` marker. If the folder exists, choose a new name.
+
+Les recettes Python restent du code de projet exécuté volontairement ; le contrôle de chemin ne les isole pas.
+Python recipes remain deliberately executed project code; path validation does not sandbox them.
+
+La comparaison syntaxique des recettes ignore les commentaires. Leur relecture bilingue reste distincte de la preuve de reconstruction.
+Recipe syntax comparison ignores comments. Bilingual comment review remains separate from reconstruction evidence.
+
+Aucune géométrie ni dimension n’a changé ; aucun nouvel essai FlightGear n’a été nécessaire.
+No geometry or dimension changed; no new FlightGear trial was needed.

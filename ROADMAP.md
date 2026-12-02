@@ -781,9 +781,9 @@ Les messages produits par FlightGear, Python et le système ne sont pas traduits
 
 ### CODE-01F — Reconstruction du tutoriel
 
-- [ ] **CODE-01F.1** Examiner l’ordre des fragments, les chemins de sortie et la comparaison des recettes.
-- [ ] **CODE-01F.2** Refuser les chemins qui sortent du dossier d’exercice avant toute écriture ; commenter les garanties et limites en français–anglais.
-- [ ] **CODE-01F.3** Tester les chemins invalides, un dossier déjà présent et une reconstruction simple.
-- [ ] **CODE-01F.4** Reconstruire le vrai tutoriel, documenter les résultats et publier le lot vérifié.
+- [x] **CODE-01F.1** Examiner l’ordre des fragments, les chemins de sortie et la comparaison des recettes.
+- [x] **CODE-01F.2** Refuser les chemins qui sortent du dossier d’exercice avant toute écriture ; commenter les garanties et limites en français–anglais.
+- [x] **CODE-01F.3** Tester les chemins invalides, un dossier déjà présent et une reconstruction simple.
+- [x] **CODE-01F.4** Reconstruire le vrai tutoriel, documenter les résultats et publier le lot vérifié.
 
 Les blocs Python restent du code de projet exécuté volontairement. Le contrôle des chemins ne transforme pas ces recettes en code isolé.
