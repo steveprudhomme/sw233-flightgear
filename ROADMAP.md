@@ -757,3 +757,14 @@ CODE-01D : 112 tests locaux réussis ; contrôles des sources, du formatage et d
 - [x] **I18N-01E.3** Relier les versions et leurs preuves ; vérifier les liens et les empreintes avant publication.
 
 Les essais du lot55 restent historiques. La traduction ne constitue pas une nouvelle validation de l’appareil actuel.
+
+
+### CODE-01E / I18N-01F — Fabrication du paquet et notices installées
+
+- [ ] **CODE-01E.1** Relire la fabrication du paquet, les aperçus, les fichiers ajoutés et le manifeste.
+- [ ] **CODE-01E.2** Commenter les décisions en français et en anglais ; conserver le refus d’écrasement.
+- [ ] **I18N-01F.1** Fournir une notice anglaise complète et des liens entre les deux langues dans le paquet.
+- [ ] **I18N-01F.2** Inclure la notice anglaise dans le manifeste et la protection contre l’écrasement.
+- [ ] **CODE-01E.3** Vérifier un paquet neuf, ses deux notices et les contrôles existants ; documenter puis publier.
+
+Le paquet reste une préparation alpha.4. Aucune nouvelle publication de version n’est prévue.
