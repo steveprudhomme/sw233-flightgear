@@ -597,7 +597,7 @@ Le lanceur ferme chaque instance de test ; le quota relevé après DIM-53d.3 ét
 Consulter le manuel avant de choisir les dimensions ou les angles des supports.
 Les photographies déterminent les formes visibles ; leurs mesures restent estimées en présence de perspective.
 
-- [ ] **EXT-47b.1** Rechercher les installations de roues de bout d'aile dans le manuel ; relever les pages, références et cotes disponibles.
+- [x] **EXT-47b.1** Rechercher les installations de roues de bout d'aile dans le manuel ; relever les pages, références et cotes disponibles.
 - [ ] **EXT-47b.2** Comparer les deux côtés et leurs supports aux photos ; séparer cotes constructeur, dimensions déduites et estimations.
 - [ ] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
 - [ ] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
@@ -612,3 +612,8 @@ Clôture DIM-53d.5 : les commits du lot55 et la description de la PR sont publi�
 Les exécutions 46824705243 et 46824696708 passent pour le commit a26fd57, en Python 3.11 et 3.13.
 Le manifeste du paquet final est vérifié ; ses 20 fichiers de simulation correspondent au paquet testé.
 La version reste 0.1.0-alpha.4 non publiée. Le travail se poursuit sur EXT-47b/c.
+
+
+Relevé EXT-47b.1 : [pages H18–H19 et nomenclature](docs/references/roues-aile-lot56.md).
+La boucle visible fait partie du ressort de l'ensemble 33208D-27.
+Les pages consultées ne donnent pas les dimensions ou l'angle du support ; les prochaines valeurs seront des estimations explicites.
