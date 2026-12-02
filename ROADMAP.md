@@ -640,7 +640,7 @@ Conserver ces tests et corriger le modèle physique avant publication.
 - [x] **DIM-53b.2** Corriger les deux contacts dans la recette ; expliquer les axes, unités et coefficients en français et en anglais.
 - [x] **DIM-53b.3** Vérifier les deux inclinaisons au repos et le roulage ; conserver les seuils de pénétration.
 - [x] **DIM-53b.4** Vérifier le rendu dans FlightGear, fermer la séance et ajouter les preuves au tutoriel.
-- [ ] **DIM-53b.5** Reconstruire le paquet, exécuter les contrôles puis publier les commits sur GitHub.
+- [x] **DIM-53b.5** Reconstruire le paquet, exécuter les contrôles puis publier les commits sur GitHub.
 
 Les tests géométriques des roues vérifient la symétrie, les dimensions,
 la fermeture du pneu et la jonction avec l'aile. Le contact physique reste ouvert.
@@ -665,3 +665,7 @@ La révision complète et la traduction de tous les commentaires restent à réa
 - [x] **CODE-01A.3** Vérifier le refus des entrées erronées et les essais physiques existants ; documenter puis envoyer le commit.
 
 Cette révision porte sur `tools/ground_bench.py`. Elle ne modifie pas les pièces ni les coefficients de vol.
+
+Contrôles GitHub du lot56 (11cc042) : réussis sur les deux exécutions.
+Paquet de l’essai natif au sol : manifeste vérifié.
+La révision CODE-01A ultérieure ne change pas le contenu de l’appareil.
