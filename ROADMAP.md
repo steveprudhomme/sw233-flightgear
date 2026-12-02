@@ -540,3 +540,26 @@ Les manuels et photos d'origine restent des sources ; distinguer toute traductio
 Les normes françaises demandées continuent de s'appliquer à la version française.
 L'accessibilité, la clarté des actions et la précision technique doivent aussi être vérifiées en anglais.
 Prévoir un commit de plan avant chaque lot de traduction, puis un commit pour chaque étape vérifiée.
+
+
+### CODE-01 — Révision du code et commentaires bilingues
+
+Demande du mainteneur du 2 décembre 2026. Réviser progressivement tout le code du projet.
+Public : contributeurs francophones et anglophones. Coordination avec I18N-01.
+
+- [ ] **CODE-01.1** Inventorier les modules, scripts, fichiers de simulation et recettes du tutoriel ; déterminer leur ordre de révision.
+- [ ] **CODE-01.2** Réviser les calculs, les unités, les conversions et les axes ; rapprocher les dimensions du manuel de maintenance.
+- [ ] **CODE-01.3** Examiner les animations, les contacts, les états manquants et les transitions ; relever les défauts avec un cas reproductible.
+- [ ] **CODE-01.4** Ajouter des commentaires français–anglais détaillés aux fonctions, paramètres et passages complexes.
+- [ ] **CODE-01.5** Expliquer les hypothèses, les limites et les raisons des choix ; distinguer les données constructeur des estimations.
+- [ ] **CODE-01.6** Citer les pages du manuel pour les valeurs qui en proviennent ; nommer les autres sources vérifiées.
+- [ ] **CODE-01.7** Synchroniser les commentaires du code et les recettes du tutoriel, puis vérifier la reconstruction.
+- [ ] **CODE-01.8** Corriger les défauts démontrés par petits lots ; exécuter les vérifications utiles et les essais FlightGear concernés.
+- [ ] **CODE-01.9** Documenter chaque lot, enregistrer ses preuves et son commit, puis mettre à jour GitHub.
+- [ ] **CODE-01.10** Vérifier que les deux langues restent cohérentes lors des changements futurs.
+
+Privilégier des commentaires utiles et précis : expliquer le sens et les raisons sans répéter chaque instruction évidente.
+Documenter les entrées, les sorties, les unités, les effets et les erreurs possibles des fonctions importantes.
+Conserver les identifiants requis par les outils et le simulateur.
+Ne pas déclarer le code entièrement révisé avant la fin de l'inventaire et des contrôles.
+Les nouveaux commentaires et les commentaires modifiés suivent désormais le format français–anglais.
