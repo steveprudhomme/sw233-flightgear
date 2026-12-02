@@ -500,7 +500,7 @@ Conserver les validations utilisateur ouvertes et la version 0.1.0-alpha.4 non p
 - [x] **DIM-53d.1** Préparer une scène native et un relevé synchronisé du contact, de la pente, du déplacement et de la vitesse.
 - [x] **DIM-53d.2** Exécuter des essais physiques en montée, en descente et en travers ; distinguer contact, glissement et perte de contact.
 - [x] **DIM-53d.3** Examiner les transitions et les rebonds ; corriger un défaut démontré, puis vérifier le cas concerné.
-- [ ] **DIM-53d.4** Ajouter les preuves et un atelier illustré selon le guide ; reconstruire et vérifier le paquet.
+- [x] **DIM-53d.4** Ajouter les preuves et un atelier illustré selon le guide ; reconstruire et vérifier le paquet.
 - [ ] **DIM-53d.5** Mettre à jour GitHub et vérifier les contrôles automatiques.
 
 #### Suite autorisée, selon le quota disponible
@@ -583,3 +583,10 @@ Point de contrôle DIM-53d.3 : le pneu est actualisé à chaque image, au lieu d
 Sur les sept rampes, l'écart au calcul indépendant reste inférieur à 0,001 mm pendant les contacts mesurés.
 La roue revient à son repos visuel sans contact. Les 90 tests locaux et la reconstruction du tutoriel passent.
 Le résidu numérique ne mesure pas la fidélité d'un pneu réel. Les surfaces irrégulières restent à étudier.
+
+
+Point de contrôle DIM-53d.4 : [atelier 34](docs/construction/34-roulage-pentes.md) et [rapport du lot55](docs/validation/roulage-pentes-lot55.md).
+Les 34 contrôles natifs de pente, 24 de sol plat et 14 de verrière passent.
+Les captures publiées montrent le sol horizontal et les pentes longitudinales ; les vues latérales restent masquées.
+Les résultats latéraux sont numériques. Les surfaces irrégulières restent hors du périmètre vérifié.
+Le lanceur ferme chaque instance de test ; le quota relevé après DIM-53d.3 était de 96 % restant.

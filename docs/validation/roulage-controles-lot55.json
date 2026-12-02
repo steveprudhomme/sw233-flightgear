@@ -1,0 +1,441 @@
+{
+  "slope": [
+    {
+      "expression": "sw233_gear.terrain_offset([0,0.0,0.0],1)",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,0.4663076581549986,0.0],1)",
+      "actual": 0.023313,
+      "expected": 0.023312287568282505
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,-0.4663076581549986,0.0],1)",
+      "actual": 0.023313,
+      "expected": 0.023316018029547643
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,0.0,0.4663076581549986],1)",
+      "actual": 0.034973,
+      "expected": 0.03497307436162489
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,0.0,-0.4663076581549986],1)",
+      "actual": 0.034973,
+      "expected": 0.03497307436162489
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,0.36397023426620234,0.36397023426620234],1)",
+      "actual": 0.042862,
+      "expected": 0.042862498125322446
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,-0.36397023426620234,-0.36397023426620234],1)",
+      "actual": 0.042862,
+      "expected": 0.0428654098871965
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,0.36397023426620234,-0.36397023426620234],1)",
+      "actual": 0.042862,
+      "expected": 0.042862498125322446
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0,-0.36397023426620234,0.36397023426620234],1)",
+      "actual": 0.042862,
+      "expected": 0.0428654098871965
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,0.0,0.0],1)",
+      "actual": 0.03,
+      "expected": 0.03
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,0.4663076581549986,0.0],1)",
+      "actual": 0.053313,
+      "expected": 0.053312287568282504
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,-0.4663076581549986,0.0],1)",
+      "actual": 0.053313,
+      "expected": 0.053316018029547635
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,0.0,0.4663076581549986],1)",
+      "actual": 0.064973,
+      "expected": 0.06497307436162489
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,0.0,-0.4663076581549986],1)",
+      "actual": 0.064973,
+      "expected": 0.06497307436162489
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,0.36397023426620234,0.36397023426620234],1)",
+      "actual": 0.072862,
+      "expected": 0.07286249812532244
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,-0.36397023426620234,-0.36397023426620234],1)",
+      "actual": 0.072862,
+      "expected": 0.07286540988719649
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,0.36397023426620234,-0.36397023426620234],1)",
+      "actual": 0.072862,
+      "expected": 0.07286249812532244
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.03,-0.36397023426620234,0.36397023426620234],1)",
+      "actual": 0.072862,
+      "expected": 0.07286540988719649
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,0.0,0.0],1)",
+      "actual": 0.1,
+      "expected": 0.1
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,0.4663076581549986,0.0],1)",
+      "actual": 0.123313,
+      "expected": 0.1233122875682825
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,-0.4663076581549986,0.0],1)",
+      "actual": 0.123313,
+      "expected": 0.12331601802954764
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,0.0,0.4663076581549986],1)",
+      "actual": 0.134973,
+      "expected": 0.1349730743616249
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,0.0,-0.4663076581549986],1)",
+      "actual": 0.134973,
+      "expected": 0.1349730743616249
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,0.36397023426620234,0.36397023426620234],1)",
+      "actual": 0.142862,
+      "expected": 0.14286249812532245
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,-0.36397023426620234,-0.36397023426620234],1)",
+      "actual": 0.142862,
+      "expected": 0.1428654098871965
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,0.36397023426620234,-0.36397023426620234],1)",
+      "actual": 0.142862,
+      "expected": 0.14286249812532245
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([0.1,-0.36397023426620234,0.36397023426620234],1)",
+      "actual": 0.142862,
+      "expected": 0.1428654098871965
+    },
+    {
+      "expression": "sw233_gear.terrain_offset([.1,.4,.4],0)",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "expression": "sw233_gear.terrain_offset(nil,1)",
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "expression": "sw233_gear.plane(0,nil,0,0,0)==nil",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "expression": "sw233_gear.plane(0,.1,.1,0,0)==nil",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "expression": "sw233_gear.plane(0,0,0,.1,.1)==nil",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "expression": "sw233_gear.plane(0,.6,0,0,0)==nil",
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "expression": "sw233_gear.plane(0,.1,-.1,.1,-.1)!=nil",
+      "actual": 1,
+      "expected": 1
+    }
+  ],
+  "flat": [
+    {
+      "arguments": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0.0,
+      "error_m": 0.0
+    },
+    {
+      "arguments": [
+        0,
+        -7,
+        -13,
+        1
+      ],
+      "offset_m": 0.017315,
+      "expected_m": 0.017315114334417233,
+      "error_m": -1.1433441723246451e-07
+    },
+    {
+      "arguments": [
+        0,
+        -7,
+        13,
+        1
+      ],
+      "offset_m": 0.017315,
+      "expected_m": 0.017315114334417233,
+      "error_m": -1.1433441723246451e-07
+    },
+    {
+      "arguments": [
+        0,
+        10,
+        -30,
+        1
+      ],
+      "offset_m": 0.046725,
+      "expected_m": 0.04672619410611984,
+      "error_m": -1.194106119838112e-06
+    },
+    {
+      "arguments": [
+        0,
+        10,
+        30,
+        1
+      ],
+      "offset_m": 0.046725,
+      "expected_m": 0.04672619410611984,
+      "error_m": -1.194106119838112e-06
+    },
+    {
+      "arguments": [
+        0.04,
+        0,
+        0,
+        1
+      ],
+      "offset_m": 0.012192,
+      "expected_m": 0.012192000000000001,
+      "error_m": -1.734723475976807e-18
+    },
+    {
+      "arguments": [
+        0.04,
+        -7,
+        -13,
+        1
+      ],
+      "offset_m": 0.029507,
+      "expected_m": 0.029507114334417234,
+      "error_m": -1.1433441723593396e-07
+    },
+    {
+      "arguments": [
+        0.04,
+        -7,
+        13,
+        1
+      ],
+      "offset_m": 0.029507,
+      "expected_m": 0.029507114334417234,
+      "error_m": -1.1433441723593396e-07
+    },
+    {
+      "arguments": [
+        0.04,
+        10,
+        -30,
+        1
+      ],
+      "offset_m": 0.058917,
+      "expected_m": 0.05891819410611984,
+      "error_m": -1.1941061198450509e-06
+    },
+    {
+      "arguments": [
+        0.04,
+        10,
+        30,
+        1
+      ],
+      "offset_m": 0.058917,
+      "expected_m": 0.05891819410611984,
+      "error_m": -1.1941061198450509e-06
+    },
+    {
+      "arguments": [
+        0.15,
+        0,
+        0,
+        1
+      ],
+      "offset_m": 0.04572,
+      "expected_m": 0.045720000000000004,
+      "error_m": -6.938893903907228e-18
+    },
+    {
+      "arguments": [
+        0.15,
+        -7,
+        -13,
+        1
+      ],
+      "offset_m": 0.063035,
+      "expected_m": 0.06303511433441723,
+      "error_m": -1.1433441723940341e-07
+    },
+    {
+      "arguments": [
+        0.15,
+        -7,
+        13,
+        1
+      ],
+      "offset_m": 0.063035,
+      "expected_m": 0.06303511433441723,
+      "error_m": -1.1433441723940341e-07
+    },
+    {
+      "arguments": [
+        0.15,
+        10,
+        -30,
+        1
+      ],
+      "offset_m": 0.092445,
+      "expected_m": 0.09244619410611984,
+      "error_m": -1.1941061198450509e-06
+    },
+    {
+      "arguments": [
+        0.15,
+        10,
+        30,
+        1
+      ],
+      "offset_m": 0.092445,
+      "expected_m": 0.09244619410611984,
+      "error_m": -1.1941061198450509e-06
+    },
+    {
+      "arguments": [
+        null,
+        0,
+        0,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        0.04,
+        null,
+        0,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        0.04,
+        0,
+        null,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        0.04,
+        0,
+        0,
+        0
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        0.04,
+        0,
+        0,
+        null
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        -1,
+        0,
+        0,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        0.04,
+        0,
+        80,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    },
+    {
+      "arguments": [
+        0.04,
+        60,
+        0,
+        1
+      ],
+      "offset_m": 0,
+      "expected_m": 0,
+      "error_m": 0
+    }
+  ],
+  "canopy_passed": 14
+}

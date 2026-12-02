@@ -81,6 +81,8 @@ Pour créer un fichier indiqué sur une fiche, ouvre le Bloc-notes, colle le pre
 
 - [33. Faire suivre la pente au pneu](33-pneu-pentes.md) : sondes du terrain, banc incliné et limites.
 
+- [34. Observer le pneu pendant un déplacement sur pente](34-roulage-pentes.md) : relevés image par image et fermeture des séances de test.
+
 ## Règles des prochains ateliers
 
 Les nouveaux ateliers suivent le [guide de rédaction accessible](../guide-redaction.md).
