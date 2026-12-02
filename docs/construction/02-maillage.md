@@ -82,9 +82,10 @@ La recette complète et les choix du lot42 sont dans la [fiche24](24-formes-avan
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-from tools.airframe_geometry import build_enclosure, WING_PROFILE
+from tools.airframe_geometry import build_enclosure, build_tip_wheels, WING_PROFILE
 
 coque = build_enclosure(poly, rod)
+build_tip_wheels(poly, rod)
 ```
 
 ## D · Raccorde les vitres et les cadres bleus

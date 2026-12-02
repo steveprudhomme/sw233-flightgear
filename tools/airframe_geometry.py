@@ -333,3 +333,89 @@ def build_enclosure(poly, rod):
             rod("contour-porte" + str(side), 3, a, b, 0.0025)
     build_root_details(poly, rod)
     return HULL
+
+
+# FR : Dimensions de maquette estimées ; manuel PDF 227–228 / H18–H19 sans cotes.
+# EN: Estimated model dimensions; manual PDF 227–228 / H18–H19 has no dimensions.
+TIP_SPAN = 7.50
+TIP_WHEEL_X, TIP_WHEEL_Z = 2.595, 0.550
+TIP_RADIUS, TIP_WIDTH = 0.045, 0.030
+
+
+def build_tip_wheels(poly, rod):
+    """FR : Construire deux ensembles en miroir, axes arrière/droite/haut, mètres.
+    EN: Build two mirrored assemblies, axes aft/right/up, metres.
+
+    FR : H18 confirme la boucle de ressort et la jambe, pas ces dimensions.
+    EN: H18 confirms the spring loop and leg, not these dimensions.
+    """
+    for side in (-1, 1):
+        suffix = str(side)
+
+        def face(name, material, *points):
+            # FR : Inverser les faces réfléchies pour garder les normales extérieures.
+            # EN: Reverse reflected faces to retain outward normals.
+            vertices = [(x, side * y, z) for x, y, z in points]
+            poly(name + suffix, material, *(vertices if side > 0 else vertices[::-1]))
+
+        def bar(name, material, a, b, radius):
+            rod(name + suffix, material, (a[0], side * a[1], a[2]),
+                (b[0], side * b[1], b[2]), radius)
+
+        def plate(name, material, outline, low, high):
+            # FR : Extruder un contour fermé ; sens horaire dans le plan x,z.
+            # EN: Extrude a closed outline, clockwise in the x,z plane.
+            a = [(x, low, z) for x, z in outline]
+            b = [(x, high, z) for x, z in outline]
+            face(name, material, *a[::-1])
+            face(name, material, *b)
+            for i in range(len(a)):
+                j = (i + 1) % len(a)
+                face(name, material, a[i], a[j], b[j], b[i])
+
+        def disc(name, material, radius, low, high, count=24):
+            outline = [(TIP_WHEEL_X + radius*cos(-i*2*pi/count),
+                        TIP_WHEEL_Z + radius*sin(-i*2*pi/count)) for i in range(count)]
+            plate(name, material, outline, low, high)
+
+        # FR : Fixation sous le maillage actuel, au voisinage du bout d'aile.
+        # EN: Attachment below the current mesh, near the wing tip.
+        mount_y = TIP_SPAN - 0.007
+        bar('fixation-roue-aile', 9, (2.38, mount_y, .89), (2.38, mount_y, .97), .009)
+        plate('fixation-roue-aile', 9,
+              [(2.35, .897), (2.41, .897), (2.41, .889), (2.35, .889)],
+              TIP_SPAN-.027, TIP_SPAN+.027)
+        bar('ressort-roue-aile', 0, (2.38, mount_y, .90), (2.38, mount_y, .825), .006)
+        # FR : Un tour et un huitième ; petit décalage latéral pour séparer les spires.
+        # EN: One and one-eighth turns; a small lateral pitch separates the coil.
+        coil = []
+        for i in range(73):
+            angle = pi + 2.25*pi*i/72
+            coil.append((2.435+.055*cos(angle), mount_y+.014*i/72, .825+.055*sin(angle)))
+        for a, b in zip(coil, coil[1:]):
+            bar('ressort-roue-aile', 0, a, b, .006)
+        wheel_y = TIP_SPAN + .007
+        bar('ressort-roue-aile', 0, coil[-1], (2.62, wheel_y, .60), .006)
+        # FR : Support jaune ; face cachée et épaisseur estimées d'après H18 et les photos.
+        # EN: Yellow bracket; hidden side and thickness estimated from H18 and photos.
+        bracket = [(2.60, .63), (2.64, .615), (2.63, .55), (2.595, .535), (2.58, .55)]
+        for direction in (-1, 1):
+            center = wheel_y + direction*.021
+            plate('support-roue-aile', 0, bracket, center-.002, center+.002)
+        bar('support-roue-aile', 0, (2.62, wheel_y-.023, .60),
+            (2.62, wheel_y+.023, .60), .008)
+        # FR : Pneu légèrement bombé, fixe dans ce lot ; le contact physique vient ensuite.
+        # EN: Slightly crowned tyre, fixed in this lot; physical contact follows later.
+        profile = [(-.5, .78), (-.32, .96), (0, 1), (.32, .96), (.5, .78)]
+        rings = [[(TIP_WHEEL_X + TIP_RADIUS*radius*cos(-i*pi/12),
+                   wheel_y + TIP_WIDTH*width,
+                   TIP_WHEEL_Z + TIP_RADIUS*radius*sin(-i*pi/12)) for i in range(24)]
+                 for width, radius in profile]
+        face('roue-aile', 3, *rings[0][::-1])
+        face('roue-aile', 3, *rings[-1])
+        for a, b in zip(rings, rings[1:]):
+            for i in range(24):
+                j = (i+1) % 24
+                face('roue-aile', 3, a[i], a[j], b[j], b[i])
+        disc('moyeu-roue-aile', 9, .017, wheel_y-.017, wheel_y+.017)
+        disc('axe-roue-aile', 9, .006, wheel_y-.028, wheel_y+.028, count=6)

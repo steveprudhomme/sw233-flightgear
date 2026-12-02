@@ -599,7 +599,7 @@ Les photographies déterminent les formes visibles ; leurs mesures restent estim
 
 - [x] **EXT-47b.1** Rechercher les installations de roues de bout d'aile dans le manuel ; relever les pages, références et cotes disponibles.
 - [x] **EXT-47b.2** Comparer les deux côtés et leurs supports aux photos ; séparer cotes constructeur, dimensions déduites et estimations.
-- [ ] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
+- [x] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
 - [ ] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
 - [ ] **EXT-47c.1** Comparer les deux côtés dans FlightGear avec des captures natives ; fermer chaque séance après le test.
 - [ ] **EXT-47c.2** Ajouter l'atelier illustré, les références et les limites ; actualiser le ROADMAP et GitHub après vérification.
@@ -622,3 +622,9 @@ Les pages consultées ne donnent pas les dimensions ou l'angle du support ; les 
 Relevé EXT-47b.2 : proportions photographiques et [paramètres estimés](docs/references/roues-aile-lot56.md#relevé-photographique-et-choix-de-maquette--ext-47b2).
 Les supports jaunes et bleus correspondent à des références différentes ; le lot retient le jaune de la photo de détail.
 Aucun diamètre ni angle n'est présenté comme une cote constructeur.
+
+
+Construction EXT-47b.3 : douze objets ajoutés pour les deux ensembles ; les 95 objets antérieurs restent identiques.
+La recette conserve la boucle de ressort continue, la jambe oblique, le support, le pneu, le moyeu et l'axe.
+Les commentaires nouveaux sont bilingues et renvoient aux limites dimensionnelles des pages H18–H19.
+La reconstruction du tutoriel réussit. Les contacts physiques restent ceux du lot55 à cette étape.
