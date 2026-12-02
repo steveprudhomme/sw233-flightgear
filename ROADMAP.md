@@ -522,7 +522,7 @@ Public : utilisateurs, lecteurs du tutoriel et contributeurs francophones ou ang
 But : permettre de comprendre et d'utiliser tout le projet dans les deux langues.
 
 - [ ] **I18N-01.1** Inventorier tous les textes : fichiers Markdown, documentation, tutoriel, interface FlightGear, aides, messages et publications.
-- [ ] **I18N-01.2** Définir les dossiers, les noms de fichiers et les liens pour passer d'une langue à l'autre.
+- [x] **I18N-01.2** Définir les dossiers, les noms de fichiers et les liens pour passer d'une langue à l'autre.
 - [ ] **I18N-01.3** Établir un glossaire aéronautique français–anglais ; vérifier les termes techniques dans le manuel de maintenance.
 - [ ] **I18N-01.4** Traduire les fichiers Markdown, notamment README, ROADMAP, règles de contribution et politique de versionnage.
 - [ ] **I18N-01.5** Traduire toute la documentation et le tutoriel : étapes, explications, tableaux, légendes et textes alternatifs.
@@ -683,11 +683,13 @@ Fichiers concernés : `tools/rolling_session.py` et ses tests. Les dimensions et
 
 ### I18N-01A — Organisation des traductions et premiers guides
 
-- [ ] **I18N-01A.1** Inventorier les fichiers de texte suivis et distinguer documentation, interface et outils.
-- [ ] **I18N-01A.2** Définir les emplacements anglais et le suivi des sources traduites, sans doubler les recettes exécutées.
+- [x] **I18N-01A.1** Inventorier les fichiers de texte suivis et distinguer documentation, interface et outils.
+- [x] **I18N-01A.2** Définir les emplacements anglais et le suivi des sources traduites, sans doubler les recettes exécutées.
 - [ ] **I18N-01A.3** Traduire intégralement INSTALL, CONTRIBUTING et VERSIONING ; ajouter les liens réciproques.
 - [ ] **I18N-01A.4** Contrôler les liens locaux et détecter les traductions périmées ; tester ces contrôles.
 - [ ] **I18N-01A.5** Vérifier les commandes conservées, documenter les limites et publier les commits.
 
 Les autres pages, l’interface et les illustrations annotées restent dans le plan I18N-01.
 Les fichiers techniques gardent leurs noms. Les recettes de construction françaises restent les sources exécutables pendant cette première étape.
+
+Organisation I18N : [règles et inventaire](docs/i18n/README.md). L’inventaire des fichiers précède la revue de chaque message et des images annotées.
