@@ -513,3 +513,30 @@ Conserver les validations utilisateur ouvertes et la version 0.1.0-alpha.4 non p
 
 Chaque nouveau lot reçoit ses sous-étapes et un commit de plan avant modification.
 Si une dépendance exige une décision du mainteneur, consigner le blocage et poursuivre une tâche indépendante autorisée.
+
+
+### I18N-01 — Projet bilingue français–anglais
+
+Demande du mainteneur du 2 décembre 2026. Ce chantier est planifié ; les traductions restent à réaliser.
+Public : utilisateurs, lecteurs du tutoriel et contributeurs francophones ou anglophones.
+But : permettre de comprendre et d'utiliser tout le projet dans les deux langues.
+
+- [ ] **I18N-01.1** Inventorier tous les textes : fichiers Markdown, documentation, tutoriel, interface FlightGear, aides, messages et publications.
+- [ ] **I18N-01.2** Définir les dossiers, les noms de fichiers et les liens pour passer d'une langue à l'autre.
+- [ ] **I18N-01.3** Établir un glossaire aéronautique français–anglais ; vérifier les termes techniques dans le manuel de maintenance.
+- [ ] **I18N-01.4** Traduire les fichiers Markdown, notamment README, ROADMAP, règles de contribution et politique de versionnage.
+- [ ] **I18N-01.5** Traduire toute la documentation et le tutoriel : étapes, explications, tableaux, légendes et textes alternatifs.
+- [ ] **I18N-01.6** Prévoir des images compréhensibles dans chaque langue ; traduire leurs annotations lorsque nécessaire.
+- [ ] **I18N-01.7** Traduire les textes visibles dans FlightGear, les aides et les messages destinés aux utilisateurs.
+- [ ] **I18N-01.8** Adapter les contrôles de langage clair à chaque langue et vérifier l'accessibilité des deux parcours.
+- [ ] **I18N-01.9** Vérifier les liens, les commandes et la reconstruction du projet depuis les deux versions du tutoriel.
+- [ ] **I18N-01.10** Vérifier les deux langues dans FlightGear ; conserver des captures et faire relire les traductions.
+- [ ] **I18N-01.11** Définir le suivi des traductions : chaque changement signale les pages correspondantes à actualiser.
+- [ ] **I18N-01.12** Mettre à jour GitHub et les documents de publication dans les deux langues, selon SemVer.
+
+Conserver les identifiants techniques nécessaires au fonctionnement : chemins attendus, propriétés, commandes et noms d'API.
+Expliquer ces identifiants dans les deux langues sans casser leur usage.
+Les manuels et photos d'origine restent des sources ; distinguer toute traduction explicative d'un document constructeur.
+Les normes françaises demandées continuent de s'appliquer à la version française.
+L'accessibilité, la clarté des actions et la précision technique doivent aussi être vérifiées en anglais.
+Prévoir un commit de plan avant chaque lot de traduction, puis un commit pour chaque étape vérifiée.
