@@ -1,5 +1,7 @@
 # 34 · Observer le pneu pendant un déplacement sur pente
 
+[English](../en/construction/34-roulage-pentes.md) · Français
+
 **Public :** débutant accompagné pour les commandes.
 **But :** comprendre comment le pneu visible suit le sol quand le planeur bouge.
 

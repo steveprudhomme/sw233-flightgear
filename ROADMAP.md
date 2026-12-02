@@ -752,8 +752,8 @@ CODE-01D : 112 tests locaux réussis ; contrôles des sources, du formatage et d
 
 ### I18N-01E — Roulage en pente dans les deux langues
 
-- [ ] **I18N-01E.1** Traduire l’atelier34 et le rapport du lot55 en conservant les mesures et leurs limites.
-- [ ] **I18N-01E.2** Relire les images natives et la référence A12 ; conserver la commande exécutable sans modification.
-- [ ] **I18N-01E.3** Relier les versions et leurs preuves ; vérifier les liens et les empreintes avant publication.
+- [x] **I18N-01E.1** Traduire l’atelier34 et le rapport du lot55 en conservant les mesures et leurs limites.
+- [x] **I18N-01E.2** Relire les images natives et la référence A12 ; conserver la commande exécutable sans modification.
+- [x] **I18N-01E.3** Relier les versions et leurs preuves ; vérifier les liens et les empreintes avant publication.
 
 Les essais du lot55 restent historiques. La traduction ne constitue pas une nouvelle validation de l’appareil actuel.

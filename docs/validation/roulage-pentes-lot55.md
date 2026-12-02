@@ -1,5 +1,7 @@
 # DIM-53d · Roulage sur pente — lot55
 
+[English](../en/validation/roulage-pentes-lot55.md) · Français
+
 **Public :** contributeurs connaissant les coordonnées et les outils Python.
 **Date :** 2 décembre 2026. **FlightGear :** 2024.1.7. **Version :** 0.1.0-alpha.4 non publiée.
 Plan préalable : `19c3da8`. Correction : `8e4c338`.

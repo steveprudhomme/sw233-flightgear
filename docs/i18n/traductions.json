@@ -30,6 +30,16 @@
       "source": "docs/guide-redaction.md",
       "translation": "docs/en/guide-redaction.md",
       "source_sha256": "15e1330e24201541895eb42b4e663a93c266968173e0aa27a014f612107b2747"
+    },
+    {
+      "source": "docs/construction/34-roulage-pentes.md",
+      "translation": "docs/en/construction/34-roulage-pentes.md",
+      "source_sha256": "a1c6e0a0fd209a7b0c165ef583e1a7cee2ebf53f47132a4154132b353ae0df20"
+    },
+    {
+      "source": "docs/validation/roulage-pentes-lot55.md",
+      "translation": "docs/en/validation/roulage-pentes-lot55.md",
+      "source_sha256": "31fdc6576c41a9ecf3c0599d5a363871d0b069d6eabb07bb9ce8c0d6c3367d80"
     }
   ]
 }
