@@ -501,7 +501,7 @@ Conserver les validations utilisateur ouvertes et la version 0.1.0-alpha.4 non p
 - [x] **DIM-53d.2** Exécuter des essais physiques en montée, en descente et en travers ; distinguer contact, glissement et perte de contact.
 - [x] **DIM-53d.3** Examiner les transitions et les rebonds ; corriger un défaut démontré, puis vérifier le cas concerné.
 - [x] **DIM-53d.4** Ajouter les preuves et un atelier illustré selon le guide ; reconstruire et vérifier le paquet.
-- [ ] **DIM-53d.5** Mettre à jour GitHub et vérifier les contrôles automatiques.
+- [x] **DIM-53d.5** Mettre à jour GitHub et vérifier les contrôles automatiques.
 
 #### Suite autorisée, selon le quota disponible
 
@@ -606,3 +606,9 @@ Les photographies déterminent les formes visibles ; leurs mesures restent estim
 
 DIM-53b recevra ensuite son propre plan pour raccorder les contacts physiques aux roues construites.
 Si le manuel ne fournit pas une cote, la nommer comme estimation avant toute construction.
+
+
+Clôture DIM-53d.5 : les commits du lot55 et la description de la PR sont publiés sur GitHub.
+Les exécutions 46824705243 et 46824696708 passent pour le commit a26fd57, en Python 3.11 et 3.13.
+Le manifeste du paquet final est vérifié ; ses 20 fichiers de simulation correspondent au paquet testé.
+La version reste 0.1.0-alpha.4 non publiée. Le travail se poursuit sur EXT-47b/c.
