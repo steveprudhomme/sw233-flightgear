@@ -25,6 +25,7 @@ Keep identifiers, paths, properties and commands unchanged. Translate explanatio
 | Installation / Installation | [Installer](../../INSTALL.md) | [Install](../../INSTALL.en.md) |
 | Contribution / Contribution | [Contribuer](../../CONTRIBUTING.md) | [Contribute](../../CONTRIBUTING.en.md) |
 | Versionnage / Versioning | [SemVer](../../VERSIONING.md) | [SemVer](../../VERSIONING.en.md) |
+| Rédaction / Writing | [Guide](../guide-redaction.md) | [Guide](../en/guide-redaction.md) |
 | Roues d’aile / Wing-tip wheels | [Atelier35](../construction/35-roues-aile.md) | [Workshop35](../en/construction/35-roues-aile.md) |
 
 Les autres pages et le tutoriel complet ne sont pas encore traduits.
@@ -67,8 +68,8 @@ If a check fails, review both pages. Do not only update the fingerprint to hide 
 Le contrôle ne valide pas la qualité linguistique, les ancres de titres ni les sites externes. La relecture humaine reste nécessaire.
 The check does not validate language quality, heading anchors or external sites. Human review remains necessary.
 
-Les règles de langage clair sont décrites dans le [guide français](../guide-redaction.md). Leur adaptation anglaise reste à rédiger.
-Plain-language rules are described in the [French guide](../guide-redaction.md). Its English adaptation remains to be written.
+Les règles de langage clair sont décrites dans le [guide français](../guide-redaction.md) et leur [adaptation anglaise](../en/guide-redaction.md).
+Plain-language rules are described in the [French guide](../guide-redaction.md) and its [English adaptation](../en/guide-redaction.md).
 
 Essai avec les lecteurs et audit des pages publiées : non réalisés. Ne pas annoncer une conformité globale.
 Reader testing and published-page audits: not performed. Do not claim overall compliance.

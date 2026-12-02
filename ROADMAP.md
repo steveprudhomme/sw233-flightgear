@@ -731,8 +731,8 @@ Le glossaire général et les autres ateliers restent à réaliser.
 
 ### I18N-01D — Guide de rédaction anglais
 
-- [ ] **I18N-01D.1** Traduire le guide complet et distinguer les règles françaises de leur adaptation anglaise.
-- [ ] **I18N-01D.2** Conserver les références, l’exemple illustré et les limites ; relier les deux versions.
-- [ ] **I18N-01D.3** Contrôler les liens, les commandes et le suivi ; publier le résultat relu.
+- [x] **I18N-01D.1** Traduire le guide complet et distinguer les règles françaises de leur adaptation anglaise.
+- [x] **I18N-01D.2** Conserver les références, l’exemple illustré et les limites ; relier les deux versions.
+- [x] **I18N-01D.3** Contrôler les liens, les commandes et le suivi ; publier le résultat relu.
 
 Cette étape traduit la politique du projet. Elle ne certifie pas les pages publiées ni le niveau de lecture du public.

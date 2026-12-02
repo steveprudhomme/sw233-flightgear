@@ -1,5 +1,7 @@
 # Écrire une documentation facile à utiliser
 
+[English](en/guide-redaction.md) · Français
+
 Depuis le 17 novembre 2026, appliquer ce guide à toute nouvelle documentation.
 Appliquer aussi ces règles aux passages modifiés d'un document existant.
 Le tutoriel vise un enfant de 10 ans qui découvre le projet.
