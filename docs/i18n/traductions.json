@@ -15,6 +15,11 @@
       "source": "VERSIONING.md",
       "translation": "VERSIONING.en.md",
       "source_sha256": "88d0bd8328ff97e77ae33918258ee86edf3481516b90cce484fc674f9a8234f7"
+    },
+    {
+      "source": "docs/construction/35-roues-aile.md",
+      "translation": "docs/en/construction/35-roues-aile.md",
+      "source_sha256": "9b4759d580cbca76bf683aa8579d38fee7dbd6b41892c41fb7cfd8b41f2f9489"
     }
   ]
 }

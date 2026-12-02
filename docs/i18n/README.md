@@ -24,9 +24,12 @@ Keep identifiers, paths, properties and commands unchanged. Translate explanatio
 | Installation / Installation | [Installer](../../INSTALL.md) | [Install](../../INSTALL.en.md) |
 | Contribution / Contribution | [Contribuer](../../CONTRIBUTING.md) | [Contribute](../../CONTRIBUTING.en.md) |
 | Versionnage / Versioning | [SemVer](../../VERSIONING.md) | [SemVer](../../VERSIONING.en.md) |
+| Roues d’aile / Wing-tip wheels | [Atelier35](../construction/35-roues-aile.md) | [Workshop35](../en/construction/35-roues-aile.md) |
 
 Les autres pages et le tutoriel complet ne sont pas encore traduits.
 The remaining pages and the complete tutorial are not yet translated.
+
+[Glossaire du train / Landing-gear glossary](glossaire.md) : premiers termes relus dans le manuel / initial terms reviewed against the manual.
 
 ## Inventaire / Inventory
 

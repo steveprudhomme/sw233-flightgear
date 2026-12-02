@@ -1,5 +1,7 @@
 # 35 · Reconnaître les roues sous les ailes
 
+[English](../en/construction/35-roues-aile.md) · Français
+
 **Public :** débutant accompagné. **But :** retrouver les six pièces de chaque roue et comprendre leur contact avec le sol.
 
 ## Avant de commencer
