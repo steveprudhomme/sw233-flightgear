@@ -601,7 +601,7 @@ Les photographies déterminent les formes visibles ; leurs mesures restent estim
 - [x] **EXT-47b.2** Comparer les deux côtés et leurs supports aux photos ; séparer cotes constructeur, dimensions déduites et estimations.
 - [x] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
 - [x] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
-- [ ] **EXT-47c.1** Comparer les deux côtés dans FlightGear avec des captures natives ; fermer chaque séance après le test.
+- [x] **EXT-47c.1** Comparer les deux côtés dans FlightGear avec des captures natives ; fermer chaque séance après le test.
 - [ ] **EXT-47c.2** Ajouter l'atelier illustré, les références et les limites ; actualiser le ROADMAP et GitHub après vérification.
 
 DIM-53b recevra ensuite son propre plan pour raccorder les contacts physiques aux roues construites.
@@ -647,3 +647,6 @@ la fermeture du pneu et la jonction avec l'aile. Le contact physique reste ouver
 
 Contacts DIM-53b.1–3 : les trois essais de sol passent sans modifier leurs seuils.
 Les coordonnées et les coefficients restent des estimations ; H18–H19 ne les cotent pas.
+
+EXT-47c.1 : deux gros plans natifs vérifiés ; séance immobile sans physique, fermée après capture.
+Ils valident la visibilité des pièces, pas leur appui sur le terrain.
