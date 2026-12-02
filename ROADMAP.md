@@ -590,3 +590,19 @@ Les 34 contrôles natifs de pente, 24 de sol plat et 14 de verrière passent.
 Les captures publiées montrent le sol horizontal et les pentes longitudinales ; les vues latérales restent masquées.
 Les résultats latéraux sont numériques. Les surfaces irrégulières restent hors du périmètre vérifié.
 Le lanceur ferme chaque instance de test ; le quota relevé après DIM-53d.3 était de 96 % restant.
+
+
+#### Exécution EXT-47b/c — roues de bout d'aile, lot56
+
+Consulter le manuel avant de choisir les dimensions ou les angles des supports.
+Les photographies déterminent les formes visibles ; leurs mesures restent estimées en présence de perspective.
+
+- [ ] **EXT-47b.1** Rechercher les installations de roues de bout d'aile dans le manuel ; relever les pages, références et cotes disponibles.
+- [ ] **EXT-47b.2** Comparer les deux côtés et leurs supports aux photos ; séparer cotes constructeur, dimensions déduites et estimations.
+- [ ] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
+- [ ] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
+- [ ] **EXT-47c.1** Comparer les deux côtés dans FlightGear avec des captures natives ; fermer chaque séance après le test.
+- [ ] **EXT-47c.2** Ajouter l'atelier illustré, les références et les limites ; actualiser le ROADMAP et GitHub après vérification.
+
+DIM-53b recevra ensuite son propre plan pour raccorder les contacts physiques aux roues construites.
+Si le manuel ne fournit pas une cote, la nommer comme estimation avant toute construction.
