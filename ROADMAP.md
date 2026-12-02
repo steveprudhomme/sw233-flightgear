@@ -628,3 +628,19 @@ Construction EXT-47b.3 : douze objets ajoutés pour les deux ensembles ; les 95 
 La recette conserve la boucle de ressort continue, la jambe oblique, le support, le pneu, le moyeu et l'axe.
 Les commentaires nouveaux sont bilingues et renvoient aux limites dimensionnelles des pages H18–H19.
 La reconstruction du tutoriel réussit. Les contacts physiques restent ceux du lot55 à cette étape.
+
+
+### DIM-53b — Raccorder les nouvelles roues au sol
+
+Les 93 essais du lot56 révèlent deux échecs de contact au repos.
+La roue d'aile descend environ 0,316 m sous le sol avec les anciens points.
+Conserver ces tests et corriger le modèle physique avant publication.
+
+- [ ] **DIM-53b.1** Rapprocher les contacts des roues construites ; consulter H18–H19 et distinguer les estimations.
+- [ ] **DIM-53b.2** Corriger les deux contacts dans la recette ; expliquer les axes, unités et coefficients en français et en anglais.
+- [ ] **DIM-53b.3** Vérifier les deux inclinaisons au repos et le roulage ; conserver les seuils de pénétration.
+- [ ] **DIM-53b.4** Vérifier le rendu dans FlightGear, fermer la séance et ajouter les preuves au tutoriel.
+- [ ] **DIM-53b.5** Reconstruire le paquet, exécuter les contrôles puis publier les commits sur GitHub.
+
+Les tests géométriques des roues vérifient la symétrie, les dimensions,
+la fermeture du pneu et la jonction avec l'aile. Le contact physique reste ouvert.
