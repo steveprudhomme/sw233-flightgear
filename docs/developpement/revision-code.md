@@ -69,7 +69,7 @@ A comment should explain a decision or operation. Keep both language versions to
 | [tools/glide.py](../../tools/glide.py) | 95 | À réviser / Pending |
 | [tools/ground_bench.py](../../tools/ground_bench.py) | 145 | Révisé CODE-01A / Reviewed CODE-01A |
 | [tools/installation_bench.py](../../tools/installation_bench.py) | 73 | À réviser / Pending |
-| [tools/launch.py](../../tools/launch.py) | 160 | À réviser / Pending |
+| [tools/launch.py](../../tools/launch.py) | 199 | Révisé CODE-01C / Reviewed CODE-01C |
 | [tools/livery.py](../../tools/livery.py) | 415 | À réviser / Pending |
 | [tools/maneuvers.py](../../tools/maneuvers.py) | 92 | À réviser / Pending |
 | [tools/occupants_bench.py](../../tools/occupants_bench.py) | 64 | À réviser / Pending |
@@ -208,3 +208,27 @@ The [native samples](../validation/code01b-natif.json) preserve the measurements
 
 Les commentaires expliquent les unités, l’horloge monotone et la fermeture en français et en anglais.
 Comments explain units, the monotonic clock and shutdown in French and English.
+
+## Lot CODE-01C / CODE-01C batch
+
+Le lanceur explique maintenant ses chemins, dépendances, empreintes et arguments dans les deux langues.
+The launcher now explains its paths, dependencies, fingerprints and arguments in both languages.
+
+L’API Python refuse un mode inconnu et un port non entier. Auparavant, un mode inconnu choisissait implicitement le départ en vol.
+The Python API rejects an unknown mode and a noninteger port. Previously, an unknown mode implicitly selected an airborne start.
+
+Cinq tests ciblés passent, y compris le déplacement du paquet et le refus d’une texture modifiée ou absente.
+Five focused tests pass, including package relocation and rejection of a modified or missing texture.
+
+```powershell
+python -m unittest discover -s tests -p test_launch.py
+```
+
+Un paquet neuf passe `--check` avec l’installation FlightGear et le décor CYJN présents.
+A fresh package passes `--check` with the installed FlightGear data and CYJN scenery.
+
+La [preuve du paquet](../validation/code01c-verification.json) conserve l’empreinte du lanceur testé. Aucune nouvelle séance FlightGear n’a été nécessaire.
+The [package evidence](../validation/code01c-verification.json) records the tested launcher's fingerprint. No new FlightGear session was needed.
+
+Les dimensions, les angles et les fichiers de simulation restent inchangés. Les empreintes détectent une différence ; elles ne prouvent pas l’authenticité.
+Dimensions, angles and simulation files remain unchanged. Fingerprints detect a difference; they do not establish authenticity.

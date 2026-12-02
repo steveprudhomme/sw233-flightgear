@@ -3,6 +3,7 @@ import shutil
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from tools.launch import command, verify
 from tools.package import package
@@ -67,3 +68,18 @@ class LaunchTests(unittest.TestCase):
         with self.assertRaises(FileExistsError):
             package(occupied)
         self.assertEqual(sentinel.read_text(), 'user content')
+
+
+class LaunchArgumentTests(unittest.TestCase):
+    def test_invalid_mode_cannot_silently_start_in_air(self):
+        with patch('tools.launch.verify') as verify_package:
+            with self.assertRaisesRegex(ValueError, 'Mode'):
+                command(*(Path('unused'),) * 4, mode='gruond')
+            verify_package.assert_not_called()
+
+    def test_api_rejects_noninteger_or_out_of_range_port(self):
+        for port in (1024.5, '18099', True, 1023, 65536):
+            with self.subTest(port=port), patch('tools.launch.verify') as verify_package:
+                with self.assertRaisesRegex(ValueError, 'Port'):
+                    command(*(Path('unused'),) * 4, http_port=port)
+                verify_package.assert_not_called()

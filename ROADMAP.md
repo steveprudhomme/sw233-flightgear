@@ -700,9 +700,9 @@ Les textes visibles de FlightGear et les autres pages restent à traduire.
 
 ### CODE-01C — Lanceur du paquet installé
 
-- [ ] **CODE-01C.1** Relire les empreintes, les ressources, les chemins et les arguments de lancement.
-- [ ] **CODE-01C.2** Commenter les contrôles en français et en anglais ; refuser un mode inconnu ou un port non entier dans l’API Python.
-- [ ] **CODE-01C.3** Tester les arguments refusés, le déplacement du paquet et les fichiers modifiés.
-- [ ] **CODE-01C.4** Fabriquer un paquet neuf, vérifier ses chemins sans lancement et documenter les résultats avant publication.
+- [x] **CODE-01C.1** Relire les empreintes, les ressources, les chemins et les arguments de lancement.
+- [x] **CODE-01C.2** Commenter les contrôles en français et en anglais ; refuser un mode inconnu ou un port non entier dans l’API Python.
+- [x] **CODE-01C.3** Tester les arguments refusés, le déplacement du paquet et les fichiers modifiés.
+- [x] **CODE-01C.4** Fabriquer un paquet neuf, vérifier ses chemins sans lancement et documenter les résultats avant publication.
 
 Les options de lancement valides et le modèle de l’appareil restent identiques. La validation native du lanceur d’essais demeure celle de CODE-01B.

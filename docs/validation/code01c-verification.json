@@ -1,0 +1,9 @@
+{
+  "scope": "Package integrity and --check; no new FlightGear launch",
+  "version": "0.1.0-alpha.4",
+  "package_base_revision": "00514aaabf5082421944b7d1b7f8f2c865c362ad",
+  "launcher_sha256": "7475210c910e73646c72d44358a5c7b7ab51155b0a680800cda94c265baeb500",
+  "source_matches_packaged_launcher": true,
+  "focused_tests": 5,
+  "check_exit_code": 0
+}
