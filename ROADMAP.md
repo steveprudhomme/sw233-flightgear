@@ -639,7 +639,7 @@ Conserver ces tests et corriger le modèle physique avant publication.
 - [x] **DIM-53b.1** Rapprocher les contacts des roues construites ; consulter H18–H19 et distinguer les estimations.
 - [x] **DIM-53b.2** Corriger les deux contacts dans la recette ; expliquer les axes, unités et coefficients en français et en anglais.
 - [x] **DIM-53b.3** Vérifier les deux inclinaisons au repos et le roulage ; conserver les seuils de pénétration.
-- [ ] **DIM-53b.4** Vérifier le rendu dans FlightGear, fermer la séance et ajouter les preuves au tutoriel.
+- [x] **DIM-53b.4** Vérifier le rendu dans FlightGear, fermer la séance et ajouter les preuves au tutoriel.
 - [ ] **DIM-53b.5** Reconstruire le paquet, exécuter les contrôles puis publier les commits sur GitHub.
 
 Les tests géométriques des roues vérifient la symétrie, les dimensions,
@@ -650,3 +650,6 @@ Les coordonnées et les coefficients restent des estimations ; H18–H19 ne les 
 
 EXT-47c.1 : deux gros plans natifs vérifiés ; séance immobile sans physique, fermée après capture.
 Ils valident la visibilité des pièces, pas leur appui sur le terrain.
+
+Lot56 : 93 tests réussis, reconstruction fidèle et appui droit observé dans FlightGear.
+Le résidu théorique du pneu d’aile rigide est de 4,7 mm ; ressort visuel non animé.

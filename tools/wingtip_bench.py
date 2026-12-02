@@ -39,7 +39,8 @@ def capture(port, output):
         session.put("/sim/current-view/field-of-view", 60)
         time.sleep(2)
         (output / f"roue-{side}.jpg").write_bytes(session.screenshot())
-        rows.append(dict(side=side, heading=heading, camera=[side * 8.507, 0.73, 2.5], field_of_view=60))
+        rows.append(dict(side=side, heading=heading,
+                         camera=[side * 8.507, 0.73, 2.5], field_of_view=60))
     (output / "views.json").write_text(
         json.dumps(
             dict(

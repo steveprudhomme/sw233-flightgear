@@ -83,6 +83,8 @@ Pour créer un fichier indiqué sur une fiche, ouvre le Bloc-notes, colle le pre
 
 - [34. Observer le pneu pendant un déplacement sur pente](34-roulage-pentes.md) : relevés image par image et fermeture des séances de test.
 
+- [35. Reconnaître les roues sous les ailes](35-roues-aile.md) : ressorts, vues natives et contacts provisoires.
+
 ## Règles des prochains ateliers
 
 Les nouveaux ateliers suivent le [guide de rédaction accessible](../guide-redaction.md).

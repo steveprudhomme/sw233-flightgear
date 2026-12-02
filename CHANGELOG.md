@@ -1,6 +1,6 @@
 # Historique
 
-## En préparation — 0.1.0-alpha.4 — lots46,48,51,52,53,54 et55
+## En préparation — 0.1.0-alpha.4 — lots46,48,51,52,53,54 55 et56
 
 - Limite mobile déplacée à la jonction de l’aile ; cadres intermédiaires retirés.
 - Montant incliné et bombé continu ; silhouette encore à confirmer.
@@ -21,6 +21,7 @@
 - Atelier33 illustré ; sept rampes natives, 34 contrôles du nouveau calcul et roulage à CYJN.
 - DIM-53d : actualisation du pneu à chaque image ; sept essais physiques sur rampes, 90 tests et atelier34 illustré.
 - Lanceur de test avec fermeture automatique ; chantiers de traduction et de révision du code ajoutés au ROADMAP.
+- Lot56 : deux ensembles de roues d’aile, ressorts et supports ; contacts recalés et atelier35 illustré. Dimensions estimées, 93 tests et appui droit vérifié dans FlightGear ; ressort visuel rigide.
 - Antenne blanche et deux roues d’aile ajoutées au ROADMAP pour EXT-47.
 
 
