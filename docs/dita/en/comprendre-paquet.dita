@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="package-concept" xml:lang="en-CA">
+<title>Understand the SW233 package</title>
+<shortdesc>Distinguish working sources from the folder that FlightGear uses.</shortdesc>
+<conbody>
+<p>The sources contain project recipes, tests and explanations.</p><p>A package collects the files that FlightGear uses to display and simulate the glider.</p><p>The recipe adds textures, the licence, manifest and launcher. Copying only the visible model can leave resources missing.</p><p>The manifest describes the files. Its fingerprints help detect a change; they do not establish package authenticity.</p><p>The launcher checks paths and opens the selected copy. The package contains neither FlightGear nor scenery.</p><p>Keep all files together when moving the package.</p>
+</conbody>
+</concept>

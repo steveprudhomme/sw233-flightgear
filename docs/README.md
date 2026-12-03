@@ -67,6 +67,12 @@ Commencer par le symptôme observé. Le dépannage explique quoi vérifier et qu
 Si le problème persiste, [signaler un problème](https://github.com/steveprudhomme/sw233-flightgear/issues/new?template=bug_report.md).
 Indiquer la version, les étapes suivies et le résultat observé.
 
+## Suivre la conversion DITA
+
+Les [premiers sujets DITA 1.3](dita/README.md) proposent des cartes et des sujets français et anglais.
+DITA est un format de sources XML ; ce premier lot ne remplace pas les guides Markdown.
+La conversion complète et la publication HTML ou PDF restent à réaliser.
+
 ## Vérifier ce parcours
 
 Les cibles locales et les commandes des traductions sont contrôlées automatiquement.

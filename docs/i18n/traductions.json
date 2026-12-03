@@ -29,7 +29,7 @@
     {
       "source": "docs/guide-redaction.md",
       "translation": "docs/en/guide-redaction.md",
-      "source_sha256": "6936088d4dbba3e0cf2212e2401402b7e9b200f635b1f399793e7ec9f70be5c4"
+      "source_sha256": "a120861068d4ad4beb2e8dd4bc43eccb96cd97360a4f56261cb2b172f58b1b54"
     },
     {
       "source": "docs/construction/34-roulage-pentes.md",
@@ -79,12 +79,17 @@
     {
       "source": "docs/README.md",
       "translation": "docs/en/README.md",
-      "source_sha256": "9fbbf97088c89b42d24fd6de0db31252db7e53e32a4e031115e552aa18e630f0"
+      "source_sha256": "aac206a04994144e345cd419eae083bdb9f40e8440b3d09318a0fbcf41d49a26"
     },
     {
       "source": "docs/construction/38-profil-arriere.md",
       "translation": "docs/en/construction/38-profil-arriere.md",
       "source_sha256": "1ddc7cf5f5e1ac98411ef19a93e967ed6a00f4a0eeea52e9ab0ecd5b7ca5bd2d"
+    },
+    {
+      "source": "docs/dita/README.md",
+      "translation": "docs/dita/README.en.md",
+      "source_sha256": "783df6e6840ca3b5ba017afd31c86be0a2c829353e4714e91f06ad4ecc041ade"
     }
   ]
 }

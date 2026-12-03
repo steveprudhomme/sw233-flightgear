@@ -930,14 +930,17 @@ DOC-60.4, first pass: INSTALL FR/EN revised, commands preserved and labels compa
 Conserver les pages Markdown existantes. Diátaxis organise les besoins ; DITA fournit des types de sujets XML et des cartes de publication.
 Retain existing Markdown pages. Diátaxis organizes needs; DITA supplies XML topic types and publication maps.
 
-- [ ] **DOC-61.1** Consulter la spécification officielle OASIS DITA 1.3 et les grammaires ; consigner édition, provenance et empreintes. / Consult the official OASIS DITA 1.3 specification and grammars; record edition, provenance and fingerprints.
-- [ ] **DOC-61.2** Créer des cartes FR/EN et les premiers sujets concept, tâche et référence pour accéder au manuel et préparer un paquet. / Create FR/EN maps and initial concept, task and reference topics for manual navigation and package preparation.
-- [ ] **DOC-61.3** Valider les fichiers avec les DTD officielles et contrôler liens, langues et commandes ; distinguer validation XML et qualité éditoriale. / Validate files against official DTDs and check links, languages and commands; distinguish XML validation from editorial quality.
-- [ ] **DOC-61.4** Documenter la reconstruction, les limites et la migration progressive ; actualiser le guide, les accès et l’inventaire. / Document reproduction, limitations and progressive migration; update the guide, entry points and inventory.
+- [x] **DOC-61.1** Consulter la spécification officielle OASIS DITA 1.3 et les grammaires ; consigner édition, provenance et empreintes. / Consult the official OASIS DITA 1.3 specification and grammars; record edition, provenance and fingerprints.
+- [x] **DOC-61.2** Créer des cartes FR/EN et les premiers sujets concept, tâche et référence pour accéder au manuel et préparer un paquet. / Create FR/EN maps and initial concept, task and reference topics for manual navigation and package preparation.
+- [x] **DOC-61.3** Valider les fichiers avec les DTD officielles et contrôler liens, langues et commandes ; distinguer validation XML et qualité éditoriale. / Validate files against official DTDs and check links, languages and commands; distinguish XML validation from editorial quality.
+- [x] **DOC-61.4** Documenter la reconstruction, les limites et la migration progressive ; actualiser le guide, les accès et l’inventaire. / Document reproduction, limitations and progressive migration; update the guide, entry points and inventory.
 - [ ] **DOC-61.5** Étendre ensuite les sujets sans tronquer les traductions et vérifier une publication accessible avec un lecteur. / Then extend topics without truncating translations and check an accessible publication with a reader.
 
 Un fichier Markdown ne devient pas conforme DITA par sa seule organisation. Les audits d’accessibilité et de compréhension restent distincts.
 A Markdown file does not become DITA-conformant through organization alone. Accessibility and comprehension audits remain separate.
+
+DOC-61.1–4 : dix fichiers XML, cinq paires FR/EN acceptées par les DTD officielles intactes. Deux cas invalides sont refusés. La conversion complète, la publication et les essais lecteurs restent ouverts.
+DOC-61.1–4: ten XML files, five FR/EN pairs accepted by unchanged official DTDs. Two invalid cases are rejected. Complete conversion, publication and reader trials remain open.
 
 VIS-58.6–8 : candidat alpha.6 et atelier38 FR/EN vérifiés ; angle visuel estimé, incidence constructeur non confirmée. Acceptation visuelle et audit des masses restent ouverts.
 VIS-58.6–8: alpha.6 candidate and FR/EN workshop38 checked; estimated visual angle, manufacturer incidence unconfirmed. Visual acceptance and mass audit remain open.

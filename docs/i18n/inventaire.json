@@ -581,6 +581,126 @@
       "beginner_trial": "not-performed"
     },
     {
+      "path": "docs/dita/README.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/README.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/en/comprendre-paquet.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/en/manual.ditamap",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/en/options-lanceur.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/en/parcours-manuel.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/en/preparer-paquet.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/fr/comprendre-paquet.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/fr/manual.ditamap",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/fr/options-lanceur.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/fr/parcours-manuel.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/fr/preparer-paquet.dita",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/grammars.json",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/topics.json",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/dita/validation.json",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
       "path": "docs/en/README.md",
       "category": "documentation",
       "status": "to-review",
@@ -1829,6 +1949,14 @@
       "beginner_trial": "not-performed"
     },
     {
+      "path": "tools/dita_check.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
       "path": "tools/elevator_bench.py",
       "category": "tool-or-project-configuration",
       "status": "to-review",
@@ -2129,6 +2257,14 @@
       "category": "tool-or-project-configuration",
       "status": "to-review",
       "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tools/validate_dita.ps1",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "DOC-61 first batch, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },

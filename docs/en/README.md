@@ -67,6 +67,12 @@ Start with the symptom you observe. Troubleshooting explains what to check and c
 If the problem persists, [report a problem](https://github.com/steveprudhomme/sw233-flightgear/issues/new?template=bug_report.md).
 Include the version, steps followed and observed result.
 
+## Follow DITA conversion
+
+The [initial DITA 1.3 topics](../dita/README.en.md) provide French and English maps and topics.
+DITA is an XML source format; this first batch does not replace Markdown guides.
+Complete conversion and HTML or PDF publication remain pending.
+
 ## Check this path
 
 Local targets and commands in translations are automatically checked.

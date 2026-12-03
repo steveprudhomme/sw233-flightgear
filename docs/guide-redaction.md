@@ -58,6 +58,22 @@ Séparer l’explication longue de la procédure. Ajouter un lien entre les deux
 Conserver le niveau visé de 10 ans dans le tutoriel, plus accessible que le début du secondaire.
 Ne pas supprimer une mesure ou une limite nécessaire pour simplifier la lecture.
 
+## Structurer progressivement le manuel en DITA 1.3
+
+Utiliser [OASIS DITA 1.3, édition technique avec Errata 02](https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part2-tech-content/dita-v1.3-errata02-os-part2-tech-content-complete.html) pour les sujets XML du manuel.
+Un sujet traite une question précise. Une carte relie les sujets.
+Choisir le type `concept` pour une explication, `task` pour une procédure et `reference` pour des données à consulter.
+Diátaxis organise les besoins du lecteur ; DITA organise les sources. Ces deux choix ne remplacent pas les règles de langage clair.
+
+Conserver les pages Markdown pendant la conversion. Ne pas déclarer un simple plan Markdown conforme à DITA.
+Créer les sujets français et anglais complets dans le même changement.
+Valider chaque sujet et chaque carte avec les grammaires officielles identifiées dans la [procédure DITA](dita/README.md).
+Contrôler aussi les liens, les libellés, les commandes et les limites dans les deux langues.
+
+La validation XML ne prouve pas l’accessibilité du résultat publié.
+Après production HTML ou PDF, vérifier le rendu et le parcours avec les lecteurs.
+Le premier lot ne convertit pas tout le manuel et ne produit pas encore cette publication.
+
 ## Préparer le travail
 
 1. Nommer le lecteur : débutant, contributeur ou personne qui vérifie le modèle.

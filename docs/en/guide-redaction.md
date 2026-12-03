@@ -59,6 +59,22 @@ Keep lengthy explanation separate from the procedure. Link the two.
 Retain the tutorial’s age-10 target, more accessible than the beginning of secondary school.
 Do not remove a necessary measurement or limitation to simplify reading.
 
+## Structure the manual progressively in DITA 1.3
+
+Use [OASIS DITA 1.3 Technical Content Edition with Errata 02](https://docs.oasis-open.org/dita/dita/v1.3/errata02/os/complete/part2-tech-content/dita-v1.3-errata02-os-part2-tech-content-complete.html) for the manual’s XML topics.
+A topic addresses one specific question. A map connects topics.
+Choose `concept` for an explanation, `task` for a procedure and `reference` for information to look up.
+Diátaxis organizes reader needs; DITA organizes sources. Neither replaces plain-language rules.
+
+Retain Markdown pages during conversion. Do not claim that a Markdown outline alone conforms to DITA.
+Create complete French and English topics in the same change.
+Validate each topic and map against the official grammars identified in the [DITA procedure](../dita/README.en.md).
+Also check links, labels, commands and limitations in both languages.
+
+XML validation does not establish accessibility of the published output.
+After producing HTML or PDF, check rendering and the reader workflow.
+The first batch does not convert the whole manual or produce that publication yet.
+
 ## Prepare the work
 
 1. Identify the reader: beginner, contributor or model reviewer.
