@@ -866,3 +866,17 @@ C1 remains a supplementary source for structural stations.
 
 VIS-57 livré : atelier36 FR/EN, superposition A12, capture native 2024.1.7, 120 tests locaux réussis. Les corrections de forme restent à réaliser.
 VIS-57 delivered: FR/EN workshop36, A12 overlay, native 2024.1.7 capture, 120 passing local tests. Shape corrections remain pending.
+
+### VIS-58 — Corriger le profil confirmé / Correct the confirmed profile
+
+Référence visuelle confirmée : A12 ; recouper les détails avec les photos et H20–H22 pour le patin.
+Confirmed visual reference: A12; cross-check details against photographs and H20–H22 for the skid.
+
+- [ ] **VIS-58.1** Relever les contours et les deux stations des pilotes ; conserver longueur, envergure et distances du train cotées. / Trace contours and both pilot stations; retain dimensioned length, span and wheel spacing.
+- [ ] **VIS-58.2** Reprendre le nez, le seuil et le raccord arrière ; conserver les raccords fermés. / Revise nose, sill and rear fairing; preserve closed joins.
+- [ ] **VIS-58.3** Remplacer le patin droit par une semelle courbe avec appuis ; contrôler dimensions, position et contacts. / Replace the straight skid with a curved shoe and supports; check dimensions, position and contacts.
+- [ ] **VIS-58.4** Revoir la verrière, son ouverture et la dérive ; vérifier les occupants avec les repères CG et les photos. / Review canopy, opening and fin; check occupants against CG references and photographs.
+- [ ] **VIS-58.5** Comparer avant/après, vérifier dans FlightGear, fermer les séances, documenter FR/EN et publier chaque étape. / Compare before/after, verify in FlightGear, close sessions, document FR/EN and publish each stage.
+
+Les dimensions tirées des pixels restent des estimations ; signaler les écarts avec les cotes écrites plutôt que de les masquer.
+Pixel-derived dimensions remain estimates; report discrepancies against written dimensions rather than hiding them.
