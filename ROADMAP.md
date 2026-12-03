@@ -1144,3 +1144,13 @@ The drawing zero station, fuselage horizontal reference and modified NACA sectio
 - [ ] Construire le paquet depuis le commit principal vérifié, avec aperçu FlightGear. / Build the package from the verified main commit, with a FlightGear preview.
 - [ ] Vérifier les empreintes du manifeste et le contenu ZIP. / Check manifest fingerprints and ZIP contents.
 - [ ] Publier une préversion SemVer immuable avec notes FR/EN, paquet et manuels PDF. / Publish an immutable SemVer prerelease with FR/EN notes, package and PDF manuals.
+
+### VIS-75 — Ajouter le vrillage relatif / Add relative wing twist
+
+- [ ] Appliquer la variation J1 depuis la station 2 pouces, en conservant le raccord visible de racine. / Apply J1 angle variation from station 2 inches while retaining the visible root junction.
+- [ ] Déplacer les aérofreins et les attaches avec l’aile ; garder les roues rigides. / Move dive brakes and attachments with the wing; keep wheels rigid.
+- [ ] Mesurer le vrillage exporté, vérifier les charnières et les cotes, puis comparer dans FlightGear. / Measure exported twist, check hinges and dimensions, then compare in FlightGear.
+- [ ] Documenter les limites FR/EN, versionner alpha.13, commiter et publier après contrôles. / Document limits in FR/EN, version alpha.13, commit and publish after checks.
+
+L’incidence absolue, le dièdre et le profil NACA restent ouverts. Le raccord central actuel reste une contrainte de maquette.
+Absolute incidence, dihedral and the NACA section remain open. The current central junction remains a model constraint.
