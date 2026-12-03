@@ -82,7 +82,7 @@ La recette complète et les choix du lot42 sont dans la [fiche24](24-formes-avan
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, wing_point
+from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, wing_point, brake_panel
 
 coque = build_enclosure(poly, rod)
 build_tip_wheels(poly, rod)
@@ -120,8 +120,8 @@ La liste de fractions dessine une section épaisse. Elle ne reproduit pas un pro
 Multiplier la distance latérale par −1 ou +1 pour construire les deux côtés.
 Relier l’aile au fuselage avec un hauban.
 Garder chaque aérofrein séparé pour pouvoir l’animer.
-Sa charnière est à x = 2,41 m ; son bord mobile est à x = 2,54 m.
-Ces positions restent des choix de maquette.
+Les quatre panneaux suivent les cotes J1 ; leurs hauteurs suivent la peau actuelle.
+Voir les mesures et limites dans l’[atelier 44](44-aerofreins.md).
 L’[atelier 29](29-dimensions-et-fuselage.md) explique aussi la largeur corrigée de l’empennage.
 
 <!-- atelier-fichier: fabrique.py -->
@@ -145,14 +145,8 @@ for side in (-1, 1):
         bridge("aile" + s, 0, a, b)
     poly("aile" + s, 0, *rings[-1])
     rod("hauban" + s, 1, (2.36, 0.36 * side, -0.43), wing_point((2.49, 3.65 * side, 0.795)), 0.038)
-    poly(
-        "aerofrein" + s,
-        2,
-        wing_point((2.41, 0.98 * side, 0.86)),
-        wing_point((2.41, 2.13 * side, 0.88)),
-        wing_point((2.54, 2.13 * side, 0.88)),
-        wing_point((2.54, 0.98 * side, 0.86)),
-    )
+    poly("aerofrein" + s, 2, *brake_panel(side))
+    poly("aerofrein-bas" + s, 2, *brake_panel(side, lower=True))
     # FR : A2 donne envergure et surfaces ; l’arrondi reste une approximation.
     # EN: A2 provides span and areas; the rounded outline remains an approximation.
     def tail_outline(chord):
@@ -993,3 +987,5 @@ Le sinus et le cosinus placent les coins sur le cercle, comme un compas de géom
 **Pourquoi le dessin paraît-il vide ici ?** C’est normal : cette image montre les pièces du fichier éditable. La peinture est ajoutée quand tu construis le paquet, à la fiche 6. Le fichier `src/SW233/Models/sw233.ac` ne doit pas contenir deux séries de lettres.
 
 Seule la pièce `compas-rose` change : elle passe de 334 faces à 72. Les 71 autres objets du planeur sont conservés. Le nombre total d’objets reste 72. Continue avec la [fiche 6, section P](06-peinture.md#p--des-lettres-plus-nettes-pour-le-compas).
+
+English update (remaining page translation pending): The four panels now use J1 dimensions and fit the current wing skin. See workshop 45 for dimensions, tests and limitations.

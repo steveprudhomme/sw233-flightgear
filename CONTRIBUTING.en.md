@@ -57,3 +57,10 @@ Keep exact interface labels and put conditions before actions.
 
 Use the guide’s review checklist. Record completed checks and those still pending.
 Editorial review is not a WCAG audit, complete STE check or ISO assessment.
+
+## Publish the manual
+
+Change FR/EN DITA maps and topics together. Follow the [publication guide](docs/dita/publishing/README.en.md).
+One command per language produces PDF, HTML5, man and GNU Info. No LaTeX engine is required.
+Preserve illustrations, captions, examples and references. Validate official DTDs before checking each reader.
+Publish only complete outputs; include evidence of checks and their limits.

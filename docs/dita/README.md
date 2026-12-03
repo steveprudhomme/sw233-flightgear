@@ -34,7 +34,7 @@ Une page Markdown bien organisée n’est pas, à elle seule, un document DITA.
 | Procédure de fabrication | [Préparer](fr/preparer-paquet.dita) | [Prepare](en/preparer-paquet.dita) |
 | Options du lanceur | [Options](fr/options-lanceur.dita) | [Options](en/options-lanceur.dita) |
 
-Ce premier lot contient dix fichiers XML, soit cinq paires.
+Ce premier lot contient seize fichiers XML, soit huit paires.
 Les textes sont traduits intégralement dans ce périmètre. Les commandes et les identifiants restent identiques.
 Les guides Markdown restent présents. Un lien vers un guide Markdown ne signifie pas que ce guide est converti.
 Le [manifeste des sujets](topics.json) conserve leurs paires et les empreintes des pages sources relues.
@@ -87,7 +87,7 @@ Exécuter le contrôle depuis la racine :
 python -m tools.dita_check --grammars "$ditaWork/grammars" --report "$ditaWork/validation.json"
 ```
 
-**Résultat attendu :** `DITA : 10 fichiers / files; 5 paires / pairs`.
+**Résultat attendu :** `DITA : 16 fichiers / files; 8 paires / pairs`.
 Le rapport JSON conserve les empreintes des sujets, l’édition, le moteur et les limites de validation.
 
 Le contrôle compare d’abord les 127 fichiers de la copie officielle des DTD.
@@ -112,12 +112,12 @@ Conserver le français, l’anglais et les pages Markdown correspondantes dans l
 
 ## Résultats et limites
 
-Le [rapport du premier lot](validation.json) consigne dix fichiers acceptés par les DTD officielles.
+Le [rapport du premier lot](validation.json) consigne seize fichiers acceptés par les DTD officielles.
 Deux essais négatifs confirment le refus d’une étape sans commande et d’un élément inconnu dans une carte.
 Ces résultats concernent la structure et les contrôles nommés ; ils ne prouvent pas toute la qualité du contenu.
 
-La conversion du manuel complet reste à faire. Un [premier PDF bilingue](../pdf/README.md) est disponible. Aucun rendu HTML DITA n’a encore été produit.
-La publication devra traiter les liens Markdown et conserver les accès dans les deux langues.
+La conversion du manuel complet reste à faire. Un [premier PDF bilingue](../pdf/README.md) est disponible. Les quatre formats sont disponibles dans le [guide de publication DITA](publishing/README.md).
+La publication transforme les liens Markdown en liens GitHub et conserve les accès dans les deux langues.
 Il faudra ensuite vérifier la langue, les titres, le clavier, le contraste, l’écran étroit et une activité avec un débutant.
 Les exigences WCAG, langage clair, STE et ISO restent distinctes de la validation XML.
 Le tutoriel conserve son objectif de lecture de 10 ans.

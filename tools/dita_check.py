@@ -133,7 +133,7 @@ def check(grammar_root, manual=MANUAL):
         "pairs": len(pairs), "validation": validation,
         "files": {path.relative_to(ROOT).as_posix():
                   hashlib.sha256(path.read_bytes()).hexdigest() for path in files},
-        "limits": ["No complete manual conversion", "No HTML/PDF publication check",
+        "limits": ["No complete manual conversion", "Publication checks recorded separately",
                    "No reader trial", "No complete WCAG, STE or ISO audit"],
     }
 

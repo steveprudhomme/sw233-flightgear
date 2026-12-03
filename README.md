@@ -30,7 +30,7 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.10** : [empennage arrondi et contrôles](docs/construction/43-empennage-arrondi.md).
+Le dernier candidat contrôlé est **0.1.0-alpha.11** : [quatre aérofreins et contrôles](docs/construction/45-quatre-aerofreins.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
@@ -100,7 +100,7 @@ La réinitialisation complète a fermé FlightGear sur la machine d’essai. Rel
 |---|---|
 | Choisir entre apprendre, agir, consulter et comprendre | [Manuel en ligne](docs/README.md) |
 | Apprendre dès 10 ans | [Atelier débutant](docs/atelier.md) et [tutoriel illustré](docs/construction/README.md) |
-| Lire hors ligne | [Premiers sujets en PDF FR/EN](docs/pdf/README.md), quatre sujets ; ateliers accessibles par liens |
+| Lire hors ligne | [Manuel FR/EN : PDF, HTML, man et Info](docs/dita/publishing/README.md), sept sujets ; ateliers complets encore séparés |
 | Vérifier les dimensions | [Cotes du manuel](docs/construction/29-dimensions-et-fuselage.md) et [comparaison A12 récente](docs/construction/40-retouches-profil.md) |
 | Examiner les contacts au sol | [Pneu sur sept rampes](docs/construction/33-pneu-pentes.md) et [roues d’aile](docs/construction/35-roues-aile.md) |
 | Examiner les instruments | [Essais illustrés du tableau](docs/construction/06-peinture.md) |

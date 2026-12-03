@@ -1,0 +1,41 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="fr-ca"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="Commande publique : python tools/package.py."><meta name="man-name" content="sw233-package"><title>Fabriquer un paquet</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="manual.css"></head><body id="package-command"><nav class="toc" role="navigation"><ul><li><a href="lire-manuel.html">Lire ce manuel</a></li><li><a href="parcours-manuel.html">Choisir un parcours dans le manuel</a></li><li><a href="preparer-paquet.html">Préparer un paquet SW233</a></li><li><a href="options-lanceur.html">Options du lanceur</a></li><li><a href="comprendre-paquet.html">Comprendre le paquet SW233</a></li><li class="active"><a href="commande-paquet.html">Fabriquer un paquet</a></li><li><a href="commande-manuel.html">Publier le manuel</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+    <h1 class="title topictitle1" id="ariaid-title1">Fabriquer un paquet</h1>
+    
+    
+    <div class="body refbody"><p class="shortdesc">Commande publique : python tools/package.py.</p>
+        <section class="section" id="package-command__synopsis"><h2 class="title sectiontitle">Syntaxe</h2>
+            
+            <pre class="pre codeblock"><code>python tools/package.py [--output FOLDER] [--preview IMAGE]</code></pre>
+        </section>
+        <section class="section" id="package-command__options"><h2 class="title sectiontitle">Options</h2>
+            
+            <table class="simpletable"><colgroup><col style="width:50%"><col style="width:50%"></colgroup><thead><tr class="sthead">
+                    <th class="stentry" scope="col" id="package-command__options__stentry__1">Option</th>
+                    <th class="stentry" scope="col" id="package-command__options__stentry__2">Effet</th>
+                </tr></thead><tbody><tr class="strow">
+                    <td class="stentry" headers="package-command__options__stentry__1">
+                        <code class="ph codeph">--output DOSSIER</code>
+                    </td>
+                    <td class="stentry" headers="package-command__options__stentry__2">Destination neuve. Refuse une destination existante.</td>
+                </tr><tr class="strow">
+                    <td class="stentry" headers="package-command__options__stentry__1">
+                        <code class="ph codeph">--preview IMAGE</code>
+                    </td>
+                    <td class="stentry" headers="package-command__options__stentry__2">Capture JPEG facultative pour le paquet.</td>
+                </tr><tr class="strow">
+                    <td class="stentry" headers="package-command__options__stentry__1">
+                        <code class="ph codeph">--help</code>
+                    </td>
+                    <td class="stentry" headers="package-command__options__stentry__2">Afficher l’aide, sans construire le paquet.</td>
+                </tr></tbody></table>
+        </section>
+        <section class="section" id="package-command__examples"><h2 class="title sectiontitle">Exemples</h2>
+            
+            <pre class="pre codeblock"><code>python tools/package.py --help
+python tools/package.py --output "build/exemple-manuel"</code></pre>
+            <p class="p">À la racine des sources, choisir une destination neuve. Le paquet ne fournit ni FlightGear ni son décor.</p>
+        </section>
+    </div>
+</article></main></body></html>

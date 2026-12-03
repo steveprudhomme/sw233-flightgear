@@ -34,7 +34,7 @@ A well-organized Markdown page is not, by itself, a DITA document.
 | Build procedure | [Préparer](fr/preparer-paquet.dita) | [Prepare](en/preparer-paquet.dita) |
 | Launcher options | [Options](fr/options-lanceur.dita) | [Options](en/options-lanceur.dita) |
 
-This first batch contains ten XML files, forming five pairs.
+This first batch contains sixteen XML files, forming eight pairs.
 Text is fully translated within this scope. Commands and identifiers remain identical.
 Markdown guides remain available. A link to a Markdown guide does not mean that guide has been converted.
 The [topic manifest](topics.json) records pairs and fingerprints of the reviewed source pages.
@@ -87,7 +87,7 @@ Run the check from the project root:
 python -m tools.dita_check --grammars "$ditaWork/grammars" --report "$ditaWork/validation.json"
 ```
 
-**Expected result:** `DITA : 10 fichiers / files; 5 paires / pairs`.
+**Expected result:** `DITA : 16 fichiers / files; 8 paires / pairs`.
 The JSON report records topic fingerprints, the edition, engine and validation limitations.
 
 The check first compares all 127 files in the official DTD copy.
@@ -112,11 +112,11 @@ Keep French, English and corresponding Markdown pages in the same change.
 
 ## Results and limitations
 
-The [first-batch report](validation.json) records ten files accepted by the official DTDs.
+The [first-batch report](validation.json) records sixteen files accepted by the official DTDs.
 Two negative trials confirm rejection of a step without a command and an unknown element in a map.
 These results cover structure and the named checks; they do not establish complete content quality.
 
-Full manual conversion remains pending. An [initial bilingual PDF](../pdf/README.en.md) is available. No DITA HTML output has yet been produced.
+Full manual conversion remains pending. An [initial bilingual PDF](../pdf/README.en.md) is available. The four formats are available in the [DITA publication guide](publishing/README.en.md).
 Publication must handle Markdown links and retain entry points in both languages.
 Then check language, headings, keyboard access, contrast, narrow screens and an activity with a beginner.
 WCAG, plain-language, STE and ISO requirements remain separate from XML validation.

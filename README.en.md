@@ -30,7 +30,7 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-The latest checked candidate is **0.1.0-alpha.10**: [rounded tail and checks](docs/en/construction/43-empennage-arrondi.md).
+The latest checked candidate is **0.1.0-alpha.11**: [four dive brakes and checks](docs/en/construction/45-quatre-aerofreins.md).
 The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
@@ -100,7 +100,7 @@ A full reset closed FlightGear on the test machine. Restart the simulator until 
 |---|---|
 | Choose between learning, acting, looking up and understanding | [Online manual](docs/en/README.md) |
 | Learn from age 10 | [Beginner workshop (French)](docs/atelier.md) and [illustrated tutorial](docs/en/construction/README.md) |
-| Read offline | [Initial FR/EN PDF topics](docs/pdf/README.en.md), four topics; workshops available through links |
+| Read offline | [FR/EN manual: PDF, HTML, man and Info](docs/dita/publishing/README.en.md), seven topics; complete workshops still separate |
 | Check dimensions | [Manual dimensions (French)](docs/construction/29-dimensions-et-fuselage.md) and [recent A12 comparison](docs/en/construction/40-retouches-profil.md) |
 | Review ground contacts | [Tyre on seven ramps (French)](docs/construction/33-pneu-pentes.md) and [wing-tip wheels](docs/en/construction/35-roues-aile.md) |
 | Review instruments | [Illustrated instrument-panel tests (French)](docs/construction/06-peinture.md) |

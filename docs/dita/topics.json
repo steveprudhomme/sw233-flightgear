@@ -1,5 +1,5 @@
 {
-  "scope": "Initial bilingual manual topics; existing Markdown retained, complete conversion pending",
+  "scope": "Bilingual initial manual and public command references; workshops linked, full conversion pending",
   "pairs": [
     {
       "fr": "fr/manual.ditamap",
@@ -20,6 +20,18 @@
     {
       "fr": "fr/comprendre-paquet.dita",
       "en": "en/comprendre-paquet.dita"
+    },
+    {
+      "fr": "fr/lire-manuel.dita",
+      "en": "en/lire-manuel.dita"
+    },
+    {
+      "fr": "fr/commande-paquet.dita",
+      "en": "en/commande-paquet.dita"
+    },
+    {
+      "fr": "fr/commande-manuel.dita",
+      "en": "en/commande-manuel.dita"
     }
   ],
   "markdown_sources": {

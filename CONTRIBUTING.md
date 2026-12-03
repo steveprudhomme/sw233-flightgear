@@ -58,3 +58,10 @@ Conserver les libellés exacts et placer les conditions avant les actions.
 
 Utiliser la grille de relecture du guide. Consigner les contrôles réalisés et ceux qui restent à faire.
 Une relecture ne vaut pas un audit WCAG, une vérification complète STE ou une évaluation ISO.
+
+## Publier le manuel
+
+Modifier les cartes et sujets DITA FR/EN ensemble. Suivre le [guide de publication](docs/dita/publishing/README.md).
+Une commande par langue produit PDF, HTML5, man et GNU Info. Aucun moteur LaTeX n’est requis.
+Conserver les illustrations, légendes, exemples et références. Valider les DTD officielles avant les contrôles dans chaque lecteur.
+Ne publier que les sorties complètes ; joindre la preuve des contrôles et leurs limites.

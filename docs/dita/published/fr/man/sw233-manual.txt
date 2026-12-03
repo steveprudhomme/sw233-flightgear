@@ -1,0 +1,49 @@
+[4mSW233-MANUAL[24m(1)                  User Commands                 [4mSW233-MANUAL[24m(1)
+
+[1mNAME[0m
+       sw233-manual - Publier le manuel
+
+[1mSYNOPSIS[0m
+       python -m tools.manual_pdf --output FOLDER --dita-home FOLDER
+         --grammars FOLDER --revision HASH [--language fr|en|all] [--wsl Ubuntu]
+
+[1mDESCRIPTION[0m
+       La  commande  produit  PDF, HTML5, man et Info depuis DITA. Elle refuse
+       une sortie partielle comme publication réussie. Le  nom  historique  ne
+       signifie plus une chaîne LaTeX.
+
+[1mOPTIONS[0m
+       [1m--language fr|en|all[0m
+              Langues à produire ; toutes par défaut.
+
+       [1m--output FOLDER[0m
+              Dossier neuf requis ; aucune fusion avec une ancienne sortie.
+
+       [1m--dita-home FOLDER[0m
+              Dossier de DITA-OT 4.3.5.
+
+       [1m--grammars FOLDER[0m
+              Grammaires OASIS officielles vérifiées.
+
+       [1m--revision HASH[0m
+              Révision publiée pour les liens des ateliers.
+
+       [1m--wsl Ubuntu[0m
+              Sous Windows, exécuter les moteurs dans Ubuntu.
+
+       [1m--help [22mAfficher l’aide sans produire de fichiers.
+
+[1mEXAMPLES[0m
+       python -m tools.manual_pdf --help
+
+       La  commande  produit  PDF, HTML5, man et Info depuis DITA. Elle refuse
+       une sortie partielle comme publication réussie. Le  nom  historique  ne
+       signifie plus une chaîne LaTeX.
+
+[1mSEE ALSO[0m
+       sw233-package(1), sw233-launch(1), sw233-manual(1)
+
+[1mNOTES[0m
+       Texte issu de DITA.
+
+SW233                                                          [4mSW233-MANUAL[24m(1)

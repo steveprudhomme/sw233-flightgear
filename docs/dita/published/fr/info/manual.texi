@@ -1,0 +1,394 @@
+\input texinfo
+@documentencoding UTF-8
+@documentlanguage fr
+@setfilename manual.info
+@settitle Manuel SW233
+@node Top
+@top Manuel SW233
+@menu
+* manual-overview:: Lire ce manuel
+* manual-paths:: Choisir un parcours dans le manuel
+* prepare-package:: Préparer un paquet SW233
+* launcher-options:: Options du lanceur
+* package-concept:: Comprendre le paquet SW233
+* package-command:: Fabriquer un paquet
+* manual-command:: Publier le manuel
+@end menu
+
+@node manual-overview
+@chapter Lire ce manuel
+Cette édition vise les contributeurs qui savent utiliser un terminal. Les quatre sujets précédemment publiés en PDF sont conservés.
+
+
+
+        Ce manuel couvre les parcours, la préparation du paquet, les options du lanceur et les commandes de publication. Les ateliers illustrés restent liés ; ils ne sont pas reproduits intégralement ici.
+
+
+        Le HTML, le PDF et Info permettent de lire les sujets inclus hors ligne. Les liens vers les ateliers en ligne nécessitent Internet. Les références man décrivent les commandes.
+
+
+        
+@quotation
+@strong{Modèle expérimental dans FlightGear, candidat alpha.8}
+
+@image{assets/glider-alpha8,,,Planeur jaune et bleu vu de trois quarts avant, avec deux occupants et verrière fermée.,jpg}
+Illustration historique du modèle ; elle ne décrit pas la version de travail actuelle.
+
+
+@end quotation
+
+        La publication utilise DITA-OT et Apache FOP, sans LaTeX. Aucune conformité globale WCAG ou PDF/UA n’est annoncée. Un essai avec un lecteur reste à faire.
+
+
+    
+@node manual-paths
+@chapter Choisir un parcours dans le manuel
+Trouver une activité, une procédure, une référence ou une explication.
+
+
+
+        
+            
+@section Apprendre
+
+            Un tutoriel vous guide vers une première réussite. Le public débutant visé a environ 10 ans.
+
+
+            Ouvrir le @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/docs/construction/README.md,sommaire illustré du tutoriel}.
+
+
+        
+        
+            
+@section Réaliser une tâche
+
+            Un guide pratique aide une personne qui connaît déjà les bases.
+
+
+            Suivre la tâche @ref{prepare-package,,Préparer un paquet}, puis le @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/INSTALL.md,guide d’installation}.
+
+
+        
+        
+            
+@section Consulter une référence
+
+            Une référence donne des valeurs, des options et leurs limites.
+
+
+            Consulter les @ref{launcher-options,,options du lanceur}.
+
+
+        
+        
+            
+@section Comprendre
+
+            Une explication présente les raisons et le fonctionnement.
+
+
+            Lire @ref{package-concept,,Comprendre le paquet}.
+
+
+        
+        
+            
+@section Résoudre un problème
+
+            Commencer par le symptôme observé dans le @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/INSTALL.md,dépannage de l’installation}.
+
+
+            La conversion DITA commence avec ces sujets. Les pages Markdown liées restent disponibles ; le manuel complet n’est pas encore converti.
+
+
+        
+    
+@node prepare-package
+@chapter Préparer un paquet SW233
+Fabriquer un dossier neuf contenant les fichiers du planeur, sans démarrer FlightGear.
+
+
+
+        
+@section Avant de commencer
+
+            Disposer des sources SW233 et de Python 3.11 ou plus récent. Savoir ouvrir PowerShell dans un dossier.
+
+
+        
+        
+@section Portée
+
+            Cette tâche prépare le paquet. L’installation de FlightGear et du décor de CYJN se fait séparément.
+
+
+        
+        
+@enumerate
+
+            
+@item 
+                Dans l’Explorateur, ouvrir le dossier contenant README.md et tools.
+            
+
+            
+@item 
+                Dans la barre d’adresse, écrire powershell.
+            
+
+            
+@item 
+                Appuyer sur Entrée.
+            
+
+            
+@item 
+                Installer l’outil d’images.
+                
+                    
+@example
+python -m pip install Pillow==12.0.0
+@end example
+
+                
+            
+
+            
+@item 
+                Si le dossier de sortie n’existe pas, fabriquer le paquet.
+                
+                    
+@example
+python tools/package.py --output "build/SW233 pret a voler"
+@end example
+
+                
+            
+
+        
+@end enumerate
+
+        
+@section Résultat attendu
+
+            Le dossier build/SW233 pret a voler contient Aircraft/SW233, les textures, la licence, manifest.json, launch.py et start-sw233.cmd.
+
+
+            
+@quotation
+@strong{Comparer les fichiers du paquet}
+
+@image{assets/package-layout,,,Le dossier du paquet contient Aircraft/SW233, launch.py, manifest.json et start-sw233.cmd.,jpg}
+Vue simplifiée du paquet vérifié. Le nom du dossier de sortie peut changer ; conserver les fichiers ensemble.
+
+
+@end quotation
+
+        
+        
+@section Dépannage
+
+            Si le dossier de sortie existe déjà, choisir un autre nom dans la commande. Le programme refuse de l’écraser.
+
+
+        
+        
+@section Étape suivante
+
+            
+                @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/INSTALL.md,Pour vérifier les chemins et démarrer, suivre le guide d’installation.}
+            
+
+
+        
+    
+@node launcher-options
+@chapter Options du lanceur
+Retrouver les options utilisées pour vérifier ou démarrer un paquet SW233.
+
+
+
+
+        
+            
+@section Syntaxe
+
+            
+@example
+python launch.py --fgfs FILE --fg-root FOLDER --scenery FOLDER
+  [--package FOLDER] [--mode ground|air] [--check] [--http-port PORT]
+@end example
+
+        
+        
+@multitable @columnfractions 0.3333333333333333 0.3333333333333333 0.3333333333333333
+@headitem Option @tab Valeur attendue @tab Effet ou limite
+@item --fgfs @tab Chemin de fgfs.exe @tab Programme FlightGear, pas son raccourci.
+@item --fg-root @tab Dossier des données FlightGear @tab Contient defaults.xml et version.
+@item --scenery @tab Dossier des scènes @tab Doit contenir le terrain de CYJN.
+@item --check @tab Aucune valeur @tab Vérifie les chemins sans ouvrir FlightGear.
+@item --mode @tab ground ou air @tab ground démarre au sol ; air démarre à 5 000 pieds et 60 nœuds.
+@item --http-port @tab Entier de 1024 à 65535 @tab Option réservée aux bancs locaux ; serveur désactivé par défaut.
+@item --package @tab Dossier du paquet @tab Par défaut, le dossier contenant launch.py.
+@item --help @tab Aucune valeur @tab Afficher l’aide sans démarrer FlightGear.
+@end multitable
+
+        
+            Les chemins dépendent de votre ordinateur. Les noms d’options et les valeurs ground et air ne se traduisent pas.
+
+
+        
+        
+            
+@section Exemple
+
+            
+@example
+python "build/exemple-manuel/launch.py" --help
+@end example
+
+            Après fabrication du paquet, cette commande affiche les options sans ouvrir FlightGear.
+
+
+        
+    
+@node package-concept
+@chapter Comprendre le paquet SW233
+Distinguer les sources de travail du dossier que FlightGear utilise.
+
+
+
+        Les sources contiennent les recettes, les essais et les explications du projet.
+
+
+        Un paquet rassemble les fichiers que FlightGear utilise pour afficher et simuler le planeur.
+
+
+        La recette ajoute les textures, la licence, le manifeste et le lanceur. Copier seulement le modèle visible peut laisser des ressources manquantes.
+
+
+        Le manifeste décrit les fichiers. Ses empreintes aident à détecter une modification ; elles ne prouvent pas l’authenticité du paquet.
+
+
+        Le lanceur vérifie les chemins et ouvre la copie indiquée. Le paquet ne contient ni FlightGear ni le décor.
+
+
+        Conserver tous les fichiers ensemble lors d’un déplacement.
+
+
+    
+@node package-command
+@chapter Fabriquer un paquet
+Commande publique : python tools/package.py.
+
+
+
+
+        
+            
+@section Syntaxe
+
+            
+@example
+python tools/package.py [--output FOLDER] [--preview IMAGE]
+@end example
+
+        
+        
+            
+@section Options
+
+            
+@multitable @columnfractions 0.5 0.5
+@headitem Option @tab Effet
+@item 
+                        @code{--output DOSSIER}
+                     @tab Destination neuve. Refuse une destination existante.
+@item 
+                        @code{--preview IMAGE}
+                     @tab Capture JPEG facultative pour le paquet.
+@item 
+                        @code{--help}
+                     @tab Afficher l’aide, sans construire le paquet.
+@end multitable
+
+        
+        
+            
+@section Exemples
+
+            
+@example
+python tools/package.py --help
+python tools/package.py --output "build/exemple-manuel"
+@end example
+
+            À la racine des sources, choisir une destination neuve. Le paquet ne fournit ni FlightGear ni son décor.
+
+
+        
+    
+@node manual-command
+@chapter Publier le manuel
+Commande publique conservée : python -m tools.manual_pdf.
+
+
+
+
+        
+            
+@section Syntaxe
+
+            
+@example
+python -m tools.manual_pdf --output FOLDER --dita-home FOLDER
+  --grammars FOLDER --revision HASH [--language fr|en|all] [--wsl Ubuntu]
+@end example
+
+        
+        
+            
+@section Options
+
+            
+@multitable @columnfractions 0.5 0.5
+@headitem Option @tab Effet
+@item 
+                        @code{--language fr|en|all}
+                     @tab Langues à produire ; toutes par défaut.
+@item 
+                        @code{--output FOLDER}
+                     @tab Dossier neuf requis ; aucune fusion avec une ancienne sortie.
+@item 
+                        @code{--dita-home FOLDER}
+                     @tab Dossier de DITA-OT 4.3.5.
+@item 
+                        @code{--grammars FOLDER}
+                     @tab Grammaires OASIS officielles vérifiées.
+@item 
+                        @code{--revision HASH}
+                     @tab Révision publiée pour les liens des ateliers.
+@item 
+                        @code{--wsl Ubuntu}
+                     @tab Sous Windows, exécuter les moteurs dans Ubuntu.
+@item 
+                        @code{--help}
+                     @tab Afficher l’aide sans produire de fichiers.
+@end multitable
+
+        
+        
+            
+@section Exemples
+
+            
+@example
+python -m tools.manual_pdf --help
+@end example
+
+            La commande produit PDF, HTML5, man et Info depuis DITA. Elle refuse une sortie partielle comme publication réussie. Le nom historique ne signifie plus une chaîne LaTeX.
+
+
+        
+    
+@bye

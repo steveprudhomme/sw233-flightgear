@@ -1,0 +1,98 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/brakes-71/package11/Aircraft/SW233",
+  "scope": "perspective FlightGear views; not orthographic dimensional evidence",
+  "rows": [
+    {
+      "capture": "original-upper-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "original-upper-0.5",
+      "forced_position": 0.5,
+      "effective_position": 0.5
+    },
+    {
+      "capture": "original-upper-1",
+      "forced_position": 1,
+      "effective_position": 1
+    },
+    {
+      "capture": "original-lower-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "original-lower-0.5",
+      "forced_position": 0.5,
+      "effective_position": 0.5
+    },
+    {
+      "capture": "original-lower-1",
+      "forced_position": 1,
+      "effective_position": 1
+    },
+    {
+      "capture": "paint-upper-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "paint-upper-0.5",
+      "forced_position": 0.5,
+      "effective_position": 0.5
+    },
+    {
+      "capture": "paint-upper-1",
+      "forced_position": 1,
+      "effective_position": 1
+    },
+    {
+      "capture": "paint-lower-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "paint-lower-0.5",
+      "forced_position": 0.5,
+      "effective_position": 0.5
+    },
+    {
+      "capture": "paint-lower-1",
+      "forced_position": 1,
+      "effective_position": 1
+    },
+    {
+      "capture": "grid-upper-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "grid-upper-0.5",
+      "forced_position": 0.5,
+      "effective_position": 0.5
+    },
+    {
+      "capture": "grid-upper-1",
+      "forced_position": 1,
+      "effective_position": 1
+    },
+    {
+      "capture": "grid-lower-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "grid-lower-0.5",
+      "forced_position": 0.5,
+      "effective_position": 0.5
+    },
+    {
+      "capture": "grid-lower-1",
+      "forced_position": 1,
+      "effective_position": 1
+    }
+  ],
+  "process_exit_code": 1
+}

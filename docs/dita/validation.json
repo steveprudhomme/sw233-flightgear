@@ -1,37 +1,35 @@
 {
-  "checked_at_utc": "2026-12-03T18:27:30.858086+00:00",
+  "checked_at_utc": "2026-12-03T19:58:27.195817+00:00",
   "edition": "OASIS DITA 1.3 Part 2 Technical Content + Errata 02, 2018-06-19",
   "dtd_tree_sha256": "859d72ebd7112fac8c54abc21da56f7a406555377d04483407ff956442e27249",
-  "pairs": 5,
+  "pairs": 8,
   "validation": {
-    "dtd_validated": 10,
     "engine": "System.Xml",
-    "network": "disabled"
+    "network": "disabled",
+    "dtd_validated": 16
   },
   "files": {
-    "docs/dita/fr/manual.ditamap": "78ea59e0fa5143c2faf7cc836dc19d716c46829e3af46a5ab216bb0d1a5844d8",
-    "docs/dita/en/manual.ditamap": "1f1678231e0a6fa99a0fd7a2a6acd1a11d858c22362a545104c44eb50c4da9ed",
+    "docs/dita/fr/manual.ditamap": "7d41b5802f266e27733bf9f53c343881916816398fd2cefcccbed6a424511c6a",
+    "docs/dita/en/manual.ditamap": "e8aa309b64e2e671b3dfb173688eb44b4cff36d647b840ea467c9ec0c33d85cb",
     "docs/dita/fr/parcours-manuel.dita": "ab83cf3d5a5d27537637f0097a51d06dc49b4eb886dd27e5914ff5e472f49701",
     "docs/dita/en/parcours-manuel.dita": "79da8bcf013b746f8e55e928389aa138c3c549510386b97026ec056378b259bb",
-    "docs/dita/fr/preparer-paquet.dita": "b7518b6fb9c2ef45a6903c23b92d63c7b45f7420cf3f786fe07deb2913b28cfe",
-    "docs/dita/en/preparer-paquet.dita": "602bc72b11654c8b488ffcd726985c109eb9fb5135e20db8760f9d99815e8ec9",
-    "docs/dita/fr/options-lanceur.dita": "a7b9264292b0e15eba4cd179bbc5bab9386ef734227f5b609e5949b98d5cfb65",
-    "docs/dita/en/options-lanceur.dita": "41a76e80a58124c97c9e1a4fe9dd405b9d3a0d075e375b90569b64aa21e7ce01",
+    "docs/dita/fr/preparer-paquet.dita": "8c1f1d6348afcfd4ba637e9770216bf9845e260f492a3ff34bd844df3d3c52ae",
+    "docs/dita/en/preparer-paquet.dita": "447c20864a4a518e1e00193f4b8abca8e37c7f3c180b151a09d331aa2e230f18",
+    "docs/dita/fr/options-lanceur.dita": "ae06114355db08fdc13e064f0c6482235d5405cd604ccdf636e5ca1528b8370e",
+    "docs/dita/en/options-lanceur.dita": "d703bb29a3a98f86ff51addfcabb555656be0ac234ba42019e7f7694965a0d9a",
     "docs/dita/fr/comprendre-paquet.dita": "d84cbef3bba6bdb1a036e0addc99d4cb6be7c7ddf8bdec44657d71de2336713d",
-    "docs/dita/en/comprendre-paquet.dita": "508d080b114c9dffa08fde8319e19403b4be627950988da6a9448b5fd1edcc92"
+    "docs/dita/en/comprendre-paquet.dita": "508d080b114c9dffa08fde8319e19403b4be627950988da6a9448b5fd1edcc92",
+    "docs/dita/fr/lire-manuel.dita": "ffa60146b6e08a54a9b9d8f0bcb08c6de1abc7f35985ebdc556caf48b54fa2b3",
+    "docs/dita/en/lire-manuel.dita": "2a7977cdbdbf14b6e68a420e9554617b5badf76c51c1158661c301b44a3964c5",
+    "docs/dita/fr/commande-paquet.dita": "01ecc72533372d7f0c4abe4932f9d6084f7c89247cdb775ab59aa1eaec017530",
+    "docs/dita/en/commande-paquet.dita": "2955b991bc1bddb5c0086ebd054bb363b6629dae82251fd3584e11622227b78f",
+    "docs/dita/fr/commande-manuel.dita": "6dcd04324055cbbf29308c76b2030d07e5f7ab148642198f1ec3e63a51d09f51",
+    "docs/dita/en/commande-manuel.dita": "7748111ccc0e26c0acb60aa7306affcf45e2f655ca28446bd28b06dcf0b6467d"
   },
   "limits": [
     "No complete manual conversion",
-    "No HTML/PDF publication check",
+    "Publication checks recorded separately",
     "No reader trial",
     "No complete WCAG, STE or ISO audit"
-  ],
-  "negative_controls": {
-    "missing-command": "Rejected by official DTD: invalid child element",
-    "unknown-map-element": "Rejected by official DTD: invalid child element"
-  },
-  "validators": {
-    "tools\\dita_check.py": "ff8271104deb1d1cd281718798006c4ec311f1c735105c1f53170b77e5b079d5",
-    "tools\\validate_dita.ps1": "9b20e7893509aa1b71c395e6514440130e5a465659d617a89243db0f61d3d290"
-  }
+  ]
 }

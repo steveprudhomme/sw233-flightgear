@@ -1,5 +1,14 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.11 — VIS-71B
+
+- Quatre aérofreins aux dimensions J1 ; charnières et courses A2, peinture et grille synchronisées.
+- Four dive brakes with J1 dimensions; A2 hinges and travel, synchronized paint and grid.
+- Panneaux inférieurs ajoutés ; essais natifs illustrés, séances fermées ; coefficients de vol inchangés.
+- Lower panels added; illustrated native checks, sessions closed; flight coefficients unchanged.
+- Profil général des ailes et découpes détaillées encore ouverts ; atelier 45 FR/EN.
+- Overall wing profile and detailed cutouts remain open; FR/EN workshop 45.
+
 ## En préparation — 0.1.0-alpha.10 — VIS-69
 
 - Empennage horizontal arrondi : envergure et surfaces projetées A2 respectées ; charnière visuelle synchronisée.

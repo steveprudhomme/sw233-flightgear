@@ -1,0 +1,1 @@
+The package folder contains Aircraft/SW233, launch.py, manifest.json and start-sw233.cmd.

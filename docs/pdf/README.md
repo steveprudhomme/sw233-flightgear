@@ -1,74 +1,18 @@
-# Lire et reconstruire le manuel PDF
+# Lire le manuel PDF
 
-[English](README.en.md) · [Manuel en ligne](../README.md)
+[English](README.en.md) · [Manuel français](manuel-fr.pdf) · [English manual](manuel-en.pdf)
 
-**Public :** contributeurs qui savent utiliser un terminal.
-**But :** lire les premiers sujets hors ligne ou reconstruire leur PDF.
+Les PDF contiennent sept sujets et huit pages par langue. Ils proviennent des cartes DITA 1.3.
+La publication utilise DITA-OT PDF2 et Apache FOP 2.11. La chaîne LaTeX du manuel est retirée.
+Les quatre sujets précédents sont conservés. Les ateliers complets restent accessibles par des liens en ligne.
 
-## Lire le manuel
+![Schéma des fichiers du paquet et début du tableau des options du lanceur.](apercu-fr.png)
 
-- [Manuel français — PDF, 5 pages](manuel-fr.pdf)
-- [English manual — PDF, 5 pages](manuel-en.pdf)
-- [Source LaTeX française](manuel-fr.tex)
-- [English LaTeX source](manuel-en.tex)
+*Figure 1 — La procédure illustrée montre les fichiers à conserver ensemble.*
 
-Le PDF contient quatre sujets : les parcours, la préparation du paquet, les options du lanceur et l’explication du paquet.
-Les ateliers illustrés sont accessibles par des liens. Ils ne sont pas reproduits intégralement dans ce premier PDF.
-Les liens externes nécessitent Internet. Les liens internes et le sommaire fonctionnent dans le PDF.
+Pour reconstruire PDF, HTML5, man et GNU Info, suivre le [guide de publication DITA](../dita/publishing/README.md).
+Ce guide donne les prérequis, les commandes, les sources et le dépannage.
+La [preuve de vérification](../dita/publishing/verification.json) distingue les contrôles réalisés des limites.
 
-![Page française présentant les six options du lanceur dans un tableau lisible.](apercu-fr.png)
-
-*Figure 1 — Les options gardent leurs deux tirets. Le tableau distingue la valeur attendue et la limite.*
-
-## Reconstruire les deux langues
-
-**Prérequis :** Python 3.11 ou plus récent, PowerShell et XeLaTeX dans le chemin des commandes.
-Cette édition utilise TeX Live 2026 déjà installé. Aucune distribution supplémentaire n’a été installée.
-Les modules requis sont `geometry`, `fontspec`, `babel`, `longtable`, `array`, `fvextra` et `hyperref`.
-Les polices sont TeX Gyre Heros et Latin Modern Mono.
-
-1. À la racine du projet, ouvrir PowerShell.
-2. Selon le [guide DITA](../dita/README.md), récupérer les grammaires officielles.
-3. Valider les sources :
-
-```powershell
-python -m tools.dita_check --grammars "build/dita-validation/grammars"
-```
-
-4. Générer les sources LaTeX et les PDF :
-
-```powershell
-python -m tools.manual_pdf --output "build/manual-pdf" --revision ed03433
-```
-
-**Résultat attendu :** deux fichiers `.tex`, deux PDF et `build.json` dans le dossier choisi.
-Le programme lance XeLaTeX deux fois. Il refuse les éléments DITA non pris en charge, les caractères manquants et les débordements horizontaux.
-Le dossier de sortie est réservé à cette reconstruction : ses fichiers de même nom sont remplacés.
-
-La révision `ed03433` fixe les destinations GitHub des liens Markdown.
-Pour une nouvelle édition, choisir une révision publiée contenant les pages liées.
-Les sources DITA locales fournissent le texte. La [preuve de vérification](verification.json) conserve leurs empreintes.
-Les dates internes du PDF peuvent varier entre deux compilations ; les octets ne sont pas garantis identiques.
-Pour modifier le texte, corriger les sujets DITA FR/EN, puis reconstruire. Les fichiers `.tex` livrés sont générés.
-
-## Résoudre un problème
-
-| Symptôme | Action |
-|---|---|
-| XeLaTeX absent | Rendre la commande de l’installation TeX disponible dans le terminal. |
-| Module TeX absent | Consulter le journal de compilation et installer le module indiqué avec votre distribution. |
-| Élément DITA refusé | Étendre le convertisseur et vérifier le rendu avant d’utiliser cet élément. |
-| Lien GitHub introuvable | Vérifier que la révision publiée contient la page liée. |
-| Accents incorrects | Vérifier l’encodage UTF-8 des sources, puis comparer le texte extrait et chaque page. |
-
-## Vérifications et limites
-
-Les cinq pages de chaque langue ont été rendues et relues visuellement.
-Les commandes et les six options ont été retrouvées exactement dans le texte extrait.
-Les liens externes pointent vers les bons fichiers FR/EN. Les signets et le sommaire sont présents.
-La compilation ne signale ni caractère manquant ni débordement horizontal.
-
-Le PDF possède une langue déclarée et du texte sélectionnable. Il ne possède pas de structure balisée PDF/UA.
-Aucun audit PDF/UA, WCAG, lecteur d’écran ou essai débutant n’a été réalisé.
-Le manuel Markdown reste disponible pour un autre mode de lecture.
-La conversion complète des ateliers et leur publication accessible restent à poursuivre.
+Les accents, les commandes, les signets et les liens internes sont présents dans les deux PDF.
+Le PDF n’est pas balisé PDF/UA. Aucun audit global d’accessibilité ni essai débutant n’est annoncé.

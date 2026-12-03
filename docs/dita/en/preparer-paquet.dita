@@ -11,7 +11,7 @@
 <step><cmd>Press Enter.</cmd></step>
 <step><cmd>Install the image tool.</cmd><info><codeblock>python -m pip install Pillow==12.0.0</codeblock></info></step>
 <step><cmd>If the output folder does not exist, build the package.</cmd><info><codeblock>python tools/package.py --output "build/SW233 pret a voler"</codeblock></info></step></steps>
-<result><p>The build/SW233 pret a voler folder contains Aircraft/SW233, textures, the licence, manifest.json, launch.py and start-sw233.cmd.</p></result>
+<result><p>The build/SW233 pret a voler folder contains Aircraft/SW233, textures, the licence, manifest.json, launch.py and start-sw233.cmd.</p><fig id="package-layout"><title>Compare the package files</title><image href="../assets/package-layout.jpg" width="140mm"><alt>The package folder contains Aircraft/SW233, launch.py, manifest.json and start-sw233.cmd.</alt></image><p>Simplified view of the checked package. The output folder name can change; keep the files together.</p></fig></result>
 <tasktroubleshooting><p>If the output folder already exists, choose another name in the command. The program refuses to overwrite it.</p></tasktroubleshooting>
 <postreq><p><xref href="../../../INSTALL.en.md" format="markdown">To check paths and start, follow the installation guide.</xref></p></postreq>
 </taskbody>

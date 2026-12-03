@@ -1,0 +1,31 @@
+.TH "SW233-PACKAGE" "1" "" "SW233" "User Commands"
+.SH NAME
+sw233-package \- Build a package
+.SH SYNOPSIS
+.nf
+python tools/package.py [\-\-output FOLDER] [\-\-preview IMAGE]
+.fi
+.SH DESCRIPTION
+.PP
+At the source root, choose a new destination. The package supplies neither FlightGear nor scenery.
+.SH OPTIONS
+.TP
+.B "\-\-output FOLDER"
+New destination. Rejects an existing destination.
+.TP
+.B "\-\-preview IMAGE"
+Optional JPEG capture for the package.
+.TP
+.B "\-\-help"
+Show help without building the package.
+.SH EXAMPLES
+.nf
+python tools/package.py \-\-help
+python tools/package.py \-\-output "build/exemple\-manuel"
+.fi
+.PP
+At the source root, choose a new destination. The package supplies neither FlightGear nor scenery.
+.SH SEE ALSO
+sw233-package(1), sw233-launch(1), sw233-manual(1)
+.SH NOTES
+Text generated from DITA.

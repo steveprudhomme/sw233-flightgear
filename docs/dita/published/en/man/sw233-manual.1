@@ -1,0 +1,43 @@
+.TH "SW233-MANUAL" "1" "" "SW233" "User Commands"
+.SH NAME
+sw233-manual \- Publish the manual
+.SH SYNOPSIS
+.nf
+python \-m tools.manual_pdf \-\-output FOLDER \-\-dita\-home FOLDER
+  \-\-grammars FOLDER \-\-revision HASH [\-\-language fr|en|all] [\-\-wsl Ubuntu]
+.fi
+.SH DESCRIPTION
+.PP
+The command produces PDF, HTML5, man and Info from DITA. It rejects partial output as a successful publication. The historical name no longer means a LaTeX pipeline.
+.SH OPTIONS
+.TP
+.B "\-\-language fr|en|all"
+Languages to publish; both by default.
+.TP
+.B "\-\-output FOLDER"
+New folder required; no merge with old output.
+.TP
+.B "\-\-dita\-home FOLDER"
+DITA\-OT 4.3.5 folder.
+.TP
+.B "\-\-grammars FOLDER"
+Verified official OASIS grammars.
+.TP
+.B "\-\-revision HASH"
+Published revision for workshop links.
+.TP
+.B "\-\-wsl Ubuntu"
+On Windows, run the engines in Ubuntu.
+.TP
+.B "\-\-help"
+Show help without producing files.
+.SH EXAMPLES
+.nf
+python \-m tools.manual_pdf \-\-help
+.fi
+.PP
+The command produces PDF, HTML5, man and Info from DITA. It rejects partial output as a successful publication. The historical name no longer means a LaTeX pipeline.
+.SH SEE ALSO
+sw233-package(1), sw233-launch(1), sw233-manual(1)
+.SH NOTES
+Text generated from DITA.

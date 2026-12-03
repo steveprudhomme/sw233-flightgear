@@ -100,3 +100,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [43. Arrondir l’empennage horizontal](43-empennage-arrondi.md).
 
 - [44. Vérifier les aérofreins sur J1](44-aerofreins.md).
+
+- [45. Ouvrir les quatre aérofreins](45-quatre-aerofreins.md).

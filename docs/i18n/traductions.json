@@ -9,7 +9,7 @@
     {
       "source": "CONTRIBUTING.md",
       "translation": "CONTRIBUTING.en.md",
-      "source_sha256": "73a095bf4d0094c7f51086f025d73fcd47e9c30e4cff644616b77ba3d48d805f"
+      "source_sha256": "04577988a9223f39bf6517cc4ba3112577e80705d2649207d36cd5f34cc9450d"
     },
     {
       "source": "VERSIONING.md",
@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "95738a55936b42aff30dd3b77f09c912f3adab68f014fe4817fb8ca7d4f39908"
+      "source_sha256": "a8b16b576bb30f281cfec64a2277e7b20a4e744b85395fda713d6774ca4288b1"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "1e2d7069dc6e21a4dd680baeed7a062fe902fc6469bc1bec8ae58dfd45329774"
+      "source_sha256": "c73015f6a549ab12ba13d9214a85d8239d0edc6561c0e453019300b2a87c42c6"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -89,7 +89,7 @@
     {
       "source": "docs/dita/README.md",
       "translation": "docs/dita/README.en.md",
-      "source_sha256": "6cb9d976b068568cf5c572037d3119b719ad844ce6228c37605cae6149f1f2ed"
+      "source_sha256": "1cd6809fb7572f2cd669f87c18452f559ccad28cb72da00e59bebf9e184d64ea"
     },
     {
       "source": "docs/construction/39-nez-verriere.md",
@@ -104,7 +104,7 @@
     {
       "source": "docs/pdf/README.md",
       "translation": "docs/pdf/README.en.md",
-      "source_sha256": "30eaf73576676be5f3220a1a3d4cc1e51b54a2046d1cac392d0e4c51953af001"
+      "source_sha256": "a4371041c1b2eaa60f6746c203af0034ca2f682cf5cf1cc21d3378e3004d68e7"
     },
     {
       "source": "docs/construction/41-gouvernail.md",
@@ -125,6 +125,21 @@
       "source": "docs/construction/44-aerofreins.md",
       "translation": "docs/en/construction/44-aerofreins.md",
       "source_sha256": "eba2ad263a88d87de1ec36dcdae5b74373911e15d27f7c372e474760b8a9a935"
+    },
+    {
+      "source": "docs/dita/publishing/README.md",
+      "translation": "docs/dita/publishing/README.en.md",
+      "source_sha256": "8df53aad441d992a1f2b4a1cda548981831cf06819011bfa33544f33a622e709"
+    },
+    {
+      "source": "docs/dita/assets/README.md",
+      "translation": "docs/dita/assets/README.en.md",
+      "source_sha256": "f99d177d986e4ff7e00110026c0e2e775008079d48ce421340b68a3c55ccf23c"
+    },
+    {
+      "source": "docs/construction/45-quatre-aerofreins.md",
+      "translation": "docs/en/construction/45-quatre-aerofreins.md",
+      "source_sha256": "8746f78a69b47864d5ec501e0a4544c17568f803c14cc189389faa912a50480e"
     }
   ]
 }
