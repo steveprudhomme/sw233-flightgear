@@ -9,7 +9,7 @@
     {
       "source": "CONTRIBUTING.md",
       "translation": "CONTRIBUTING.en.md",
-      "source_sha256": "380be2316e45569bdf61f4fde364cafeac288a1d7d61b9cb0c5d68b2b4bee6b8"
+      "source_sha256": "73a095bf4d0094c7f51086f025d73fcd47e9c30e4cff644616b77ba3d48d805f"
     },
     {
       "source": "VERSIONING.md",
@@ -29,7 +29,7 @@
     {
       "source": "docs/guide-redaction.md",
       "translation": "docs/en/guide-redaction.md",
-      "source_sha256": "15e1330e24201541895eb42b4e663a93c266968173e0aa27a014f612107b2747"
+      "source_sha256": "6936088d4dbba3e0cf2212e2401402b7e9b200f635b1f399793e7ec9f70be5c4"
     },
     {
       "source": "docs/construction/34-roulage-pentes.md",
@@ -70,6 +70,11 @@
       "source": "docs/construction/37-nez-patin.md",
       "translation": "docs/en/construction/37-nez-patin.md",
       "source_sha256": "5ac07d8bf0755e1cd329d177939abd7619eac0f41d5e5cf093ccdb6e51718088"
+    },
+    {
+      "source": "docs/redaction/suivi.md",
+      "translation": "docs/en/redaction/suivi.md",
+      "source_sha256": "c313b25b15c13e1e4078393a7a5307146e6887150e324b62279384fa10719615"
     }
   ]
 }

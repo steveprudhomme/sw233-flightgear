@@ -51,5 +51,10 @@ Le fichier [VERSION](VERSION) indique la version en préparation. Consulter la [
 
 ## Rédiger la documentation
 
-Appliquer le [guide de rédaction accessible](docs/guide-redaction.md) aux nouveaux documents et aux passages révisés.
-Utiliser sa grille de relecture. Consigner les contrôles réalisés et ceux qui restent à faire.
+Appliquer le [guide de rédaction accessible](docs/guide-redaction.md) à toute la documentation, aux formulaires et aux textes d’interface.
+Réviser les pages anciennes par lots, selon le [suivi de rédaction](docs/redaction/suivi.md).
+Mettre à jour le français et l’anglais dans le même commit.
+Conserver les libellés exacts et placer les conditions avant les actions.
+
+Utiliser la grille de relecture du guide. Consigner les contrôles réalisés et ceux qui restent à faire.
+Une relecture ne vaut pas un audit WCAG, une vérification complète STE ou une évaluation ISO.

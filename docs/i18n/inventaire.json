@@ -1,1110 +1,2184 @@
 {
-  "scope": "Tracked text-bearing files; candidate inventory, not a completed string audit",
+  "scope": "Tracked text-bearing files; candidate inventory, not a completed string or accessibility audit",
+  "updated": "2026-12-03",
+  "policy": "docs/guide-redaction.md",
+  "scope_fr": "Tous les supports textuels du projet ; inventaire de candidats, pas audit achevé. Images à examiner visuellement.",
   "files": [
     {
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/feature_request.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": ".github/workflows/checks.yml",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "AGENTS.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "DOC-60.1–.2, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "CHANGELOG.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "CONTRIBUTING.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-60.1–.2, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "CONTRIBUTING.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "DOC-60.1–.2, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "INSTALL.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "INSTALL.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "LICENSE.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "LICENSES/MIT-historical.txt",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "MAINTAINERS.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "MAINTAINERS.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "README.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "README.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "ROADMAP.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "VERSIONING.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "VERSIONING.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "_config.yml",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "atelier.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/architecture.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/atelier.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/01-mesures.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/02-maillage.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/03-vol.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/04-configuration.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/05-listes.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/06-peinture.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/07-essais.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/08-centrage.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/09-reperes.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/10-profondeur.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/11-occupants.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/12-installation.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/13-selecteur.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/14-enveloppe.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/15-panneaux.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/16-proportions.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/17-references.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/18-releves.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/19-realisme.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/20-livree.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/21-equipage.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/22-verifications-visuelles.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/23-releves-avant.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/24-formes-avant.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/25-finitions-avant.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/26-ouverture-verriere.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/27-raccords-arriere.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/28-silhouette-verriere.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/29-dimensions-et-fuselage.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/30-reperes-et-train.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/31-contacts-sol.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/32-pneu-au-sol.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/33-pneu-pentes.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/34-roulage-pentes.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/35-roues-aile.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/construction/36-comparaison-a12.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/construction/37-nez-patin.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/README.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/atlas-pieces.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/coupe-compas.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/deux-modeles.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/liaisons-fichiers.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/regles-reperes.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/construction/repere.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/developpement/revision-code.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/developpement/session-2026-12-02.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/architecture.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/construction/34-roulage-pentes.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/construction/35-roues-aile.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/construction/36-comparaison-a12.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/construction/37-nez-patin.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/construction/README.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/guide-redaction.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-60.1–.2, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/redaction/suivi.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-60.1–.2, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/validation/roulage-pentes-lot55.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/guide-redaction.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "DOC-60.1–.2, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/i18n/README.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/i18n/glossaire.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/i18n/inventaire.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/i18n/traductions.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/illustrations/degagement-cartes.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/illustrations/initiales-checklist.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/illustrations/releve-cockpit.svg",
       "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot57/native-before.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot57/registration.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot58/canopy-report.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot58/crew-confirmed.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot58/native-after.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot58/registration.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot58/rolling-case.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/images/lot58/rolling-results.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/archive-roadmap-2026-11-12.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/archive-roadmap-2026-11-17.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/aud-01b-profondeur.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/aud-01c-clavier.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/aud-01c-occupants.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/aud-02a-installation.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/aud-02b-selecteur.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/backlog-audits.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/vis-01a-enveloppe.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/vis-01b-panneaux.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/vis-01c-proportions.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/vis-01d-references.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/vis-01e-releves.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/planification/vis-01f-tableau.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/redaction/suivi.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-60.1–.2, 2026-12-03; full normative audit pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/analyse-details-lot-02.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/analyse-exterieur-lot-01.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/audits-2026-11-11.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/cockpits-et-fsx.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/compas-finition.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/conception.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/contacts-lot52.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/corrections-lot46.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/references/details-lot-02.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/dimensions-cockpit.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/dimensions-lot51.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/equipage-conception.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/references/exterieur-lot-01.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/finitions-43.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/inventaire.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/livree-et-equipage.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/livree-recherche.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/manuel-stations-369.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/ouverture-verriere.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/radio-com.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/releve-cfylp.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/releve-cockpit.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/references/releves-avant-41.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/references/ressources-redaction.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/ressources-redaction.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/references/roues-aile-lot56.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/sources.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/code01b-natif.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/code01c-verification.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/code01e-notices.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/contacts-lot52.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/contacts-lot52.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/dimensions-lot51.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/dimensions-lot51.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/fuselage-lot48.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/fuselage-lot48.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/i18n01g-lanceur.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/pneu-lot53.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/pneu-lot53.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/pneu-pentes-lot54.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/pneu-pentes-lot54.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/raccords-lot45.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/roues-aile-natif-lot56.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/roues-aile-sol-lot56.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/roulage-controles-lot55.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/validation/roulage-pentes-lot55.json",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/roulage-pentes-lot55.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/verriere-lot44.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "docs/validation/verriere-lot46.md",
       "category": "documentation",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "index.md",
       "category": "documentation",
-      "status": "to-review"
-    },
-    {
-      "path": "pyproject.toml",
-      "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "requirements-dev.txt",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Checklists/sw233-en.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Checklists/sw233.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
-    },
-    {
-      "path": "src/SW233/Effects/canopy-glass.eff",
-      "category": "interface-or-configuration",
-      "status": "to-review"
-    },
-    {
-      "path": "src/SW233/Effects/instrument-glass.eff",
-      "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Models/sw233-model.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Nasal/canopy.nas",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Nasal/gear.nas",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Nasal/language.nas",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Nasal/occupants.nas",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/Nasal/radio.nas",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/gui/dialogs/canopy.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/gui/dialogs/checklists.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/gui/dialogs/occupants.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/sw233-set.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "src/SW233/sw233.xml",
       "category": "interface-or-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_balance.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_canopy.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_checklist_languages.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_crew_visuals.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_dimensions.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_elevator.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_enclosure.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_fdm.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_glass_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_ground.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_launch.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_livery_surfaces.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tests/test_manual_overlay.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_occupants.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_package.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_preview.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_reference_frames.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_rolling.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_root_junction.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tests/test_skid.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_slope.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tests/test_sources.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_tire.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tests/test_translations.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_visual_demo.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_visual_resources.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_wingtips.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tests/test_workbook.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tests/test_yarn.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/__init__.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/airframe_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/airframe_geometry.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/airspeed_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/altimeter_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/annotate.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/balance.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/balance_native.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/canopy-tests.nas",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/canopy_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/capture_preview.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/check.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/check_workbook.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/checklist_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/cockpit.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/cockpit_survey.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/compass-turn.nas",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/compass_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/compass_report.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/crew.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/dimension_audit.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/elevator_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/enclosure_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/finishing_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/finishing_gallery.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/flightgear.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/glass_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/glide.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/ground_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/installation_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/launch.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/livery.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/maneuvers.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tools/manual_overlay.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/native-demo.nas",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
-    },
-    {
-      "path": "tools/native-labels.ass",
-      "category": "illustration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/occupants_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/occupants_precision.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/package.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/panel.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/panel_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/parts_atlas.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/placard_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/pressure_window_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/proportions.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/radio_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/radio_tuning_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/record_compass.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/record_variometer.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/reference_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/reference_frames.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/reference_survey.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/rolling_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/rolling_session.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/root_junction_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/scenery.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/slope_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/slope_scene.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/tire_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tools/translations.py",
+      "category": "tool-or-project-configuration",
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/variometer-flight.nas",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/variometer_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/variometer_report.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/versioning.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/video.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/visual_demo.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/visuals_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     },
     {
       "path": "tools/wingtip_bench.py",
       "category": "tool-or-project-configuration",
-      "status": "to-review"
+      "status": "to-review",
+      "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
     }
   ]
 }

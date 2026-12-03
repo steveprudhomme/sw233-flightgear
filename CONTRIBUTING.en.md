@@ -50,5 +50,10 @@ The [VERSION](VERSION) file identifies the version being prepared. See the [SemV
 
 ## Writing documentation
 
-Apply the [accessible writing guide (French)](docs/guide-redaction.md) to new documents and revised passages.
-Use its review checklist. Record completed checks and those still pending.
+Apply the [accessible writing guide](docs/en/guide-redaction.md) to all documentation, forms and interface text.
+Review older pages in batches using the [writing review tracker](docs/en/redaction/suivi.md).
+Update French and English in the same commit.
+Keep exact interface labels and put conditions before actions.
+
+Use the guide’s review checklist. Record completed checks and those still pending.
+Editorial review is not a WCAG audit, complete STE check or ISO assessment.

@@ -907,11 +907,14 @@ Partial VIS-58: nose, sill and skid corrected; FR/EN workshop37, 122 local tests
 Référence complémentaire : GNU Rebuild The Sky, guide de rédaction consulté le 3 décembre 2026.
 Additional reference: GNU Rebuild The Sky writing guide, consulted on 3 December 2026.
 
-- [ ] **DOC-60.1** Étendre le guide FR/EN : portée complète, WCAG AA et lecture 3.1.5 AAA, anglais STE, Diátaxis et limites ISO. / Extend the FR/EN guide: full scope, WCAG AA and 3.1.5 AAA reading support, STE English, Diátaxis and ISO limits.
-- [ ] **DOC-60.2** Inventorier les manuels, README, guides, versions, formulaires, erreurs et aides ; distinguer révision et validation humaine. / Inventory manuals, READMEs, guides, releases, forms, errors and help; distinguish editorial review from human validation.
+- [x] **DOC-60.1** Étendre le guide FR/EN : portée complète, WCAG AA et lecture 3.1.5 AAA, anglais STE, Diátaxis et limites ISO. / Extend the FR/EN guide: full scope, WCAG AA and 3.1.5 AAA reading support, STE English, Diátaxis and ISO limits.
+- [x] **DOC-60.2** Inventorier les manuels, README, guides, versions, formulaires, erreurs et aides ; distinguer révision et validation humaine. / Inventory manuals, READMEs, guides, releases, forms, errors and help; distinguish editorial review from human validation.
 - [ ] **DOC-60.3** Réviser les accès prioritaires FR/EN et les formulaires GitHub ; préserver les commandes, preuves et licences. / Revise priority FR/EN entry points and GitHub forms; preserve commands, evidence and licences.
 - [ ] **DOC-60.4** Poursuivre les révisions par lots ; vérifier liens, libellés, traductions et parcours, puis publier les preuves disponibles. / Continue batch reviews; check links, labels, translations and workflows, then publish available evidence.
 - [ ] **DOC-60.5** Faire vérifier le clavier, le contraste, l’écran étroit et une activité par un débutant ; consigner les résultats réels. / Check keyboard access, contrast, narrow screens and a beginner activity; record actual results.
 
 L’objectif du tutoriel reste 10 ans. Aucun audit global WCAG, STE ou ISO n’est déclaré accompli.
 The tutorial target remains age 10. No complete WCAG, STE or ISO audit is claimed.
+
+DOC-60.1–.2 : guide FR/EN étendu, suivi et inventaire de candidats actualisés. Sources et traductions contrôlées ; audit publié et essai débutant non réalisés.
+DOC-60.1–.2: FR/EN guide extended, tracker and candidate inventory updated. Sources and translations checked; published-page audit and beginner trial not performed.
