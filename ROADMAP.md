@@ -1020,3 +1020,11 @@ The 30-second reading target is a presentation goal, not a timed reader-test res
 
 DOC-66 : README FR/EN réorganisés ; licence et aperçu en tête, états et prérequis distingués. Commandes conservées, liens locaux et ancres vérifiés. Lecture chronométrée et audit du rendu publié non réalisés.
 DOC-66: FR/EN READMEs reorganized; licence and preview first, states and requirements separated. Commands preserved, local links and anchors checked. Timed reading and published-render audit not performed.
+
+### PUB-67 — Mettre à jour main / Update main
+
+- [ ] Corriger la mise en forme du test de roue d’aile. / Fix wing-tip test formatting.
+- [ ] Vérifier les contrôles GitHub sur les deux versions Python. / Check GitHub validation on both Python versions.
+- [ ] Intégrer la proposition dans main et vérifier le commit distant. / Merge the proposal into main and verify the remote commit.
+
+Les corrections locales VIS-65 restent en préparation. / Local VIS-65 changes remain in preparation.
