@@ -1124,16 +1124,16 @@ VIS-71B: alpha.11 checked, 136 tests passed; upper and lower panels inspected in
 - [x] Placer le changement de corde à 135,50 pouces et le bout à 306 pouces, selon J1. / Place the chord transition at 135.50 inches and the tip at 306 inches, according to J1.
 - [x] Conserver la corde intérieure de 60 pouces ; appliquer 30 pouces au bout et le recul de 9 pouces du bord avant. / Retain the 60-inch inner chord; apply 30 inches at the tip and a 9-inch leading-edge setback.
 - [x] Supprimer la section intermédiaire estimée qui dévie du segment droit ; vérifier surface, miroir et attaches des roues. / Remove the estimated intermediate section that departs from the straight segment; check area, symmetry and wheel attachments.
-- [ ] Comparer A1 et FlightGear, documenter FR/EN, versionner alpha.12, commiter et publier. / Compare A1 and FlightGear, document FR/EN, version alpha.12, commit and publish.
+- [x] Comparer A1 et FlightGear, documenter FR/EN, versionner alpha.12, commiter et publier. / Compare A1 and FlightGear, document FR/EN, version alpha.12, commit and publish.
 
 Ce lot traite le contour en plan. Incidence, vrillage, dièdre et profil NACA restent une étape distincte avec contrôle du repère.
 This stage addresses the planform. Incidence, twist, dihedral and the NACA section remain a separate stage requiring reference-frame checks.
 
 ### VIS-73 — Vérifier les angles et les repères / Check wing angles and reference frames
 
-- [ ] Relever les incidences, le vrillage et le dièdre de J1 avec leurs stations. / Record J1 incidence, twist and dihedral with their stations.
-- [ ] Mesurer les angles du maillage exporté et distinguer incidence de corde et pente du longeron. / Measure exported mesh angles and distinguish chord incidence from spar slope.
-- [ ] Documenter les écarts FR/EN et les pièces dépendantes avant de modifier le repère. / Document differences in FR/EN and dependent parts before changing the reference frame.
+- [x] Relever les incidences, le vrillage et le dièdre de J1 avec leurs stations. / Record J1 incidence, twist and dihedral with their stations.
+- [x] Mesurer les angles du maillage exporté et distinguer incidence de corde et pente du longeron. / Measure exported mesh angles and distinguish chord incidence from spar slope.
+- [x] Documenter les écarts FR/EN et les pièces dépendantes avant de modifier le repère. / Document differences in FR/EN and dependent parts before changing the reference frame.
 - [ ] Ajouter un contrôle reproductible et publier le diagnostic ; garder la correction géométrique explicitement ouverte. / Add a reproducible check and publish the diagnosis; keep the geometry correction explicitly open.
 
 La station zéro du plan, le repère horizontal du fuselage et le profil NACA modifié demandent une justification distincte.

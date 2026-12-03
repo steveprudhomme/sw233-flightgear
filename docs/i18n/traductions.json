@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "ea3091e8517fdb53b606a527e808b76ccab09ba27258b393b00b8eba6defc2b2"
+      "source_sha256": "70b0717eebc4a1081cc483954189bf4a1ea1109983a8b46b403af756b4a33863"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -145,6 +145,11 @@
       "source": "docs/construction/46-contour-ailes.md",
       "translation": "docs/en/construction/46-contour-ailes.md",
       "source_sha256": "c5c55b5d1aa88fbb390ef333704a853b2eec2fd980f4c740c2f8ba81b62c6753"
+    },
+    {
+      "source": "docs/construction/47-angles-ailes.md",
+      "translation": "docs/en/construction/47-angles-ailes.md",
+      "source_sha256": "e6a31225135e8bb0f4c5c29ee3d8f41aae345b57029a78bfed52f832e206965e"
     }
   ]
 }
