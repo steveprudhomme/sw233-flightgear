@@ -82,7 +82,7 @@ La recette complète et les choix du lot42 sont dans la [fiche24](24-formes-avan
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, wing_point, brake_panel
+from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, WING_SECTIONS, wing_point, brake_panel
 
 coque = build_enclosure(poly, rod)
 build_tip_wheels(poly, rod)
@@ -129,12 +129,7 @@ L’[atelier 29](29-dimensions-et-fuselage.md) explique aussi la largeur corrig�
 for side in (-1, 1):
     s = str(side)
     rings = []
-    for y, le, ch, z in [
-        (0.44, 1.99, 1.524, 0.74),
-        (3.42, 1.99, 1.524, 0.80),
-        (7.62, 2.19, 0.83, 0.93),
-        (7.7724, 2.23, 0.76, 0.94),
-    ]:
+    for y, le, ch, z in WING_SECTIONS:
         rings.append(
             [
                 wing_point((le + ch * f, y * side, z + ch * h))

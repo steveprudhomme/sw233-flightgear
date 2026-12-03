@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "a8b16b576bb30f281cfec64a2277e7b20a4e744b85395fda713d6774ca4288b1"
+      "source_sha256": "c5e2fde10e19aede91b15ad2791fcabf9de67786ff1d2637077bfeae8be3fdb5"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "c73015f6a549ab12ba13d9214a85d8239d0edc6561c0e453019300b2a87c42c6"
+      "source_sha256": "ea3091e8517fdb53b606a527e808b76ccab09ba27258b393b00b8eba6defc2b2"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -140,6 +140,11 @@
       "source": "docs/construction/45-quatre-aerofreins.md",
       "translation": "docs/en/construction/45-quatre-aerofreins.md",
       "source_sha256": "8746f78a69b47864d5ec501e0a4544c17568f803c14cc189389faa912a50480e"
+    },
+    {
+      "source": "docs/construction/46-contour-ailes.md",
+      "translation": "docs/en/construction/46-contour-ailes.md",
+      "source_sha256": "c5c55b5d1aa88fbb390ef333704a853b2eec2fd980f4c740c2f8ba81b62c6753"
     }
   ]
 }
