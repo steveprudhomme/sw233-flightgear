@@ -1,9 +1,8 @@
 """FR : Cotes J1 du contour exporté. EN: J1 dimensions of the exported outline."""
-import math
 import unittest
 from pathlib import Path
 
-from tools.airframe_geometry import ROOT_X, ROOT_Z, WING_VISUAL_ANGLE
+from tools.airframe_geometry import ROOT_X, wing_local
 from tools.parts_atlas import read_mesh
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,10 +15,9 @@ class WingPlanformTests(unittest.TestCase):
 
     def sections(self):
         sections = {}
-        c, s = math.cos(WING_VISUAL_ANGLE), math.sin(WING_VISUAL_ANGLE)
         for _, face in self.objects['aile1']:
             for x, y, z in face:
-                raw_x = ROOT_X+c*(x-ROOT_X)-s*(z-ROOT_Z)
+                raw_x = wing_local((x,y,z))[0]
                 sections.setdefault(y, set()).add(raw_x)
         return [(y,min(xs),max(xs)-min(xs)) for y,xs in sorted(sections.items())]
 

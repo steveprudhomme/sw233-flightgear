@@ -1,0 +1,28 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/twist-75/package13b/Aircraft/SW233",
+  "scope": "perspective FlightGear views; not orthographic dimensional evidence",
+  "rows": [
+    {
+      "capture": "original-underside-lit-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "original-underside-lit-1",
+      "forced_position": 1,
+      "effective_position": 1
+    },
+    {
+      "capture": "grid-underside-lit-0",
+      "forced_position": 0,
+      "effective_position": 0
+    },
+    {
+      "capture": "grid-underside-lit-1",
+      "forced_position": 1,
+      "effective_position": 1
+    }
+  ],
+  "process_exit_code": 1
+}

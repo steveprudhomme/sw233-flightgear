@@ -30,7 +30,7 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-The latest checked candidate is **0.1.0-alpha.12**: [wing outline and checks](docs/en/construction/46-contour-ailes.md).
+The latest checked candidate is **0.1.0-alpha.13**: [wing twist and checks](docs/en/construction/48-vrillage.md).
 The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 

@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "c5e2fde10e19aede91b15ad2791fcabf9de67786ff1d2637077bfeae8be3fdb5"
+      "source_sha256": "4e13ddaf8d11306550bdc801d4f1e4e5fb706d3b5692d38797c84433b02647d2"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "ea3091e8517fdb53b606a527e808b76ccab09ba27258b393b00b8eba6defc2b2"
+      "source_sha256": "1b915c3abc7ba72231ab9287bab4efefa783772d80caa09be7f1d1afd1ca9f59"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -145,6 +145,16 @@
       "source": "docs/construction/46-contour-ailes.md",
       "translation": "docs/en/construction/46-contour-ailes.md",
       "source_sha256": "c5c55b5d1aa88fbb390ef333704a853b2eec2fd980f4c740c2f8ba81b62c6753"
+    },
+    {
+      "source": "docs/construction/47-angles-ailes.md",
+      "translation": "docs/en/construction/47-angles-ailes.md",
+      "source_sha256": "e6a31225135e8bb0f4c5c29ee3d8f41aae345b57029a78bfed52f832e206965e"
+    },
+    {
+      "source": "docs/construction/48-vrillage.md",
+      "translation": "docs/en/construction/48-vrillage.md",
+      "source_sha256": "3b91e18c9a1997fcc342f266ba05606b5500e52bc0299e3d5e111383b118f831"
     }
   ]
 }

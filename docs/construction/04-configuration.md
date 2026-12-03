@@ -20,7 +20,7 @@ Commence par une seule racine PropertyList. Dans sim, la description est le titr
         <description>Schweizer SGS 2-33 — Cadets de l’aviation royale du Canada (prototype)</description>
         <author>Steve Prud'Homme et contributeurs SW233</author>
         <long-description>Prototype libre du Schweizer SGS 2-33 pour FlightGear. Licence GPL-3.0-only. Aerateur central et bagues anemometre, altimetre et variometre en relief 3D fixe. Radio COM1 generique : affichage actif, reglages 1 MHz et 25 kHz ; audio non valide. Calage altimetre lisible en inHg. Compas anime avec boitier arrondi, joint et vis en relief ; rose texturee et caracteres lisses. Tableau noir affine, vis et supports de cartes textures. Plaquettes et listes FR/EN par menu ou Ctrl+L ; initiales mnemotechniques rouges, cartes de droite degagees. Nez plein a capot bombe, flancs rehausses, raccord opaque prolonge sous aile ; cadres bleus, joints et fixations en relief. Vitrage central ajuste aux ailes, raccords bleus, faces internes grises et dossier arriere moule avec passage de sangle ; grille gauche de fonction non confirmee. Formes estimees ; verriere avant ouvrante au sol par menu ou poignee ; porte arriere fixe ; commandes et masses configurables ; modele de vol experimental. Projet aux couleurs des Cadets de l'aviation royale du Canada : livree jaune/bleu C-FYLP provisoire, non attestee actuelle. Deux personnages originaux bleu/vert, CEC St-Jean ; insignes generiques sans grade. Niveau de detail allege a distance. Grille UV par menu pour verifier ailes, empennages et spoilers. Reflets de ciel statique sous ALS, transparence de repli. Teste sous Windows avec FlightGear 2024.1.7 ; Linux non valide.</long-description>
-        <aircraft-version>0.1.0-alpha.12</aircraft-version>
+        <aircraft-version>0.1.0-alpha.13</aircraft-version>
         <minimum-fg-version>2024.1.7</minimum-fg-version>
         <flight-model>jsb</flight-model>
         <aero>sw233</aero>
@@ -357,21 +357,21 @@ Le bord avant garde sa place, le bord arrière monte. Propriété 0 = rentré ; 
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein-1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>85</factor>
-    <center>
-      <x-m>2.7360696418</x-m>
-      <y-m>-1.9177000000</y-m>
-      <z-m>0.7292608578</z-m>
-    </center>
-    <axis>
-      <x>0.0039232675</x>
-      <y>-1.1303000000</y>
-      <z>0.0222499558</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein-1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>85</factor>
+  <center>
+    <x-m>2.7355387326</x-m>
+    <y-m>-1.9177000000</y-m>
+    <z-m>0.7329829104</z-m>
+  </center>
+  <axis>
+    <x>0.0034849998</x>
+    <y>-1.1303000000</y>
+    <z>0.0250922055</z>
+  </axis>
+</animation>
 ```
 
 ## Aérofrein droit
@@ -381,61 +381,61 @@ Le y du pivot change de signe car on change d’aile, mais on garde le même sen
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>85</factor>
-    <center>
-      <x-m>2.7360696418</x-m>
-      <y-m>1.9177000000</y-m>
-      <z-m>0.7292608578</z-m>
-    </center>
-    <axis>
-      <x>-0.0039232675</x>
-      <y>-1.1303000000</y>
-      <z>-0.0222499558</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>85</factor>
+  <center>
+    <x-m>2.7355387326</x-m>
+    <y-m>1.9177000000</y-m>
+    <z-m>0.7329829104</z-m>
+  </center>
+  <axis>
+    <x>-0.0034849998</x>
+    <y>-1.1303000000</y>
+    <z>-0.0250922055</z>
+  </axis>
+</animation>
 ```
 
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein-bas-1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>75</factor>
-    <center>
-      <x-m>2.6880438356</x-m>
-      <y-m>-1.9177000000</y-m>
-      <z-m>0.5958521082</z-m>
-    </center>
-    <axis>
-      <x>0.0039232675</x>
-      <y>-1.1303000000</y>
-      <z>0.0222499558</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein-bas-1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>75</factor>
+  <center>
+    <x-m>2.6892265747</x-m>
+    <y-m>-1.9177000000</y-m>
+    <z-m>0.5989696403</z-m>
+  </center>
+  <axis>
+    <x>0.0048009271</x>
+    <y>-1.1303000000</y>
+    <z>0.0246446570</z>
+  </axis>
+</animation>
 ```
 
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein-bas1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>75</factor>
-    <center>
-      <x-m>2.6880438356</x-m>
-      <y-m>1.9177000000</y-m>
-      <z-m>0.5958521082</z-m>
-    </center>
-    <axis>
-      <x>-0.0039232675</x>
-      <y>-1.1303000000</y>
-      <z>-0.0222499558</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein-bas1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>75</factor>
+  <center>
+    <x-m>2.6892265747</x-m>
+    <y-m>1.9177000000</y-m>
+    <z-m>0.5989696403</z-m>
+  </center>
+  <axis>
+    <x>-0.0048009271</x>
+    <y>-1.1303000000</y>
+    <z>-0.0246446570</z>
+  </axis>
+</animation>
 ```
 
 ## Levier dans le cockpit

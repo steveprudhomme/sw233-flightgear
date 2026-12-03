@@ -94,8 +94,8 @@ for name,kind,xyz,k,c,rolling in [
     ('main-wheel','BOGEY',contact_inches(2.559214,0,-.845),20000,2000,.05),
     ('nose-skid','STRUCTURE',contact_inches(.60,0,-.378),10000,1500,.5),
     ('tail','BOGEY',contact_inches(7.543964,0,-.354),3000,500,.05),
-    ('left-wing','BOGEY',contact_inches(2.55281554,-7.507,0.40300062),1000,250,.05),
-    ('right-wing','BOGEY',contact_inches(2.55281554,7.507,0.40300062),1000,250,.05),
+    ('left-wing','BOGEY',contact_inches(2.57178500,-7.50700000,0.40742000),1000,250,.05),
+    ('right-wing','BOGEY',contact_inches(2.57178500,7.50700000,0.40742000),1000,250,.05),
     ('skid-curve-1','STRUCTURE',contact_inches(.85,0,-.518),10000,1500,.5),
     ('skid-curve-2','STRUCTURE',contact_inches(1.15,0,-.628),10000,1500,.5),
     ('skid-curve-3','STRUCTURE',contact_inches(1.55,0,-.708),10000,1500,.5),
@@ -181,3 +181,6 @@ with (root/'sw233.xml').open('a',encoding='utf-8') as f: f.write('\n')
 
 
 **Vérification ultérieure :** la [séance de centrage](08-centrage.md) confronte ces valeurs historiques au manuel, au calcul indépendant et à FlightGear. Les bras de sièges et le datum ne sont pas encore réconciliés ; ne pas interpréter ce modèle comme un chargement validé du vrai appareil.
+
+Mise à jour alpha.13 : les contacts des roues d’aile suivent les pneus déplacés par le vrillage.
+English update: alpha.13 wingtip ground contacts follow the tyres moved by wing twist.

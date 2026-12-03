@@ -1,0 +1,165 @@
+{
+  "mesh_sha256": "54f0be7abea5edcf92186d5bebbed17a6d19b8abf9648c237ab976f4bc29229a",
+  "frame": "construction: x aft, y right, z up",
+  "warning": "Chord angles are relative to model axes, not verified manufacturer incidence. The 30% chord line is a spar proxy, not a measured spar.",
+  "j1": {
+    "pdf_page": 236,
+    "incidence_station_in": [
+      2,
+      135.5,
+      306
+    ],
+    "incidence_deg": [
+      4,
+      2.315,
+      1
+    ],
+    "washout_deg": [
+      0,
+      1.685,
+      3
+    ],
+    "dihedral_deg": 1.5,
+    "section": "NACA 43012A"
+  },
+  "wings": {
+    "aile1": {
+      "sections": [
+        {
+          "station_m": 0.44,
+          "leading_edge": [
+            1.99,
+            0.44,
+            0.74
+          ],
+          "trailing_edge": [
+            3.49138,
+            0.44,
+            0.47836
+          ],
+          "chord_m": 1.5240070190127077,
+          "chord_angle_model_deg": 9.885453988689754,
+          "chord_30_percent": [
+            2.440414,
+            0.44,
+            0.661508
+          ]
+        },
+        {
+          "station_m": 3.4417,
+          "leading_edge": [
+            1.9985,
+            3.4417,
+            0.78734
+          ],
+          "trailing_edge": [
+            3.50618,
+            3.4417,
+            0.56487
+          ],
+          "chord_m": 1.5240052110475215,
+          "chord_angle_model_deg": 8.393870252703142,
+          "chord_30_percent": [
+            2.4508039999999998,
+            3.4417,
+            0.720599
+          ]
+        },
+        {
+          "station_m": 7.7724,
+          "leading_edge": [
+            2.24818,
+            7.7724,
+            0.88619
+          ],
+          "trailing_edge": [
+            3.00438,
+            7.7724,
+            0.79229
+          ],
+          "chord_m": 0.7620076443186116,
+          "chord_angle_model_deg": 7.078385139605364,
+          "chord_30_percent": [
+            2.47504,
+            7.7724,
+            0.85802
+          ]
+        }
+      ],
+      "spar_proxy_slopes_deg": [
+        1.1277701493037289,
+        1.8174896050080505
+      ],
+      "tip_washout_deg": 2.8070688490843905
+    },
+    "aile-1": {
+      "sections": [
+        {
+          "station_m": 0.44,
+          "leading_edge": [
+            1.99,
+            -0.44,
+            0.74
+          ],
+          "trailing_edge": [
+            3.49138,
+            -0.44,
+            0.47836
+          ],
+          "chord_m": 1.5240070190127077,
+          "chord_angle_model_deg": 9.885453988689754,
+          "chord_30_percent": [
+            2.440414,
+            -0.44,
+            0.661508
+          ]
+        },
+        {
+          "station_m": 3.4417,
+          "leading_edge": [
+            1.9985,
+            -3.4417,
+            0.78734
+          ],
+          "trailing_edge": [
+            3.50618,
+            -3.4417,
+            0.56487
+          ],
+          "chord_m": 1.5240052110475215,
+          "chord_angle_model_deg": 8.393870252703142,
+          "chord_30_percent": [
+            2.4508039999999998,
+            -3.4417,
+            0.720599
+          ]
+        },
+        {
+          "station_m": 7.7724,
+          "leading_edge": [
+            2.24818,
+            -7.7724,
+            0.88619
+          ],
+          "trailing_edge": [
+            3.00438,
+            -7.7724,
+            0.79229
+          ],
+          "chord_m": 0.7620076443186116,
+          "chord_angle_model_deg": 7.078385139605364,
+          "chord_30_percent": [
+            2.47504,
+            -7.7724,
+            0.85802
+          ]
+        }
+      ],
+      "spar_proxy_slopes_deg": [
+        1.1277701493037289,
+        1.8174896050080505
+      ],
+      "tip_washout_deg": 2.8070688490843905
+    }
+  }
+}
