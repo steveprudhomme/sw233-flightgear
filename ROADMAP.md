@@ -1007,3 +1007,13 @@ Maintainer request: apply the same comparison exercise to top, bottom and front 
 - [ ] **VIS-66.3** Produire les superpositions dessus, dessous et face à partir des projections orthographiques du maillage. / Produce top, bottom and front overlays from orthographic mesh projections.
 - [ ] **VIS-66.4** Vérifier largeurs, ailes, empennages, haubans et train ; distinguer contour, épaisseur et éléments cachés. / Check widths, wings, tail, struts and gear; distinguish outline, thickness and hidden parts.
 - [ ] **VIS-66.5** Corriger par étapes, comparer dans FlightGear et documenter FR/EN avec images et limites ; versionner et commiter. / Correct in stages, compare in FlightGear and document FR/EN with images and limitations; version and commit.
+
+### DOC-66 — Lire le README en deux niveaux / Read the README in two layers
+
+- [ ] **DOC-66.1** Placer mission, périmètre, gratuité, licence et aperçu en tête ; viser une compréhension en moins de 30 secondes. / Put mission, scope, free access, licence and preview first; target understanding within 30 seconds.
+- [ ] **DOC-66.2** Séparer fonctions présentes, travaux prévus, prérequis connus et limites ; distinguer candidat vérifié et travail en cours. / Separate available features, planned work, known requirements and limits; distinguish checked candidate from ongoing work.
+- [ ] **DOC-66.3** Donner un démarrage copiable, puis les guides détaillés et canaux existants ; conserver les preuves historiques. / Provide a copyable start, then detailed guides and existing channels; retain historical evidence.
+- [ ] **DOC-66.4** Vérifier les commandes, liens, repères et traductions FR/EN ; consigner les limites de la relecture. / Check commands, links, anchors and FR/EN translations; record review limits.
+
+La lecture en 30 secondes est un objectif de présentation, pas un résultat chronométré avec un lecteur.
+The 30-second reading target is a presentation goal, not a timed reader-test result.
