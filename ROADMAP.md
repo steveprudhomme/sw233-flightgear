@@ -1010,10 +1010,13 @@ Maintainer request: apply the same comparison exercise to top, bottom and front 
 
 ### DOC-66 — Lire le README en deux niveaux / Read the README in two layers
 
-- [ ] **DOC-66.1** Placer mission, périmètre, gratuité, licence et aperçu en tête ; viser une compréhension en moins de 30 secondes. / Put mission, scope, free access, licence and preview first; target understanding within 30 seconds.
-- [ ] **DOC-66.2** Séparer fonctions présentes, travaux prévus, prérequis connus et limites ; distinguer candidat vérifié et travail en cours. / Separate available features, planned work, known requirements and limits; distinguish checked candidate from ongoing work.
-- [ ] **DOC-66.3** Donner un démarrage copiable, puis les guides détaillés et canaux existants ; conserver les preuves historiques. / Provide a copyable start, then detailed guides and existing channels; retain historical evidence.
-- [ ] **DOC-66.4** Vérifier les commandes, liens, repères et traductions FR/EN ; consigner les limites de la relecture. / Check commands, links, anchors and FR/EN translations; record review limits.
+- [x] **DOC-66.1** Placer mission, périmètre, gratuité, licence et aperçu en tête ; viser une compréhension en moins de 30 secondes. / Put mission, scope, free access, licence and preview first; target understanding within 30 seconds.
+- [x] **DOC-66.2** Séparer fonctions présentes, travaux prévus, prérequis connus et limites ; distinguer candidat vérifié et travail en cours. / Separate available features, planned work, known requirements and limits; distinguish checked candidate from ongoing work.
+- [x] **DOC-66.3** Donner un démarrage copiable, puis les guides détaillés et canaux existants ; conserver les preuves historiques. / Provide a copyable start, then detailed guides and existing channels; retain historical evidence.
+- [x] **DOC-66.4** Vérifier les commandes, liens, repères et traductions FR/EN ; consigner les limites de la relecture. / Check commands, links, anchors and FR/EN translations; record review limits.
 
 La lecture en 30 secondes est un objectif de présentation, pas un résultat chronométré avec un lecteur.
 The 30-second reading target is a presentation goal, not a timed reader-test result.
+
+DOC-66 : README FR/EN réorganisés ; licence et aperçu en tête, états et prérequis distingués. Commandes conservées, liens locaux et ancres vérifiés. Lecture chronométrée et audit du rendu publié non réalisés.
+DOC-66: FR/EN READMEs reorganized; licence and preview first, states and requirements separated. Commands preserved, local links and anchors checked. Timed reading and published-render audit not performed.

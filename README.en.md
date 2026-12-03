@@ -1,125 +1,114 @@
-# SW233 · The Schweizer SGS 2-33 for FlightGear
+# SW233 — The Schweizer SGS 2-33 for FlightGear
 
-[Français](README.md) · English
+[Français](README.md) · **Free of charge, free software and open source — [GPL-3.0-only](LICENSE.md)**
 
-SW233 is a free, open-source model of the two-seat **Schweizer SGS 2-33** glider for the FlightGear simulator.
-The project aims to reproduce aircraft used by the Royal Canadian Air Cadets faithfully.
-SW233 is the project name, not the manufacturer’s designation.
+SW233 reproduces the two-seat **Royal Canadian Air Cadets Schweizer SGS 2-33 glider** in FlightGear.
+The project lets you try the model and learn to build it with an illustrated tutorial.
 
-This page helps people who want to try the model, follow its construction or contribute.
-You do not need coding knowledge to choose a starting point.
+**Experimental prototype.** It supplies the glider and its tools; it does not include FlightGear or scenery.
+It does not replace real flight instruction.
 
-The [manual](docs/en/README.md) offers four paths: learn, complete a task, look up a reference and understand.
-Its [symptom-based troubleshooting](docs/en/README.md#solve-a-problem) helps resolve common problems.
+**[Try the model](INSTALL.en.md) · [Follow the tutorial](docs/en/construction/README.md) · [View planned work](ROADMAP.md)**
 
-## Where should I start?
+![Yellow and blue glider in FlightGear, viewed from the front quarter, with two occupants and the canopy closed.](docs/images/lot63/crew-confirmed-0.jpg)
 
-| Your goal | Guide to open |
+*Figure 1 — Candidate 0.1.0-alpha.8, FlightGear capture from VIS-63. The silhouette still requires visual acceptance.*
+
+## Available and planned features
+
+| Status | Features and limitations |
 |---|---|
-| Install and try the glider | [Windows installation](INSTALL.en.md) |
-| Learn how to build the model | [Beginner workshop, from age 10 (French)](docs/atelier.md) |
-| Find a part or construction step | [Illustrated tutorial contents](docs/en/construction/README.md) |
-| Review work in progress | [Roadmap (French, recent tasks bilingual)](ROADMAP.md) |
-| Read changes in a version | [Version history (French, recent entries bilingual)](CHANGELOG.md) |
-| Find a translation | [French and English guides](docs/i18n/README.md) |
+| **Available** | Exterior model, cockpit, instruments, two visible occupants and provisional yellow and blue C-FYLP decoration. |
+| **Available** | Front canopy opening on the ground, FR/EN checklists and occupant load settings. |
+| **Available** | Main wheel, skid and wing-tip wheels; documented ground checks for specific conditions. |
+| **In progress** | Shape and dimension fidelity, a separate rudder and visual checks against the maintenance manual. |
+| **Planned** | Top, bottom and front comparisons; further bilingual documentation and progressive manual conversion. |
 
-## What is the current status?
+The rear door remains fixed. Canopy travel and several small-part dimensions remain estimates.
+The **livery** is the glider’s decoration. SW233 is the project name, not the manufacturer’s designation.
+The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
-**The model remains an experimental prototype.** The working version is listed in [VERSION](VERSION).
-It may contain changes absent from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
-Corrections to the profile, nose and skid are in progress in batch **VIS-58**.
-They have not yet been fully validated.
+## Maturity and project pace
 
-The prototype includes a front canopy that opens on the ground, two visible occupants, instruments and bilingual checklists.
-Both wing-tip wheels and their ground contacts have been built.
-The yellow and blue paint scheme, called a **livery**, provisionally represents C-FYLP.
+The latest checked candidate described here is **0.1.0-alpha.8**: [VIS-63 changes and checks](docs/en/construction/40-retouches-profil.md).
+Version **0.1.0-alpha.9** is in preparation; its changes have not yet been validated at this stage.
+[VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
-The canopy and overall silhouette still require visual acceptance.
-Some dimensions come from the maintenance manual; others remain estimates based on photographs.
-Irregular terrain and visible spring deformation have not been validated.
-The flight model still needs verification: this project is not intended for real flight instruction.
-
-### Compare the model with the manual
-
-The comparison below shows differences before VIS-58.
-It aligns the manual drawing and the model using the centres of the two wheels.
-
-![Three profile panels: manual drawing, model projection and overlay. The nose, canopy and skid show differences.](docs/images/lot57/a12-profile-en.png)
-
-*Figure 1 — Baseline before correction, batch VIS-57. This model projection is not a FlightGear screenshot.*
-
-[Workshop 36](docs/en/construction/36-comparaison-a12.md) explains the method, pilot reference points and drawing limitations.
-Written dimensions in the manual take precedence over measurements taken from the image.
+The project advances through correction batches, checks and reports. No fixed release schedule is announced.
+Read the [change history](CHANGELOG.md) for versions and limitations.
+The silhouette, irregular terrain, visible springs and flight-model fidelity still need verification.
+A successful check only validates the conditions described in its report.
 
 ## Prepare a first trial
 
-**Before starting:** install Git, Python 3.11 or later, FlightGear and its data files.
-Starting on the ground also requires CYJN scenery, at Saint-Jean-sur-Richelieu.
-The [installation guide](INSTALL.en.md) explains which paths to supply and how to handle common errors.
-FlightGear 2024.1.7 has been checked on Windows. Native Linux testing remains pending.
+| Requirement | What is known |
+|---|---|
+| Simulator | FlightGear and its data; version 2024.1.7 checked on Windows. Native Linux testing remains pending. |
+| Scenery | CYJN, Saint-Jean-sur-Richelieu, for the documented ground start. |
+| Package build | Git, Python 3.11 or later and Pillow 12.0.0. |
+| Hardware | A computer able to run FlightGear. No SW233 minimum memory, processor, graphics or disk requirement has been measured. |
 
-1. Open a terminal in the folder where you want to create the project.
-2. Copy the project sources:
+If you already have the sources, open the [installation guide](INSTALL.en.md).
+Otherwise, open PowerShell in a working folder, then follow these four actions.
+
+1. Copy the sources:
 
 ```powershell
 git clone https://github.com/steveprudhomme/sw233-flightgear.git
 ```
 
-3. Enter the copied folder:
+2. Enter the folder:
 
 ```powershell
 cd sw233-flightgear
 ```
 
-4. Install the image tool:
+3. Install the image tool:
 
 ```powershell
 python -m pip install Pillow==12.0.0
 ```
 
-5. Build a package in a new folder:
+4. If the output folder does not exist, build the package:
 
 ```powershell
 python tools/package.py --output "build/premier-essai"
 ```
 
 **Expected result:** `build/premier-essai` contains `Aircraft`, the launcher and a manifest describing the files.
-If that folder already exists, choose another name. The program refuses to overwrite it.
+If this folder exists, choose another name. The program refuses to overwrite it.
 
-6. Follow [Check paths without starting](INSTALL.en.md#check-paths-without-starting).
-7. If the paths are valid, follow [Start](INSTALL.en.md#start).
+These commands prepare the package. To open it in FlightGear, [check paths](INSTALL.en.md#check-paths-without-starting), then [start](INSTALL.en.md#start).
+The detailed guide gives launcher options and symptom-based troubleshooting.
 
-These steps prepare the package. They do not automatically start FlightGear.
-The guide lets you check the paths before opening the simulator.
+## Use the model’s controls
 
-## Use the model’s features
-
-| Action | Where to find it | What to know |
+| Action | Access | Limitation |
 |---|---|---|
-| Open the front canopy | **SW233 → Verrière / Canopy**, or the red handle | Ground opening; travel remains estimated. The rear door remains fixed. |
+| Open the front canopy | **SW233 → Verrière / Canopy**, or the red handle | On the ground; rear door fixed. |
 | Read checklists | **SW233 → Checklists / Listes** | Choose **FR / EN** to change language. |
-| Set loads | **SW233 → Occupants et centrage** | Adjust on the ground. Use a decimal point. |
-| Hide characters or the livery | **SW233** menu | Hiding a character does not replace setting their mass. |
+| Set loads | **SW233 → Occupants et centrage** | On the ground; use a decimal point. |
+| Hide characters or the livery | **SW233** menu | Hiding a character does not change their mass. |
 
-The [canopy](docs/construction/26-ouverture-verriere.md), [checklists](docs/construction/05-listes.md) and [occupants](docs/construction/11-occupants.md) sheets show the actions and limitations in French.
-Numeric-keypad input for loads remains tracked as AUD-01d in the roadmap.
-A full reset closed FlightGear on the test machine. Restart the simulator while diagnosis remains pending.
+The [canopy](docs/construction/26-ouverture-verriere.md), [checklists](docs/construction/05-listes.md) and [occupant](docs/construction/11-occupants.md) guides describe the actions in French.
+The load-entry number pad remains tracked under AUD-01d.
+A full reset closed FlightGear on the test machine. Restart the simulator until the cause is diagnosed.
 
-## Examine evidence and limitations
+## Choose a guide and review evidence
 
-| Topic | Reference dossier |
+| Your goal | Access |
 |---|---|
-| Fuselage and wing dimensions | [Dimensions from the manual (French)](docs/construction/29-dimensions-et-fuselage.md) |
-| Profile, skid and pilot positions | [Comparison with page A12](docs/en/construction/36-comparaison-a12.md) |
-| Main wheel on a slope | [Tyre tests on seven ramps (French)](docs/construction/33-pneu-pentes.md) |
-| Wheels at the wing tips | [Construction, tests and estimated dimensions](docs/en/construction/35-roues-aile.md) |
-| Instruments and cockpit views | [Illustrated instrument-panel tests (French)](docs/construction/06-peinture.md) |
-| Overall test approach | [Validation methods (French)](docs/validation.md) |
+| Choose between learning, acting, looking up and understanding | [Online manual](docs/en/README.md) |
+| Learn from age 10 | [Beginner workshop (French)](docs/atelier.md) and [illustrated tutorial](docs/en/construction/README.md) |
+| Read offline | [Initial FR/EN PDF topics](docs/pdf/README.en.md), four topics; workshops available through links |
+| Check dimensions | [Manual dimensions (French)](docs/construction/29-dimensions-et-fuselage.md) and [recent A12 comparison](docs/en/construction/40-retouches-profil.md) |
+| Review ground contacts | [Tyre on seven ramps (French)](docs/construction/33-pneu-pentes.md) and [wing-tip wheels](docs/en/construction/35-roues-aile.md) |
+| Review instruments | [Illustrated instrument-panel tests (French)](docs/construction/06-peinture.md) |
+| Find methods and translations | [Validation (French)](docs/validation.md) and [FR/EN tracker](docs/i18n/README.md) |
 
-A successful test validates only the conditions described in its dossier.
-A stationary screenshot does not establish behaviour in flight or while rolling.
-Older test counts and images belong to their respective batches.
-Use the version history to find their context.
+Written manual dimensions take precedence over measurements taken from images.
+A stationary capture does not prove behaviour in flight or while rolling.
+Earlier test counts and images remain tied to their version.
 
 ### Videos from earlier stages
 
@@ -167,15 +156,18 @@ Spoilers viewed from the cockpit and above, followed by a sideslip and enlarged 
 
 </details>
 
-## Contribute and find the sources
+## Contribute, report a problem and follow changes
 
-To report a problem, open an [issue](https://github.com/steveprudhomme/sw233-flightgear/issues).
-Include the version, steps followed and observed result.
-To propose a correction, read the [contribution guide](CONTRIBUTING.en.md) and [code of conduct (French)](CODE_OF_CONDUCT.md).
+- To report a problem or suggest a feature, open a [GitHub issue](https://github.com/steveprudhomme/sw233-flightgear/issues).
+- To send a correction, read [CONTRIBUTING](CONTRIBUTING.en.md), then open a [pull request](https://github.com/steveprudhomme/sw233-flightgear/pulls).
+- To join discussions, follow the [code of conduct](CODE_OF_CONDUCT.en.md).
+- To follow the project, read [CHANGELOG](CHANGELOG.md), [releases](https://github.com/steveprudhomme/sw233-flightgear/releases) and [maintainer information](MAINTAINERS.en.md).
+
+Technical discussions take place in issues and pull requests. No other community channel is listed here.
+In a report, include the version, steps followed and observed result.
 
 Documentation follows the [accessible writing guide](docs/en/guide-redaction.md).
-It specifies references to WCAG 2.2, Canadian plain language, Québec curricula and Simple French.
-Translation and the [bilingual code review](docs/developpement/revision-code.md) proceed in stages.
+Translation and the [bilingual code review (French)](docs/developpement/revision-code.md) proceed in stages.
 Editorial review does not replace an accessibility audit or testing with beginner readers.
 
 | Folder | Contents |
@@ -186,8 +178,7 @@ Editorial review does not replace an accessibility audit or testing with beginne
 | `tests/` | Automated tests |
 | `build/` | Generated results, excluded from Git tracking |
 
-The project uses [SemVer versioning](VERSIONING.en.md) and the [GPL-3.0-only licence](LICENSE.md).
+The project uses [SemVer](VERSIONING.en.md) and [GPL-3.0-only](LICENSE.md).
 Historical FlightGear and JSBSim resources are neither redistributed nor relicensed here.
 Versions distributed under MIT retain their [historical notice](LICENSES/MIT-historical.txt).
-The [project maintainers](MAINTAINERS.md) oversee contributions.
-Files produced with AI assistance also require human review, particularly for aeronautical matters.
+AI-assisted files also require human review, particularly for aeronautical matters.

@@ -1,125 +1,114 @@
-# SW233 · Le Schweizer SGS 2-33 pour FlightGear
+# SW233 — Le Schweizer SGS 2-33 pour FlightGear
 
-[English](README.en.md) · Français
+[English](README.en.md) · **Gratuit, libre et open source — [GPL-3.0-only](LICENSE.md)**
 
-SW233 est un modèle libre du planeur biplace **Schweizer SGS 2-33**, destiné au simulateur FlightGear.
-Le projet vise une reproduction fidèle des appareils des Cadets de l’aviation royale du Canada.
-SW233 est le nom du projet, pas la désignation du constructeur.
+SW233 reproduit le planeur biplace **Schweizer SGS 2-33 des Cadets de l’aviation royale du Canada** dans FlightGear.
+Le projet permet d’essayer le modèle et d’apprendre à le construire avec un tutoriel illustré.
 
-Cette page aide les personnes qui veulent essayer le modèle, suivre sa construction ou contribuer.
-Aucune connaissance du code n’est nécessaire pour choisir un parcours.
+**Prototype expérimental.** Il fournit le planeur et ses outils ; il ne fournit ni FlightGear ni son décor.
+Il ne remplace pas l’instruction au vol réel.
 
-Le [manuel](docs/README.md) propose quatre parcours : apprendre, réaliser une tâche, consulter une référence et comprendre.
-Son [dépannage par symptôme](docs/README.md#résoudre-un-problème) aide à résoudre les problèmes courants.
+**[Essayer le modèle](INSTALL.md) · [Suivre le tutoriel](docs/construction/README.md) · [Voir les travaux prévus](ROADMAP.md)**
 
-## Par où commencer ?
+![Planeur jaune et bleu dans FlightGear, vu de trois quarts avant, avec deux occupants et la verrière fermée.](docs/images/lot63/crew-confirmed-0.jpg)
 
-| Votre objectif | Guide à ouvrir |
+*Figure 1 — Candidat 0.1.0-alpha.8, capture FlightGear du lot VIS-63. La silhouette reste soumise à validation visuelle.*
+
+## Ce qui fonctionne et ce qui reste prévu
+
+| État | Fonctions et limites |
 |---|---|
-| Installer et essayer le planeur | [Installation sous Windows](INSTALL.md) |
-| Apprendre à construire le modèle | [Atelier débutant, dès 10 ans](docs/atelier.md) |
-| Retrouver une pièce ou une étape | [Sommaire du tutoriel illustré](docs/construction/README.md) |
-| Examiner les travaux en cours | [Feuille de route](ROADMAP.md) |
-| Lire les changements d’une version | [Historique des versions](CHANGELOG.md) |
-| Trouver une traduction | [Guides en français et en anglais](docs/i18n/README.md) |
+| **Présent** | Modèle extérieur, cockpit, instruments, deux occupants visibles et décoration jaune et bleue provisoire C-FYLP. |
+| **Présent** | Verrière avant ouvrante au sol, listes de vérification FR/EN et réglage des charges des occupants. |
+| **Présent** | Roue principale, patin et roues d’aile ; contrôles au sol documentés pour des conditions précises. |
+| **En cours** | Fidélité des formes et des dimensions, gouvernail distinct et vérifications visuelles selon le manuel de maintenance. |
+| **Prévu** | Comparaisons dessus, dessous et face ; suite de la documentation bilingue et conversion progressive du manuel. |
 
-## Où en est le projet ?
+La porte arrière reste fixe. La course de verrière et plusieurs dimensions de petits éléments restent estimées.
+La **livrée** désigne la décoration du planeur. SW233 est le nom du projet, pas celui du constructeur.
+La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâches ouvertes.
 
-**Le modèle reste un prototype expérimental.** La version de travail figure dans [VERSION](VERSION).
-Elle peut contenir des changements absents des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
-La correction du profil, du nez et du patin est en cours dans le lot **VIS-58**.
-Elle n’est pas encore entièrement validée.
+## Maturité et rythme du projet
 
-Le prototype comprend une verrière avant ouvrante au sol, deux occupants visibles, des instruments et des listes de vérification bilingues.
-Les deux roues d’aile et leurs contacts avec le sol sont construits.
-La décoration jaune et bleue, appelée **livrée**, représente provisoirement C-FYLP.
+Le dernier candidat vérifié décrit ici est **0.1.0-alpha.8** : [retouches et contrôles du lot VIS-63](docs/construction/40-retouches-profil.md).
+La version **0.1.0-alpha.9** est en préparation ; ses changements ne sont pas encore validés à ce stade.
+Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
-La ressemblance de la verrière et de la silhouette reste à faire accepter.
-Certaines dimensions proviennent du manuel de maintenance ; d’autres restent des estimations issues des photos.
-Les terrains irréguliers et la déformation visible des ressorts ne sont pas validés.
-Le modèle de vol exige encore des vérifications : ce projet ne sert pas à l’instruction au vol réel.
-
-### Comparer le modèle au manuel
-
-La comparaison ci-dessous montre les écarts avant VIS-58.
-Elle aligne le dessin du manuel et le modèle sur les centres des deux roues.
-
-![Trois panneaux de profil : dessin du manuel, projection du modèle et superposition. Le nez, la verrière et le patin présentent des écarts.](docs/images/lot57/a12-profile-fr.png)
-
-*Figure 1 — Référence avant correction, lot VIS-57. Cette projection du modèle n’est pas une capture de FlightGear.*
-
-L’[atelier 36](docs/construction/36-comparaison-a12.md) explique la méthode, les repères des pilotes et les limites du dessin.
-Les cotes écrites du manuel ont priorité sur une mesure prise dans l’image.
+Le projet avance par lots de corrections, avec des contrôles et des comptes rendus. Aucune cadence fixe de publication n’est annoncée.
+Consulter l’[historique des changements](CHANGELOG.md) pour connaître les versions et leurs limites.
+La silhouette, les terrains irréguliers, les ressorts visibles et la fidélité du modèle de vol demandent encore des vérifications.
+Un contrôle réussi ne valide que les conditions décrites dans son compte rendu.
 
 ## Préparer un premier essai
 
-**Avant de commencer :** installer Git, Python 3.11 ou plus récent, FlightGear et ses données.
-Le lancement au sol nécessite aussi le décor de CYJN, à Saint-Jean-sur-Richelieu.
-Le [guide d’installation](INSTALL.md) explique les chemins à renseigner et les erreurs courantes.
-FlightGear 2024.1.7 a été vérifié sous Windows. L’essai natif sous Linux reste à faire.
+| Prérequis | Ce qui est connu |
+|---|---|
+| Simulateur | FlightGear et ses données ; version 2024.1.7 vérifiée sous Windows. Essai natif Linux à faire. |
+| Décor | CYJN, Saint-Jean-sur-Richelieu, pour le démarrage au sol documenté. |
+| Construction du paquet | Git, Python 3.11 ou plus récent et Pillow 12.0.0. |
+| Matériel | Un ordinateur capable d’exécuter FlightGear. Aucun minimum SW233 de mémoire, processeur, carte graphique ou disque n’est mesuré. |
 
-1. Ouvrir un terminal dans le dossier où créer le projet.
-2. Copier les sources du projet :
+Si vous disposez déjà des sources, passer au [guide d’installation](INSTALL.md).
+Sinon, ouvrir PowerShell dans un dossier de travail, puis suivre ces quatre actions.
+
+1. Copier les sources :
 
 ```powershell
 git clone https://github.com/steveprudhomme/sw233-flightgear.git
 ```
 
-3. Entrer dans le dossier copié :
+2. Entrer dans le dossier :
 
 ```powershell
 cd sw233-flightgear
 ```
 
-4. Installer l’outil d’images :
+3. Installer l’outil d’images :
 
 ```powershell
 python -m pip install Pillow==12.0.0
 ```
 
-5. Fabriquer un paquet dans un dossier neuf :
+4. Si le dossier de sortie n’existe pas, fabriquer le paquet :
 
 ```powershell
 python tools/package.py --output "build/premier-essai"
 ```
 
-**Résultat attendu :** le dossier `build/premier-essai` contient `Aircraft`, le lanceur et le manifeste qui décrit les fichiers.
-Si ce dossier existe déjà, choisir un autre nom. Le programme refuse de l’écraser.
+**Résultat attendu :** `build/premier-essai` contient `Aircraft`, le lanceur et le manifeste qui décrit les fichiers.
+Si ce dossier existe, choisir un autre nom. Le programme refuse de l’écraser.
 
-6. Suivre [Vérifier les chemins sans démarrer](INSTALL.md#vérifier-les-chemins-sans-démarrer).
-7. Si les chemins sont valides, suivre [Démarrer](INSTALL.md#démarrer).
+Ces commandes préparent le paquet. Pour l’ouvrir dans FlightGear, [vérifier les chemins](INSTALL.md#vérifier-les-chemins-sans-démarrer), puis [démarrer](INSTALL.md#démarrer).
+Le guide détaillé donne les options du lanceur et le dépannage par symptôme.
 
-Ces étapes préparent le paquet. Elles ne lancent pas automatiquement FlightGear.
-Le guide permet de vérifier les chemins avant d’ouvrir le simulateur.
+## Utiliser les commandes du modèle
 
-## Utiliser les fonctions du modèle
-
-| Action | Où la trouver | À savoir |
+| Action | Accès | Limite |
 |---|---|---|
-| Ouvrir la verrière avant | **SW233 → Verrière / Canopy**, ou poignée rouge | Ouverture au sol ; la course reste estimée. La porte arrière reste fixe. |
+| Ouvrir la verrière avant | **SW233 → Verrière / Canopy**, ou poignée rouge | Au sol ; porte arrière fixe. |
 | Lire les listes de vérification | **SW233 → Checklists / Listes** | Choisir **FR / EN** pour changer de langue. |
-| Régler les charges | **SW233 → Occupants et centrage** | Effectuer le réglage au sol. Utiliser un point pour les décimales. |
-| Masquer les personnages ou la livrée | Menu **SW233** | Masquer un personnage ne remplace pas le réglage de sa masse. |
+| Régler les charges | **SW233 → Occupants et centrage** | Au sol ; utiliser un point pour les décimales. |
+| Masquer les personnages ou la livrée | Menu **SW233** | Masquer un personnage ne change pas sa masse. |
 
-Les fiches [verrière](docs/construction/26-ouverture-verriere.md), [listes](docs/construction/05-listes.md) et [occupants](docs/construction/11-occupants.md) montrent les gestes et leurs limites.
-Le pavé numérique pour la saisie des charges reste suivi sous AUD-01d dans la feuille de route.
+Les fiches [verrière](docs/construction/26-ouverture-verriere.md), [listes](docs/construction/05-listes.md) et [occupants](docs/construction/11-occupants.md) détaillent les gestes.
+Le pavé numérique de saisie des charges reste suivi sous AUD-01d.
 La réinitialisation complète a fermé FlightGear sur la machine d’essai. Relancer le simulateur en attendant le diagnostic.
 
-## Examiner les preuves et les limites
+## Choisir un guide et consulter les preuves
 
-| Sujet | Dossier de référence |
+| Votre objectif | Accès |
 |---|---|
-| Dimensions du fuselage et des ailes | [Dimensions selon le manuel](docs/construction/29-dimensions-et-fuselage.md) |
-| Profil, patin et position des pilotes | [Comparaison avec la page A12](docs/construction/36-comparaison-a12.md) |
-| Roue principale sur une pente | [Essais du pneu sur sept rampes](docs/construction/33-pneu-pentes.md) |
-| Roues aux extrémités des ailes | [Construction, essais et dimensions estimées](docs/construction/35-roues-aile.md) |
-| Instruments et vues du cockpit | [Essais illustrés du tableau](docs/construction/06-peinture.md) |
-| Ensemble des essais | [Méthodes de validation](docs/validation.md) |
+| Choisir entre apprendre, agir, consulter et comprendre | [Manuel en ligne](docs/README.md) |
+| Apprendre dès 10 ans | [Atelier débutant](docs/atelier.md) et [tutoriel illustré](docs/construction/README.md) |
+| Lire hors ligne | [Premiers sujets en PDF FR/EN](docs/pdf/README.md), quatre sujets ; ateliers accessibles par liens |
+| Vérifier les dimensions | [Cotes du manuel](docs/construction/29-dimensions-et-fuselage.md) et [comparaison A12 récente](docs/construction/40-retouches-profil.md) |
+| Examiner les contacts au sol | [Pneu sur sept rampes](docs/construction/33-pneu-pentes.md) et [roues d’aile](docs/construction/35-roues-aile.md) |
+| Examiner les instruments | [Essais illustrés du tableau](docs/construction/06-peinture.md) |
+| Retrouver les méthodes et traductions | [Validation](docs/validation.md) et [suivi FR/EN](docs/i18n/README.md) |
 
-Un essai réussi valide seulement les conditions décrites dans son dossier.
+Les cotes écrites du manuel ont priorité sur les mesures prises dans les images.
 Une capture immobilisée ne prouve pas le comportement en vol ou au roulage.
-Les anciens nombres de tests et les anciennes images appartiennent à leurs lots respectifs.
-Consulter l’historique pour retrouver leur version.
+Les anciens nombres de tests et images restent liés à leur version.
 
 ### Vidéos des étapes précédentes
 
@@ -167,16 +156,19 @@ Aérofreins vus du cockpit et du dessus, puis glissade et ficelle agrandie.
 
 </details>
 
-## Contribuer et retrouver les sources
+## Contribuer, signaler un problème et suivre les changements
 
-Pour signaler un problème, ouvrir un [ticket](https://github.com/steveprudhomme/sw233-flightgear/issues).
-Préciser la version, les étapes suivies et le résultat observé.
-Pour proposer une correction, lire le [guide de contribution](CONTRIBUTING.md) et le [code de conduite](CODE_OF_CONDUCT.md).
+- Pour signaler un problème ou proposer une fonction, ouvrir un [ticket GitHub](https://github.com/steveprudhomme/sw233-flightgear/issues).
+- Pour envoyer une correction, lire [CONTRIBUTING](CONTRIBUTING.md), puis ouvrir une [proposition de modification](https://github.com/steveprudhomme/sw233-flightgear/pulls).
+- Pour participer aux échanges, respecter le [code de conduite](CODE_OF_CONDUCT.md).
+- Pour suivre le projet, consulter [CHANGELOG](CHANGELOG.md), les [publications](https://github.com/steveprudhomme/sw233-flightgear/releases) et les [responsables](MAINTAINERS.md).
+
+Les discussions techniques se font dans les tickets et propositions de modification. Aucun autre canal communautaire n’est indiqué ici.
+Dans un signalement, préciser la version, les étapes suivies et le résultat observé.
 
 La documentation suit le [guide de rédaction accessible](docs/guide-redaction.md).
-Il précise les références WCAG 2.2, langage clair canadien, programmes du Québec et Simple French.
 La traduction et la [révision bilingue du code](docs/developpement/revision-code.md) avancent par étapes.
-Une relecture ne remplace pas un audit d’accessibilité ni un essai avec des lecteurs débutants.
+La relecture ne remplace pas un audit d’accessibilité ni un essai avec des lecteurs débutants.
 
 | Dossier | Contenu |
 |---|---|
@@ -186,8 +178,7 @@ Une relecture ne remplace pas un audit d’accessibilité ni un essai avec des l
 | `tests/` | Essais automatisés |
 | `build/` | Résultats générés, exclus du suivi Git |
 
-Le projet utilise le [versionnage SemVer](VERSIONING.md) et la [licence GPL-3.0-only](LICENSE.md).
+Le projet utilise [SemVer](VERSIONING.md) et [GPL-3.0-only](LICENSE.md).
 Les ressources historiques FlightGear et JSBSim ne sont pas redistribuées ni relicenciées ici.
 Les versions diffusées sous MIT conservent leur [notice historique](LICENSES/MIT-historical.txt).
-Les [responsables du projet](MAINTAINERS.md) supervisent les contributions.
 Les fichiers produits avec une assistance IA demandent aussi une revue humaine, notamment aéronautique.
