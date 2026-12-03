@@ -970,10 +970,10 @@ VIS-62: alpha.7 candidate, closed shell and separate handle; 122 tests and 14 na
 Le PDF couvre les premiers sujets DITA. Les ateliers restent accessibles par liens ; leur conversion complète reste ouverte.
 The PDF covers the initial DITA topics. Workshops remain available through links; their complete conversion remains open.
 
-- [ ] **DOC-64.1** Relever les outils TeX disponibles et choisir une chaîne sans installation inutile. / Inspect available TeX tools and choose a build without unnecessary installation.
-- [ ] **DOC-64.2** Générer des sources LaTeX FR/EN depuis les cartes DITA, avec navigation, liens et périmètre explicite. / Generate FR/EN LaTeX sources from DITA maps, with navigation, links and explicit scope.
-- [ ] **DOC-64.3** Compiler les PDF et vérifier chaque page, les commandes, les liens et les caractères. / Compile PDFs and check every page, commands, links and characters.
-- [ ] **DOC-64.4** Livrer PDF, sources et recette reproductible ; documenter les limites d’accessibilité sans conformité non vérifiée. / Deliver PDFs, sources and a reproducible build; document accessibility limits without unverified compliance claims.
+- [x] **DOC-64.1** Relever les outils TeX disponibles et choisir une chaîne sans installation inutile. / Inspect available TeX tools and choose a build without unnecessary installation.
+- [x] **DOC-64.2** Générer des sources LaTeX FR/EN depuis les cartes DITA, avec navigation, liens et périmètre explicite. / Generate FR/EN LaTeX sources from DITA maps, with navigation, links and explicit scope.
+- [x] **DOC-64.3** Compiler les PDF et vérifier chaque page, les commandes, les liens et les caractères. / Compile PDFs and check every page, commands, links and characters.
+- [x] **DOC-64.4** Livrer PDF, sources et recette reproductible ; documenter les limites d’accessibilité sans conformité non vérifiée. / Deliver PDFs, sources and a reproducible build; document accessibility limits without unverified compliance claims.
 
 La validation DITA ne certifie pas le PDF. Un audit PDF/UA et des essais lecteurs restent distincts.
 DITA validation does not certify the PDF. A PDF/UA audit and reader trials remain separate.
@@ -982,3 +982,17 @@ DITA validation does not certify the PDF. A PDF/UA audit and reader trials remai
 
 VIS-63 : candidat alpha.8 vérifié, atelier40 FR/EN ; 122 tests et 14 contrôles natifs réussis. Six zones retouchées, acceptation visuelle encore ouverte.
 VIS-63: alpha.8 candidate checked, FR/EN workshop40; 122 tests and 14 native checks passed. Six adjusted areas, visual acceptance still open.
+
+DOC-64 : PDF FR/EN de cinq pages produits depuis les quatre sujets DITA avec XeLaTeX existant. Pages, texte extrait et liens vérifiés. Les ateliers restent liés ; PDF non balisés et audit d’accessibilité non réalisé.
+DOC-64: five-page FR/EN PDFs produced from four DITA topics with existing XeLaTeX. Pages, extracted text and links checked. Workshops remain linked; PDFs are untagged and accessibility was not audited.
+
+### VIS-65 — Gouvernail de direction distinct / Separate rudder
+
+- [ ] **VIS-65.1** Examiner G1 et A2 du manuel ; distinguer contour estimé, axe de maquette et débattement publié. / Review manual G1 and A2; distinguish estimated outline, model hinge axis and published travel.
+- [ ] **VIS-65.2** Séparer dérive et gouvernail avec partie supérieure avancée ; conserver le contour au neutre. / Separate fin and rudder with an upper balance horn; preserve the neutral outline.
+- [ ] **VIS-65.3** Relier la rotation visuelle à la position effective de direction ; synchroniser peinture et grille. / Link visual rotation to effective rudder position; synchronize paint and grid.
+- [ ] **VIS-65.4** Vérifier la conservation des surfaces, le sens de rotation et les trois positions dans FlightGear. / Check surface preservation, rotation direction and three positions in FlightGear.
+- [ ] **VIS-65.5** Documenter FR/EN avec images, versionner, fermer la séance et publier. / Document FR/EN with images, version, close the session and publish.
+
+Portée : les coefficients et butées du modèle de vol restent inchangés dans cette étape visuelle. La différence avec les 30 degrés publiés reste explicite.
+Scope: flight-model coefficients and stops remain unchanged in this visual stage. The difference from the published 30 degrees stays explicit.
