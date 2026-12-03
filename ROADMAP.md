@@ -1031,3 +1031,12 @@ Les corrections locales VIS-65 restent en préparation. / Local VIS-65 changes r
 
 VIS-65 : neuf positions imposées dans FlightGear ; séance fermée. Axe estimé et butée constructeur restent à valider.
 VIS-65: nine forced positions in FlightGear; session closed. Estimated hinge and manufacturer travel still need validation.
+
+### VIS-66A — Caler les vues A1 / Align the A1 views
+
+- [ ] Archiver la planche A1 (page PDF 10) et ses repères mesurés ; séparer les deux échelles. / Archive A1 (PDF page 10) and measured anchors; separate the two scales.
+- [ ] Caler chaque vue sur les extrémités des ailes, avec une transformation uniforme. / Align each view with wing-tip anchors using a uniform transform.
+- [ ] Produire dessus et face superposés ; fournir le dessous du modèle sans inventer un dessin constructeur. / Overlay top and front views; provide model underside without inventing a manufacturer drawing.
+- [ ] Mesurer les écarts restants, documenter FR/EN et conserver les limites du scan. / Measure remaining differences, document FR/EN and retain scan limitations.
+
+La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometry remains unchanged during this diagnostic.
