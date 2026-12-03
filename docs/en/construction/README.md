@@ -95,3 +95,5 @@ New workshops follow the [accessible writing guide](../guide-redaction.md).
 Each task states its goal, actions, images and expected result.
 
 - [36. Compare the profile with manual drawing A12](36-comparaison-a12.md): overlay, pilot references and alignment limits.
+
+- [37. Correct the nose and skid](37-nez-patin.md): curved shoe, contacts and measurement limitations.

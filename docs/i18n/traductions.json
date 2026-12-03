@@ -59,12 +59,17 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "22fc2eb815e5d988ce19739ae40957eccaa6f358cb3d0ae91c6791788b57dfd8"
+      "source_sha256": "0748fbbb615b37e9e3eaffac4e9e8df231b6beafa234093c667726d473c6682f"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
       "translation": "docs/en/construction/36-comparaison-a12.md",
       "source_sha256": "7ca52b082a0093a972c0859aadaa7ade9cdc522a09cf727cc526d3174278fa81"
+    },
+    {
+      "source": "docs/construction/37-nez-patin.md",
+      "translation": "docs/en/construction/37-nez-patin.md",
+      "source_sha256": "5ac07d8bf0755e1cd329d177939abd7619eac0f41d5e5cf093ccdb6e51718088"
     }
   ]
 }

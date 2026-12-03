@@ -874,7 +874,7 @@ Confirmed visual reference: A12; cross-check details against photographs and H20
 
 - [ ] **VIS-58.1** Relever les contours et les deux stations des pilotes ; conserver longueur, envergure et distances du train cotées. / Trace contours and both pilot stations; retain dimensioned length, span and wheel spacing.
 - [ ] **VIS-58.2** Reprendre le nez, le seuil et le raccord arrière ; conserver les raccords fermés. / Revise nose, sill and rear fairing; preserve closed joins.
-- [ ] **VIS-58.3** Remplacer le patin droit par une semelle courbe avec appuis ; contrôler dimensions, position et contacts. / Replace the straight skid with a curved shoe and supports; check dimensions, position and contacts.
+- [x] **VIS-58.3** Remplacer le patin droit par une semelle courbe avec appuis ; contrôler dimensions, position et contacts. / Replace the straight skid with a curved shoe and supports; check dimensions, position and contacts.
 - [ ] **VIS-58.4** Revoir la verrière, son ouverture et la dérive ; vérifier les occupants avec les repères CG et les photos. / Review canopy, opening and fin; check occupants against CG references and photographs.
 - [ ] **VIS-58.5** Comparer avant/après, vérifier dans FlightGear, fermer les séances, documenter FR/EN et publier chaque étape. / Compare before/after, verify in FlightGear, close sessions, document FR/EN and publish each stage.
 
@@ -892,3 +892,6 @@ Priorité secondaire après les corrections du modèle. / Secondary priority aft
 
 DOC-59 : accueil FR/EN restructuré ; liens locaux et commandes contrôlés. Audit web et essai avec un débutant non réalisés.
 DOC-59: FR/EN home pages restructured; local links and commands checked. Web audit and beginner trial not performed.
+
+VIS-58 partiel : nez, seuil et patin corrigés ; atelier37 FR/EN, 122 tests locaux et 14 assertions natives réussis. Roulage cas2 vérifié. Raccord arrière, dérive et audit des stations des masses restent ouverts.
+Partial VIS-58: nose, sill and skid corrected; FR/EN workshop37, 122 local tests and 14 native assertions passed. Case2 rolling checked. Rear fairing, fin and mass-station audit remain open.

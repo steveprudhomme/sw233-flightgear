@@ -82,7 +82,7 @@ La recette complète et les choix du lot42 sont dans la [fiche24](24-formes-avan
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-from tools.airframe_geometry import build_enclosure, build_tip_wheels, WING_PROFILE
+from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE
 
 coque = build_enclosure(poly, rod)
 build_tip_wheels(poly, rod)
@@ -197,7 +197,7 @@ for name, x, z, r in [("roue", 1.99 + (88.75 - 66.34) * 0.0254, -0.60, 0.245),
     bridge(name, 3, a, b)
     poly(name, 3, *a)
     poly(name, 3, *b)
-rod("patin", 2, (0.33, 0, -0.52), (1.91, 0, -0.69), 0.038)
+build_skid(poly)
 for x in (1.52, 2.24):
     poly(
         "sieges",

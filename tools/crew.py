@@ -334,6 +334,9 @@ def _chest_front(y, z):
 def _person(mesh, prefix, seat, cloth, head_z):
     """Seated proportions chosen for the cockpit, not anthropometric certification."""
     seam = "seam_" + cloth
+    # FR : Relever les pieds avant pour suivre le fond remontant du nez.
+    # EN: Raise the front feet to follow the rising nose floor.
+    ankle_lift = 0.13 if prefix == "front" else 0.0
 
     def e(label, mat, c, r, cat="body"):
         mesh.ellipsoid(prefix + "-" + label, mat, (c[0] + seat, c[1], c[2]), r, cat)
@@ -417,20 +420,20 @@ def _person(mesh, prefix, seat, cloth, head_z):
             s + "-calf",
             cloth,
             (-0.29, sign * 0.12, -0.21),
-            (-0.47, sign * 0.12, -0.36),
+            (-0.47, sign * 0.12, -0.36 + ankle_lift),
             0.061,
             0.039,
         )
         limb(
             s + "-boot-top",
             "boot",
-            (-0.45, sign * 0.12, -0.345),
-            (-0.49, sign * 0.12, -0.41),
+            (-0.45, sign * 0.12, -0.345 + ankle_lift),
+            (-0.49, sign * 0.12, -0.41 + ankle_lift),
             0.043,
             0.046,
         )
-        e(s + "-boot", "boot", (-0.535, sign * 0.12, -0.420), (0.097, 0.047, 0.044))
-        e(s + "-sole", "dark", (-0.54, sign * 0.12, -0.449), (0.099, 0.048, 0.014))
+        e(s + "-boot", "boot", (-0.535, sign * 0.12, -0.420 + ankle_lift), (0.097, 0.047, 0.044))
+        e(s + "-sole", "dark", (-0.54, sign * 0.12, -0.449 + ankle_lift), (0.099, 0.048, 0.014))
         # Shoulder cap penetrates the torso; the sleeve is one connected mesh
         # all the way to its cuff, rather than three barely touching solids.
         e(s + "-shoulder", cloth, (0.035, sign * 0.150, 0.232), (0.070, 0.066, 0.064))
@@ -576,8 +579,8 @@ def _person(mesh, prefix, seat, cloth, head_z):
             limb(
                 s + f"-boot-lace-{j}",
                 "seam_green",
-                (-0.515 - j * 0.014, sign * 0.096, -0.387),
-                (-0.515 - j * 0.014, sign * 0.144, -0.387),
+                (-0.515 - j * 0.014, sign * 0.096, -0.387 + ankle_lift),
+                (-0.515 - j * 0.014, sign * 0.144, -0.387 + ankle_lift),
                 0.0016,
             )
     limb(

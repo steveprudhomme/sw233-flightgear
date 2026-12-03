@@ -1,5 +1,14 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.5 — VIS-58
+
+- Nez et seuil rapprochés du profil A12 ; patin courbe, quatre appuis et six contacts au sol.
+- Nose and sill revised toward A12; curved skid, four supports and six ground contacts.
+- Posture des pieds avant adaptée ; atelier37 FR/EN. Raccord arrière et dérive encore ouverts.
+- Front foot posture adjusted; FR/EN workshop37. Rear fairing and fin remain pending.
+- DOC-59 : README français et anglais restructurés ; historique détaillé renvoyé aux ateliers.
+- DOC-59: French and English README restructured; detailed history linked to workshops.
+
 ## En préparation — 0.1.0-alpha.4 — lots46,48,51,52,53,54,55,56 et57
 
 - VIS-57 : superposition A12 reproductible, atelier36 FR/EN et repères longitudinaux des pilotes.

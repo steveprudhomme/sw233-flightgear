@@ -35,7 +35,7 @@ class CanopyTests(unittest.TestCase):
         self.assertGreaterEqual(min(p[0] for p in fixed), 1.84 - 1e-5)
         for name in ("cadre-mobile", "arceaux", "longerons-verriere"):
             middle = [p for _, face in objects[name] for p in face
-                      if .9 < p[0] < 1.78 and p[2] > .25]
+                      if 1.02 < p[0] < 1.78 and p[2] > .35]
             self.assertFalse(middle, name)
 
     def test_rear_glazing_is_between_wings(self):

@@ -323,8 +323,8 @@
     <object-name>joint-mobile</object-name><object-name>vis-mobiles</object-name>
     <object-name>poignee-verriere</object-name>
     <property>/sim/sw233/canopy/position</property><factor>100</factor>
-    <center><x-m>0.70</x-m><y-m>-0.36</y-m><z-m>0.12</z-m></center>
-    <axis><x>1.29</x><y>-0.08</y><z>0</z></axis>
+    <center><x-m>0.95</x-m><y-m>-0.40</y-m><z-m>0.28</z-m></center>
+    <axis><x>0.89</x><y>-0.04</y><z>-0.06</z></axis>
   </animation>
   <animation>
     <type>pick</type><object-name>poignee-verriere</object-name>

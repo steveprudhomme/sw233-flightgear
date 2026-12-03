@@ -157,34 +157,36 @@ from math import cos, exp, pi, sin
 
 # x, lower half-width, lower centre, lower height, rim half-width, sill.
 # Model estimates. A smaller sampling interval is not increased measurement accuracy.
+# FR : Profil A12 accepté ; cotes longitudinales conservées, hauteurs estimées.
+# EN: Accepted A12 profile; longitudinal dimensions retained, heights estimated.
 HULL = [
-    (0, 0.008, -0.12, 0.008, 0.008, -0.12),
-    (0.04, 0.105, -0.15, 0.11, 0.08, -0.03),
-    (0.10, 0.165, -0.20, 0.15, 0.13, 0.035),
-    (0.22, 0.25, -0.22, 0.20, 0.20, 0.09),
-    (0.50, 0.35, -0.25, 0.28, 0.30, 0.12),
-    (0.70, 0.40, -0.26, 0.30, 0.36, 0.12),
-    (0.91, 0.425, -0.27, 0.32, 0.397, 0.12),
-    (1.55, 0.465, -0.27, 0.35, 0.43, 0.12),
-    (2.13, 0.47, -0.27, 0.36, 0.44, 0.13),
-    (2.78, 0.43, -0.24, 0.34, 0.39, 0.13),
-    (3.16, 0.39, -0.21, 0.32, 0.34, 0.13),
-    (3.25, 0.38, -0.20, 0.32, 0.33, 0.12),
+    (0, 0.008, -0.02, 0.008, 0.008, -0.02),
+    (0.04, 0.070, -0.04, 0.05, 0.065, 0.02),
+    (0.10, 0.130, -0.07, 0.095, 0.12, 0.065),
+    (0.22, 0.22, -0.12, 0.13, 0.20, 0.12),
+    (0.50, 0.33, -0.18, 0.14, 0.30, 0.22),
+    (0.70, 0.38, -0.19, 0.21, 0.36, 0.26),
+    (0.95, 0.43, -0.22, 0.25, 0.40, 0.28),
+    (1.55, 0.465, -0.27, 0.35, 0.43, 0.245),
+    (2.13, 0.47, -0.29, 0.36, 0.44, 0.22),
+    (2.78, 0.43, -0.24, 0.34, 0.39, 0.19),
+    (3.16, 0.39, -0.21, 0.32, 0.34, 0.15),
+    (3.25, 0.38, -0.20, 0.32, 0.33, 0.14),
     (5, 0.21, -0.12, 0.22, 0.18, 0.10),
     (7.61, 0.065, -0.03, 0.105, 0.05, 0.075),
 ]
 # x, height above rim, aft lean of crown. Estimated silhouette, not surveyed dimensions.
 NOSE = [
     (0, 0.008, 0),
-    (0.04, 0.04, 0),
-    (0.10, 0.07, 0),
-    (0.22, 0.13, 0),
-    (0.50, 0.16, 0),
-    (0.70, 0.14, 0),
+    (0.04, 0.025, 0),
+    (0.10, 0.045, 0),
+    (0.22, 0.065, 0),
+    (0.50, 0.080, 0),
+    (0.70, 0.100, 0),
+    (0.95, 0.130, 0),
 ]
 CANOPY = [
-    (0.70, 0.14, 0),
-    (0.91, 0.37, 0.05),
+    (0.95, 0.13, 0),
     (1.25, 0.52, 0.10),
     (1.55, 0.56, 0.14),
     (2.13, 0.58, 0),
@@ -192,7 +194,7 @@ CANOPY = [
     (3.16, 0.54, 0),
 ]
 FAIRING = [(2.49, 0.57, 0), (3.514, 0.50, 0), (4.20, 0.25, 0), (5, 0, 0)]
-CABIN_START = 0.70
+CABIN_START = 0.95
 CABIN_END = 2.49
 FRAME_MATERIAL = 14
 DIVISIONS = 32
@@ -378,7 +380,7 @@ def build_enclosure(poly, rod):
             # One continuous crown curve, with a gentle peak before the wing junction.
             t = (x - CABIN_START) / (ROOT_X - CABIN_START)
             end = wing_roof(ROOT_X) + 0.018
-            crown = 0.26 + (end - 0.26) * (2 * t - t * t) + 0.55 * t * t * (1 - t)
+            crown = 0.41 + (end - 0.41) * (2 * t - t * t) + 0.55 * t * t * (1 - t)
             delta = crown - upper[-1][DIVISIONS // 2][2]
             upper[-1] = [(px, y, z + delta * sin(i * pi / DIVISIONS))
                          for i, (px, y, z) in enumerate(upper[-1])]
@@ -459,18 +461,20 @@ def build_enclosure(poly, rod):
                 rod("longerons-verriere", FRAME_MATERIAL, upper[k][j], upper[k + 1][j], 0.010)
     # Right-hand latch; the moving group carries it with the front canopy.
     latch = [
-        (1.44, 0.445, 0.145),
-        (1.46, 0.472, 0.17),
-        (1.54, 0.472, 0.17),
-        (1.56, 0.445, 0.145),
+        (1.44, 0.445, 0.270),
+        (1.46, 0.472, 0.295),
+        (1.54, 0.472, 0.290),
+        (1.56, 0.445, 0.265),
     ]
     for a, b in zip(latch, latch[1:]):
         rod("poignee-verriere", 11, a, b, 0.006)
-    # Two estimated hinge barrels on the left rim, aligned with the animation axis.
-    for x in (0.83, 1.87):
-        y = -0.36 - (x - 0.70) * 0.08 / 1.29
-        rod("charnieres-fixes", 9, (x - 0.025, y, 0.12),
-            (x + 0.025, y - 0.05 * 0.08 / 1.29, 0.12), 0.012)
+    # FR : Deux charnières sur le nouvel axe incliné du seuil gauche.
+    # EN: Two hinges on the revised sloping left-sill axis.
+    for x in (1.02, 1.78):
+        def hinge(px):
+            t = (px - 0.95) / 0.89
+            return (px, -0.40 - 0.04 * t, 0.28 - 0.06 * t)
+        rod("charnieres-fixes", 9, hinge(x - 0.025), hinge(x + 0.025), 0.012)
     for side in (-1, 1):
         selected = [(x, *[interpolate(HULL, x, i) for i in range(1, 6)])
                     for x in (ROOT_X - 0.15, 2.13, CABIN_END)]
@@ -571,6 +575,48 @@ def build_tip_wheels(poly, rod):
                 face('roue-aile', 3, a[i], a[j], b[j], b[i])
         disc('moyeu-roue-aile', 9, .017, wheel_y-.017, wheel_y+.017)
         disc('axe-roue-aile', 9, .006, wheel_y-.028, wheel_y+.028, count=6)
+
+
+# FR : Semelle estimée sur A12 et photos ; H20–H21 confirment quatre appuis.
+# EN: Shoe estimated from A12 and photos; H20–H21 confirm four supports.
+SKID_PROFILE = [(0.60, -0.36), (0.85, -0.50), (1.15, -0.61),
+                (1.55, -0.69), (1.95, -0.72), (2.25, -0.73)]
+SKID_WIDTH, SKID_THICKNESS = 0.10, 0.018
+
+
+def build_skid(poly):
+    """FR : Construire une semelle courbe fermée et quatre blocs d'appui.
+    EN: Build a closed curved shoe and four support blocks.
+    """
+    def prism(name, material, rings):
+        for a, b in zip(rings, rings[1:]):
+            for i in range(4):
+                j = (i + 1) % 4
+                poly(name, material, a[i], a[j], b[j], b[i])
+        poly(name, material, *rings[0][::-1])
+        poly(name, material, *rings[-1])
+
+    def ring(x, width, bottom, top):
+        return [(x, -width/2, bottom), (x, width/2, bottom),
+                (x, width/2, top), (x, -width/2, top)]
+
+    rings = []
+    for i in range(67):
+        x = 0.60 + (2.25 - 0.60) * i / 66
+        top = interpolate(SKID_PROFILE, x, 1)
+        rings.append(ring(x, SKID_WIDTH, top-SKID_THICKNESS, top))
+    prism('patin', 2, rings)
+    for centre in (0.85, 1.25, 1.70, 2.10):
+        rings = []
+        for x in (centre-0.035, centre+0.035):
+            # FR : Joindre le dessus de la semelle au ventre réel du maillage.
+            # EN: Join the shoe top to the actual mesh belly.
+            shoe = interpolate(SKID_PROFILE, x, 1)
+            belly = interpolate(HULL, x, 2)-interpolate(HULL, x, 3)
+            if belly <= shoe:
+                raise ValueError('Skid support intersects the shoe')
+            rings.append(ring(x, 0.075, shoe, belly))
+        prism('patin', 3, rings)
 ```
 
 ## 8. Reconstruire et essayer

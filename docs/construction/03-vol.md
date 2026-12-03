@@ -84,17 +84,23 @@ ground.append(E.Comment(' DIM-52: mesh-frame contact points, VRP zero; estimated
 # EN: H18–H19 describe the wing-tip spring, without dimensions or stiffness.
 # FR : Roues d’aile : position estimée ; raideur et amortissement provisoires.
 # EN: Wing-tip wheels: estimated position; provisional stiffness and damping.
+# FR : Six appuis suivent la semelle courbe, pour ne pas traverser son milieu.
+# EN: Six contacts follow the curved shoe so its middle cannot pass through the ground.
 # The manufacturer station datum is not assigned to the model nose.
 def contact_inches(x, y, z):
     return tuple(round(v / 0.0254, 8) for v in (x, y, z))
 
 for name,kind,xyz,k,c,rolling in [
     ('main-wheel','BOGEY',contact_inches(2.559214,0,-.845),20000,2000,.05),
-    ('nose-skid','STRUCTURE',contact_inches(.32593,0,-.55778),10000,1500,.5),
+    ('nose-skid','STRUCTURE',contact_inches(.60,0,-.378),10000,1500,.5),
     ('tail','BOGEY',contact_inches(7.543964,0,-.354),3000,500,.05),
     ('left-wing','BOGEY',contact_inches(2.595,-7.507,.505),1000,250,.05),
     ('right-wing','BOGEY',contact_inches(2.595,7.507,.505),1000,250,.05),
-    ('skid-rear','STRUCTURE',contact_inches(1.90593,0,-.72778),10000,1500,.5)]:
+    ('skid-curve-1','STRUCTURE',contact_inches(.85,0,-.518),10000,1500,.5),
+    ('skid-curve-2','STRUCTURE',contact_inches(1.15,0,-.628),10000,1500,.5),
+    ('skid-curve-3','STRUCTURE',contact_inches(1.55,0,-.708),10000,1500,.5),
+    ('skid-curve-4','STRUCTURE',contact_inches(1.95,0,-.738),10000,1500,.5),
+    ('skid-rear','STRUCTURE',contact_inches(2.25,0,-.748),10000,1500,.5)]:
     n=sub(ground,'contact',type=kind,name=name)
     loc(n,'CONTACT',xyz)
     for t,v in [('static_friction',.8),('dynamic_friction',.5),('rolling_friction',rolling)]: sub(n,t,v)
