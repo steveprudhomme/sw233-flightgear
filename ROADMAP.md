@@ -1118,3 +1118,13 @@ The manual covers seven topics per language. Full workshop conversion and global
 
 VIS-71B : alpha.11 vérifiée, 136 tests réussis ; panneaux supérieurs et inférieurs observés dans FlightGear, séances fermées.
 VIS-71B: alpha.11 checked, 136 tests passed; upper and lower panels inspected in FlightGear, sessions closed.
+
+### VIS-72 — Reprendre le contour coté des ailes / Restore the dimensioned wing outline
+
+- [ ] Placer le changement de corde à 135,50 pouces et le bout à 306 pouces, selon J1. / Place the chord transition at 135.50 inches and the tip at 306 inches, according to J1.
+- [ ] Conserver la corde intérieure de 60 pouces ; appliquer 30 pouces au bout et le recul de 9 pouces du bord avant. / Retain the 60-inch inner chord; apply 30 inches at the tip and a 9-inch leading-edge setback.
+- [ ] Supprimer la section intermédiaire estimée qui dévie du segment droit ; vérifier surface, miroir et attaches des roues. / Remove the estimated intermediate section that departs from the straight segment; check area, symmetry and wheel attachments.
+- [ ] Comparer A1 et FlightGear, documenter FR/EN, versionner alpha.12, commiter et publier. / Compare A1 and FlightGear, document FR/EN, version alpha.12, commit and publish.
+
+Ce lot traite le contour en plan. Incidence, vrillage, dièdre et profil NACA restent une étape distincte avec contrôle du repère.
+This stage addresses the planform. Incidence, twist, dihedral and the NACA section remain a separate stage requiring reference-frame checks.
