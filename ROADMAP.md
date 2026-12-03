@@ -977,3 +977,5 @@ The PDF covers the initial DITA topics. Workshops remain available through links
 
 La validation DITA ne certifie pas le PDF. Un audit PDF/UA et des essais lecteurs restent distincts.
 DITA validation does not certify the PDF. A PDF/UA audit and reader trials remain separate.
+
+- [ ] **VIS-63.5** Intégrer les trois nouvelles annotations : jonction derrière le patin et deux portions du ventre ; conserver train et semelle. / Apply the three new annotations: junction behind the skid and two belly sections; retain gear and shoe.
