@@ -9,6 +9,9 @@ SW233 is the project name, not the manufacturer’s designation.
 This page helps people who want to try the model, follow its construction or contribute.
 You do not need coding knowledge to choose a starting point.
 
+The [manual](docs/en/README.md) offers four paths: learn, complete a task, look up a reference and understand.
+Its [symptom-based troubleshooting](docs/en/README.md#solve-a-problem) helps resolve common problems.
+
 ## Where should I start?
 
 | Your goal | Guide to open |
@@ -56,24 +59,35 @@ The [installation guide](INSTALL.en.md) explains which paths to supply and how t
 FlightGear 2024.1.7 has been checked on Windows. Native Linux testing remains pending.
 
 1. Open a terminal in the folder where you want to create the project.
-2. Copy the sources, then enter their folder:
+2. Copy the project sources:
 
 ```powershell
 git clone https://github.com/steveprudhomme/sw233-flightgear.git
+```
+
+3. Enter the copied folder:
+
+```powershell
 cd sw233-flightgear
 ```
 
-3. Install the image tool and build a package in a new folder:
+4. Install the image tool:
 
 ```powershell
 python -m pip install Pillow==12.0.0
+```
+
+5. Build a package in a new folder:
+
+```powershell
 python tools/package.py --output "build/premier-essai"
 ```
 
 **Expected result:** `build/premier-essai` contains `Aircraft`, the launcher and a manifest describing the files.
 If that folder already exists, choose another name. The program refuses to overwrite it.
 
-4. Follow [Check paths without starting](INSTALL.en.md#check-paths-without-starting), then [Start](INSTALL.en.md#start).
+6. Follow [Check paths without starting](INSTALL.en.md#check-paths-without-starting).
+7. If the paths are valid, follow [Start](INSTALL.en.md#start).
 
 These steps prepare the package. They do not automatically start FlightGear.
 The guide lets you check the paths before opening the simulator.

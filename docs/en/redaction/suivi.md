@@ -80,3 +80,13 @@ The GNU Rebuild The Sky guide is a writing reference; its checks are not SW233 r
 The complete WCAG audit, complete STE check and ISO assessment remain open.
 Beginner trials and published-page testing of this revision remain pending.
 Later batches will record their files and results in the [roadmap](../../../ROADMAP.md).
+
+### DOC-60.3 — Entry points and forms
+
+Both READMEs and manual entry points were reviewed around the four needs and symptom-based troubleshooting.
+The three GitHub form templates now present questions in French and English.
+The README preparation steps give one action per step.
+Commands remain identical between languages.
+
+Local targets, used heading anchors and translation tracking were checked.
+GitHub form rendering and keyboard use still require an interface trial.

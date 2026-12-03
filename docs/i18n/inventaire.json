@@ -8,7 +8,7 @@
       "path": ".github/ISSUE_TEMPLATE/bug_report.md",
       "category": "documentation",
       "status": "to-review",
-      "editorial_review": "pending",
+      "editorial_review": "DOC-60.3, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },
@@ -16,7 +16,7 @@
       "path": ".github/ISSUE_TEMPLATE/feature_request.md",
       "category": "documentation",
       "status": "to-review",
-      "editorial_review": "pending",
+      "editorial_review": "DOC-60.3, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },
@@ -24,7 +24,7 @@
       "path": ".github/PULL_REQUEST_TEMPLATE.md",
       "category": "documentation",
       "status": "to-review",
-      "editorial_review": "pending",
+      "editorial_review": "DOC-60.3, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },
@@ -136,7 +136,7 @@
       "path": "README.en.md",
       "category": "documentation",
       "status": "to-review",
-      "editorial_review": "pending",
+      "editorial_review": "DOC-60.3, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },
@@ -144,7 +144,7 @@
       "path": "README.md",
       "category": "documentation",
       "status": "to-review",
-      "editorial_review": "pending",
+      "editorial_review": "DOC-60.3, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },
@@ -185,6 +185,14 @@
       "category": "tool-or-project-configuration",
       "status": "to-review",
       "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/README.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-60.3, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },
@@ -569,6 +577,14 @@
       "category": "documentation",
       "status": "to-review",
       "editorial_review": "pending",
+      "interface_check": "not-performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/en/README.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-60.3, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },

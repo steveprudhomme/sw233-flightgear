@@ -9,6 +9,9 @@ SW233 est le nom du projet, pas la désignation du constructeur.
 Cette page aide les personnes qui veulent essayer le modèle, suivre sa construction ou contribuer.
 Aucune connaissance du code n’est nécessaire pour choisir un parcours.
 
+Le [manuel](docs/README.md) propose quatre parcours : apprendre, réaliser une tâche, consulter une référence et comprendre.
+Son [dépannage par symptôme](docs/README.md#résoudre-un-problème) aide à résoudre les problèmes courants.
+
 ## Par où commencer ?
 
 | Votre objectif | Guide à ouvrir |
@@ -56,24 +59,35 @@ Le [guide d’installation](INSTALL.md) explique les chemins à renseigner et le
 FlightGear 2024.1.7 a été vérifié sous Windows. L’essai natif sous Linux reste à faire.
 
 1. Ouvrir un terminal dans le dossier où créer le projet.
-2. Copier les sources, puis entrer dans leur dossier :
+2. Copier les sources du projet :
 
 ```powershell
 git clone https://github.com/steveprudhomme/sw233-flightgear.git
+```
+
+3. Entrer dans le dossier copié :
+
+```powershell
 cd sw233-flightgear
 ```
 
-3. Installer l’outil d’images et fabriquer un paquet dans un dossier neuf :
+4. Installer l’outil d’images :
 
 ```powershell
 python -m pip install Pillow==12.0.0
+```
+
+5. Fabriquer un paquet dans un dossier neuf :
+
+```powershell
 python tools/package.py --output "build/premier-essai"
 ```
 
 **Résultat attendu :** le dossier `build/premier-essai` contient `Aircraft`, le lanceur et le manifeste qui décrit les fichiers.
 Si ce dossier existe déjà, choisir un autre nom. Le programme refuse de l’écraser.
 
-4. Suivre [Vérifier les chemins sans démarrer](INSTALL.md#vérifier-les-chemins-sans-démarrer), puis [Démarrer](INSTALL.md#démarrer).
+6. Suivre [Vérifier les chemins sans démarrer](INSTALL.md#vérifier-les-chemins-sans-démarrer).
+7. Si les chemins sont valides, suivre [Démarrer](INSTALL.md#démarrer).
 
 Ces étapes préparent le paquet. Elles ne lancent pas automatiquement FlightGear.
 Le guide permet de vérifier les chemins avant d’ouvrir le simulateur.

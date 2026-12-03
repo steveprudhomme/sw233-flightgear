@@ -80,3 +80,13 @@ Le guide GNU Rebuild The Sky est une référence de rédaction ; ses contrôles 
 L’audit complet WCAG, la vérification complète STE et l’évaluation ISO restent ouverts.
 Les essais de cette révision avec un débutant et sur les pages publiées restent à réaliser.
 Les lots suivants consigneront leurs fichiers et résultats dans la [feuille de route](../../ROADMAP.md).
+
+### DOC-60.3 — Accès et formulaires
+
+Les deux README et les accès du manuel ont été relus selon les quatre besoins et le dépannage par symptôme.
+Les trois modèles de formulaire GitHub présentent maintenant les questions en français et en anglais.
+Les étapes de préparation du README donnent une action par étape.
+Les commandes restent identiques entre les langues.
+
+Les cibles locales, les ancres utilisées et le suivi des traductions ont été contrôlés.
+Le rendu des formulaires GitHub et leur utilisation au clavier restent à essayer dans l’interface.

@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "76ca9168755768546bdd851e5941c5faa27d1f4a9347872fe258ee4492f9e343"
+      "source_sha256": "375ee1b587fd868576300cc594d1fe2bd10db76db2c369b9ee98ec7f1621a513"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -74,7 +74,12 @@
     {
       "source": "docs/redaction/suivi.md",
       "translation": "docs/en/redaction/suivi.md",
-      "source_sha256": "c313b25b15c13e1e4078393a7a5307146e6887150e324b62279384fa10719615"
+      "source_sha256": "f47d7aaa6d0270688885cb41d4e7d64de898a544108e595cd5c78b1c2633e605"
+    },
+    {
+      "source": "docs/README.md",
+      "translation": "docs/en/README.md",
+      "source_sha256": "9fbbf97088c89b42d24fd6de0db31252db7e53e32a4e031115e552aa18e630f0"
     }
   ]
 }
