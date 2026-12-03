@@ -20,7 +20,7 @@ Commence par une seule racine PropertyList. Dans sim, la description est le titr
         <description>Schweizer SGS 2-33 — Cadets de l’aviation royale du Canada (prototype)</description>
         <author>Steve Prud'Homme et contributeurs SW233</author>
         <long-description>Prototype libre du Schweizer SGS 2-33 pour FlightGear. Licence GPL-3.0-only. Aerateur central et bagues anemometre, altimetre et variometre en relief 3D fixe. Radio COM1 generique : affichage actif, reglages 1 MHz et 25 kHz ; audio non valide. Calage altimetre lisible en inHg. Compas anime avec boitier arrondi, joint et vis en relief ; rose texturee et caracteres lisses. Tableau noir affine, vis et supports de cartes textures. Plaquettes et listes FR/EN par menu ou Ctrl+L ; initiales mnemotechniques rouges, cartes de droite degagees. Nez plein a capot bombe, flancs rehausses, raccord opaque prolonge sous aile ; cadres bleus, joints et fixations en relief. Vitrage central ajuste aux ailes, raccords bleus, faces internes grises et dossier arriere moule avec passage de sangle ; grille gauche de fonction non confirmee. Formes estimees ; verriere avant ouvrante au sol par menu ou poignee ; porte arriere fixe ; commandes et masses configurables ; modele de vol experimental. Projet aux couleurs des Cadets de l'aviation royale du Canada : livree jaune/bleu C-FYLP provisoire, non attestee actuelle. Deux personnages originaux bleu/vert, CEC St-Jean ; insignes generiques sans grade. Niveau de detail allege a distance. Grille UV par menu pour verifier ailes, empennages et spoilers. Reflets de ciel statique sous ALS, transparence de repli. Teste sous Windows avec FlightGear 2024.1.7 ; Linux non valide.</long-description>
-        <aircraft-version>0.1.0-alpha.9</aircraft-version>
+        <aircraft-version>0.1.0-alpha.10</aircraft-version>
         <minimum-fg-version>2024.1.7</minimum-fg-version>
         <flight-model>jsb</flight-model>
         <aero>sw233</aero>
@@ -474,7 +474,7 @@ Ajoute ce dernier bloc avant la fermeture finale. Le bouton utilise *knob* et *s
     <object-name>profondeur-1</object-name>
     <property>fdm/jsbsim/fcs/elevator-pos-rad</property>
     <factor>57.29577951308232</factor>
-    <center><x-m>7.35</x-m><y-m>0</y-m><z-m>0.11</z-m></center>
+    <center><x-m>7.450620064589117</x-m><y-m>0</y-m><z-m>0.11</z-m></center>
     <axis><x>0</x><y>1</y><z>0</z></axis>
   </animation>
   <animation>
@@ -482,7 +482,7 @@ Ajoute ce dernier bloc avant la fermeture finale. Le bouton utilise *knob* et *s
     <object-name>profondeur1</object-name>
     <property>fdm/jsbsim/fcs/elevator-pos-rad</property>
     <factor>57.29577951308232</factor>
-    <center><x-m>7.35</x-m><y-m>0</y-m><z-m>0.11</z-m></center>
+    <center><x-m>7.450620064589117</x-m><y-m>0</y-m><z-m>0.11</z-m></center>
     <axis><x>0</x><y>1</y><z>0</z></axis>
   </animation>
   <!-- FR : Axe de maquette estimé ; suivre la position effective, en radians. -->
@@ -605,7 +605,7 @@ Ajoute ce dernier bloc avant la fermeture finale. Le bouton utilise *knob* et *s
 Les six vignettes sont des recadrages de FlightGear 2024.1.7 à CYJN. Pour les retrouver, reprends la caméra de face de la fiche 6, avec une inclinaison de −26° et un champ de 17°. Les valeurs affichées au-dessus des images sont les entrées d’essai. En fonctionnement normal, un relevé a donné 4,35° vrais, 17,64° magnétiques et 14,07° indiqués. C’est un instant du simulateur, pas un étalonnage d’un compas réel. Ce banc vérifie la rose et son sens ; les erreurs en virage restent à évaluer.
 
 
-**Profondeur :** les deux objets suivent la déflexion effective JSBSim, en radians. Le facteur 180/pi convertit en degrés ; autour de +y, une déflexion positive abaisse le bord de fuite. Charnière (7,35 ; 0 ; 0,11) choisie pour cette maquette. [Banc et limites](10-profondeur.md).
+**Profondeur :** les deux objets suivent la déflexion effective JSBSim, en radians. Le facteur 180/pi convertit en degrés ; autour de +y, une déflexion positive abaisse le bord de fuite. Charnière (7,45062 ; 0 ; 0,11) choisie pour cette maquette. [Banc et limites](10-profondeur.md).
 
 ## Fenêtre de calage — VIS-01k
 

@@ -30,7 +30,7 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.9** : [gouvernail mobile et limites des contrôles](docs/construction/41-gouvernail.md).
+Le dernier candidat contrôlé est **0.1.0-alpha.10** : [empennage arrondi et contrôles](docs/construction/43-empennage-arrondi.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 

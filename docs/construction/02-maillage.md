@@ -153,31 +153,50 @@ for side in (-1, 1):
         wing_point((2.54, 2.13 * side, 0.88)),
         wing_point((2.54, 0.98 * side, 0.86)),
     )
-    p = [
-        (6.85, 0, 0.1),
-        (6.87, 1.68 * side, 0.11),
-        (7.07, 1.93 * side, 0.11),
-        (7.5, 1.93 * side, 0.11),
-        (7.8486, 1.67 * side, 0.11),
-        (7.8486, 0, 0.1),
-    ]
-    # Charnière de maquette : x=7,35 m, z=0,11 m (non mesurée).
-    p = [(x, y * (1.1811 / 1.93), .11) for x, y, z in p]
-    def coupe(points, mobile):
+    # FR : A2 donne envergure et surfaces ; l’arrondi reste une approximation.
+    # EN: A2 provides span and areas; the rounded outline remains an approximation.
+    def tail_outline(chord):
+        radius = chord / 2
+        middle = 7.8486 - radius
+        cap_y = 1.1811 - radius
+        return [(7.8486-chord, 0, .11)] + [
+            (middle-radius*cos(pi*i/48), (cap_y+radius*sin(pi*i/48))*side, .11)
+            for i in range(49)
+        ] + [(7.8486, 0, .11)]
+    def plan_area(points):
+        return abs(sum(a[0]*b[1]-b[0]*a[1]
+                       for a,b in zip(points, points[1:]+points[:1]))) / 2
+    low, high = .5, 1.2
+    for _ in range(50):
+        chord = (low+high)/2
+        if 2*plan_area(tail_outline(chord)) < (11.28+9.23)*.09290304:
+            low = chord
+        else:
+            high = chord
+    p = tail_outline((low+high)/2)
+    def coupe(points, mobile, hinge):
         resultat = []
         for a, b in zip(points, points[1:] + points[:1]):
-            dedans_a = a[0] >= 7.35 if mobile else a[0] <= 7.35
-            dedans_b = b[0] >= 7.35 if mobile else b[0] <= 7.35
+            dedans_a = a[0] >= hinge if mobile else a[0] <= hinge
+            dedans_b = b[0] >= hinge if mobile else b[0] <= hinge
             if dedans_a: resultat.append(a)
             if dedans_a != dedans_b:
-                t = (7.35-a[0])/(b[0]-a[0])
-                resultat.append((7.35, a[1]+t*(b[1]-a[1]), .11))
+                t = (hinge-a[0])/(b[0]-a[0])
+                resultat.append((hinge, a[1]+t*(b[1]-a[1]), .11))
         return resultat
-    poly("empennage" + s, 1, *coupe(p, False))
-    poly("profondeur" + s, 1, *coupe(p, True))
+    low, high = min(v[0] for v in p), max(v[0] for v in p)
+    for _ in range(50):
+        hinge = (low+high)/2
+        if 2*plan_area(coupe(p, False, hinge)) < 11.28*.09290304:
+            low = hinge
+        else:
+            high = hinge
+    hinge = (low+high)/2
+    poly("empennage" + s, 1, *coupe(p, False, hinge))
+    poly("profondeur" + s, 1, *coupe(p, True, hinge))
 ```
 
-Le contour horizontal est découpé à **x=7,35 m** : partie avant fixe, partie arrière mobile. On place ce contour dans le plan z=0,11 m pour obtenir une charnière droite. Ces deux valeurs sont des choix de maquette, pas des cotes constructeur. La [fiche 10](10-profondeur.md) explique les intersections et les essais.
+Le contour horizontal arrondi est découpé à **x=7,45062 m** : partie avant fixe, partie arrière mobile. On place ce contour dans le plan z=0,11 m pour obtenir une charnière droite. Ces deux valeurs sont des choix de maquette, pas des cotes constructeur. La [fiche 10](10-profondeur.md) explique les intersections et les essais.
 
 ## F · Termine la queue, le train et les commandes
 

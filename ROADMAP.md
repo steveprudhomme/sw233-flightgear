@@ -1054,10 +1054,10 @@ VIS-66A complete: top usable as a shape reference; front corrected after identif
 
 ### VIS-69 — Arrondir l’empennage horizontal / Round the horizontal tail
 
-- [ ] Conserver les 93 pouces d’envergure A2 et ajuster les surfaces projetées aux 11,28 et 9,23 pieds carrés publiés. / Retain A2's 93-inch span and match projected areas to the published 11.28 and 9.23 square feet.
-- [ ] Construire des bouts arrondis estimés et recalculer la charnière géométrique ; synchroniser son animation. / Build estimated rounded tips and recalculate the geometric hinge; synchronize its animation.
-- [ ] Vérifier symétrie, surfaces, continuité et mouvement ; comparer A1 et FlightGear. / Check symmetry, areas, continuity and motion; compare A1 and FlightGear.
-- [ ] Documenter FR/EN, publier alpha.10 et fermer FlightGear. / Document FR/EN, publish alpha.10 and close FlightGear.
+- [x] Conserver les 93 pouces d’envergure A2 et ajuster les surfaces projetées aux 11,28 et 9,23 pieds carrés publiés. / Retain A2's 93-inch span and match projected areas to the published 11.28 and 9.23 square feet.
+- [x] Construire des bouts arrondis estimés et recalculer la charnière géométrique ; synchroniser son animation. / Build estimated rounded tips and recalculate the geometric hinge; synchronize its animation.
+- [x] Vérifier symétrie, surfaces, continuité et mouvement ; comparer A1 et FlightGear. / Check symmetry, areas, continuity and motion; compare A1 and FlightGear.
+- [x] Documenter FR/EN, publier alpha.10 et fermer FlightGear. / Document FR/EN, publish alpha.10 and close FlightGear.
 
 Les cotes de surface ne définissent pas un contour unique. L’arrondi, la hauteur et la position longitudinale restent estimés. Coefficients de vol inchangés. / Area dimensions do not define a unique outline. Curvature, height and longitudinal placement remain estimates. Flight coefficients unchanged.
 

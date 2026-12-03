@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "436df9dbd54a8fdb558e6391093d7ff87994cda86b7267323a14c781f6218a11"
+      "source_sha256": "95738a55936b42aff30dd3b77f09c912f3adab68f014fe4817fb8ca7d4f39908"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "e922b180282007ebc4d2928d59e6ba9e0a633638704ee453e2e272fbf1a74116"
+      "source_sha256": "a02103a717a6ce283a14d39e8ed22ac980c66de7e53d34c0d1f336ae1a4c8457"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -115,6 +115,11 @@
       "source": "docs/construction/42-vues-a1.md",
       "translation": "docs/en/construction/42-vues-a1.md",
       "source_sha256": "56d113c5bd1ae618daffa3a2fe482bb913fffbb88661e6bd1bab98f6d478bac1"
+    },
+    {
+      "source": "docs/construction/43-empennage-arrondi.md",
+      "translation": "docs/en/construction/43-empennage-arrondi.md",
+      "source_sha256": "b78452dc6c13a707acf87d7c922afacf2dfac8cab7d291a0d9da41e655eae476"
     }
   ]
 }

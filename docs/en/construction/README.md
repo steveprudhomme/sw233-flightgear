@@ -107,3 +107,5 @@ Each task states its goal, actions, images and expected result.
 - [41. Separate the rudder](41-gouvernail.md).
 
 - [42. Compare top and front views](42-vues-a1.md).
+
+- [43. Round the horizontal tail](43-empennage-arrondi.md).

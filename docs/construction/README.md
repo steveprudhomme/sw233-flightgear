@@ -96,3 +96,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [41. Séparer le gouvernail de direction](41-gouvernail.md).
 
 - [42. Comparer le dessus et la face](42-vues-a1.md).
+
+- [43. Arrondir l’empennage horizontal](43-empennage-arrondi.md).

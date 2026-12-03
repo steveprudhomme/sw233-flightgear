@@ -1,0 +1,73 @@
+{
+  "scan_sha256": "b5a043c3bde947e01ed1ee2985a645f4656c1c1aba1073264edabb926f85fd4a",
+  "model_version": "0.1.0-alpha.10",
+  "mesh_sha256": "3f0b9aea8426a624cb5179a12e5cea4ba845637de8cc92655c7b20c39819409c",
+  "scope": "A1 outline diagnostic; no geometry changes; underside reference absent",
+  "anchor_uncertainty_px": 4,
+  "views": {
+    "top": {
+      "source_anchors_m": [
+        [
+          -7.7724,
+          -2.26108
+        ],
+        [
+          7.7724,
+          -2.26108
+        ]
+      ],
+      "target_anchors_px": [
+        [
+          207,
+          960
+        ],
+        [
+          1772,
+          967
+        ]
+      ],
+      "scale_px_per_m": 100.67776072215648,
+      "uncertainty_m": 0.03973072077992401,
+      "factor": [
+        100.67675364108898,
+        0.45031135813905615
+      ],
+      "shift": [
+        988.481809994339,
+        1191.1381941227935
+      ]
+    },
+    "front": {
+      "source_anchors_m": [
+        [
+          -7.7724,
+          -0.92382
+        ],
+        [
+          7.7724,
+          -0.92382
+        ]
+      ],
+      "target_anchors_px": [
+        [
+          170,
+          1244
+        ],
+        [
+          1359,
+          1255
+        ]
+      ],
+      "scale_px_per_m": 76.49187393895815,
+      "uncertainty_m": 0.05229313643423182,
+      "factor": [
+        76.48860068961967,
+        0.7076321342185168
+      ],
+      "shift": [
+        763.8462752817662,
+        1320.1616990890845
+      ]
+    }
+  }
+}

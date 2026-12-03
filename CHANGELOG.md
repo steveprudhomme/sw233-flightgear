@@ -1,5 +1,14 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.10 — VIS-69
+
+- Empennage horizontal arrondi : envergure et surfaces projetées A2 respectées ; charnière visuelle synchronisée.
+- Rounded horizontal tail: A2 span and projected areas matched; visual hinge synchronized.
+- 128 tests réussis et six vues natives ; position longitudinale et contour exact restent estimés.
+- 128 tests passed and six native views; longitudinal placement and exact outline remain estimates.
+- FDM inchangé ; atelier 43 FR/EN et preuve du mouvement imposé de profondeur.
+- FDM unchanged; FR/EN workshop 43 and evidence of forced elevator movement.
+
 ## En préparation — 0.1.0-alpha.9 — VIS-65
 
 - Gouvernail bleu distinct, animé avec sa partie supérieure ; dérive fixe et contour neutre conservés.
