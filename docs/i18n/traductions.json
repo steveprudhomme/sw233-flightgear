@@ -29,7 +29,7 @@
     {
       "source": "docs/guide-redaction.md",
       "translation": "docs/en/guide-redaction.md",
-      "source_sha256": "a120861068d4ad4beb2e8dd4bc43eccb96cd97360a4f56261cb2b172f58b1b54"
+      "source_sha256": "bf8f66268bd701daa63dc3580b4eccd53eca10beba7db3db6d022b078737bc86"
     },
     {
       "source": "docs/construction/34-roulage-pentes.md",
@@ -89,7 +89,7 @@
     {
       "source": "docs/dita/README.md",
       "translation": "docs/dita/README.en.md",
-      "source_sha256": "783df6e6840ca3b5ba017afd31c86be0a2c829353e4714e91f06ad4ecc041ade"
+      "source_sha256": "6cb9d976b068568cf5c572037d3119b719ad844ce6228c37605cae6149f1f2ed"
     },
     {
       "source": "docs/construction/39-nez-verriere.md",
@@ -100,6 +100,11 @@
       "source": "docs/construction/40-retouches-profil.md",
       "translation": "docs/en/construction/40-retouches-profil.md",
       "source_sha256": "a5a14d918e36ae46478011bf99072624f05aed5d8bab93513dac45ec2c13912f"
+    },
+    {
+      "source": "docs/pdf/README.md",
+      "translation": "docs/pdf/README.en.md",
+      "source_sha256": "30eaf73576676be5f3220a1a3d4cc1e51b54a2046d1cac392d0e4c51953af001"
     }
   ]
 }

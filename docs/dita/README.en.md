@@ -116,7 +116,7 @@ The [first-batch report](validation.json) records ten files accepted by the offi
 Two negative trials confirm rejection of a step without a command and an unknown element in a map.
 These results cover structure and the named checks; they do not establish complete content quality.
 
-Full manual conversion remains pending. No DITA HTML or PDF output has yet been produced.
+Full manual conversion remains pending. An [initial bilingual PDF](../pdf/README.en.md) is available. No DITA HTML output has yet been produced.
 Publication must handle Markdown links and retain entry points in both languages.
 Then check language, headings, keyboard access, contrast, narrow screens and an activity with a beginner.
 WCAG, plain-language, STE and ISO requirements remain separate from XML validation.

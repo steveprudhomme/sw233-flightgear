@@ -116,7 +116,7 @@ Le [rapport du premier lot](validation.json) consigne dix fichiers acceptés par
 Deux essais négatifs confirment le refus d’une étape sans commande et d’un élément inconnu dans une carte.
 Ces résultats concernent la structure et les contrôles nommés ; ils ne prouvent pas toute la qualité du contenu.
 
-La conversion du manuel complet reste à faire. Aucun rendu HTML ou PDF DITA n’a encore été produit.
+La conversion du manuel complet reste à faire. Un [premier PDF bilingue](../pdf/README.md) est disponible. Aucun rendu HTML DITA n’a encore été produit.
 La publication devra traiter les liens Markdown et conserver les accès dans les deux langues.
 Il faudra ensuite vérifier la langue, les titres, le clavier, le contraste, l’écran étroit et une activité avec un débutant.
 Les exigences WCAG, langage clair, STE et ISO restent distinctes de la validation XML.

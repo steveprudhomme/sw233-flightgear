@@ -2331,6 +2331,46 @@
       "editorial_review": "pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
+    },
+    {
+      "path": "tools/manual_pdf.py",
+      "category": "tool",
+      "status": "to-review",
+      "editorial_review": "DOC-64 first publication; full audit pending",
+      "interface_check": "PDF pages visually reviewed; accessibility audit not performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/pdf/README.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-64 first publication; full audit pending",
+      "interface_check": "PDF pages visually reviewed; accessibility audit not performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/pdf/README.en.md",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-64 first publication; full audit pending",
+      "interface_check": "PDF pages visually reviewed; accessibility audit not performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/pdf/manuel-fr.tex",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-64 first publication; full audit pending",
+      "interface_check": "PDF pages visually reviewed; accessibility audit not performed",
+      "beginner_trial": "not-performed"
+    },
+    {
+      "path": "docs/pdf/manuel-en.tex",
+      "category": "documentation",
+      "status": "to-review",
+      "editorial_review": "DOC-64 first publication; full audit pending",
+      "interface_check": "PDF pages visually reviewed; accessibility audit not performed",
+      "beginner_trial": "not-performed"
     }
   ]
 }

@@ -1,0 +1,134 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Heros}
+\setmonofont{Latin Modern Mono}
+\usepackage[french]{babel}
+\usepackage{longtable,array,fvextra}
+\usepackage[unicode,pdfborder={0 0 1},pdfborderstyle={/S/U/W 0.6}]{hyperref}
+\hypersetup{pdftitle={Manuel SW233},pdfauthor={SW233 contributors},pdflang={fr-CA},
+linkbordercolor={0 0 0},urlbordercolor={0 0 0}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.35}
+\begin{document}
+{\LARGE\bfseries Manuel SW233}
+
+{\large Premiers sujets structurés}
+
+Ce document contient les quatre premiers sujets du manuel DITA. Il explique les parcours, la préparation du paquet et les options du lanceur. Les ateliers illustrés restent disponibles par les liens du premier chapitre. Ils ne sont pas reproduits intégralement ici. Cette édition vise les contributeurs qui savent utiliser un terminal.
+
+Les liens soulignés ouvrent les sources en ligne ou un chapitre du PDF. La langue et les signets sont présents. Ce PDF ne possède pas de structure balisée PDF/UA. Aucune conformité WCAG ou PDF/UA n’est annoncée. Le contrôle visuel ne remplace pas un essai avec un lecteur.
+
+\tableofcontents
+\clearpage\section{Choisir un parcours dans le manuel}\label{manual-paths}
+Trouver une activité, une procédure, une référence ou une explication.
+
+
+\subsection*{Apprendre}
+Un tutoriel vous guide vers une première réussite. Le public débutant visé a environ 10 ans.
+
+Ouvrir le \href{https://github.com/steveprudhomme/sw233-flightgear/blob/ed03433/docs/construction/README.md}{sommaire illustré du tutoriel}.
+
+
+\subsection*{Réaliser une tâche}
+Un guide pratique aide une personne qui connaît déjà les bases.
+
+Suivre la tâche \hyperref[prepare-package]{Préparer un paquet}, puis le \href{https://github.com/steveprudhomme/sw233-flightgear/blob/ed03433/INSTALL.md}{guide d’installation}.
+
+
+\subsection*{Consulter une référence}
+Une référence donne des valeurs, des options et leurs limites.
+
+Consulter les \hyperref[launcher-options]{options du lanceur}.
+
+
+\subsection*{Comprendre}
+Une explication présente les raisons et le fonctionnement.
+
+Lire \hyperref[package-concept]{Comprendre le paquet}.
+
+
+\subsection*{Résoudre un problème}
+Commencer par le symptôme observé dans le \href{https://github.com/steveprudhomme/sw233-flightgear/blob/ed03433/INSTALL.md}{dépannage de l’installation}.
+
+La conversion DITA commence avec ces sujets. Les pages Markdown liées restent disponibles ; le manuel complet n’est pas encore converti.
+
+
+\clearpage\section{Préparer un paquet SW233}\label{prepare-package}
+Fabriquer un dossier neuf contenant les fichiers du planeur, sans démarrer FlightGear.
+
+
+\subsection*{Avant de commencer}
+Disposer des sources SW233 et de Python 3.11 ou plus récent. Savoir ouvrir PowerShell dans un dossier.
+
+
+\subsection*{Portée}
+Cette tâche prépare le paquet. L’installation de FlightGear et du décor de CYJN se fait séparément.
+
+
+\begin{enumerate}
+\item Dans l’Explorateur, ouvrir le dossier contenant README.md et tools.
+
+\item Dans la barre d’adresse, écrire powershell.
+
+\item Appuyer sur Entrée.
+
+\item Installer l’outil d’images.
+\begin{Verbatim}[fontsize=\small,breaklines=true]
+python -m pip install Pillow==12.0.0
+\end{Verbatim}
+
+
+\item Si le dossier de sortie n’existe pas, fabriquer le paquet.
+\begin{Verbatim}[fontsize=\small,breaklines=true]
+python tools/package.py --output "build/SW233 pret a voler"
+\end{Verbatim}
+
+\end{enumerate}
+
+\subsection*{Résultat attendu}
+Le dossier build/SW233 pret a voler contient Aircraft/SW233, les textures, la licence, manifest.json, launch.py et start-sw233.cmd.
+
+
+\subsection*{Dépannage}
+Si le dossier de sortie existe déjà, choisir un autre nom dans la commande. Le programme refuse de l’écraser.
+
+
+\subsection*{Étape suivante}
+\href{https://github.com/steveprudhomme/sw233-flightgear/blob/ed03433/INSTALL.md}{Pour vérifier les chemins et démarrer, suivre le guide d’installation.}
+
+
+\clearpage\section{Options du lanceur}\label{launcher-options}
+Retrouver les options utilisées pour vérifier ou démarrer un paquet SW233.
+
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.19\linewidth}|>{\raggedright\arraybackslash}p{0.29\linewidth}|>{\raggedright\arraybackslash}p{0.40\linewidth}|}\hline
+\textbf{Option} & \textbf{Valeur attendue} & \textbf{Effet ou limite} \\ \hline
+\texttt{--fgfs} & Chemin de fgfs.exe & Programme FlightGear, pas son raccourci. \\ \hline
+\texttt{--fg-root} & Dossier des données FlightGear & Contient defaults.xml et version. \\ \hline
+\texttt{--scenery} & Dossier des scènes & Doit contenir le terrain de CYJN. \\ \hline
+\texttt{--check} & Aucune valeur & Vérifie les chemins sans ouvrir FlightGear. \\ \hline
+\texttt{--mode} & ground ou air & ground démarre au sol ; air démarre à 5 000 pieds et 60 nœuds. \\ \hline
+\texttt{--http-port} & Entier de 1024 à 65535 & Option réservée aux bancs locaux ; serveur désactivé par défaut. \\ \hline
+\end{longtable}
+Les chemins dépendent de votre ordinateur. Les noms d’options et les valeurs ground et air ne se traduisent pas.
+
+\clearpage\section{Comprendre le paquet SW233}\label{package-concept}
+Distinguer les sources de travail du dossier que FlightGear utilise.
+
+
+Les sources contiennent les recettes, les essais et les explications du projet.
+
+Un paquet rassemble les fichiers que FlightGear utilise pour afficher et simuler le planeur.
+
+La recette ajoute les textures, la licence, le manifeste et le lanceur. Copier seulement le modèle visible peut laisser des ressources manquantes.
+
+Le manifeste décrit les fichiers. Ses empreintes aident à détecter une modification ; elles ne prouvent pas l’authenticité du paquet.
+
+Le lanceur vérifie les chemins et ouvre la copie indiquée. Le paquet ne contient ni FlightGear ni le décor.
+
+Conserver tous les fichiers ensemble lors d’un déplacement.
+
+
+\end{document}

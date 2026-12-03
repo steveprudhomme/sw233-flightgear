@@ -72,7 +72,7 @@ Contrôler aussi les liens, les libellés, les commandes et les limites dans les
 
 La validation XML ne prouve pas l’accessibilité du résultat publié.
 Après production HTML ou PDF, vérifier le rendu et le parcours avec les lecteurs.
-Le premier lot ne convertit pas tout le manuel et ne produit pas encore cette publication.
+Le premier lot ne convertit pas tout le manuel. Le [premier PDF bilingue](pdf/README.md) indique son périmètre et ses limites.
 
 ## Préparer le travail
 

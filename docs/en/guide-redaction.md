@@ -73,7 +73,7 @@ Also check links, labels, commands and limitations in both languages.
 
 XML validation does not establish accessibility of the published output.
 After producing HTML or PDF, check rendering and the reader workflow.
-The first batch does not convert the whole manual or produce that publication yet.
+The first batch does not convert the whole manual. The [initial bilingual PDF](../pdf/README.en.md) states its scope and limitations.
 
 ## Prepare the work
 
