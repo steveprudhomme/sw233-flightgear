@@ -996,3 +996,14 @@ DOC-64: five-page FR/EN PDFs produced from four DITA topics with existing XeLaTe
 
 Portée : les coefficients et butées du modèle de vol restent inchangés dans cette étape visuelle. La différence avec les 30 degrés publiés reste explicite.
 Scope: flight-model coefficients and stops remain unchanged in this visual stage. The difference from the published 30 degrees stays explicit.
+
+### VIS-66 — Comparaisons complémentaires / Additional comparison views
+
+Demande du mainteneur : appliquer le même exercice aux vues de dessus, de dessous et de face.
+Maintainer request: apply the same comparison exercise to top, bottom and front views.
+
+- [ ] **VIS-66.1** Inventorier les dessins du manuel pour chaque vue ; relever page, échelle, cotes et pièces visibles. Signaler les vues absentes. / Inventory manual drawings for each view; record page, scale, dimensions and visible parts. Identify missing views.
+- [ ] **VIS-66.2** Définir les repères de calage indépendants et leur incertitude ; employer une échelle uniforme sans déformation du dessin. / Define independent alignment anchors and uncertainty; use uniform scale without deforming the drawing.
+- [ ] **VIS-66.3** Produire les superpositions dessus, dessous et face à partir des projections orthographiques du maillage. / Produce top, bottom and front overlays from orthographic mesh projections.
+- [ ] **VIS-66.4** Vérifier largeurs, ailes, empennages, haubans et train ; distinguer contour, épaisseur et éléments cachés. / Check widths, wings, tail, struts and gear; distinguish outline, thickness and hidden parts.
+- [ ] **VIS-66.5** Corriger par étapes, comparer dans FlightGear et documenter FR/EN avec images et limites ; versionner et commiter. / Correct in stages, compare in FlightGear and document FR/EN with images and limitations; version and commit.
