@@ -1,5 +1,12 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.7 — VIS-62
+
+- Coque fermée derrière une poignée de nez distincte ; courbe du vitrage et du capot reprise ensemble.
+- Closed shell behind a separate nose handle; glazing and nose-cover curves revised together.
+- Atelier39 FR/EN illustré et 14 contrôles natifs réussis ; dimensions estimées et acceptation visuelle encore ouverte.
+- Illustrated FR/EN workshop39 and 14 native checks passed; estimated dimensions and visual acceptance remain open.
+
 ## En préparation — 0.1.0-alpha.6 — VIS-58 suite
 
 - Raccord arrière continu, ailes tournées et contour de dérive rapproché du dessin A12.

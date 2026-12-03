@@ -950,7 +950,10 @@ VIS-58.6–8: alpha.6 candidate and FR/EN workshop38 checked; estimated visual a
 Priorité confirmée par le mainteneur : le nez et la verrière restent incorrects. Ne pas clôturer leur acceptation visuelle.
 Maintainer priority: nose and canopy remain incorrect. Do not close visual acceptance.
 
-- [ ] **VIS-62.1** Relever le contour A12 au calage inchangé ; comparer les photos et distinguer silhouette et cotes. / Trace A12 with unchanged alignment; compare photographs and distinguish outline from dimensions.
-- [ ] **VIS-62.2** Corriger ensemble le nez, le raccord transparent et la courbe de verrière ; conserver une jonction fermée. / Correct nose, glazing junction and canopy curve together; preserve a closed join.
-- [ ] **VIS-62.3** Vérifier les cadres, les occupants et toute la course d’ouverture dans FlightGear ; fermer les séances. / Check frames, occupants and full opening travel in FlightGear; close sessions.
-- [ ] **VIS-62.4** Publier une comparaison avant/après, les limites et le tutoriel FR/EN ; versionner et commiter. / Publish before/after comparison, limitations and FR/EN tutorial; version and commit.
+- [x] **VIS-62.1** Relever le contour A12 au calage inchangé ; comparer les photos et distinguer silhouette et cotes. / Trace A12 with unchanged alignment; compare photographs and distinguish outline from dimensions.
+- [x] **VIS-62.2** Corriger ensemble le nez, le raccord transparent et la courbe de verrière ; conserver une jonction fermée. / Correct nose, glazing junction and canopy curve together; preserve a closed join.
+- [x] **VIS-62.3** Vérifier les cadres, les occupants et toute la course d’ouverture dans FlightGear ; fermer les séances. / Check frames, occupants and full opening travel in FlightGear; close sessions.
+- [x] **VIS-62.4** Publier une comparaison avant/après, les limites et le tutoriel FR/EN ; versionner et commiter. / Publish before/after comparison, limitations and FR/EN tutorial; version and commit.
+
+VIS-62 : candidat alpha.7, coque fermée et poignée distincte ; 122 tests et 14 contrôles natifs réussis. Forme finale et dimensions de poignée à valider.
+VIS-62: alpha.7 candidate, closed shell and separate handle; 122 tests and 14 native checks passed. Final shape and handle dimensions remain subject to validation.

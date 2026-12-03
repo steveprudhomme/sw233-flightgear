@@ -99,3 +99,5 @@ Each task states its goal, actions, images and expected result.
 - [37. Correct the nose and skid](37-nez-patin.md): curved shoe, contacts and measurement limitations.
 
 - [38. Join the wing to the rear fuselage](38-profil-arriere.md) : A12 profile and estimated-angle limitations.
+
+- [39. Revise the nose and canopy](39-nez-verriere.md).

@@ -54,6 +54,7 @@ def build(scan, mesh, output):
             "fuselage",
             "raccord-arriere",
             "patin",
+            "poignee-nez",
             "derive",
             "empennage-1",
             "empennage1",

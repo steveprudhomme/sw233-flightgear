@@ -162,7 +162,7 @@ from math import cos, exp, pi, sin
 HULL = [
     (0, 0.008, -0.02, 0.008, 0.008, -0.02),
     (0.04, 0.070, -0.04, 0.05, 0.065, 0.02),
-    (0.10, 0.130, -0.07, 0.095, 0.12, 0.065),
+    (0.10, 0.130, -0.07, 0.095, 0.12, 0.045),
     (0.22, 0.22, -0.12, 0.13, 0.20, 0.12),
     (0.50, 0.33, -0.18, 0.14, 0.30, 0.22),
     (0.70, 0.38, -0.19, 0.21, 0.36, 0.26),
@@ -179,16 +179,16 @@ HULL = [
 NOSE = [
     (0, 0.008, 0),
     (0.04, 0.025, 0),
-    (0.10, 0.045, 0),
-    (0.22, 0.065, 0),
-    (0.50, 0.080, 0),
-    (0.70, 0.100, 0),
-    (0.95, 0.130, 0),
+    (0.10, 0.015, 0),
+    (0.22, 0.020, 0),
+    (0.50, 0.030, 0),
+    (0.70, 0.090, 0),
+    (0.95, 0.145, 0),
 ]
 CANOPY = [
-    (0.95, 0.13, 0),
-    (1.25, 0.52, 0.10),
-    (1.55, 0.56, 0.14),
+    (0.95, 0.145, 0),
+    (1.25, 0.52, 0),
+    (1.55, 0.56, 0),
     (2.13, 0.58, 0),
     (2.78, 0.57, 0),
     (3.16, 0.54, 0),
@@ -402,10 +402,14 @@ def build_enclosure(poly, rod):
         if x > 1.55:
             upper[-1] = root_fit(x, upper[-1], rim, sill)
         if CABIN_START < x < ROOT_X:
-            # One continuous crown curve, with a gentle peak before the wing junction.
-            t = (x - CABIN_START) / (ROOT_X - CABIN_START)
-            end = wing_roof(ROOT_X) + 0.018
-            crown = 0.41 + (end - 0.41) * (2 * t - t * t) + 0.55 * t * t * (1 - t)
+            # FR : Relevé A12 estimé ; la petite bulle se place près de l'aile.
+            # EN: Estimated A12 tracing; the small crown bulge sits near the wing.
+            # FR : Sans décalage longitudinal caché du sommet de chaque section.
+            # EN: No hidden longitudinal shift of each section crown.
+            crowns = [(CABIN_START, 0.425), (1.075, 0.562), (1.26, 0.659),
+                      (1.51, 0.744), (1.76, 0.792), (1.87, 0.790),
+                      (ROOT_X, wing_roof(ROOT_X) + 0.018)]
+            crown = interpolate(crowns, x, 1)
             delta = crown - upper[-1][DIVISIONS // 2][2]
             upper[-1] = [(px, y, z + delta * sin(i * pi / DIVISIONS))
                          for i, (px, y, z) in enumerate(upper[-1])]
@@ -429,6 +433,16 @@ def build_enclosure(poly, rod):
             lower[-1] = [(px - shift, y, z) for px, y, z in lower[-1]]
             upper[-1] = [(px - shift * max(0, 1 - min(i, DIVISIONS - i) / 8), y, z)
                          for i, (px, y, z) in enumerate(upper[-1])]
+    # FR : Fermer la coque avant la poignée distincte, estimée sur A12 et les photos.
+    # EN: Close the shell behind the separate handle, estimated from A12 and photos.
+    # FR : Atténuer le recul vers le pare-brise ; conserver son raccord et les roues.
+    # EN: Fade the setback toward the windscreen; retain its join and wheel positions.
+    for k, x in enumerate(xs):
+        if x < CABIN_START:
+            shift = 0.174 * (1 - x / CABIN_START) ** 2
+            lower[k] = [(px + shift, y, z) for px, y, z in lower[k]]
+            upper[k] = [(px + shift, y, z) for px, y, z in upper[k]]
+    rod("poignee-nez", 9, (0, 0, -0.02), (0.20, 0, -0.02), 0.012)
     for k, (a, b) in enumerate(zip(lower, lower[1:])):
         for j in range(len(a) - 1):
             poly("fuselage", 0, a[j], a[j + 1], b[j + 1], b[j])
