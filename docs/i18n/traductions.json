@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "9241c548f79c3f8a2dbbcf68899d398e864624692e9da7d9067e98ff742020f6"
+      "source_sha256": "a8b16b576bb30f281cfec64a2277e7b20a4e744b85395fda713d6774ca4288b1"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "1e2d7069dc6e21a4dd680baeed7a062fe902fc6469bc1bec8ae58dfd45329774"
+      "source_sha256": "c73015f6a549ab12ba13d9214a85d8239d0edc6561c0e453019300b2a87c42c6"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -135,6 +135,11 @@
       "source": "docs/dita/assets/README.md",
       "translation": "docs/dita/assets/README.en.md",
       "source_sha256": "f99d177d986e4ff7e00110026c0e2e775008079d48ce421340b68a3c55ccf23c"
+    },
+    {
+      "source": "docs/construction/45-quatre-aerofreins.md",
+      "translation": "docs/en/construction/45-quatre-aerofreins.md",
+      "source_sha256": "8746f78a69b47864d5ec501e0a4544c17568f803c14cc189389faa912a50480e"
     }
   ]
 }

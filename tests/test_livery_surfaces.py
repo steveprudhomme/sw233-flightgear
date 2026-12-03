@@ -42,7 +42,7 @@ class LiverySurfacesTests(unittest.TestCase):
 
     def test_all_requested_surfaces_and_layers_exist(self):
         self.assertEqual({s["source"] for s in self.surfaces}, set(SURFACES))
-        self.assertEqual(self.report["objects"], 50)
+        self.assertEqual(self.report["objects"], 58)
         text = (self.models / "livery.ac").read_text()
         names = [line[6:-1] for line in text.splitlines() if line.startswith('name "')]
         self.assertEqual(len(names), len(set(names)))
@@ -90,7 +90,7 @@ class LiverySurfacesTests(unittest.TestCase):
 
     def test_mirrored_pairs_match_geometry_and_uv(self):
         objects = {s["name"]: s for s in self.surfaces}
-        for family in ("aile", "aerofrein", "empennage", "profondeur"):
+        for family in ("aile", "aerofrein", "aerofrein-bas", "empennage", "profondeur"):
             for side in ("top", "bottom"):
                 left, right = objects[family + "-1-" + side], objects[family + "1-" + side]
                 lv = {p for f in left["polygons"] for p in f}
@@ -129,7 +129,7 @@ class LiverySurfacesTests(unittest.TestCase):
         )
         self.assertEqual(
             sum(c["replacement_faces"] for c in coverage.values()),
-            sum(c["source_faces"] for c in coverage.values()) + 9,
+            sum(c["source_faces"] for c in coverage.values()) + 11,
         )
         for source in SURFACES:
             original = read_object(self.models / "sw233.ac", source)

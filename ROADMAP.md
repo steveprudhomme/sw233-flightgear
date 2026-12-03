@@ -1100,11 +1100,11 @@ Geometry correction and its FlightGear tests remain open.
 
 ### VIS-71B — Construire les quatre aérofreins / Build the four dive brakes
 
-- [ ] Replacer les panneaux supérieurs aux stations J1 ; adapter leur hauteur au profil existant. / Move upper panels to J1 stations; fit their height to the existing profile.
-- [ ] Ajouter les deux panneaux inférieurs ; conserver leurs charnières arrière distinctes. / Add both lower panels; retain their separate aft hinges.
-- [ ] Synchroniser peinture, grille et animations avec les courses A2 de 85° et 75°. / Synchronize paint, grid and animations with A2 travel of 85° and 75°.
-- [ ] Vérifier dimensions, symétrie et axe ; observer positions fermées et ouvertes dans FlightGear. / Check dimensions, symmetry and hinge; inspect closed and open states in FlightGear.
-- [ ] Publier alpha.11 avec tutoriel FR/EN, images et limites ; fermer la séance. / Publish alpha.11 with FR/EN tutorial, images and limits; close the session.
+- [x] Replacer les panneaux supérieurs aux stations J1 ; adapter leur hauteur au profil existant. / Move upper panels to J1 stations; fit their height to the existing profile.
+- [x] Ajouter les deux panneaux inférieurs ; conserver leurs charnières arrière distinctes. / Add both lower panels; retain their separate aft hinges.
+- [x] Synchroniser peinture, grille et animations avec les courses A2 de 85° et 75°. / Synchronize paint, grid and animations with A2 travel of 85° and 75°.
+- [x] Vérifier dimensions, symétrie et axe ; observer positions fermées et ouvertes dans FlightGear. / Check dimensions, symmetry and hinge; inspect closed and open states in FlightGear.
+- [x] Publier alpha.11 avec tutoriel FR/EN, images et limites ; fermer la séance. / Publish alpha.11 with FR/EN tutorial, images and limits; close the session.
 
 La correction du vrillage et du profil général de l’aile suivra séparément. Les coefficients de vol ne changent pas dans ce lot.
 Wing twist and overall profile correction will follow separately. Flight coefficients do not change in this stage.
@@ -1115,3 +1115,6 @@ Le manuel couvre sept sujets par langue. La conversion complète des ateliers et
 DOC-70 complete: four FR/EN formats built without LaTeX. Sixteen XML files validated with official DTDs; eight-page illustrated PDFs.
 Offline HTML, keyboard navigation and narrow screens checked; six man pages rendered; Info menus and cross-references tested in Emacs.
 The manual covers seven topics per language. Full workshop conversion and global audits remain open.
+
+VIS-71B : alpha.11 vérifiée, 136 tests réussis ; panneaux supérieurs et inférieurs observés dans FlightGear, séances fermées.
+VIS-71B: alpha.11 checked, 136 tests passed; upper and lower panels inspected in FlightGear, sessions closed.

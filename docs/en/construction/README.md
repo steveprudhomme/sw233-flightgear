@@ -111,3 +111,5 @@ Each task states its goal, actions, images and expected result.
 - [43. Round the horizontal tail](43-empennage-arrondi.md).
 
 - [44. Check dive brakes against J1](44-aerofreins.md).
+
+- [45. Open the four dive brakes](45-quatre-aerofreins.md).

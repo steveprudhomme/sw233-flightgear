@@ -30,6 +30,8 @@
     <object-name>aile1</object-name>
     <object-name>aerofrein-1</object-name>
     <object-name>aerofrein1</object-name>
+    <object-name>aerofrein-bas-1</object-name>
+    <object-name>aerofrein-bas1</object-name>
     <object-name>empennage-1</object-name>
     <object-name>empennage1</object-name>
     <object-name>profondeur-1</object-name>
@@ -149,14 +151,14 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>85</factor>
     <center>
-      <x-m>2.42445704</x-m>
-      <y-m>-0.98</y-m>
-      <z-m>0.78524470</z-m>
+      <x-m>2.7361069912</x-m>
+      <y-m>-1.9177000000</y-m>
+      <z-m>0.7294726769</z-m>
     </center>
     <axis>
-      <x>0</x>
-      <y>-1</y>
-      <z>0</z>
+      <x>0.0039518363</x>
+      <y>-1.1303000000</y>
+      <z>0.0224119772</z>
     </axis>
   </animation>
   <animation>
@@ -165,14 +167,46 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>85</factor>
     <center>
-      <x-m>2.42445704</x-m>
-      <y-m>0.98</y-m>
-      <z-m>0.78524470</z-m>
+      <x-m>2.7361069912</x-m>
+      <y-m>1.9177000000</y-m>
+      <z-m>0.7294726769</z-m>
     </center>
     <axis>
-      <x>0</x>
-      <y>-1</y>
-      <z>0</z>
+      <x>-0.0039518363</x>
+      <y>-1.1303000000</y>
+      <z>-0.0224119772</z>
+    </axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aerofrein-bas-1</object-name>
+    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+    <factor>75</factor>
+    <center>
+      <x-m>2.6880811851</x-m>
+      <y-m>-1.9177000000</y-m>
+      <z-m>0.5960639273</z-m>
+    </center>
+    <axis>
+      <x>0.0039518363</x>
+      <y>-1.1303000000</y>
+      <z>0.0224119772</z>
+    </axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aerofrein-bas1</object-name>
+    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+    <factor>75</factor>
+    <center>
+      <x-m>2.6880811851</x-m>
+      <y-m>1.9177000000</y-m>
+      <z-m>0.5960639273</z-m>
+    </center>
+    <axis>
+      <x>-0.0039518363</x>
+      <y>-1.1303000000</y>
+      <z>-0.0224119772</z>
     </axis>
   </animation>
   <animation>

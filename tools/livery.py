@@ -97,6 +97,8 @@ SURFACES = (
     "aile1",
     "aerofrein-1",
     "aerofrein1",
+    "aerofrein-bas-1",
+    "aerofrein-bas1",
     "empennage-1",
     "empennage1",
     "profondeur-1",
@@ -104,7 +106,8 @@ SURFACES = (
     "derive",
     "gouvernail-direction",
 )
-MOVING = ("aerofrein-1", "aerofrein1", "profondeur-1", "profondeur1", "gouvernail-direction")
+MOVING = ("aerofrein-1", "aerofrein1", "aerofrein-bas-1", "aerofrein-bas1",
+          "profondeur-1", "profondeur1", "gouvernail-direction")
 # Chart axes are expressed in AC3D coordinates (aft, up, left).
 CHARTS = {
     "wing-top": ((2, -1, -7.7724, 7.7724), (0, -1, -3.56, -1.99), (4096, 512)),

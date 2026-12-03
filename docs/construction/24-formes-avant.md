@@ -220,6 +220,48 @@ def wing_point(point):
     return ROOT_X + c*dx + s*dz, y, ROOT_Z - s*dx + c*dz
 
 
+# FR : J1, stations en pouces ; positions longitudinales depuis le bord avant.
+# EN: J1, stations in inches; longitudinal positions from the leading edge.
+BRAKE_INNER, BRAKE_OUTER = 75.5 * .0254, 120 * .0254
+
+
+def brake_panel(side, lower=False):
+    """FR : Adapter les rectangles J1 à la peau actuelle, encore approximative.
+    EN: Fit J1 rectangles to the current, still approximate wing skin.
+    """
+    # FR : En dessous, 10,05 pouces aboutissent au bord arrière articulé.
+    # EN: Below, the 10.05-inch dimension ends at the hinged aft edge.
+    hinge = ROOT_X + (18 + (10.05 if lower else 11)) * .0254
+    free = hinge + (-4 if lower else 5.5) * .0254
+    profile = sorted(WING_PROFILE[5:]) if lower else WING_PROFILE[:5]
+
+    def point(x, y):
+        fraction = (x - ROOT_X) / ROOT_CHORD
+        for (a, h), (b, k) in zip(profile, profile[1:]):
+            if a <= fraction <= b:
+                height = h + (k-h) * (fraction-a)/(b-a)
+                break
+        else:
+            raise ValueError('Brake outside supported wing segment')
+        z = ROOT_Z + (y-ROOT_Y) * (.80-.74)/(3.42-ROOT_Y)
+        # FR : Petit dégagement visuel de 1 mm ; ce n’est pas une cote constructeur.
+        # EN: Small 1 mm visual clearance; this is not a manufacturer dimension.
+        z += ROOT_CHORD * height + (-.001 if lower else .001)
+        return wing_point((x, side*y, z))
+
+    return [point(hinge, BRAKE_INNER), point(hinge, BRAKE_OUTER),
+            point(free, BRAKE_OUTER), point(free, BRAKE_INNER)]
+
+
+def brake_axis(side, lower=False):
+    """FR : Placer l’axe sur la charnière réelle du polygone, vers y négatif.
+    EN: Place the axis on the polygon hinge, towards negative y.
+    """
+    a, b, _, _ = brake_panel(side, lower)
+    axis = tuple((a[i]-b[i])*side for i in range(3))
+    return a, axis
+
+
 ROOT_TOP = tuple(wing_point((ROOT_X + ROOT_CHORD*f, ROOT_Y, ROOT_Z + ROOT_CHORD*h))
                  for f, h in WING_PROFILE[:5])
 ROOT_AFT = ROOT_TOP[-1][0]
