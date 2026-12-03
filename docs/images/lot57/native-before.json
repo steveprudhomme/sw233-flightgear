@@ -1,0 +1,16 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/overlay-57/package/Aircraft/SW233",
+  "settings": {
+    "/sim/current-view/view-number": 1,
+    "/sim/current-view/heading-offset-deg": 270,
+    "/sim/current-view/pitch-offset-deg": 0,
+    "/sim/current-view/field-of-view": 35,
+    "/sim/current-view/z-offset-m": -25,
+    "/sim/menubar/visibility": false,
+    "/sim/sw233/visuals/crew": false,
+    "/sim/sw233/visuals/livery": true,
+    "/sim/sw233/visuals/wings": false
+  },
+  "process_exit_code": 1
+}

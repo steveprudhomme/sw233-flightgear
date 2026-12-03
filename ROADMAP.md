@@ -302,3 +302,729 @@ et la sangle verte derrière le passager ; les ancrages cachés restent inconnus
 **Bilan lot45 :** géométrie et essais réalisés ; [tutoriel27](docs/construction/27-raccords-arriere.md). R45-07 reste ouvert pour confirmer la fonction, la forme et les dimensions de l’ouverture gauche. Sa représentation visuelle est réalisée. Acceptation visuelle et relevés physiques toujours attendus.
 
 **Publication :** [0.1.0-alpha.3](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.3), source `16e17d6`. Les 51 fichiers publiés correspondent aux empreintes SHA-256 locales. Le paquet contient son aperçu natif et son manifeste vérifié.
+
+### Lot46 — corriger la limite de la verrière mobile
+
+Correction demandée sur la photo DET-03 : la partie mobile rejoint la racine d’aile.
+Le cadre transversal ajouté au milieu du vitrage ne correspond pas à cette référence.
+Préversion prévue : `0.1.0-alpha.4`. Plan préalable à la modification.
+
+- [ ] **C46-01** Déplacer la séparation fixe/mobile au bord avant de l’aile, à la station 1,99 m du modèle ; conserver le vitrage entre les ailes fixe.
+- [ ] **C46-02** Supprimer les arceaux intermédiaires aux stations 1,55 et 2,13 m ; conserver uniquement les cadres périphériques utiles.
+- [ ] **C46-03** Ajuster l’axe latéral et les charnières à la longueur corrigée ; vérifier les états fermé, intermédiaire et ouvert dans FlightGear.
+- [ ] **C46-04** Tester la limite du vitrage et l’absence de cadre central ; synchroniser les recettes et documenter avec des captures comparables.
+- [ ] **C46-05** Publier le paquet SemVer et les preuves ; vérifier GitHub et garder les cotes réelles à confirmer.
+
+La station et l’angle de 100 degrés restent des estimations. La photo justifie la découpe et l’absence d’arceau central, pas des mesures exactes.
+
+**Précision photographique — lot46 :** aligner la cloison arrière sur le hauban entouré par le mainteneur, en vue de profil. Le « tiers de l’aile » était un repère approximatif.
+
+- [ ] **C46-06** Archiver l’image annotée ; rapprocher la cloison, la fin du vitrage arrière et le début de la coque jaune du repère du hauban. Déplacer ensemble le siège arrière, le personnage et la sangle pour préserver leur dégagement. Conserver le dossier moulé. Contrôler les profils avec et sans personnage ; ne pas modifier les masses physiques.
+
+- [ ] **C46-07** Reproduire le montant arrière incliné et le léger bombé de la verrière avant sa descente vers l’aile, selon la seconde annotation. Conserver le contact des bords du vitrage central avec les ailes. Documenter l’inclinaison et le bombé comme estimations photographiques, puis comparer le profil fermé et ouvert.
+
+**Complément C46-06 :** l’annotation verte confirme que le vitrage central fixe se termine vers le premier tiers de l’aile, près du hauban. La partie mobile se termine au montant incliné avant cette zone.
+
+### Détails photographiques à réaliser après le lot46
+
+- [ ] **EXT-47a** Reproduire l’antenne radio blanche signalée sur la photo annotée : position, inclinaison, section et fixation à relever. Ne pas confondre cette pièce avec le tube de Pitot du nez.
+- [ ] **EXT-47b** Reproduire les deux petites roues d’aile, une à chaque extrémité, avec leurs supports. Comparer les vues des deux côtés ; dimensions et fixations à confirmer. Distinguer ces pièces de la roue principale et de la roulette arrière. La vue `roue-aile-support-annote.png` précise une petite roue noire portée par un support jaune incliné sous l’aile. Relever séparément le pneu, le moyeu, le support, son angle et sa fixation ; ne pas remplacer cet ensemble par un simple disque collé à l’aile. Les dimensions et les détails masqués restent à confirmer.
+- [ ] **EXT-47c** Illustrer chaque pièce dans le tutoriel et vérifier les deux côtés dans FlightGear avant publication.
+- [ ] **EXT-47d** Ajouter la petite poignée tubulaire à l’avant du nez, signalée par le mainteneur pour saisir l’appareil à la main. Relever sa position, sa longueur, son diamètre et sa fixation ; distinguer cette pièce du tube de Pitot.
+- [ ] **EXT-47e** Ajouter le dispositif d’accrochage du câble sous le nez, entouré sur la photo. Reproduire sa forme visible et son raccord avec l’anneau du câble. Confirmer le type de crochet et son usage en remorquage aérien ou au treuil avant de lui attribuer un fonctionnement ; relier toute animation future aux essais AUD-05/06.
+- [ ] **EXT-47f** Ajouter le petit marchepied sur le flanc du fuselage, sous le cockpit, à gauche du logo dans la photo `marchepied-cockpit.png`. Reproduire le court support saillant, sa surface sombre et son extrémité jaune visibles. Relever la position, les dimensions et la fixation ; confirmer le côté de l’appareil et la présence éventuelle d’un second marchepied avant toute duplication. Illustrer la pièce dans le tutoriel et comparer son placement dans FlightGear.
+
+
+Pour EXT-47d/e : illustrer chaque pièce dans le tutoriel, comparer les vues de profil et de dessous dans FlightGear, puis actualiser les MD et les preuves. Référence locale : `docs/references/originaux/details-lot-02/poignee-accrochage-nez-annote.png`.
+
+
+Référence locale conservée : `docs/references/originaux/details-lot-02/antenne-roues-ailes-annote.png`.
+Les deux annotations du mainteneur identifient l’antenne blanche et une roue d’aile ; la présence des roues des deux côtés est précisée par le mainteneur.
+
+**État lot46 :** correction technique en cours de revue ; [tutoriel28](docs/construction/28-silhouette-verriere.md). La première silhouette a été rejetée ; une courbe continue remplace le bombé local. Ne pas cocher la validation visuelle ni publier alpha.4 tant que la forme reste contestée. EXT-47 est planifié, pas réalisé.
+
+### Correction prioritaire de silhouette — fuselage arrière
+
+- [ ] **VIS-48a** Relever le contour supérieur du fuselage en vue de profil, de la sortie de l’aile jusqu’au pied de la dérive, selon le trait rouge fourni. Choisir deux repères et une pente constante ; confirmer les cotes sur des vues complémentaires.
+- [ ] **VIS-48b** Remplacer la bosse et le creux actuels du raccord arrière par une ligne supérieure droite, inclinée vers la queue. Assurer la continuité avec la zone sous l’aile et le pied de la dérive. Préserver les sections transversales : une ligne droite en profil ne signifie pas un fuselage entièrement plat.
+- [ ] **VIS-48c** Contrôler le contour inférieur et les flancs sur les photos avant de modifier leurs formes. Vérifier aussi les bandes de livrée après la correction de géométrie.
+- [ ] **VIS-48d** Comparer avant/après dans FlightGear en profil et trois-quarts ; ajouter des contrôles de rectitude du contour, synchroniser les recettes et illustrer le tutoriel. Ne pas déclarer la silhouette validée sur les seuls tests techniques.
+
+Référence locale conservée : `docs/references/originaux/details-lot-02/fuselage-arriere-rectiligne-annote.png`.
+Cette correction de forme est prioritaire sur les petits accessoires EXT-47. Le trait annoté porte sur le contour supérieur visible, pas sur les dimensions exactes ni toutes les sections du fuselage.
+
+### VIS-49 — porte du passager arrière
+
+La porte arrière reste fixe dans le modèle actuel. Ce chantier est distinct de l’ouverture de la verrière avant.
+Le mainteneur précise une ouverture « à l’envers », interprétée ici comme une ouverture vers l’arrière, et un contour oblique.
+
+- [ ] **VIS-49a** Relever le contour oblique du panneau jaune et du vitrage arrière sur les deux photos annotées. Respecter la partie basse effilée et les raccords avec le seuil, l’aile et la cloison. Ne pas remplacer cette porte par un rectangle vertical.
+- [ ] **VIS-49b** Identifier le côté de l’appareil, les charnières, leur axe, le verrou et la course. Confirmer le mouvement vers l’arrière sur une vue de la porte ouverte ; les deux photos seules ne montrent pas toute sa trajectoire.
+- [ ] **VIS-49c** Séparer les pièces mobiles et fixes après confirmation du mécanisme : panneau, vitrage, cadres, joints et fixations. Préserver la continuité de la bande bleue lorsque la porte est fermée.
+- [ ] **VIS-49d** Ajouter une commande d’ouverture et de fermeture au sol, distincte de la verrière avant. Vérifier les collisions avec l’aile, le hauban, le siège, le passager et la verrière ; vérifier les états intermédiaires et le verrouillage.
+- [ ] **VIS-49e** Documenter chaque pièce et le mouvement dans le tutoriel avec images et texte simple. Comparer dans FlightGear, ajouter les tests adaptés et actualiser les MD et les états de checklist concernés avant publication.
+
+Références locales : `docs/references/originaux/details-lot-02/porte-arriere-bord-annote.png` et `porte-arriere-oblique-annote.png`.
+Les dimensions, l’axe exact et la course restent à confirmer. Réaliser ce chantier après stabilisation des raccords du cockpit et du fuselage.
+
+### VIS-50 — ouvertures et tableau plastifié à la racine d’aile
+
+Ce gros plan complète R45-07 ; il ne confirme pas encore une fonction d’aération.
+Le type du tableau reste à identifier : masse et centrage (poids et centrage), décrochage ou autre tableau. Le mainteneur demande de vérifier le manuel avant de conclure. Son texte est trop peu lisible sur la photo pour être transcrit fidèlement.
+
+- [ ] **VIS-50a** Relever les deux zones entourées de chaque côté du tableau, leurs contours et leur position dans l’habillage intérieur de la racine d’aile. Confirmer s’il s’agit d’ouvertures, de trappes ou d’autres éléments, et leur fonction. Comparer avec la grille provisoire du lot45 avant de la corriger ; ne pas créer une seconde installation par simple duplication.
+- [ ] **VIS-50b** Ajouter le tableau plastifié signalé : support rectangulaire, bordure claire, épaisseur, fixations aux coins et emplacement observés. Respecter son orientation par rapport au panneau intérieur et à l’aile.
+- [ ] **VIS-50c** Revoir le manuel du SGS 2-33 et les instructions d’exploitation Cadets pour identifier le tableau présent à cet emplacement. Comparer les tableaux de masse et centrage, de chargement et de décrochage avec le titre, les axes, les unités et la disposition visibles. Consigner le document, son édition, la page et la figure retenues. Obtenir une vue plus lisible si le manuel ne permet pas de trancher. Confirmer le type du tableau avant de reproduire son contenu ; ne pas inventer les valeurs ni utiliser des données propres à un autre appareil sans vérification.
+- [ ] **VIS-50d** Prévoir une texture lisible et un reflet discret du revêtement plastifié. Vérifier le résultat depuis la place arrière dans FlightGear ; illustrer séparément les ouvertures et le tableau dans le tutoriel, puis actualiser les MD et les preuves.
+
+Référence locale conservée : `docs/references/originaux/details-lot-02/ouvertures-tableau-decrochage-annote.png`.
+Les deux cercles désignent des détails dans le même panneau ; ils ne prouvent pas la présence d’un équipement identique dans l’autre aile. R45-07 reste ouvert jusqu’à identification.
+
+#### Exécution VIS-48 — contour supérieur rectiligne
+
+Plan préalable du 17 novembre 2026. Travail sur la branche de revue du lot46 ; alpha.4 reste en préparation.
+
+- [x] **VIS-48a.1** Conserver un paquet avant modification et relever le sommet de chaque section du maillage entre la sortie d’aile et la queue.
+- [ ] **VIS-48a.2** Utiliser les repères existants du modèle : sortie d’aile à x = 3,56 m et extrémité de coque à x = 7,61 m. Relier leurs hauteurs actuelles par une droite ; indiquer que ces cotes sont estimées, et non mesurées sur la photo.
+- [x] **VIS-48b.1** Remplacer uniquement le contour supérieur arrière par cette pente constante ; conserver les raccords de bord, la symétrie et les sections transversales. Vérifier la jonction avec la dérive.
+- [x] **VIS-48c.1** Comparer le bas de coque et les flancs avec le paquet précédent ; vérifier l’absence de changement involontaire et les textures de livrée dans le paquet final.
+- [x] **VIS-48d.1** Ajouter un test sur les sommets exportés : rectitude, continuité au bord de fuite et extrémité arrière. Exécuter les tests de fermeture de coque, les tests de régression et la reconstruction du tutoriel.
+- [x] **VIS-48d.2** Comparer avant/après dans FlightGear avec les mêmes vues de profil gauche/droit et trois-quarts ; contrôler aussi l’ouverture de verrière.
+- [x] **VIS-48d.3** Ajouter un atelier illustré pour débutant, le bilan des contrôles et les limites ; actualiser le ROADMAP, le CHANGELOG et la proposition GitHub. Garder l’acceptation de la silhouette complète ouverte.
+
+**Complément VIS-48a / VIS-50c :** conserver la page « WEIGHT AND BALANCE CALCULATIONS SGS 2-33 or 2-33A », exemple de numéro de série369. Relever les stations du bord d’attaque à la racine (66,34 pouces), des centres de gravité pilote avant (43,80) et arrière (74,70), et les distances du train. Confirmer l’origine Sta.0 et la convention avant toute conversion en coordonnées du modèle. Ne pas appliquer les masses de cet exemple à C-FYLP. La page apporte une référence de masse et centrage, sans prouver que le tableau photographié dans le cockpit est celui-ci.
+
+
+#### Complément dimensionnel du manuel — VIS-48a.3 à a.6
+
+- [x] **VIS-48a.3** Identifier les pages du manuel de pièces et entretien fourni, conserver son empreinte et relever uniquement les cotes lisibles.
+- [x] **VIS-48a.4** Comparer les stations, la longueur et l’envergure aux références déjà utilisées. Séparer les dimensions de construction des bras de masse et centrage.
+- [x] **VIS-48a.5** Documenter les conversions, l’origine des coordonnées et les écarts. Corriger seulement les dimensions dont la correspondance avec le modèle est établie.
+- [x] **VIS-48a.6** Illustrer les repères dimensionnels et le résultat dans FlightGear. Conserver les hauteurs non cotées comme estimations et publier les preuves avec VIS-48.
+
+
+Bilan VIS-48 : [atelier 29](docs/construction/29-dimensions-et-fuselage.md) et [preuves](docs/validation/fuselage-lot48.md).
+Le manuel confirme la corde maximale de 1,524 m et l’envergure du stabilisateur de 2,3622 m ; ces cotes sont appliquées.
+Le repère de sortie d’aile est maintenant x = 3,514 m. Il remplace l’estimation antérieure de 3,56 m dans VIS-48a.2.
+Les sous-étapes techniques sont réalisées ; VIS-48a et l’acceptation visuelle globale restent ouverts.
+
+- [ ] **DIM-51a** Recaler Sta.0, le nez géométrique et les stations du train sans confondre repères de masse et surfaces.
+- [ ] **DIM-51b** Vérifier la hauteur totale de 2,8321 m avec une assiette documentée ; identifier les points extrêmes.
+- [ ] **DIM-51c** Rechercher les cotes de verrière et de structure dans les autres sections du manuel ; citer les pages utiles.
+
+
+#### Exécution DIM-51 — repères, train et hauteur
+
+- [x] **DIM-51.1** Conserver le paquet VIS-48 comme référence ; inventorier les coordonnées du train, de l’aile et de la dérive.
+- [x] **DIM-51.2** Lire les sections structure, train et verrière du manuel. Relever les pages et distinguer cotes, schémas et hypothèses.
+- [x] **DIM-51.3** Calculer les distances du train depuis le bord d’attaque, indépendantes du choix de Sta.0. Comparer aux objets visuels et aux contacts de vol.
+- [x] **DIM-51.4** Mesurer l’encombrement vertical du modèle et l’assiette native. Déterminer si la hauteur du manuel peut être appliquée sans déformer une pièce arbitrairement.
+- [x] **DIM-51.5** Corriger uniquement les correspondances établies. Ajouter des contrôles adaptés ; garder explicites les cotes non résolues.
+- [x] **DIM-51.6** Vérifier dans FlightGear avec des captures natives ; rédiger l’atelier illustré, synchroniser les MD et publier la branche sur GitHub.
+
+La verrière conserve son statut de silhouette à faire accepter. Ce lot ne valide pas ses dimensions par déduction des bras des occupants.
+
+
+Bilan DIM-51 : [atelier 30](docs/construction/30-reperes-et-train.md) et [registre technique](docs/references/dimensions-lot51.md).
+Les six sous-étapes d’audit sont réalisées. DIM-51a/b restent ouverts pour le recalage absolu et la hauteur physique.
+DIM-51c a fourni les pages E12–E17 ; aucune cote extérieure exploitable de verrière n’y a été relevée.
+Les roues visibles suivent les différences de stations A12 ; seuls leurs deux objets ont changé.
+
+- [x] **DIM-52a** Établir une transformation commune entre maillage, repères de centrage et modèle de vol. Documenter les contacts associés aux roues ou aux patins.
+- [x] **DIM-52b** Recaler les contacts physiques et les hauteurs avec des essais de pose, roulage et stabilité ; éviter une correction par translation seule.
+- [ ] **DIM-52c** Confirmer les conditions de mesure de la hauteur totale avant de modifier la dérive, le train ou le fuselage.
+
+#### Exécution DIM-52 — contacts physiques et pose au sol
+
+- [x] **DIM-52.1** Relever les axes, le repère visuel et les contacts actuels. Conserver une mesure avant correction.
+- [x] **DIM-52.2** Établir la correspondance entre les points du maillage et les coordonnées du modèle de vol. Séparer ce raccord du datum constructeur encore incertain.
+- [x] **DIM-52.3** Recaler les contacts des roues et du patin dans la recette reproductible. Conserver les réglages de suspension comme estimations documentées.
+- [x] **DIM-52.4** Tester la pose, la stabilité et le roulage avec JSBSim, puis observer le résultat dans FlightGear. Vérifier aussi la commande de verrière au sol.
+- [x] **DIM-52.5** Mesurer la hauteur dans une assiette connue. Garder DIM-52c ouvert si les conditions constructeur restent inconnues.
+- [x] **DIM-52.6** Ajouter un atelier illustré et les preuves. Vérifier la reconstruction, mettre à jour les MD et pousser la branche de travail sur GitHub.
+
+Ce lot conserve la version de travail 0.1.0-alpha.4. La silhouette de verrière reste à faire accepter.
+
+
+Bilan DIM-52 : [atelier 31](docs/construction/31-contacts-sol.md) et [preuves](docs/validation/contacts-lot52.md).
+Les appuis suivent le maillage ; la pose et une impulsion de roulage sont vérifiées dans FlightGear.
+Le raccord de repères reste interne au projet. Le datum constructeur et la hauteur restent non résolus.
+DIM-52.5 clôt la mesure de ce lot ; DIM-52c reste ouvert pour les conditions constructeur.
+
+- [x] **DIM-53a** Réduire le résidu du pneu rigide (environ 2,73 cm sur le banc) avec une représentation de la compression et de la largeur.
+- [ ] **DIM-53b** Reprendre les appuis latéraux après la construction des roues de bout d’aile EXT-47 ; vérifier leur roulage.
+
+#### Exécution DIM-53a — pneu principal au sol
+
+- [x] **DIM-53a.1** Conserver les mesures DIM-52 et séparer la compression du ressort de l’effet de largeur du pneu incliné.
+- [x] **DIM-53a.2** Ajouter une animation du pneu liée au contact réel et à l’assiette. Définir les limites et le retour au repos en vol.
+- [x] **DIM-53a.3** Tester les deux inclinaisons, le roulage, l’absence de contact et les valeurs manquantes. Mesurer le dégagement après animation.
+- [x] **DIM-53a.4** Comparer les gros plans avant/après dans FlightGear et vérifier la verrière au sol.
+- [x] **DIM-53a.5** Rédiger l’atelier illustré selon le guide, reconstruire les fichiers et exécuter les contrôles.
+- [x] **DIM-53a.6** Enregistrer le résultat et mettre à jour GitHub. Conserver les limites non résolues au ROADMAP.
+
+Ce lot concerne le pneu principal. Les roues d’aile et la hauteur constructeur restent dans leurs lots dédiés.
+
+
+Bilan DIM-53a : [atelier 32](docs/construction/32-pneu-au-sol.md) et [preuves](docs/validation/pneu-lot53.md).
+La roue principale suit la compression et compense son bord inférieur lorsqu’elle penche.
+Les quatre cas sur sol plat donnent un résidu inférieur à 0,01 mm après stabilisation.
+Le roulage natif et l’ouverture au sol sont vérifiés. Le modèle conserve la version de travail 0.1.0-alpha.4.
+
+- [x] **DIM-53c** Étendre le raccord du pneu à la normale d’un terrain fortement incliné ; évaluer une déformation du caoutchouc si nécessaire.
+
+#### Exécution DIM-53c — pneu et terrain incliné
+
+- [x] **DIM-53c.1** Identifier une mesure native de la pente au point de contact ; vérifier ses axes et les données absentes.
+- [x] **DIM-53c.2** Adapter la suspension visuelle à la normale du terrain. Conserver un comportement défini sans terrain chargé ou sans contact.
+- [x] **DIM-53c.3** Comparer le résultat à un calcul indépendant sur des pentes longitudinales, latérales et combinées, dans les deux sens.
+- [x] **DIM-53c.4** Vérifier dans FlightGear avec un terrain incliné identifiable et des captures avant/après ; contrôler aussi le sol plat et la verrière.
+- [x] **DIM-53c.5** Documenter les actions, les images, les sources et les limites selon le guide ; vérifier les tests et la reconstruction.
+- [x] **DIM-53c.6** Enregistrer la correction et mettre à jour GitHub, en conservant la version de travail non publiée.
+
+Bilan DIM-53c : [atelier 33](docs/construction/33-pneu-pentes.md) et [preuves du lot54](docs/validation/pneu-pentes-lot54.md).
+Sept rampes natives sont vérifiées en pose imposée ; le roulage physique est vérifié à CYJN.
+La déformation du caoutchouc reste une amélioration possible, sans nécessité démontrée sur ces plans.
+Les surfaces irrégulières et le roulage dynamique sur forte pente restent à explorer.
+
+
+### Session autonome du 2 décembre 2026
+
+Quota initial relevé : 100 % restant. Arrêter au premier contrôle à 75 % restant ou moins.
+Vérifier le quota et enregistrer un commit à chaque étape achevée.
+Les limites sont partagées avec les autres travaux du compte ; le compteur peut être retardé.
+Conserver les validations utilisateur ouvertes et la version 0.1.0-alpha.4 non publiée.
+
+#### DIM-53d — roulage sur pente
+
+- [x] **DIM-53d.1** Préparer une scène native et un relevé synchronisé du contact, de la pente, du déplacement et de la vitesse.
+- [x] **DIM-53d.2** Exécuter des essais physiques en montée, en descente et en travers ; distinguer contact, glissement et perte de contact.
+- [x] **DIM-53d.3** Examiner les transitions et les rebonds ; corriger un défaut démontré, puis vérifier le cas concerné.
+- [x] **DIM-53d.4** Ajouter les preuves et un atelier illustré selon le guide ; reconstruire et vérifier le paquet.
+- [x] **DIM-53d.5** Mettre à jour GitHub et vérifier les contrôles automatiques.
+
+#### Suite autorisée, selon le quota disponible
+
+1. Relever les deux roues d’aile et leurs supports dans les photos et le manuel (EXT-47b).
+2. Construire les pièces, documenter les dimensions estimées et comparer les deux côtés dans FlightGear (EXT-47b/c).
+3. Ajuster les appuis latéraux et vérifier leur roulage (DIM-53b).
+4. Poursuivre les petits équipements documentés du lot EXT-47, une pièce à la fois.
+5. Laisser la silhouette de verrière et les fonctions non identifiées en attente de confirmation.
+
+Chaque nouveau lot reçoit ses sous-étapes et un commit de plan avant modification.
+Si une dépendance exige une décision du mainteneur, consigner le blocage et poursuivre une tâche indépendante autorisée.
+
+
+### I18N-01 — Projet bilingue français–anglais
+
+Demande du mainteneur du 2 décembre 2026. Ce chantier est planifié ; les traductions restent à réaliser.
+Public : utilisateurs, lecteurs du tutoriel et contributeurs francophones ou anglophones.
+But : permettre de comprendre et d'utiliser tout le projet dans les deux langues.
+
+- [ ] **I18N-01.1** Inventorier tous les textes : fichiers Markdown, documentation, tutoriel, interface FlightGear, aides, messages et publications.
+- [x] **I18N-01.2** Définir les dossiers, les noms de fichiers et les liens pour passer d'une langue à l'autre.
+- [ ] **I18N-01.3** Établir un glossaire aéronautique français–anglais ; vérifier les termes techniques dans le manuel de maintenance.
+- [ ] **I18N-01.4** Traduire les fichiers Markdown, notamment README, ROADMAP, règles de contribution et politique de versionnage.
+- [ ] **I18N-01.5** Traduire toute la documentation et le tutoriel : étapes, explications, tableaux, légendes et textes alternatifs.
+- [ ] **I18N-01.6** Prévoir des images compréhensibles dans chaque langue ; traduire leurs annotations lorsque nécessaire.
+- [ ] **I18N-01.7** Traduire les textes visibles dans FlightGear, les aides et les messages destinés aux utilisateurs.
+- [ ] **I18N-01.8** Adapter les contrôles de langage clair à chaque langue et vérifier l'accessibilité des deux parcours.
+- [ ] **I18N-01.9** Vérifier les liens, les commandes et la reconstruction du projet depuis les deux versions du tutoriel.
+- [ ] **I18N-01.10** Vérifier les deux langues dans FlightGear ; conserver des captures et faire relire les traductions.
+- [x] **I18N-01.11** Définir le suivi des traductions : chaque changement signale les pages correspondantes à actualiser.
+- [ ] **I18N-01.12** Mettre à jour GitHub et les documents de publication dans les deux langues, selon SemVer.
+
+Conserver les identifiants techniques nécessaires au fonctionnement : chemins attendus, propriétés, commandes et noms d'API.
+Expliquer ces identifiants dans les deux langues sans casser leur usage.
+Les manuels et photos d'origine restent des sources ; distinguer toute traduction explicative d'un document constructeur.
+Les normes françaises demandées continuent de s'appliquer à la version française.
+L'accessibilité, la clarté des actions et la précision technique doivent aussi être vérifiées en anglais.
+Prévoir un commit de plan avant chaque lot de traduction, puis un commit pour chaque étape vérifiée.
+
+
+### CODE-01 — Révision du code et commentaires bilingues
+
+Demande du mainteneur du 2 décembre 2026. Réviser progressivement tout le code du projet.
+Public : contributeurs francophones et anglophones. Coordination avec I18N-01.
+
+- [x] **CODE-01.1** Inventorier les modules, scripts, fichiers de simulation et recettes du tutoriel ; déterminer leur ordre de révision.
+- [ ] **CODE-01.2** Réviser les calculs, les unités, les conversions et les axes ; rapprocher les dimensions du manuel de maintenance.
+- [ ] **CODE-01.3** Examiner les animations, les contacts, les états manquants et les transitions ; relever les défauts avec un cas reproductible.
+- [ ] **CODE-01.4** Ajouter des commentaires français–anglais détaillés aux fonctions, paramètres et passages complexes.
+- [ ] **CODE-01.5** Expliquer les hypothèses, les limites et les raisons des choix ; distinguer les données constructeur des estimations.
+- [ ] **CODE-01.6** Citer les pages du manuel pour les valeurs qui en proviennent ; nommer les autres sources vérifiées.
+- [ ] **CODE-01.7** Synchroniser les commentaires du code et les recettes du tutoriel, puis vérifier la reconstruction.
+- [ ] **CODE-01.8** Corriger les défauts démontrés par petits lots ; exécuter les vérifications utiles et les essais FlightGear concernés.
+- [ ] **CODE-01.9** Documenter chaque lot, enregistrer ses preuves et son commit, puis mettre à jour GitHub.
+- [ ] **CODE-01.10** Vérifier que les deux langues restent cohérentes lors des changements futurs.
+
+Privilégier des commentaires utiles et précis : expliquer le sens et les raisons sans répéter chaque instruction évidente.
+Documenter les entrées, les sorties, les unités, les effets et les erreurs possibles des fonctions importantes.
+Conserver les identifiants requis par les outils et le simulateur.
+Ne pas déclarer le code entièrement révisé avant la fin de l'inventaire et des contrôles.
+Les nouveaux commentaires et les commentaires modifiés suivent désormais le format français–anglais.
+
+
+Point de contrôle DIM-53d.1 : le relevé natif est préparé et ses huit contrôles ciblés passent.
+Les premiers essais montrent un retard temporaire du pneu à la reprise de contact ; DIM-53d.3 reste ouvert.
+La page PDF 20 / A12 du manuel a été relue : l'entraxe principal–roulette est de 196,25 pouces.
+Les angles des rampes sont des conditions d'essai, sans valeur de réglage constructeur.
+Fermer chaque instance FlightGear créée pour un essai, y compris après une erreur.
+
+
+Point de contrôle DIM-53d.2 : sept rampes parcourues avec JSBSim, relevé à chaque image.
+La reprise de contact présente un retard sur l'ancien paquet ; les mesures distinguent les pertes de contact.
+Le relevé reste à moins de 15,36 m du centre de chaque rampe, loin de ses bords à 25 m.
+L'horloge est arrêtée avant chaque capture ; le lanceur ferme ensuite sa propre instance FlightGear.
+Les mesures brutes sont conservées dans `docs/validation/roulage-pentes-lot55.json`.
+
+
+Point de contrôle DIM-53d.3 : le pneu est actualisé à chaque image, au lieu d'un intervalle de 0,05 seconde.
+Sur les sept rampes, l'écart au calcul indépendant reste inférieur à 0,001 mm pendant les contacts mesurés.
+La roue revient à son repos visuel sans contact. Les 90 tests locaux et la reconstruction du tutoriel passent.
+Le résidu numérique ne mesure pas la fidélité d'un pneu réel. Les surfaces irrégulières restent à étudier.
+
+
+Point de contrôle DIM-53d.4 : [atelier 34](docs/construction/34-roulage-pentes.md) et [rapport du lot55](docs/validation/roulage-pentes-lot55.md).
+Les 34 contrôles natifs de pente, 24 de sol plat et 14 de verrière passent.
+Les captures publiées montrent le sol horizontal et les pentes longitudinales ; les vues latérales restent masquées.
+Les résultats latéraux sont numériques. Les surfaces irrégulières restent hors du périmètre vérifié.
+Le lanceur ferme chaque instance de test ; le quota relevé après DIM-53d.3 était de 96 % restant.
+
+
+#### Exécution EXT-47b/c — roues de bout d'aile, lot56
+
+Consulter le manuel avant de choisir les dimensions ou les angles des supports.
+Les photographies déterminent les formes visibles ; leurs mesures restent estimées en présence de perspective.
+
+- [x] **EXT-47b.1** Rechercher les installations de roues de bout d'aile dans le manuel ; relever les pages, références et cotes disponibles.
+- [x] **EXT-47b.2** Comparer les deux côtés et leurs supports aux photos ; séparer cotes constructeur, dimensions déduites et estimations.
+- [x] **EXT-47b.3** Construire les roues et leurs supports dans la recette géométrique ; commenter les repères en français et en anglais.
+- [x] **EXT-47b.4** Vérifier la symétrie utile, les dimensions et la reconstruction ; ne pas confondre les roues avec les anneaux visibles voisins.
+- [x] **EXT-47c.1** Comparer les deux côtés dans FlightGear avec des captures natives ; fermer chaque séance après le test.
+- [x] **EXT-47c.2** Ajouter l'atelier illustré, les références et les limites ; actualiser le ROADMAP et GitHub après vérification.
+
+DIM-53b recevra ensuite son propre plan pour raccorder les contacts physiques aux roues construites.
+Si le manuel ne fournit pas une cote, la nommer comme estimation avant toute construction.
+
+
+Clôture DIM-53d.5 : les commits du lot55 et la description de la PR sont publiés sur GitHub.
+Les exécutions 46824705243 et 46824696708 passent pour le commit a26fd57, en Python 3.11 et 3.13.
+Le manifeste du paquet final est vérifié ; ses 20 fichiers de simulation correspondent au paquet testé.
+La version reste 0.1.0-alpha.4 non publiée. Le travail se poursuit sur EXT-47b/c.
+
+
+Relevé EXT-47b.1 : [pages H18–H19 et nomenclature](docs/references/roues-aile-lot56.md).
+La boucle visible fait partie du ressort de l'ensemble 33208D-27.
+Les pages consultées ne donnent pas les dimensions ou l'angle du support ; les prochaines valeurs seront des estimations explicites.
+
+
+Relevé EXT-47b.2 : proportions photographiques et [paramètres estimés](docs/references/roues-aile-lot56.md#relevé-photographique-et-choix-de-maquette--ext-47b2).
+Les supports jaunes et bleus correspondent à des références différentes ; le lot retient le jaune de la photo de détail.
+Aucun diamètre ni angle n'est présenté comme une cote constructeur.
+
+
+Construction EXT-47b.3 : douze objets ajoutés pour les deux ensembles ; les 95 objets antérieurs restent identiques.
+La recette conserve la boucle de ressort continue, la jambe oblique, le support, le pneu, le moyeu et l'axe.
+Les commentaires nouveaux sont bilingues et renvoient aux limites dimensionnelles des pages H18–H19.
+La reconstruction du tutoriel réussit. Les contacts physiques restent ceux du lot55 à cette étape.
+
+
+### DIM-53b — Raccorder les nouvelles roues au sol
+
+Les 93 essais du lot56 révèlent deux échecs de contact au repos.
+La roue d'aile descend environ 0,316 m sous le sol avec les anciens points.
+Conserver ces tests et corriger le modèle physique avant publication.
+
+- [x] **DIM-53b.1** Rapprocher les contacts des roues construites ; consulter H18–H19 et distinguer les estimations.
+- [x] **DIM-53b.2** Corriger les deux contacts dans la recette ; expliquer les axes, unités et coefficients en français et en anglais.
+- [x] **DIM-53b.3** Vérifier les deux inclinaisons au repos et le roulage ; conserver les seuils de pénétration.
+- [x] **DIM-53b.4** Vérifier le rendu dans FlightGear, fermer la séance et ajouter les preuves au tutoriel.
+- [x] **DIM-53b.5** Reconstruire le paquet, exécuter les contrôles puis publier les commits sur GitHub.
+
+Les tests géométriques des roues vérifient la symétrie, les dimensions,
+la fermeture du pneu et la jonction avec l'aile. Le contact physique est traité dans DIM-53b.
+
+Contacts DIM-53b.1–3 : les trois essais de sol passent sans modifier leurs seuils.
+Les coordonnées et les coefficients restent des estimations ; H18–H19 ne les cotent pas.
+
+EXT-47c.1 : deux gros plans natifs vérifiés ; séance immobile sans physique, fermée après capture.
+Ils valident la visibilité des pièces, pas leur appui sur le terrain.
+
+Lot56 : 93 tests réussis, reconstruction fidèle et appui droit observé dans FlightGear.
+Le résidu théorique du pneu d’aile rigide est de 4,7 mm ; ressort visuel non animé.
+
+CODE-01.1 : [inventaire bilingue et ordre de révision](docs/developpement/revision-code.md).
+La révision complète et la traduction de tous les commentaires restent à réaliser.
+
+
+### CODE-01A — Banc d’essai du contact au sol
+
+- [x] **CODE-01A.1** Relire les unités, la durée, les conditions initiales et le calcul du dégagement ; consigner les limites.
+- [x] **CODE-01A.2** Commenter les fonctions et les calculs en français et en anglais ; refuser les durées et valeurs non valides.
+- [x] **CODE-01A.3** Vérifier le refus des entrées erronées et les essais physiques existants ; documenter puis envoyer le commit.
+
+Cette révision porte sur `tools/ground_bench.py`. Elle ne modifie pas les pièces ni les coefficients de vol.
+
+Contrôles GitHub du lot56 (11cc042) : réussis sur les deux exécutions.
+Paquet de l’essai natif au sol : manifeste vérifié.
+La révision CODE-01A ultérieure ne change pas le contenu de l’appareil.
+
+
+### CODE-01B — Lanceur des essais FlightGear
+
+- [x] **CODE-01B.1** Examiner le chargement, l’identité de la séance et la fermeture après erreur.
+- [x] **CODE-01B.2** Ajouter les commentaires français–anglais et vérifier l’identité avant toute commande.
+- [x] **CODE-01B.3** Tester l’échec du chargement, une séance étrangère et la fermeture forcée ; documenter les résultats.
+- [x] **CODE-01B.4** Exécuter un essai natif court, fermer la séance, puis publier le commit et ses preuves.
+
+Fichiers concernés : `tools/rolling_session.py` et ses tests. Les dimensions et les angles du planeur ne changent pas.
+
+
+### I18N-01A — Organisation des traductions et premiers guides
+
+- [x] **I18N-01A.1** Inventorier les fichiers de texte suivis et distinguer documentation, interface et outils.
+- [x] **I18N-01A.2** Définir les emplacements anglais et le suivi des sources traduites, sans doubler les recettes exécutées.
+- [x] **I18N-01A.3** Traduire intégralement INSTALL, CONTRIBUTING et VERSIONING ; ajouter les liens réciproques.
+- [x] **I18N-01A.4** Contrôler les liens locaux et détecter les traductions périmées ; tester ces contrôles.
+- [x] **I18N-01A.5** Vérifier les commandes conservées, documenter les limites et publier les commits.
+
+Les autres pages, l’interface et les illustrations annotées restent dans le plan I18N-01.
+Les fichiers techniques gardent leurs noms. Les recettes de construction françaises restent les sources exécutables pendant cette première étape.
+
+Organisation I18N : [règles et inventaire](docs/i18n/README.md). L’inventaire des fichiers précède la revue de chaque message et des images annotées.
+
+I18N-01A : INSTALL, CONTRIBUTING et VERSIONING traduits ; six tests contrôlent le suivi, les liens et les blocs de commandes.
+Les textes visibles de FlightGear et les autres pages restent à traduire.
+
+
+### CODE-01C — Lanceur du paquet installé
+
+- [x] **CODE-01C.1** Relire les empreintes, les ressources, les chemins et les arguments de lancement.
+- [x] **CODE-01C.2** Commenter les contrôles en français et en anglais ; refuser un mode inconnu ou un port non entier dans l’API Python.
+- [x] **CODE-01C.3** Tester les arguments refusés, le déplacement du paquet et les fichiers modifiés.
+- [x] **CODE-01C.4** Fabriquer un paquet neuf, vérifier ses chemins sans lancement et documenter les résultats avant publication.
+
+Les options de lancement valides et le modèle de l’appareil restent identiques. La validation native du lanceur d’essais demeure celle de CODE-01B.
+
+
+### I18N-01B — Glossaire et premier atelier anglais
+
+- [x] **I18N-01B.1** Revenir aux pages A12 et H18–H19 du manuel ; établir un premier glossaire avec les limites des termes.
+- [x] **I18N-01B.2** Traduire intégralement l’atelier35, ses légendes et ses textes alternatifs ; conserver les images natives et les commandes.
+- [x] **I18N-01B.3** Relier les deux langues, suivre la traduction dans le manifeste et vérifier la reconstruction française.
+- [x] **I18N-01B.4** Documenter ce qui reste à traduire et publier le lot vérifié.
+
+Cette traduction ne constitue pas un nouvel essai FlightGear ; elle décrit les preuves du lot56.
+
+I18N-01B : premier glossaire du train fondé sur A12 et H18–H19 ; atelier35 traduit avec schéma anglais.
+Le glossaire général et les autres ateliers restent à réaliser.
+
+
+### I18N-01C — Accueil complet dans les deux langues
+
+- [x] **I18N-01C.1** Distinguer l’état actuel des bilans historiques dans README, sans perdre les liens des anciens lots.
+- [x] **I18N-01C.2** Traduire README intégralement, y compris les légendes et les limites ; conserver les références de publication.
+- [x] **I18N-01C.3** Relier les accueils et contrôler leurs fichiers locaux ainsi que leur synchronisation.
+- [x] **I18N-01C.4** Publier les traductions vérifiées et consigner les pages encore françaises.
+
+
+### I18N-01D — Guide de rédaction anglais
+
+- [x] **I18N-01D.1** Traduire le guide complet et distinguer les règles françaises de leur adaptation anglaise.
+- [x] **I18N-01D.2** Conserver les références, l’exemple illustré et les limites ; relier les deux versions.
+- [x] **I18N-01D.3** Contrôler les liens, les commandes et le suivi ; publier le résultat relu.
+
+Cette étape traduit la politique du projet. Elle ne certifie pas les pages publiées ni le niveau de lecture du public.
+
+
+### CODE-01D — Contrôleur des sources et noms de fichiers
+
+- [x] **CODE-01D.1** Vérifier le traitement des chemins accentués, des fichiers suivis et des mentions DCO.
+- [x] **CODE-01D.2** Lire les chemins Git sans échappement et ajouter les explications françaises–anglaises.
+- [x] **CODE-01D.3** Reproduire le cas accentué dans un dépôt temporaire ; contrôler les sources réelles et les commits.
+- [x] **CODE-01D.4** Documenter le résultat, exécuter les tests utiles et publier le lot.
+
+Les données de l’appareil et les dimensions ne changent pas. Un nouvel essai graphique FlightGear n’est pas requis pour ce contrôleur.
+
+CODE-01D : 112 tests locaux réussis ; contrôles des sources, du formatage et des traductions réussis.
+
+
+### I18N-01E — Roulage en pente dans les deux langues
+
+- [x] **I18N-01E.1** Traduire l’atelier34 et le rapport du lot55 en conservant les mesures et leurs limites.
+- [x] **I18N-01E.2** Relire les images natives et la référence A12 ; conserver la commande exécutable sans modification.
+- [x] **I18N-01E.3** Relier les versions et leurs preuves ; vérifier les liens et les empreintes avant publication.
+
+Les essais du lot55 restent historiques. La traduction ne constitue pas une nouvelle validation de l’appareil actuel.
+
+
+### CODE-01E / I18N-01F — Fabrication du paquet et notices installées
+
+- [x] **CODE-01E.1** Relire la fabrication du paquet, les aperçus, les fichiers ajoutés et le manifeste.
+- [x] **CODE-01E.2** Commenter les décisions en français et en anglais ; conserver le refus d’écrasement.
+- [x] **I18N-01F.1** Fournir une notice anglaise complète et des liens entre les deux langues dans le paquet.
+- [x] **I18N-01F.2** Inclure la notice anglaise dans le manifeste et la protection contre l’écrasement.
+- [x] **CODE-01E.3** Vérifier un paquet neuf, ses deux notices et les contrôles existants ; documenter puis publier.
+
+Le paquet reste une préparation alpha.4. Aucune nouvelle publication de version n’est prévue.
+
+
+### I18N-01G — Aide et messages du lanceur
+
+- [x] **I18N-01G.1** Relever les messages propres au lanceur et les distinguer des erreurs de Python ou du système.
+- [x] **I18N-01G.2** Afficher les textes français et anglais côte à côte ; conserver les options et les chemins.
+- [x] **I18N-01G.3** Vérifier l’aide, le contrôle sans lancement et une erreur ; mettre à jour les notices et le bilan.
+
+Les messages produits par FlightGear, Python et le système ne sont pas traduits par ce lot.
+
+
+### CODE-01F — Reconstruction du tutoriel
+
+- [x] **CODE-01F.1** Examiner l’ordre des fragments, les chemins de sortie et la comparaison des recettes.
+- [x] **CODE-01F.2** Refuser les chemins qui sortent du dossier d’exercice avant toute écriture ; commenter les garanties et limites en français–anglais.
+- [x] **CODE-01F.3** Tester les chemins invalides, un dossier déjà présent et une reconstruction simple.
+- [x] **CODE-01F.4** Reconstruire le vrai tutoriel, documenter les résultats et publier le lot vérifié.
+
+Les blocs Python restent du code de projet exécuté volontairement. Le contrôle des chemins ne transforme pas ces recettes en code isolé.
+
+
+### I18N-01H — Conduite et responsables
+
+- [x] **I18N-01H.1** Traduire CODE_OF_CONDUCT et MAINTAINERS sans modifier les règles ou les responsabilités.
+- [x] **I18N-01H.2** Relier les pages et le parcours anglais ; conserver l’absence de canal confidentiel dédié.
+- [x] **I18N-01H.3** Vérifier les liens et les traductions suivies, puis publier.
+
+
+### I18N-01I — Architecture actuelle et repères
+
+- [x] **I18N-01I.1** Relire le chargement, les scripts et les unités dans les sources actuelles.
+- [x] **I18N-01I.2** Actualiser la page française et rédiger son équivalent anglais ; distinguer géométrie, paramètres de vol et cotes du manuel.
+- [x] **I18N-01I.3** Ajouter un schéma de fonctionnement, les liens de preuve et le suivi de traduction ; vérifier puis publier.
+
+Cette étape explique l’existant. Elle ne modifie pas les dimensions ni les coefficients aérodynamiques.
+
+Bilan de la reprise : [travaux, commits et preuves du 2 décembre](docs/developpement/session-2026-12-02.md).
+
+
+### I18N-01J — Sommaire du tutoriel
+
+- [x] **I18N-01J.1** Réparer les lignes séparées du tableau français et signaler les anciens nombres comme historiques.
+- [x] **I18N-01J.2** Traduire tout le sommaire, ses préparatifs et ses liens ; identifier les chapitres encore français.
+- [x] **I18N-01J.3** Conserver les commandes, vérifier les liens et le suivi, puis publier.
+
+
+### Point d’arrêt — quota demandé
+
+Le 2 décembre 2026, le compteur indique 25 % utilisés, soit 75 % restants.
+Arrêt des nouveaux travaux à ce seuil ; douze traductions suivies et 117 tests locaux réussis.
+Les séances FlightGear créées sont fermées ; aucun processus `fgfs` ne reste au contrôle.
+
+Reprise proposée : traduire le relevé dimensionnel A2/A12, poursuivre les autres ateliers et la révision des modules encore marqués « À réviser ».
+La silhouette de verrière reste à faire accepter. La version alpha.4 reste non publiée.
+
+
+### Priorité du 3 décembre 2026 — fidélité initiale et comparaison au manuel
+
+La fidélité du planeur reprend la priorité. La traduction générale passe au second plan ; les nouvelles explications restent bilingues.
+Seuil demandé pour cette reprise : arrêter les nouveaux travaux à 50 % de quota restant. Compteur initial : 100 % restants.
+
+### VIS-57 — Superposer le modèle au plan du manuel
+
+- [x] **VIS-57.1** Identifier la page et la vue du manuel ; vérifier les cotes utilisables et les limites du dessin numérisé.
+- [x] **VIS-57.2** Projeter le maillage FlightGear sans perspective ; consigner les repères, l’échelle uniforme et les transformations.
+- [x] **VIS-57.3** Produire la superposition et un détail de la verrière ; montrer aussi les vues séparées pour distinguer les contours.
+- [x] **VIS-57.4** Vérifier la reproductibilité et les alignements ; identifier les écarts sans présenter le dessin comme un relevé exact.
+- [x] **VIS-57.5** Documenter la méthode avec images FR/EN, publier les outils et les preuves ; utiliser les écarts pour prioriser les corrections.
+
+Une projection du maillage n’est pas une capture native. Les proportions du scan et la vue schématique doivent être contrôlées avant de déduire des dimensions.
+Ne pas déformer séparément la largeur et la hauteur pour forcer un accord.
+
+#### Précision sur le choix du plan / Drawing selection
+
+Privilégier le grand plan coté demandé par le mainteneur. Garder les schémas A1 et A12 comme comparaisons complémentaires.
+Le dessin C1, page PDF 52, montre le fuselage 33001-200 et ses stations longitudinales.
+C’est un candidat à confirmer : il décrit la structure tubulaire, pas le contour extérieur complet ni la verrière.
+Vérifier aussi son domaine d’application avant de transférer ses cotes au modèle.
+
+Prefer the large dimensioned drawing requested by the maintainer. Keep A1 and A12 as supplementary comparisons.
+Drawing C1, PDF page 52, shows fuselage assembly 33001-200 and its longitudinal stations.
+This candidate remains to be confirmed: it describes the tubular structure, not the complete outer skin or canopy.
+Check its aircraft applicability before transferring dimensions to the model.
+
+#### Référence confirmée / Confirmed reference
+
+Le mainteneur confirme A12 (page PDF 20) comme premier comparatif.
+Caler la projection sur les centres des roues, avec une seule échelle et une rotation.
+Consigner l’incertitude du pointage et l’assiette obtenue. Les hauteurs dessinées ne sont pas des cotes certifiées.
+C1 reste une référence complémentaire pour les stations de structure.
+
+The maintainer confirms A12 (PDF page 20) for the first comparison.
+Align the projection with both wheel centres using one uniform scale and one rotation.
+Record picking uncertainty and the resulting attitude. Drawn heights are not certified dimensions.
+C1 remains a supplementary source for structural stations.
+
+VIS-57 livré : atelier36 FR/EN, superposition A12, capture native 2024.1.7, 120 tests locaux réussis. Les corrections de forme restent à réaliser.
+VIS-57 delivered: FR/EN workshop36, A12 overlay, native 2024.1.7 capture, 120 passing local tests. Shape corrections remain pending.
+
+### VIS-58 — Corriger le profil confirmé / Correct the confirmed profile
+
+Référence visuelle confirmée : A12 ; recouper les détails avec les photos et H20–H22 pour le patin.
+Confirmed visual reference: A12; cross-check details against photographs and H20–H22 for the skid.
+
+- [ ] **VIS-58.1** Relever les contours et les deux stations des pilotes ; conserver longueur, envergure et distances du train cotées. / Trace contours and both pilot stations; retain dimensioned length, span and wheel spacing.
+- [ ] **VIS-58.2** Reprendre le nez, le seuil et le raccord arrière ; conserver les raccords fermés. / Revise nose, sill and rear fairing; preserve closed joins.
+- [x] **VIS-58.3** Remplacer le patin droit par une semelle courbe avec appuis ; contrôler dimensions, position et contacts. / Replace the straight skid with a curved shoe and supports; check dimensions, position and contacts.
+- [ ] **VIS-58.4** Revoir la verrière, son ouverture et la dérive ; vérifier les occupants avec les repères CG et les photos. / Review canopy, opening and fin; check occupants against CG references and photographs.
+- [ ] **VIS-58.5** Comparer avant/après, vérifier dans FlightGear, fermer les séances, documenter FR/EN et publier chaque étape. / Compare before/after, verify in FlightGear, close sessions, document FR/EN and publish each stage.
+
+Les dimensions tirées des pixels restent des estimations ; signaler les écarts avec les cotes écrites plutôt que de les masquer.
+Pixel-derived dimensions remain estimates; report discrepancies against written dimensions rather than hiding them.
+
+### DOC-59 — Clarifier la page d’accueil / Clarify the project home page
+
+Priorité secondaire après les corrections du modèle. / Secondary priority after model corrections.
+
+- [x] **DOC-59.1** Relire le guide de rédaction et vérifier l’état annoncé. / Review the writing guide and verify reported status.
+- [x] **DOC-59.2** Structurer le README français : but, état, démarrage, preuves, contribution. / Structure the French README: purpose, status, getting started, evidence, contribution.
+- [x] **DOC-59.3** Aligner la version anglaise et vérifier les liens et la traduction. / Align the English version and check links and translation.
+- [x] **DOC-59.4** Relire, consigner les limites, committer et publier. / Review, record limitations, commit and publish.
+
+DOC-59 : accueil FR/EN restructuré ; liens locaux et commandes contrôlés. Audit web et essai avec un débutant non réalisés.
+DOC-59: FR/EN home pages restructured; local links and commands checked. Web audit and beginner trial not performed.
+
+VIS-58 partiel : nez, seuil et patin corrigés ; atelier37 FR/EN, 122 tests locaux et 14 assertions natives réussis. Roulage cas2 vérifié. Raccord arrière, dérive et audit des stations des masses restent ouverts.
+Partial VIS-58: nose, sill and skid corrected; FR/EN workshop37, 122 local tests and 14 native assertions passed. Case2 rolling checked. Rear fairing, fin and mass-station audit remain open.
+
+#### VIS-58 suite — Raccord arrière et dérive / Rear fairing and fin
+
+- [x] **VIS-58.6** Examiner les pages de réglage, relever les angles cotés et distinguer dessin et mesures. / Review rigging pages, record dimensioned angles and distinguish sketches from measurements.
+- [x] **VIS-58.7** Corriger le profil arrière avec des jonctions continues ; contrôler la dérive et conserver les dimensions confirmées. / Correct the rear profile with continuous joins; check the fin and retain confirmed dimensions.
+- [x] **VIS-58.8** Régénérer la comparaison, vérifier les ouvertures et les occupants, documenter FR/EN et publier la nouvelle étape. / Regenerate the comparison, check openings and occupants, document FR/EN and publish the next stage.
+
+### DOC-60 — Appliquer les règles à toute la documentation / Apply the rules across documentation
+
+Référence complémentaire : GNU Rebuild The Sky, guide de rédaction consulté le 3 décembre 2026.
+Additional reference: GNU Rebuild The Sky writing guide, consulted on 3 December 2026.
+
+- [x] **DOC-60.1** Étendre le guide FR/EN : portée complète, WCAG AA et lecture 3.1.5 AAA, anglais STE, Diátaxis et limites ISO. / Extend the FR/EN guide: full scope, WCAG AA and 3.1.5 AAA reading support, STE English, Diátaxis and ISO limits.
+- [x] **DOC-60.2** Inventorier les manuels, README, guides, versions, formulaires, erreurs et aides ; distinguer révision et validation humaine. / Inventory manuals, READMEs, guides, releases, forms, errors and help; distinguish editorial review from human validation.
+- [x] **DOC-60.3** Réviser les accès prioritaires FR/EN et les formulaires GitHub ; préserver les commandes, preuves et licences. / Revise priority FR/EN entry points and GitHub forms; preserve commands, evidence and licences.
+- [ ] **DOC-60.4** Poursuivre les révisions par lots ; vérifier liens, libellés, traductions et parcours, puis publier les preuves disponibles. / Continue batch reviews; check links, labels, translations and workflows, then publish available evidence.
+- [ ] **DOC-60.5** Faire vérifier le clavier, le contraste, l’écran étroit et une activité par un débutant ; consigner les résultats réels. / Check keyboard access, contrast, narrow screens and a beginner activity; record actual results.
+
+L’objectif du tutoriel reste 10 ans. Aucun audit global WCAG, STE ou ISO n’est déclaré accompli.
+The tutorial target remains age 10. No complete WCAG, STE or ISO audit is claimed.
+
+DOC-60.1–.2 : guide FR/EN étendu, suivi et inventaire de candidats actualisés. Sources et traductions contrôlées ; audit publié et essai débutant non réalisés.
+DOC-60.1–.2: FR/EN guide extended, tracker and candidate inventory updated. Sources and translations checked; published-page audit and beginner trial not performed.
+
+DOC-60.3 : accès manuel FR/EN et dépannage ajoutés ; README et trois formulaires GitHub relus. Contrôles sources, traductions et liens locaux réussis. Rendu des formulaires et essai clavier non réalisés.
+DOC-60.3: FR/EN manual entry points and troubleshooting added; READMEs and three GitHub forms reviewed. Source, translation and local-link checks passed. Form rendering and keyboard trial not performed.
+
+DOC-60.4, premier passage : INSTALL FR/EN révisés, commandes conservées et libellés comparés aux sources. Relecture des liens et traductions réussie ; aucun nouvel essai de lancement ni essai débutant. Les autres supports restent à réviser.
+DOC-60.4, first pass: INSTALL FR/EN revised, commands preserved and labels compared with sources. Link and translation review passed; no new launch test or beginner trial. Other content remains to be reviewed.
+
+### DOC-61 — Introduire le manuel DITA 1.3 / Introduce the DITA 1.3 manual
+
+Conserver les pages Markdown existantes. Diátaxis organise les besoins ; DITA fournit des types de sujets XML et des cartes de publication.
+Retain existing Markdown pages. Diátaxis organizes needs; DITA supplies XML topic types and publication maps.
+
+- [x] **DOC-61.1** Consulter la spécification officielle OASIS DITA 1.3 et les grammaires ; consigner édition, provenance et empreintes. / Consult the official OASIS DITA 1.3 specification and grammars; record edition, provenance and fingerprints.
+- [x] **DOC-61.2** Créer des cartes FR/EN et les premiers sujets concept, tâche et référence pour accéder au manuel et préparer un paquet. / Create FR/EN maps and initial concept, task and reference topics for manual navigation and package preparation.
+- [x] **DOC-61.3** Valider les fichiers avec les DTD officielles et contrôler liens, langues et commandes ; distinguer validation XML et qualité éditoriale. / Validate files against official DTDs and check links, languages and commands; distinguish XML validation from editorial quality.
+- [x] **DOC-61.4** Documenter la reconstruction, les limites et la migration progressive ; actualiser le guide, les accès et l’inventaire. / Document reproduction, limitations and progressive migration; update the guide, entry points and inventory.
+- [ ] **DOC-61.5** Étendre ensuite les sujets sans tronquer les traductions et vérifier une publication accessible avec un lecteur. / Then extend topics without truncating translations and check an accessible publication with a reader.
+
+Un fichier Markdown ne devient pas conforme DITA par sa seule organisation. Les audits d’accessibilité et de compréhension restent distincts.
+A Markdown file does not become DITA-conformant through organization alone. Accessibility and comprehension audits remain separate.
+
+DOC-61.1–4 : dix fichiers XML, cinq paires FR/EN acceptées par les DTD officielles intactes. Deux cas invalides sont refusés. La conversion complète, la publication et les essais lecteurs restent ouverts.
+DOC-61.1–4: ten XML files, five FR/EN pairs accepted by unchanged official DTDs. Two invalid cases are rejected. Complete conversion, publication and reader trials remain open.
+
+VIS-58.6–8 : candidat alpha.6 et atelier38 FR/EN vérifiés ; angle visuel estimé, incidence constructeur non confirmée. Acceptation visuelle et audit des masses restent ouverts.
+VIS-58.6–8: alpha.6 candidate and FR/EN workshop38 checked; estimated visual angle, manufacturer incidence unconfirmed. Visual acceptance and mass audit remain open.
+
+### VIS-62 — Reprendre le nez et la courbe de verrière / Revise nose and canopy curve
+
+Priorité confirmée par le mainteneur : le nez et la verrière restent incorrects. Ne pas clôturer leur acceptation visuelle.
+Maintainer priority: nose and canopy remain incorrect. Do not close visual acceptance.
+
+- [x] **VIS-62.1** Relever le contour A12 au calage inchangé ; comparer les photos et distinguer silhouette et cotes. / Trace A12 with unchanged alignment; compare photographs and distinguish outline from dimensions.
+- [x] **VIS-62.2** Corriger ensemble le nez, le raccord transparent et la courbe de verrière ; conserver une jonction fermée. / Correct nose, glazing junction and canopy curve together; preserve a closed join.
+- [x] **VIS-62.3** Vérifier les cadres, les occupants et toute la course d’ouverture dans FlightGear ; fermer les séances. / Check frames, occupants and full opening travel in FlightGear; close sessions.
+- [x] **VIS-62.4** Publier une comparaison avant/après, les limites et le tutoriel FR/EN ; versionner et commiter. / Publish before/after comparison, limitations and FR/EN tutorial; version and commit.
+
+VIS-62 : candidat alpha.7, coque fermée et poignée distincte ; 122 tests et 14 contrôles natifs réussis. Forme finale et dimensions de poignée à valider.
+VIS-62: alpha.7 candidate, closed shell and separate handle; 122 tests and 14 native checks passed. Final shape and handle dimensions remain subject to validation.
+
+### VIS-63 — Trois retouches annotées / Three annotated corrections
+
+- [x] **VIS-63.1** Relever les contours supérieur et inférieur du nez ainsi que le raccord verrière–aile sur A12. / Trace upper and lower nose contours and the canopy–wing join on A12.
+- [x] **VIS-63.2** Corriger localement les trois écarts ; garder les roues et le calage inchangés. / Correct the three local differences; retain wheel positions and alignment.
+- [x] **VIS-63.3** Vérifier le maillage et l’ouverture dans FlightGear ; fermer la séance et documenter FR/EN avec images. / Check mesh and opening in FlightGear; close the session and document FR/EN with images.
+- [x] **VIS-63.4** Versionner, commiter et publier le candidat sans déclarer une acceptation visuelle acquise. / Version, commit and publish the candidate without claiming visual acceptance.
+
+### DOC-64 — Publier le premier manuel PDF / Publish the initial PDF manual
+
+Le PDF couvre les premiers sujets DITA. Les ateliers restent accessibles par liens ; leur conversion complète reste ouverte.
+The PDF covers the initial DITA topics. Workshops remain available through links; their complete conversion remains open.
+
+- [x] **DOC-64.1** Relever les outils TeX disponibles et choisir une chaîne sans installation inutile. / Inspect available TeX tools and choose a build without unnecessary installation.
+- [x] **DOC-64.2** Générer des sources LaTeX FR/EN depuis les cartes DITA, avec navigation, liens et périmètre explicite. / Generate FR/EN LaTeX sources from DITA maps, with navigation, links and explicit scope.
+- [x] **DOC-64.3** Compiler les PDF et vérifier chaque page, les commandes, les liens et les caractères. / Compile PDFs and check every page, commands, links and characters.
+- [x] **DOC-64.4** Livrer PDF, sources et recette reproductible ; documenter les limites d’accessibilité sans conformité non vérifiée. / Deliver PDFs, sources and a reproducible build; document accessibility limits without unverified compliance claims.
+
+La validation DITA ne certifie pas le PDF. Un audit PDF/UA et des essais lecteurs restent distincts.
+DITA validation does not certify the PDF. A PDF/UA audit and reader trials remain separate.
+
+- [x] **VIS-63.5** Intégrer les trois nouvelles annotations : jonction derrière le patin et deux portions du ventre ; conserver train et semelle. / Apply the three new annotations: junction behind the skid and two belly sections; retain gear and shoe.
+
+VIS-63 : candidat alpha.8 vérifié, atelier40 FR/EN ; 122 tests et 14 contrôles natifs réussis. Six zones retouchées, acceptation visuelle encore ouverte.
+VIS-63: alpha.8 candidate checked, FR/EN workshop40; 122 tests and 14 native checks passed. Six adjusted areas, visual acceptance still open.
+
+DOC-64 : PDF FR/EN de cinq pages produits depuis les quatre sujets DITA avec XeLaTeX existant. Pages, texte extrait et liens vérifiés. Les ateliers restent liés ; PDF non balisés et audit d’accessibilité non réalisé.
+DOC-64: five-page FR/EN PDFs produced from four DITA topics with existing XeLaTeX. Pages, extracted text and links checked. Workshops remain linked; PDFs are untagged and accessibility was not audited.
+
+### VIS-65 — Gouvernail de direction distinct / Separate rudder
+
+- [ ] **VIS-65.1** Examiner G1 et A2 du manuel ; distinguer contour estimé, axe de maquette et débattement publié. / Review manual G1 and A2; distinguish estimated outline, model hinge axis and published travel.
+- [ ] **VIS-65.2** Séparer dérive et gouvernail avec partie supérieure avancée ; conserver le contour au neutre. / Separate fin and rudder with an upper balance horn; preserve the neutral outline.
+- [ ] **VIS-65.3** Relier la rotation visuelle à la position effective de direction ; synchroniser peinture et grille. / Link visual rotation to effective rudder position; synchronize paint and grid.
+- [ ] **VIS-65.4** Vérifier la conservation des surfaces, le sens de rotation et les trois positions dans FlightGear. / Check surface preservation, rotation direction and three positions in FlightGear.
+- [ ] **VIS-65.5** Documenter FR/EN avec images, versionner, fermer la séance et publier. / Document FR/EN with images, version, close the session and publish.
+
+Portée : les coefficients et butées du modèle de vol restent inchangés dans cette étape visuelle. La différence avec les 30 degrés publiés reste explicite.
+Scope: flight-model coefficients and stops remain unchanged in this visual stage. The difference from the published 30 degrees stays explicit.
+
+### VIS-66 — Comparaisons complémentaires / Additional comparison views
+
+Demande du mainteneur : appliquer le même exercice aux vues de dessus, de dessous et de face.
+Maintainer request: apply the same comparison exercise to top, bottom and front views.
+
+- [ ] **VIS-66.1** Inventorier les dessins du manuel pour chaque vue ; relever page, échelle, cotes et pièces visibles. Signaler les vues absentes. / Inventory manual drawings for each view; record page, scale, dimensions and visible parts. Identify missing views.
+- [ ] **VIS-66.2** Définir les repères de calage indépendants et leur incertitude ; employer une échelle uniforme sans déformation du dessin. / Define independent alignment anchors and uncertainty; use uniform scale without deforming the drawing.
+- [ ] **VIS-66.3** Produire les superpositions dessus, dessous et face à partir des projections orthographiques du maillage. / Produce top, bottom and front overlays from orthographic mesh projections.
+- [ ] **VIS-66.4** Vérifier largeurs, ailes, empennages, haubans et train ; distinguer contour, épaisseur et éléments cachés. / Check widths, wings, tail, struts and gear; distinguish outline, thickness and hidden parts.
+- [ ] **VIS-66.5** Corriger par étapes, comparer dans FlightGear et documenter FR/EN avec images et limites ; versionner et commiter. / Correct in stages, compare in FlightGear and document FR/EN with images and limitations; version and commit.
+
+### DOC-66 — Lire le README en deux niveaux / Read the README in two layers
+
+- [x] **DOC-66.1** Placer mission, périmètre, gratuité, licence et aperçu en tête ; viser une compréhension en moins de 30 secondes. / Put mission, scope, free access, licence and preview first; target understanding within 30 seconds.
+- [x] **DOC-66.2** Séparer fonctions présentes, travaux prévus, prérequis connus et limites ; distinguer candidat vérifié et travail en cours. / Separate available features, planned work, known requirements and limits; distinguish checked candidate from ongoing work.
+- [x] **DOC-66.3** Donner un démarrage copiable, puis les guides détaillés et canaux existants ; conserver les preuves historiques. / Provide a copyable start, then detailed guides and existing channels; retain historical evidence.
+- [x] **DOC-66.4** Vérifier les commandes, liens, repères et traductions FR/EN ; consigner les limites de la relecture. / Check commands, links, anchors and FR/EN translations; record review limits.
+
+La lecture en 30 secondes est un objectif de présentation, pas un résultat chronométré avec un lecteur.
+The 30-second reading target is a presentation goal, not a timed reader-test result.
+
+DOC-66 : README FR/EN réorganisés ; licence et aperçu en tête, états et prérequis distingués. Commandes conservées, liens locaux et ancres vérifiés. Lecture chronométrée et audit du rendu publié non réalisés.
+DOC-66: FR/EN READMEs reorganized; licence and preview first, states and requirements separated. Commands preserved, local links and anchors checked. Timed reading and published-render audit not performed.
+
+### PUB-67 — Mettre à jour main / Update main
+
+- [ ] Corriger la mise en forme du test de roue d’aile. / Fix wing-tip test formatting.
+- [ ] Vérifier les contrôles GitHub sur les deux versions Python. / Check GitHub validation on both Python versions.
+- [ ] Intégrer la proposition dans main et vérifier le commit distant. / Merge the proposal into main and verify the remote commit.
+
+Les corrections locales VIS-65 restent en préparation. / Local VIS-65 changes remain in preparation.

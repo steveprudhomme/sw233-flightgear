@@ -157,69 +157,103 @@ from math import cos, exp, pi, sin
 
 # x, lower half-width, lower centre, lower height, rim half-width, sill.
 # Model estimates. A smaller sampling interval is not increased measurement accuracy.
+# FR : Profil A12 accepté ; cotes longitudinales conservées, hauteurs estimées.
+# EN: Accepted A12 profile; longitudinal dimensions retained, heights estimated.
 HULL = [
-    (0, 0.008, -0.12, 0.008, 0.008, -0.12),
-    (0.04, 0.105, -0.15, 0.11, 0.08, -0.03),
-    (0.10, 0.165, -0.20, 0.15, 0.13, 0.035),
-    (0.22, 0.25, -0.22, 0.20, 0.20, 0.09),
-    (0.50, 0.35, -0.25, 0.28, 0.30, 0.12),
-    (0.70, 0.40, -0.26, 0.30, 0.36, 0.12),
-    (0.91, 0.425, -0.27, 0.32, 0.397, 0.12),
-    (1.55, 0.465, -0.27, 0.35, 0.43, 0.12),
-    (2.13, 0.47, -0.27, 0.36, 0.44, 0.13),
-    (2.78, 0.43, -0.24, 0.34, 0.39, 0.13),
-    (3.16, 0.39, -0.21, 0.32, 0.34, 0.13),
-    (3.25, 0.38, -0.20, 0.32, 0.33, 0.12),
+    (0, 0.008, -0.02, 0.008, 0.008, -0.02),
+    (0.04, 0.070, -0.04, 0.05, 0.065, 0.02),
+    (0.10, 0.130, -0.07, 0.095, 0.12, 0.045),
+    (0.22, 0.22, -0.12, 0.15, 0.20, 0.12),
+    (0.50, 0.33, -0.18, 0.22, 0.30, 0.22),
+    (0.70, 0.38, -0.19, 0.24, 0.36, 0.26),
+    (0.95, 0.43, -0.22, 0.25, 0.40, 0.28),
+    (1.55, 0.465, -0.27, 0.35, 0.43, 0.245),
+    (2.13, 0.47, -0.29, 0.40, 0.44, 0.22),
+    (2.78, 0.43, -0.24, 0.37, 0.39, 0.19),
+    (3.16, 0.39, -0.21, 0.34, 0.34, 0.15),
+    (3.25, 0.38, -0.20, 0.34, 0.33, 0.14),
     (5, 0.21, -0.12, 0.22, 0.18, 0.10),
     (7.61, 0.065, -0.03, 0.105, 0.05, 0.075),
 ]
 # x, height above rim, aft lean of crown. Estimated silhouette, not surveyed dimensions.
 NOSE = [
     (0, 0.008, 0),
-    (0.04, 0.04, 0),
-    (0.10, 0.07, 0),
-    (0.22, 0.13, 0),
-    (0.50, 0.16, 0),
-    (0.70, 0.14, 0),
+    (0.04, 0.025, 0),
+    (0.10, 0.015, 0),
+    (0.22, 0.020, 0),
+    (0.50, 0.065, 0),
+    (0.70, 0.090, 0),
+    (0.95, 0.145, 0),
 ]
 CANOPY = [
-    (0.70, 0.14, 0),
-    (0.91, 0.37, 0.05),
-    (1.25, 0.52, 0.10),
-    (1.55, 0.56, 0.14),
+    (0.95, 0.145, 0),
+    (1.25, 0.52, 0),
+    (1.55, 0.56, 0),
     (2.13, 0.58, 0),
     (2.78, 0.57, 0),
     (3.16, 0.54, 0),
 ]
-FAIRING = [(3.16, 0.54, 0), (3.56, 0.50, 0), (4.20, 0.25, 0), (5, 0, 0)]
-CABIN_START = 0.70
-CABIN_END = 3.16
+FAIRING = [(2.49, 0.57, 0), (3.514, 0.50, 0), (4.20, 0.25, 0), (5, 0, 0)]
+CABIN_START = 0.95
+CABIN_END = 2.49
 FRAME_MATERIAL = 14
 DIVISIONS = 32
-ROOT_Y, ROOT_X, ROOT_CHORD, ROOT_Z = 0.44, 1.99, 1.57, 0.74
+ROOT_Y, ROOT_X, ROOT_CHORD, ROOT_Z = 0.44, 1.99, 1.524, 0.74
 WING_PROFILE = ((0, 0), (0.09, 0.054), (0.3, 0.072), (0.72, 0.040),
                 (1, 0.002), (0.68, -0.028), (0.19, -0.038))
 
 
+# FR : Inclinaison VIS-58 estimée sur A12 dans les axes de maquette.
+# EN: VIS-58 inclination estimated from A12 in model axes.
+# FR : Ce n'est pas une incidence constructeur ni un paramètre aérodynamique.
+# EN: This is not a manufacturer incidence or an aerodynamic parameter.
+WING_VISUAL_ANGLE = 10 * pi / 180
+
+
+def wing_point(point):
+    """FR : Tourner rigidement autour du bord avant central ; conserver les distances.
+    EN: Rotate rigidly about the central leading edge; preserve distances.
+    """
+    x, y, z = point
+    dx, dz = x - ROOT_X, z - ROOT_Z
+    c, s = cos(WING_VISUAL_ANGLE), sin(WING_VISUAL_ANGLE)
+    return ROOT_X + c*dx + s*dz, y, ROOT_Z - s*dx + c*dz
+
+
+ROOT_TOP = tuple(wing_point((ROOT_X + ROOT_CHORD*f, ROOT_Y, ROOT_Z + ROOT_CHORD*h))
+                 for f, h in WING_PROFILE[:5])
+ROOT_AFT = ROOT_TOP[-1][0]
+
+
 def wing_roof(x):
-    """Same piecewise-linear top contour as the current wing root, not an airfoil claim."""
-    f = max(0, min(1, (x - ROOT_X) / ROOT_CHORD))
-    for (a, za), (b, zb) in zip(WING_PROFILE[:4], WING_PROFILE[1:5]):
-        if f <= b:
-            return ROOT_Z + ROOT_CHORD * (za + (zb - za) * (f - a) / (b - a))
-    return ROOT_Z + ROOT_CHORD * 0.002
+    """FR : Interpoler le toit sur le profil tourné de l'aile.
+    EN: Interpolate the roof along the rotated wing profile.
+    """
+    for a, b in zip(ROOT_TOP, ROOT_TOP[1:]):
+        if x <= b[0]:
+            t = max(0, min(1, (x-a[0])/(b[0]-a[0])))
+            return a[2] + t*(b[2]-a[2])
+    return ROOT_TOP[-1][2]
+
+
+def roof_rise(x):
+    """FR : Bomber le vitrage central sans déplacer le bord de l'aile.
+    EN: Raise central glazing without moving the wing edge.
+    """
+    blend = max(0, min(1, (x - ROOT_X) / (ROOT_AFT - ROOT_X)))
+    return 0.065 * (1 - blend) + 0.018 * blend
 
 
 def root_fit(x, ring, rim, sill):
     """Blend the front fixed panes into a roof touching both wing-root upper edges."""
     blend = min(1, max(0, (x - 1.55) / (ROOT_X - 1.55)),
-                max(0, (4.20 - x) / (4.20 - (ROOT_X + ROOT_CHORD))))
+                max(0, (4.20 - x) / (4.20 - ROOT_AFT)))
     blend = blend * blend * (3 - 2 * blend)
     result = []
     for i, (px, y, z) in enumerate(ring):
         if 8 <= i <= 24:
             ny = ROOT_Y * cos(i * pi / DIVISIONS) / cos(pi / 4)
-            nz = wing_roof(x) + 0.018 * (1 - (ny / ROOT_Y) ** 2)
+            nz = wing_roof(x) + roof_rise(x) * (1 - (ny / ROOT_Y) ** 2)
         else:
             t = min(i, DIVISIONS - i) / 8
             ny = (rim * (1 - t) + ROOT_Y * t) * (1 if i < 8 else -1)
@@ -231,25 +265,25 @@ def root_fit(x, ring, rim, sill):
 
 def rear_back_x(y, z):
     # Recesses for the torso, shoulders and head; estimated from DET-02/06.
-    return (2.57 + 0.045 * exp(-(y / 0.22) ** 4 - ((z - 0.10) / 0.30) ** 4)
+    return (2.42 + 0.045 * exp(-(y / 0.22) ** 4 - ((z - 0.10) / 0.30) ** 4)
             + 0.065 * exp(-(y / 0.13) ** 4 - ((z - 0.57) / 0.18) ** 4))
 
 
 def build_root_details(poly, rod):
-    stations = sorted({ROOT_X + ROOT_CHORD * i / 48 for i in range(49)}
-                      | {ROOT_X + ROOT_CHORD * f for f, _ in WING_PROFILE[:5]})
+    stations = sorted({ROOT_X + (ROOT_AFT-ROOT_X) * i / 48 for i in range(49)}
+                      | {p[0] for p in ROOT_TOP})
     for side in (-1, 1):
         # Grey root end cap, visible from inside the cabin, never a yellow open cut.
-        ring = [(ROOT_X + ROOT_CHORD * f, side * ROOT_Y, ROOT_Z + ROOT_CHORD * h)
+        ring = [wing_point((ROOT_X + ROOT_CHORD * f, side * ROOT_Y, ROOT_Z + ROOT_CHORD * h))
                 for f, h in WING_PROFILE]
-        center = (ROOT_X + ROOT_CHORD * 0.40, side * ROOT_Y, ROOT_Z)
+        center = wing_point((ROOT_X + ROOT_CHORD * 0.40, side * ROOT_Y, ROOT_Z))
         for a, b in zip(ring, ring[1:] + ring[:1]):
             poly('habillage-racine' + str(side), 15, center,
                  *( (b, a) if side < 0 else (a, b) ))
         # A narrow blue cover follows the exact upper-root contour.
         for a, b in zip(stations, stations[1:]):
             def edge(x, y):
-                return (x, side * y, wing_roof(x) + 0.018 * (1 - (y / ROOT_Y) ** 2) + 0.001)
+                return (x, side * y, wing_roof(x) + roof_rise(x) * (1 - (y / ROOT_Y) ** 2) + 0.001)
             poly('jonction-bleue' + str(side), FRAME_MATERIAL,
                  edge(a, ROOT_Y), edge(b, ROOT_Y), edge(b, ROOT_Y - 0.026),
                  edge(a, ROOT_Y - 0.026))
@@ -258,7 +292,7 @@ def build_root_details(poly, rod):
     def point(y, z):
         x = rear_back_x(y, z)
         if z > 0.70:
-            roof = wing_roof(x) + 0.018 * (1 - (y / ROOT_Y) ** 2) - 0.004
+            roof = wing_roof(x) + roof_rise(x) * (1 - (y / ROOT_Y) ** 2) - 0.004
             z += (z - 0.70) / 0.12 * (roof - 0.82)
         return (x, y, z)
     for a, b in zip(ys, ys[1:]):
@@ -276,7 +310,7 @@ def build_root_details(poly, rod):
     # Dark recess, not a claimed reproduction of the hidden belt anchor.
     poly('passage-sangle-demi-lune', 3,
          *[(rear_back_x(y, z) + 0.008, y, z) for y, z in arc])
-    strap = [(2.61, 0.215), (2.58, 0.16), (2.53, 0.06), (2.48, -0.10)]
+    strap = [(2.46, 0.215), (2.43, 0.16), (2.38, 0.06), (2.33, -0.10)]
     for (x, z), (nx, nz) in zip(strap, strap[1:]):
         poly('sangle-dossier-arriere', 8,
              (x, -0.023, z), (x, 0.023, z), (nx, 0.023, nz), (nx, -0.023, nz))
@@ -284,16 +318,17 @@ def build_root_details(poly, rod):
     cx, cz, radius = 2.23, 0.755, 0.032
     circle = [(cx + radius * cos(i * pi / 20), -ROOT_Y + 0.002,
                cz + radius * sin(i * pi / 20)) for i in range(40)]
+    circle = [wing_point(p) for p in circle]
     poly('ouverture-racine-gauche', 3, *circle)
     for a, b in zip(circle, circle[1:] + circle[:1]):
         rod('bord-ouverture-gauche', 15, a, b, 0.003)
     for i in range(-3, 4):
         v = i * 0.007
         reach = (radius * radius - v * v) ** 0.5
-        rod('grille-racine-gauche', 2, (cx - reach, -ROOT_Y + 0.004, cz + v),
-            (cx + reach, -ROOT_Y + 0.004, cz + v), 0.001)
-        rod('grille-racine-gauche', 2, (cx + v, -ROOT_Y + 0.004, cz - reach),
-            (cx + v, -ROOT_Y + 0.004, cz + reach), 0.001)
+        rod('grille-racine-gauche', 2, wing_point((cx - reach, -ROOT_Y + 0.004, cz + v)),
+            wing_point((cx + reach, -ROOT_Y + 0.004, cz + v)), 0.001)
+        rod('grille-racine-gauche', 2, wing_point((cx + v, -ROOT_Y + 0.004, cz - reach)),
+            wing_point((cx + v, -ROOT_Y + 0.004, cz + reach)), 0.001)
     for y in (-0.29, 0.29):
         for z in (-0.14, 0.77):
             x = rear_back_x(y, z)
@@ -323,7 +358,8 @@ def interpolate(rows, x, column):
 
 def build_enclosure(poly, rod):
     knots = sorted({r[0] for rows in (HULL, NOSE, CANOPY, FAIRING) for r in rows}
-                   | {ROOT_X + ROOT_CHORD * f for f, _ in WING_PROFILE[:5]})
+                   | {p[0] for p in ROOT_TOP})
+    knots = sorted({round(x, 8) for x in knots})
     xs = []
     for a, b in zip(knots, knots[1:]):
         count = max(1, round((b - a) / 0.065)) if a < 5 else 1
@@ -373,6 +409,48 @@ def build_enclosure(poly, rod):
         )
         if x > 1.55:
             upper[-1] = root_fit(x, upper[-1], rim, sill)
+        if CABIN_START < x < ROOT_X:
+            # FR : Relevé A12 estimé ; la petite bulle se place près de l'aile.
+            # EN: Estimated A12 tracing; the small crown bulge sits near the wing.
+            # FR : Sans décalage longitudinal caché du sommet de chaque section.
+            # EN: No hidden longitudinal shift of each section crown.
+            crowns = [(CABIN_START, 0.425), (1.075, 0.562), (1.26, 0.659),
+                      (1.51, 0.744), (1.76, 0.800), (1.87, 0.815),
+                      (ROOT_X, wing_roof(ROOT_X) + roof_rise(ROOT_X))]
+            crown = interpolate(crowns, x, 1)
+            delta = crown - upper[-1][DIVISIONS // 2][2]
+            upper[-1] = [(px, y, z + delta * sin(i * pi / DIVISIONS))
+                         for i, (px, y, z) in enumerate(upper[-1])]
+        if x >= ROOT_AFT - 1e-8:
+            # Straight aft silhouette; retain the section shape and its sill edges.
+            start = ROOT_AFT
+            start_z = wing_roof(start) + 0.018
+            end_x, end_z = HULL[-1][0], HULL[-1][5]
+            crown = start_z + (end_z - start_z) * (x - start) / (end_x - start)
+            old_height = upper[-1][DIVISIONS // 2][2] - sill
+            upper[-1] = [
+                (px, y, sill + (crown - sill) *
+                 ((pz - sill) / old_height if old_height > 1e-8
+                  else sin(i * pi / DIVISIONS)))
+                for i, (px, y, pz) in enumerate(upper[-1])]
+        # Inclined rear rim: the sill is forward of the roof junction.
+        if CABIN_START < x < CABIN_END:
+            span = ROOT_X - CABIN_START if x <= ROOT_X else CABIN_END - ROOT_X
+            t = (x - CABIN_START) / span if x <= ROOT_X else (CABIN_END - x) / span
+            shift = 0.15 * (t * t * (3 - 2 * t))
+            lower[-1] = [(px - shift, y, z) for px, y, z in lower[-1]]
+            upper[-1] = [(px - shift * max(0, 1 - min(i, DIVISIONS - i) / 8), y, z)
+                         for i, (px, y, z) in enumerate(upper[-1])]
+    # FR : Fermer la coque avant la poignée distincte, estimée sur A12 et les photos.
+    # EN: Close the shell behind the separate handle, estimated from A12 and photos.
+    # FR : Atténuer le recul vers le pare-brise ; conserver son raccord et les roues.
+    # EN: Fade the setback toward the windscreen; retain its join and wheel positions.
+    for k, x in enumerate(xs):
+        if x < CABIN_START:
+            shift = 0.174 * (1 - x / CABIN_START) ** 2
+            lower[k] = [(px + shift, y, z) for px, y, z in lower[k]]
+            upper[k] = [(px + shift, y, z) for px, y, z in upper[k]]
+    rod("poignee-nez", 9, (0, 0, -0.02), (0.20, 0, -0.02), 0.012)
     for k, (a, b) in enumerate(zip(lower, lower[1:])):
         for j in range(len(a) - 1):
             poly("fuselage", 0, a[j], a[j + 1], b[j + 1], b[j])
@@ -385,7 +463,7 @@ def build_enclosure(poly, rod):
                 name = "raccord-arriere"
             elif front or not cabin:
                 name = "fuselage"
-            elif xs[k] < 1.55:
+            elif xs[k] < ROOT_X:
                 name = "pare-brise"
             elif j < 8:
                 name = "vitrage-droit"
@@ -411,39 +489,42 @@ def build_enclosure(poly, rod):
 
     for k in cabin_ids[:-1]:
         for j in (0, DIVISIONS):
-            trim("bordures-cockpit", upper[k][j], upper[k + 1][j], 0.014, xs[k] < 1.55)
-    for x in (CABIN_START, 1.55, 2.13, CABIN_END):
+            trim("bordures-cockpit", upper[k][j], upper[k + 1][j], 0.014, xs[k] < ROOT_X)
+    for x in (CABIN_START, ROOT_X, CABIN_END):
         k = min(range(len(xs)), key=lambda i: abs(xs[i] - x))
         for a, b in zip(upper[k], upper[k][1:]):
-            trim("arceaux", a, b, 0.014, x <= 1.55)
+            trim("arceaux", a, b, 0.014, x <= ROOT_X)
         for p in upper[k][::4]:
             rod(
-                "vis-mobiles" if x <= 1.55 else "fixations-cadres",
+                "vis-mobiles" if x <= ROOT_X else "fixations-cadres",
                 9,
                 (p[0] + 0.012, p[1], p[2]),
                 (p[0] + 0.019, p[1], p[2]),
                 0.0035,
             )
     for k in cabin_ids[:-1]:
-        if xs[k] >= 1.55:
+        if xs[k] >= ROOT_X:
             for j in (8, 24):
                 rod("longerons-verriere", FRAME_MATERIAL, upper[k][j], upper[k + 1][j], 0.010)
     # Right-hand latch; the moving group carries it with the front canopy.
     latch = [
-        (1.44, 0.445, 0.145),
-        (1.46, 0.472, 0.17),
-        (1.54, 0.472, 0.17),
-        (1.56, 0.445, 0.145),
+        (1.44, 0.445, 0.270),
+        (1.46, 0.472, 0.295),
+        (1.54, 0.472, 0.290),
+        (1.56, 0.445, 0.265),
     ]
     for a, b in zip(latch, latch[1:]):
         rod("poignee-verriere", 11, a, b, 0.006)
-    # Two estimated hinge barrels on the left rim, aligned with the animation axis.
-    for x in (0.83, 1.43):
-        y = -0.36 - (x - 0.70) * 0.07 / 0.85
-        rod("charnieres-fixes", 9, (x - 0.025, y, 0.12),
-            (x + 0.025, y - 0.05 * 0.07 / 0.85, 0.12), 0.012)
+    # FR : Deux charnières sur le nouvel axe incliné du seuil gauche.
+    # EN: Two hinges on the revised sloping left-sill axis.
+    for x in (1.02, 1.78):
+        def hinge(px):
+            t = (px - 0.95) / 0.89
+            return (px, -0.40 - 0.04 * t, 0.28 - 0.06 * t)
+        rod("charnieres-fixes", 9, hinge(x - 0.025), hinge(x + 0.025), 0.012)
     for side in (-1, 1):
-        selected = [row for row in HULL if 1.55 <= row[0] <= 2.78]
+        selected = [(x, *[interpolate(HULL, x, i) for i in range(1, 6)])
+                    for x in (ROOT_X - 0.15, 2.13, CABIN_END)]
         line = [
             (x, side * (r * (1 + cos(pi / 6)) / 2 + 0.002), z - h * 0.25)
             for x, r, z, h, rim, sill in selected
@@ -455,6 +536,134 @@ def build_enclosure(poly, rod):
             rod("contour-porte" + str(side), 3, a, b, 0.0025)
     build_root_details(poly, rod)
     return HULL
+
+
+# FR : Dimensions de maquette estimées ; manuel PDF 227–228 / H18–H19 sans cotes.
+# EN: Estimated model dimensions; manual PDF 227–228 / H18–H19 has no dimensions.
+TIP_SPAN = 7.50
+TIP_WHEEL_X, TIP_WHEEL_Z = 2.595, 0.550
+TIP_RADIUS, TIP_WIDTH = 0.045, 0.030
+
+
+def build_tip_wheels(poly, rod):
+    """FR : Construire deux ensembles en miroir, axes arrière/droite/haut, mètres.
+    EN: Build two mirrored assemblies, axes aft/right/up, metres.
+
+    FR : H18 confirme la boucle de ressort et la jambe, pas ces dimensions.
+    EN: H18 confirms the spring loop and leg, not these dimensions.
+    """
+    for side in (-1, 1):
+        suffix = str(side)
+
+        def face(name, material, *points):
+            # FR : Inverser les faces réfléchies pour garder les normales extérieures.
+            # EN: Reverse reflected faces to retain outward normals.
+            vertices = [wing_point((x, side * y, z)) for x, y, z in points]
+            poly(name + suffix, material, *(vertices if side > 0 else vertices[::-1]))
+
+        def bar(name, material, a, b, radius):
+            rod(name + suffix, material, wing_point((a[0], side * a[1], a[2])),
+                wing_point((b[0], side * b[1], b[2])), radius)
+
+        def plate(name, material, outline, low, high):
+            # FR : Extruder un contour fermé ; sens horaire dans le plan x,z.
+            # EN: Extrude a closed outline, clockwise in the x,z plane.
+            a = [(x, low, z) for x, z in outline]
+            b = [(x, high, z) for x, z in outline]
+            face(name, material, *a[::-1])
+            face(name, material, *b)
+            for i in range(len(a)):
+                j = (i + 1) % len(a)
+                face(name, material, a[i], a[j], b[j], b[i])
+
+        def disc(name, material, radius, low, high, count=24):
+            outline = [(TIP_WHEEL_X + radius*cos(-i*2*pi/count),
+                        TIP_WHEEL_Z + radius*sin(-i*2*pi/count)) for i in range(count)]
+            plate(name, material, outline, low, high)
+
+        # FR : Fixation sous le maillage actuel, au voisinage du bout d'aile.
+        # EN: Attachment below the current mesh, near the wing tip.
+        mount_y = TIP_SPAN - 0.007
+        bar('fixation-roue-aile', 9, (2.38, mount_y, .89), (2.38, mount_y, .97), .009)
+        plate('fixation-roue-aile', 9,
+              [(2.35, .897), (2.41, .897), (2.41, .889), (2.35, .889)],
+              TIP_SPAN-.027, TIP_SPAN+.027)
+        bar('ressort-roue-aile', 0, (2.38, mount_y, .90), (2.38, mount_y, .825), .006)
+        # FR : Un tour et un huitième ; petit décalage latéral pour séparer les spires.
+        # EN: One and one-eighth turns; a small lateral pitch separates the coil.
+        coil = []
+        for i in range(73):
+            angle = pi + 2.25*pi*i/72
+            coil.append((2.435+.055*cos(angle), mount_y+.014*i/72, .825+.055*sin(angle)))
+        for a, b in zip(coil, coil[1:]):
+            bar('ressort-roue-aile', 0, a, b, .006)
+        wheel_y = TIP_SPAN + .007
+        bar('ressort-roue-aile', 0, coil[-1], (2.62, wheel_y, .60), .006)
+        # FR : Support jaune ; face cachée et épaisseur estimées d'après H18 et les photos.
+        # EN: Yellow bracket; hidden side and thickness estimated from H18 and photos.
+        bracket = [(2.60, .63), (2.64, .615), (2.63, .55), (2.595, .535), (2.58, .55)]
+        for direction in (-1, 1):
+            center = wheel_y + direction*.021
+            plate('support-roue-aile', 0, bracket, center-.002, center+.002)
+        bar('support-roue-aile', 0, (2.62, wheel_y-.023, .60),
+            (2.62, wheel_y+.023, .60), .008)
+        # FR : Pneu légèrement bombé, fixe dans ce lot ; le contact physique vient ensuite.
+        # EN: Slightly crowned tyre, fixed in this lot; physical contact follows later.
+        profile = [(-.5, .78), (-.32, .96), (0, 1), (.32, .96), (.5, .78)]
+        rings = [[(TIP_WHEEL_X + TIP_RADIUS*radius*cos(-i*pi/12),
+                   wheel_y + TIP_WIDTH*width,
+                   TIP_WHEEL_Z + TIP_RADIUS*radius*sin(-i*pi/12)) for i in range(24)]
+                 for width, radius in profile]
+        face('roue-aile', 3, *rings[0][::-1])
+        face('roue-aile', 3, *rings[-1])
+        for a, b in zip(rings, rings[1:]):
+            for i in range(24):
+                j = (i+1) % 24
+                face('roue-aile', 3, a[i], a[j], b[j], b[i])
+        disc('moyeu-roue-aile', 9, .017, wheel_y-.017, wheel_y+.017)
+        disc('axe-roue-aile', 9, .006, wheel_y-.028, wheel_y+.028, count=6)
+
+
+# FR : Semelle estimée sur A12 et photos ; H20–H21 confirment quatre appuis.
+# EN: Shoe estimated from A12 and photos; H20–H21 confirm four supports.
+SKID_PROFILE = [(0.60, -0.36), (0.85, -0.50), (1.15, -0.61),
+                (1.55, -0.69), (1.95, -0.72), (2.25, -0.73)]
+SKID_WIDTH, SKID_THICKNESS = 0.10, 0.018
+
+
+def build_skid(poly):
+    """FR : Construire une semelle courbe fermée et quatre blocs d'appui.
+    EN: Build a closed curved shoe and four support blocks.
+    """
+    def prism(name, material, rings):
+        for a, b in zip(rings, rings[1:]):
+            for i in range(4):
+                j = (i + 1) % 4
+                poly(name, material, a[i], a[j], b[j], b[i])
+        poly(name, material, *rings[0][::-1])
+        poly(name, material, *rings[-1])
+
+    def ring(x, width, bottom, top):
+        return [(x, -width/2, bottom), (x, width/2, bottom),
+                (x, width/2, top), (x, -width/2, top)]
+
+    rings = []
+    for i in range(67):
+        x = 0.60 + (2.25 - 0.60) * i / 66
+        top = interpolate(SKID_PROFILE, x, 1)
+        rings.append(ring(x, SKID_WIDTH, top-SKID_THICKNESS, top))
+    prism('patin', 2, rings)
+    for centre in (0.85, 1.25, 1.70, 2.10):
+        rings = []
+        for x in (centre-0.035, centre+0.035):
+            # FR : Joindre le dessus de la semelle au ventre réel du maillage.
+            # EN: Join the shoe top to the actual mesh belly.
+            shoe = interpolate(SKID_PROFILE, x, 1)
+            belly = interpolate(HULL, x, 2)-interpolate(HULL, x, 3)
+            if belly <= shoe:
+                raise ValueError('Skid support intersects the shoe')
+            rings.append(ring(x, 0.075, shoe, belly))
+        prism('patin', 3, rings)
 ```
 
 ## 8. Reconstruire et essayer

@@ -1,5 +1,7 @@
 # Responsables
 
+[English](MAINTAINERS.en.md) · Français
+
 - [@steveprudhomme](https://github.com/steveprudhomme) : propriétaire du dépôt,
   coordination du projet et validation finale des contributions.
 

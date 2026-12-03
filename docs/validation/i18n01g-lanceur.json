@@ -1,0 +1,17 @@
+{
+  "help": {
+    "exit_code": 0,
+    "stdout": "usage: launch.py [-h] [--package PACKAGE] --fgfs FGFS --fg-root FG_ROOT\n                 --scenery SCENERY [--mode {ground,air}] [--check]\n                 [--http-port HTTP_PORT]\n\nFR : Vérifier un paquet déplaçable et ouvrir une séance FlightGear\ninteractive. EN: Verify a relocatable package and open an interactive\nFlightGear session.\n\noptions:\n  -h, --help            show this help message and exit\n  --package PACKAGE     Dossier du paquet / Package folder\n  --fgfs FGFS           Programme FlightGear / FlightGear executable\n  --fg-root FG_ROOT     Données FlightGear / FlightGear data folder\n  --scenery SCENERY     Dossier du décor / Scenery folder\n  --mode {ground,air}   Départ au sol ou en vol / Start on the ground or in\n                        flight\n  --check               Vérifier sans lancer / Check without starting\n                        FlightGear\n  --http-port HTTP_PORT\n                        Port de test facultatif / Optional test port\n",
+    "stderr": ""
+  },
+  "check": {
+    "exit_code": 0,
+    "stdout": "Paquet vérifié / Package verified: D:\\SW233-work\\i18n01g\\package\nRévision source / Source revision: 0934ce40bdbda8a4b0b3ed5f50e83c2a027e5072\nScène CYJN détectée / CYJN scenery detected. Vérifier la couverture dans FlightGear / Check coverage in FlightGear.\n\"C:\\Program Files\\FlightGear 2024.1\\bin\\fgfs.exe\" --fg-root=C:\\Users\\steve\\FlightGear\\Downloads\\fgdata_2024_1 --fg-aircraft=D:\\SW233-work\\i18n01g\\package\\Aircraft --fg-scenery=C:\\Users\\steve\\FlightGear\\Downloads\\TerraSync --aircraft=sw233 --airport=CYJN --heading=010 --start-date-gmt=2026:06:21:16:45:00 --wind=0@0 --disable-real-weather-fetch --disable-terrasync --geometry=1280x720 --on-ground --vc=0\n",
+    "stderr": ""
+  },
+  "error": {
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "Erreur / Error: Fichier absent ou chemin invalide / Missing file or invalid path: manifest.json\n"
+  }
+}

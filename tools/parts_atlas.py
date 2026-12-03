@@ -46,16 +46,25 @@ def bounds(faces):
     return [[min(p[i] for p in points), max(p[i] for p in points)] for i in range(3)]
 
 
-def draw_part(path, title, faces, palette):
+def draw_part(path, title, faces, palette, language='fr'):
+    """FR : Projeter les mêmes faces ; choisir seulement la langue des annotations.
+    EN: Project the same faces; choose only the annotation language.
+    """
+    if language not in ('fr', 'en'):
+        raise ValueError('Expected language fr or en')
+    english = language == 'en'
+    extent_label = 'Extent x / y / z: ' if english else 'Etendue x / y / z : '
+    labels = (('Side (x, z)', 'Top (x, y)', 'Front (y, z)') if english
+              else ('Profil (x, z)', 'Dessus (x, y)', 'Face (y, z)'))
     image = Image.new('RGB', (1440, 650), '#f5f6f8')
     pen = ImageDraw.Draw(image)
     pen.text((28, 20), title, font=font(26), fill='#142638')
     extent = bounds(faces)
     dimensions = ' / '.join(f'{b-a:.4f} m' for a, b in extent)
-    pen.text((28, 57), 'Etendue x / y / z : ' + dimensions, font=font(19), fill='#334b60')
-    projections = [('Profil (x, z)', lambda p: (p[0], -p[2], p[1])),
-                   ('Dessus (x, y)', lambda p: (p[0], p[1], p[2])),
-                   ('Face (y, z)', lambda p: (p[1], -p[2], -p[0]))]
+    pen.text((28, 57), extent_label + dimensions, font=font(19), fill='#334b60')
+    projections = [(labels[0], lambda p: (p[0], -p[2], p[1])),
+                   (labels[1], lambda p: (p[0], p[1], p[2])),
+                   (labels[2], lambda p: (p[1], -p[2], -p[0]))]
     for index, (label, project) in enumerate(projections):
         left = index*480 + 20
         pen.rounded_rectangle((left, 105, left+460, 565), radius=10, fill='white',
@@ -71,12 +80,14 @@ def draw_part(path, title, faces, palette):
                    355+(p[1]-(ymin+ymax)/2)*scale) for p in v]
             color = palette[mat]
             pen.polygon(xy, fill=color, outline='#56616b')
-    pen.text((28, 595), 'Schema du maillage, sans perspective ni textures ; '
-             'pas une capture FlightGear.',
-             font=font(21), fill='#334b60')
-    pen.text((28, 625), 'Chaque vue est ajustee au cadre. Les dimensions sont celles du modele, '
-             'pas du constructeur.',
-             font=font(17), fill='#334b60')
+    note = ('Mesh diagram, without perspective or textures; not a FlightGear capture.'
+            if english else 'Schema du maillage, sans perspective ni textures ; '
+            'pas une capture FlightGear.')
+    pen.text((28, 595), note, font=font(21), fill='#334b60')
+    note = ('Each view fits its frame. Dimensions belong to the model, not the manufacturer.'
+            if english else 'Chaque vue est ajustee au cadre. '
+            'Les dimensions sont celles du modele, pas du constructeur.')
+    pen.text((28, 625), note, font=font(17), fill='#334b60')
     image.save(path)
 
 

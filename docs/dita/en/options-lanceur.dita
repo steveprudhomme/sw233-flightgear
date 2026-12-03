@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="launcher-options" xml:lang="en-CA">
+<title>Launcher options</title>
+<shortdesc>Look up the options used to check or start an SW233 package.</shortdesc>
+<refbody><simpletable>
+<sthead><stentry>Option</stentry><stentry>Expected value</stentry><stentry>Effect or limitation</stentry></sthead>
+<strow><stentry>--fgfs</stentry><stentry>Path to fgfs.exe</stentry><stentry>FlightGear program, not its shortcut.</stentry></strow>
+<strow><stentry>--fg-root</stentry><stentry>FlightGear data folder</stentry><stentry>Contains defaults.xml and version.</stentry></strow>
+<strow><stentry>--scenery</stentry><stentry>Scenery folder</stentry><stentry>Must contain CYJN terrain.</stentry></strow>
+<strow><stentry>--check</stentry><stentry>No value</stentry><stentry>Checks paths without opening FlightGear.</stentry></strow>
+<strow><stentry>--mode</stentry><stentry>ground or air</stentry><stentry>ground starts on the ground; air starts at 5,000 feet and 60 knots.</stentry></strow>
+<strow><stentry>--http-port</stentry><stentry>Integer from 1024 to 65535</stentry><stentry>For local test benches; server disabled by default.</stentry></strow>
+</simpletable><section><p>Paths depend on your computer. Option names and the ground and air values are not translated.</p></section></refbody>
+</reference>

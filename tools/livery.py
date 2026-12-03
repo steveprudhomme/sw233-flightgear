@@ -12,9 +12,9 @@ from PIL import Image, ImageDraw, ImageFont
 YELLOW = "#edb329"
 BLUE = "#183c72"
 OFFSET = 0.0  # Complete replacement skin: the main model hides the covered originals.
-SIZE = (4096, 512)
+SIZE = (4096, 1024)
 X_RANGE = (0.0, 7.61)
-Y_RANGE = (-0.63, 0.32)  # AC3D vertical coordinate, not construction y.
+Y_RANGE = (-0.71, 0.80)  # AC3D vertical coordinate, not construction y.
 
 
 def read_object(path, name):
@@ -109,10 +109,10 @@ CHARTS = {
     "wing-top": ((2, -1, -7.7724, 7.7724), (0, -1, -3.56, -1.99), (4096, 512)),
     "wing-bottom": ((2, 1, -7.7724, 7.7724), (0, -1, -3.56, -1.99), (4096, 512)),
     "wing-tip": ((0, 1, 1.99, 3.56), (1, 1, 0.68034, 0.99472), (1024, 256)),
-    "tail-top": ((2, -1, -1.93, 1.93), (0, -1, -7.79, -6.85), (2048, 512)),
-    "tail-bottom": ((2, 1, -1.93, 1.93), (0, -1, -7.79, -6.85), (2048, 512)),
-    "fin-left": ((0, 1, 6.5, 7.8486), (1, 1, 0.04, 1.42), (1024, 1024)),
-    "fin-right": ((0, -1, -7.8486, -6.5), (1, 1, 0.04, 1.42), (1024, 1024)),
+    "tail-top": ((2, -1, -1.93, 1.93), (0, -1, -7.8486, -6.85), (2048, 512)),
+    "tail-bottom": ((2, 1, -1.93, 1.93), (0, -1, -7.8486, -6.85), (2048, 512)),
+    "fin-left": ((0, 1, 6.36, 7.72), (1, 1, 0.075, 1.64), (1024, 1024)),
+    "fin-right": ((0, -1, -7.72, -6.36), (1, 1, 0.075, 1.64), (1024, 1024)),
 }
 
 

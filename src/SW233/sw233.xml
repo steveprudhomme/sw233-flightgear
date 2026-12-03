@@ -55,69 +55,138 @@
         </pointmass>
     </mass_balance>
     <ground_reactions>
-        <!-- Prototype contacts. Main wheel combines the two historical main contacts; no wheel brake. -->
+        <!-- DIM-52: mesh-frame contact points, VRP zero; estimated stiff suspension, no wheel brake. -->
         <contact type="BOGEY" name="main-wheel">
             <location name="CONTACT" unit="IN">
-                <x>108.36</x>
-                <y>0</y>
-                <z>-50</z>
+                <x>100.75645669</x>
+                <y>0.0</y>
+                <z>-33.26771654</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
             <rolling_friction>0.05</rolling_friction>
-            <spring_coeff unit="LBS/FT">1400</spring_coeff>
-            <damping_coeff unit="LBS/FT/SEC">280</damping_coeff>
+            <spring_coeff unit="LBS/FT">20000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">2000</damping_coeff>
             <max_steer unit="DEG">0</max_steer>
             <brake_group>NONE</brake_group>
             <retractable>0</retractable>
         </contact>
         <contact type="STRUCTURE" name="nose-skid">
             <location name="CONTACT" unit="IN">
-                <x>33.54</x>
-                <y>0</y>
-                <z>-48</z>
+                <x>23.62204724</x>
+                <y>0.0</y>
+                <z>-14.88188976</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
             <rolling_friction>0.5</rolling_friction>
+            <spring_coeff unit="LBS/FT">10000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">1500</damping_coeff>
+        </contact>
+        <contact type="BOGEY" name="tail">
+            <location name="CONTACT" unit="IN">
+                <x>297.00645669</x>
+                <y>0.0</y>
+                <z>-13.93700787</z>
+            </location>
+            <static_friction>0.8</static_friction>
+            <dynamic_friction>0.5</dynamic_friction>
+            <rolling_friction>0.05</rolling_friction>
+            <spring_coeff unit="LBS/FT">3000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">500</damping_coeff>
+            <max_steer unit="DEG">0</max_steer>
+            <brake_group>NONE</brake_group>
+            <retractable>0</retractable>
+        </contact>
+        <contact type="BOGEY" name="left-wing">
+            <location name="CONTACT" unit="IN">
+                <x>100.50454882</x>
+                <y>-295.5511811</y>
+                <z>15.86616614</z>
+            </location>
+            <static_friction>0.8</static_friction>
+            <dynamic_friction>0.5</dynamic_friction>
+            <rolling_friction>0.05</rolling_friction>
             <spring_coeff unit="LBS/FT">1000</spring_coeff>
-            <damping_coeff unit="LBS/FT/SEC">1000</damping_coeff>
+            <damping_coeff unit="LBS/FT/SEC">250</damping_coeff>
+            <max_steer unit="DEG">0</max_steer>
+            <brake_group>NONE</brake_group>
+            <retractable>0</retractable>
         </contact>
-        <contact type="STRUCTURE" name="tail">
+        <contact type="BOGEY" name="right-wing">
             <location name="CONTACT" unit="IN">
-                <x>271</x>
-                <y>0</y>
-                <z>-20</z>
+                <x>100.50454882</x>
+                <y>295.5511811</y>
+                <z>15.86616614</z>
+            </location>
+            <static_friction>0.8</static_friction>
+            <dynamic_friction>0.5</dynamic_friction>
+            <rolling_friction>0.05</rolling_friction>
+            <spring_coeff unit="LBS/FT">1000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">250</damping_coeff>
+            <max_steer unit="DEG">0</max_steer>
+            <brake_group>NONE</brake_group>
+            <retractable>0</retractable>
+        </contact>
+        <contact type="STRUCTURE" name="skid-curve-1">
+            <location name="CONTACT" unit="IN">
+                <x>33.46456693</x>
+                <y>0.0</y>
+                <z>-20.39370079</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
             <rolling_friction>0.5</rolling_friction>
-            <spring_coeff unit="LBS/FT">210</spring_coeff>
-            <damping_coeff unit="LBS/FT/SEC">70</damping_coeff>
+            <spring_coeff unit="LBS/FT">10000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">1500</damping_coeff>
         </contact>
-        <contact type="STRUCTURE" name="left-wing">
+        <contact type="STRUCTURE" name="skid-curve-2">
             <location name="CONTACT" unit="IN">
-                <x>103.2</x>
-                <y>-240</y>
-                <z>6</z>
+                <x>45.27559055</x>
+                <y>0.0</y>
+                <z>-24.72440945</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
             <rolling_friction>0.5</rolling_friction>
-            <spring_coeff unit="LBS/FT">210</spring_coeff>
-            <damping_coeff unit="LBS/FT/SEC">70</damping_coeff>
+            <spring_coeff unit="LBS/FT">10000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">1500</damping_coeff>
         </contact>
-        <contact type="STRUCTURE" name="right-wing">
+        <contact type="STRUCTURE" name="skid-curve-3">
             <location name="CONTACT" unit="IN">
-                <x>103.2</x>
-                <y>240</y>
-                <z>6</z>
+                <x>61.02362205</x>
+                <y>0.0</y>
+                <z>-27.87401575</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
             <rolling_friction>0.5</rolling_friction>
-            <spring_coeff unit="LBS/FT">210</spring_coeff>
-            <damping_coeff unit="LBS/FT/SEC">70</damping_coeff>
+            <spring_coeff unit="LBS/FT">10000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">1500</damping_coeff>
+        </contact>
+        <contact type="STRUCTURE" name="skid-curve-4">
+            <location name="CONTACT" unit="IN">
+                <x>76.77165354</x>
+                <y>0.0</y>
+                <z>-29.05511811</z>
+            </location>
+            <static_friction>0.8</static_friction>
+            <dynamic_friction>0.5</dynamic_friction>
+            <rolling_friction>0.5</rolling_friction>
+            <spring_coeff unit="LBS/FT">10000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">1500</damping_coeff>
+        </contact>
+        <contact type="STRUCTURE" name="skid-rear">
+            <location name="CONTACT" unit="IN">
+                <x>88.58267717</x>
+                <y>0.0</y>
+                <z>-29.4488189</z>
+            </location>
+            <static_friction>0.8</static_friction>
+            <dynamic_friction>0.5</dynamic_friction>
+            <rolling_friction>0.5</rolling_friction>
+            <spring_coeff unit="LBS/FT">10000</spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC">1500</damping_coeff>
         </contact>
     </ground_reactions>
     <propulsion />

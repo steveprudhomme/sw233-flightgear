@@ -1,0 +1,31 @@
+{
+  "scope": "Initial bilingual manual topics; existing Markdown retained, complete conversion pending",
+  "pairs": [
+    {
+      "fr": "fr/manual.ditamap",
+      "en": "en/manual.ditamap"
+    },
+    {
+      "fr": "fr/parcours-manuel.dita",
+      "en": "en/parcours-manuel.dita"
+    },
+    {
+      "fr": "fr/preparer-paquet.dita",
+      "en": "en/preparer-paquet.dita"
+    },
+    {
+      "fr": "fr/options-lanceur.dita",
+      "en": "en/options-lanceur.dita"
+    },
+    {
+      "fr": "fr/comprendre-paquet.dita",
+      "en": "en/comprendre-paquet.dita"
+    }
+  ],
+  "markdown_sources": {
+    "INSTALL.md": "a661be89331ddb186f17b3981d9866d0d9578bcb5c436af29067e6b02551d569",
+    "INSTALL.en.md": "a0da59bdc32ea04349bf1bf6457bbde7e870f2b46336afa04a7bf6c2cbe8960b",
+    "docs/README.md": "aac206a04994144e345cd419eae083bdb9f40e8440b3d09318a0fbcf41d49a26",
+    "docs/en/README.md": "06509dc1a92de2a1acd76ac83a4a76e5e0d845304e18c81deb61d8e8d6803e70"
+  }
+}

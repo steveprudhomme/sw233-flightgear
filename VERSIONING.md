@@ -1,5 +1,7 @@
 # Versionnage du projet
 
+[English](VERSIONING.en.md) · Français
+
 Le projet applique [SemVer 2.0.0](https://semver.org/lang/fr/) depuis **0.1.0-alpha.1**.
 `VERSION` contient le numero de reference, sans prefixe v. Le tag GitHub ajoute
 ce prefixe : `v0.1.0-alpha.1`. Les anciens tags restent inchanges.

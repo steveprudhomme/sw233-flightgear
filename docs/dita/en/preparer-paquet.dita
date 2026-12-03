@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="prepare-package" xml:lang="en-CA">
+<title>Prepare an SW233 package</title>
+<shortdesc>Build a new folder containing the glider files without starting FlightGear.</shortdesc>
+<taskbody>
+<prereq><p>Have the SW233 sources and Python 3.11 or later available. Know how to open PowerShell in a folder.</p></prereq>
+<context><p>This task prepares the package. FlightGear and CYJN scenery are installed separately.</p></context>
+<steps><step><cmd>In File Explorer, open the folder containing README.md and tools.</cmd></step>
+<step><cmd>In the address bar, type powershell.</cmd></step>
+<step><cmd>Press Enter.</cmd></step>
+<step><cmd>Install the image tool.</cmd><info><codeblock>python -m pip install Pillow==12.0.0</codeblock></info></step>
+<step><cmd>If the output folder does not exist, build the package.</cmd><info><codeblock>python tools/package.py --output "build/SW233 pret a voler"</codeblock></info></step></steps>
+<result><p>The build/SW233 pret a voler folder contains Aircraft/SW233, textures, the licence, manifest.json, launch.py and start-sw233.cmd.</p></result>
+<tasktroubleshooting><p>If the output folder already exists, choose another name in the command. The program refuses to overwrite it.</p></tasktroubleshooting>
+<postreq><p><xref href="../../../INSTALL.en.md" format="markdown">To check paths and start, follow the installation guide.</xref></p></postreq>
+</taskbody>
+</task>

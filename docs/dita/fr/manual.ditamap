@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map id="sw233-manual" xml:lang="fr-CA">
+<title>Manuel SW233 : premiers sujets DITA</title>
+<topicref href="parcours-manuel.dita" type="concept"/>
+<topicref href="preparer-paquet.dita" type="task"/>
+<topicref href="options-lanceur.dita" type="reference"/>
+<topicref href="comprendre-paquet.dita" type="concept"/>
+</map>

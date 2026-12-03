@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="manual-paths" xml:lang="en-CA">
+<title>Choose a path through the manual</title>
+<shortdesc>Find a learning activity, procedure, reference or explanation.</shortdesc>
+<conbody>
+<section><title>Learn</title><p>A tutorial guides you towards a first success. The intended beginner audience is about 10 years old.</p><p>Open the <xref href="../../en/construction/README.md" format="markdown">illustrated tutorial contents</xref>.</p></section>
+<section><title>Complete a task</title><p>A how-to guide helps someone who already knows the basics.</p><p>Follow <xref href="preparer-paquet.dita">Prepare a package</xref>, then the <xref href="../../../INSTALL.en.md" format="markdown">installation guide</xref>.</p></section>
+<section><title>Look up a reference</title><p>A reference gives values, options and their limitations.</p><p>Consult the <xref href="options-lanceur.dita">launcher options</xref>.</p></section>
+<section><title>Understand</title><p>An explanation presents reasons and how things work.</p><p>Read <xref href="comprendre-paquet.dita">Understand the package</xref>.</p></section>
+<section><title>Solve a problem</title><p>Start with the symptom observed in <xref href="../../../INSTALL.en.md" format="markdown">installation troubleshooting</xref>.</p><p>DITA conversion starts with these topics. Linked Markdown pages remain available; the complete manual has not yet been converted.</p></section>
+</conbody>
+</concept>

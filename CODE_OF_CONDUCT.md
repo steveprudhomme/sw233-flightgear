@@ -1,5 +1,7 @@
 # Code de conduite SW233
 
+[English](CODE_OF_CONDUCT.en.md) · Français
+
 Ce texte propre au projet s'applique aux Issues, pull requests et autres espaces
 communautaires du dépôt. Il ne prétend pas reproduire le Contributor Covenant.
 
@@ -11,7 +13,7 @@ Le harcèlement, les insultes, les discriminations, les menaces et la divulgatio
 de données personnelles sans consentement ne sont pas acceptés.
 
 Pour signaler un incident, contacter le mainteneur via les moyens publiés sur
-son profil GitHub, indiqué dans MAINTAINERS.md. Aucun canal confidentiel dédié
+son profil GitHub, indiqué dans [MAINTAINERS.md](MAINTAINERS.md). Aucun canal confidentiel dédié
 n'est actuellement configuré : ne pas publier de données sensibles dans une
 Issue. Un incident non sensible peut être signalé dans une Issue de modération.
 

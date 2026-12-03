@@ -1,5 +1,73 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.8 — VIS-63
+
+- Six retouches annotées du capot, du vitrage central et du ventre ; train et patin conservés.
+- Six annotated adjustments to nose cover, central glazing and belly; gear and skid retained.
+- Atelier40 FR/EN, comparaison A12 et essai natif ; acceptation visuelle toujours ouverte.
+- FR/EN workshop40, A12 comparison and native test; visual acceptance remains open.
+
+## En préparation — 0.1.0-alpha.7 — VIS-62
+
+- Coque fermée derrière une poignée de nez distincte ; courbe du vitrage et du capot reprise ensemble.
+- Closed shell behind a separate nose handle; glazing and nose-cover curves revised together.
+- Atelier39 FR/EN illustré et 14 contrôles natifs réussis ; dimensions estimées et acceptation visuelle encore ouverte.
+- Illustrated FR/EN workshop39 and 14 native checks passed; estimated dimensions and visual acceptance remain open.
+
+## En préparation — 0.1.0-alpha.6 — VIS-58 suite
+
+- Raccord arrière continu, ailes tournées et contour de dérive rapproché du dessin A12.
+- Continuous rear fairing, rotated wings and fin outline revised toward the A12 drawing.
+- Angle visuel de 10 degrés estimé ; aucune incidence constructeur confirmée ni modification aérodynamique.
+- Estimated 10-degree visual angle; no confirmed manufacturer incidence or aerodynamic change.
+- Atelier38 bilingue illustré ; 122 tests locaux, 14 contrôles natifs et roulage sur rampe vérifiés.
+- Illustrated bilingual workshop38; 122 local tests, 14 native checks and ramp rolling verified.
+
+## En préparation — 0.1.0-alpha.5 — VIS-58
+
+- Nez et seuil rapprochés du profil A12 ; patin courbe, quatre appuis et six contacts au sol.
+- Nose and sill revised toward A12; curved skid, four supports and six ground contacts.
+- Posture des pieds avant adaptée ; atelier37 FR/EN. Raccord arrière et dérive encore ouverts.
+- Front foot posture adjusted; FR/EN workshop37. Rear fairing and fin remain pending.
+- DOC-59 : README français et anglais restructurés ; historique détaillé renvoyé aux ateliers.
+- DOC-59: French and English README restructured; detailed history linked to workshops.
+
+## En préparation — 0.1.0-alpha.4 — lots46,48,51,52,53,54,55,56 et57
+
+- VIS-57 : superposition A12 reproductible, atelier36 FR/EN et repères longitudinaux des pilotes.
+- VIS-57: reproducible A12 overlay, FR/EN workshop36 and pilot longitudinal references.
+- Limite mobile déplacée à la jonction de l’aile ; cadres intermédiaires retirés.
+- Montant incliné et bombé continu ; silhouette encore à confirmer.
+- Vitrage fixe raccourci, cloison, siège et personnage arrière rapprochés du repère du hauban.
+- Tutoriel28 avec vues natives ; publication suspendue en attendant la validation visuelle.
+- Dos arrière rectiligne ; corde et envergure du stabilisateur corrigées selon le manuel de maintenance.
+- Atelier29 illustré, 72 tests et 14 contrôles natifs réussis ; acceptation visuelle toujours ouverte.
+- Recalage visuel des roues selon les différences de stations A12 ; audit de hauteur et de contacts, atelier30 illustré.
+- 75 tests et 14 contrôles natifs réussis ; recalage physique suivi dans DIM-52.
+- Contacts physiques recalés sur le train et le patin ; appuis aux bouts d’aile. Atelier31 illustré et essai natif de roulage.
+- 78 tests, reconstruction du tutoriel et 14 contrôles natifs réussis pour DIM-52.
+- Résidu du pneu rigide mesuré ; hauteur constructeur et datum encore ouverts.
+- DIM-53a : animation du pneu principal selon la compression et l’inclinaison ; forces du vol conservées.
+- 81 tests et reconstruction du tutoriel réussis pour DIM-53a.
+- Atelier32 illustré, 24 contrôles natifs du pneu et quatre mesures de dégagement sur sol plat.
+- DIM-53c : cinq sondes du terrain pour raccorder le pneu aux pentes ; secours explicite si la surface manque.
+- 86 tests locaux et reconstruction du tutoriel réussis pour DIM-53c.
+- Atelier33 illustré ; sept rampes natives, 34 contrôles du nouveau calcul et roulage à CYJN.
+- DIM-53d : actualisation du pneu à chaque image ; sept essais physiques sur rampes, 90 tests et atelier34 illustré.
+- Lanceur de test avec fermeture automatique ; chantiers de traduction et de révision du code ajoutés au ROADMAP.
+- Lot56 : deux ensembles de roues d’aile, ressorts et supports ; contacts recalés et atelier35 illustré. Dimensions estimées, 93 tests et appui droit vérifié dans FlightGear ; ressort visuel rigide.
+- CODE-01B : essais FlightGear isolés par identifiant de séance ; fermeture du processus créé et essai natif court documentés.
+- CODE-01C : lanceur commenté en français et en anglais ; modes et ports invalides refusés, paquet neuf vérifié.
+- I18N-01A–C : accueil, installation, contribution, versionnage et atelier35 traduits ; glossaire du train et schéma anglais.
+- Contrôle automatique des sources traduites, des commandes et des liens locaux ; qualité linguistique et accessibilité publiée encore à relire.
+- CODE-01D–F : chemins Git accentués corrigés, fabrication commentée et chemins de recettes validés avant écriture.
+- I18N-01D–I : guide de rédaction, dossier de roulage, gouvernance et architecture bilingues ; douze traductions suivies au total, avec le sommaire du tutoriel (I18N-01J).
+- Paquet avec deux notices protégées par le manifeste ; aide et diagnostics propres au lanceur bilingues.
+- 117 tests locaux et reconstruction réelle réussis ; bilan détaillé de la reprise dans `docs/developpement/session-2026-12-02.md`.
+- CODE-01A : banc de contact commenté en français et en anglais ; entrées invalides refusées et dernier état fractionnaire conservé.
+- Antenne blanche et deux roues d’aile ajoutées au ROADMAP pour EXT-47.
+
+
 ## 0.1.0-alpha.3 — 2026-11-17 — raccords et dossier, lot45
 
 - Plans préalables `ec0324d`, `0318fa7` et `4e7a3b5`.

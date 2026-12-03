@@ -1,14 +1,30 @@
 ---
-name: Fonctionnalité ou donnée de référence
-about: Proposer une amélioration avec des critères de réussite
+name: "Proposer une amélioration / Suggest a change"
+about: "Expliquer un besoin et le résultat attendu / Explain a need and the expected result"
 title: "[Proposition] "
 ---
 
-## Besoin
-Quel scénario de simulation doit être amélioré ?
+Vous pouvez répondre en français ou en anglais. / You can answer in French or English.
 
-## Validation
-Décrire comment reconnaître une amélioration mesurable.
+## Votre besoin / Your need
 
-## Provenance
-Indiquer variante, source, unités, incertitude et licence des fichiers proposés.
+Quelle tâche voulez-vous réaliser ? Décrire ce qui vous gêne actuellement.
+What task do you want to complete? Describe what currently prevents or slows it.
+
+## Changement proposé / Proposed change
+
+Décrire le résultat souhaité. / Describe the result you want.
+
+## Comment vérifier le résultat / How to check the result
+
+Donner un exemple et le résultat à observer. / Give an example and the result to observe.
+Si des mesures sont nécessaires, préciser les unités.
+If measurements are needed, state the units.
+
+## Références, si disponibles / References, if available
+
+Pour une donnée d’aéronef, indiquer la variante, la source, la page et l’incertitude connue.
+For aircraft data, give the variant, source, page and known uncertainty.
+Pour un fichier proposé, préciser son origine et sa licence.
+For a proposed file, state its origin and licence.
+Si une information manque, écrire « à vérifier ». / If information is missing, write “to be checked”.

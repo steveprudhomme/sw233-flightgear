@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="package-concept" xml:lang="fr-CA">
+<title>Comprendre le paquet SW233</title>
+<shortdesc>Distinguer les sources de travail du dossier que FlightGear utilise.</shortdesc>
+<conbody>
+<p>Les sources contiennent les recettes, les essais et les explications du projet.</p><p>Un paquet rassemble les fichiers que FlightGear utilise pour afficher et simuler le planeur.</p><p>La recette ajoute les textures, la licence, le manifeste et le lanceur. Copier seulement le modèle visible peut laisser des ressources manquantes.</p><p>Le manifeste décrit les fichiers. Ses empreintes aident à détecter une modification ; elles ne prouvent pas l’authenticité du paquet.</p><p>Le lanceur vérifie les chemins et ouvre la copie indiquée. Le paquet ne contient ni FlightGear ni le décor.</p><p>Conserver tous les fichiers ensemble lors d’un déplacement.</p>
+</conbody>
+</concept>

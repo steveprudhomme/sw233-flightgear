@@ -1,0 +1,68 @@
+{
+  "source_pdf_page": 20,
+  "printed_page": "A12",
+  "scan_size": [
+    1082,
+    1400
+  ],
+  "scan_sha256": "37a91f085391e9e3e4eab83f2b956239c0258c51586eab46e5822e2191fb6262",
+  "mesh_sha256": "34c10593ab8400bcfec24f12162aaaa4675d4a04952e80cdeb27a2159ea23d47",
+  "anchors_model_x_minus_z": [
+    [
+      2.55921,
+      0.6
+    ],
+    [
+      7.54396,
+      0.27
+    ]
+  ],
+  "anchors_scan_xy": [
+    [
+      367,
+      1044
+    ],
+    [
+      917,
+      975
+    ]
+  ],
+  "scale_px_per_m": 110.95853840015873,
+  "rotation_deg": -3.363094197191812,
+  "translation_xy": [
+    79.61731846780276,
+    994.1979447503636
+  ],
+  "picking_uncertainty_px": 4,
+  "picking_uncertainty_m": 0.03604950153159442,
+  "included_groups": {
+    "skin": [
+      "fuselage",
+      "raccord-arriere",
+      "patin",
+      "derive",
+      "empennage-1",
+      "empennage1",
+      "profondeur-1",
+      "profondeur1",
+      "roue",
+      "roulette"
+    ],
+    "glass": [
+      "pare-brise",
+      "verriere",
+      "vitrage-gauche",
+      "vitrage-droit"
+    ],
+    "wing": [
+      "aile-1",
+      "aile1"
+    ]
+  },
+  "limitations": [
+    "Closed static mesh; no textures, crew or wheel offset animation.",
+    "Wheel centres picked visually; scan is a weight-and-balance diagram.",
+    "Uniform similarity; no independent horizontal/vertical scaling.",
+    "This fit cannot establish absolute manufacturer heights."
+  ]
+}

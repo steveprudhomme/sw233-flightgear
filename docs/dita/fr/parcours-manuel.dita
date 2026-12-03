@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="manual-paths" xml:lang="fr-CA">
+<title>Choisir un parcours dans le manuel</title>
+<shortdesc>Trouver une activité, une procédure, une référence ou une explication.</shortdesc>
+<conbody>
+<section><title>Apprendre</title><p>Un tutoriel vous guide vers une première réussite. Le public débutant visé a environ 10 ans.</p><p>Ouvrir le <xref href="../../construction/README.md" format="markdown">sommaire illustré du tutoriel</xref>.</p></section>
+<section><title>Réaliser une tâche</title><p>Un guide pratique aide une personne qui connaît déjà les bases.</p><p>Suivre la tâche <xref href="preparer-paquet.dita">Préparer un paquet</xref>, puis le <xref href="../../../INSTALL.md" format="markdown">guide d’installation</xref>.</p></section>
+<section><title>Consulter une référence</title><p>Une référence donne des valeurs, des options et leurs limites.</p><p>Consulter les <xref href="options-lanceur.dita">options du lanceur</xref>.</p></section>
+<section><title>Comprendre</title><p>Une explication présente les raisons et le fonctionnement.</p><p>Lire <xref href="comprendre-paquet.dita">Comprendre le paquet</xref>.</p></section>
+<section><title>Résoudre un problème</title><p>Commencer par le symptôme observé dans le <xref href="../../../INSTALL.md" format="markdown">dépannage de l’installation</xref>.</p><p>La conversion DITA commence avec ces sujets. Les pages Markdown liées restent disponibles ; le manuel complet n’est pas encore converti.</p></section>
+</conbody>
+</concept>
