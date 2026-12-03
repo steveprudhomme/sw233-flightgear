@@ -30,7 +30,7 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.13** : [vrillage des ailes et contrôles](docs/construction/48-vrillage.md).
+Le dernier candidat contrôlé est **0.1.0-alpha.14** : [gouvernes bleues et contrôles](docs/construction/49-profondeur-bleue.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
@@ -47,6 +47,11 @@ Un contrôle réussi ne valide que les conditions décrites dans son compte rend
 | Décor | CYJN, Saint-Jean-sur-Richelieu, pour le démarrage au sol documenté. |
 | Construction du paquet | Git, Python 3.11 ou plus récent et Pillow 12.0.0. |
 | Matériel | Un ordinateur capable d’exécuter FlightGear. Aucun minimum SW233 de mémoire, processeur, carte graphique ou disque n’est mesuré. |
+
+Pour un paquet prêt à installer, ouvrir les [publications GitHub](https://github.com/steveprudhomme/sw233-flightgear/releases).
+Choisir la préversion voulue et son archive SW233 dans **Assets**. Lire ses limites avant le téléchargement.
+Les archives **Source code** contiennent les sources ; elles ne remplacent pas le paquet construit.
+Le candidat de travail indiqué plus haut n’est pas nécessairement disponible en téléchargement.
 
 Si vous disposez déjà des sources, passer au [guide d’installation](INSTALL.md).
 Sinon, ouvrir PowerShell dans un dossier de travail, puis suivre ces quatre actions.
@@ -105,6 +110,10 @@ La réinitialisation complète a fermé FlightGear sur la machine d’essai. Rel
 | Examiner les contacts au sol | [Pneu sur sept rampes](docs/construction/33-pneu-pentes.md) et [roues d’aile](docs/construction/35-roues-aile.md) |
 | Examiner les instruments | [Essais illustrés du tableau](docs/construction/06-peinture.md) |
 | Retrouver les méthodes et traductions | [Validation](docs/validation.md) et [suivi FR/EN](docs/i18n/README.md) |
+
+Pour reconstruire le manuel, suivre le [guide de publication DITA](docs/dita/publishing/README.md).
+La commande `python -m tools.manual_pdf` produit les quatre formats ; le guide fournit ses options et ses prérequis.
+Aucun moteur LaTeX n’est requis. La conversion complète des ateliers reste distincte.
 
 Les cotes écrites du manuel ont priorité sur les mesures prises dans les images.
 Une capture immobilisée ne prouve pas le comportement en vol ou au roulage.

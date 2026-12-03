@@ -6,6 +6,23 @@
 **Goal:** build a package, check its paths and open the correct copy in FlightGear.
 A package is a folder containing the glider and the files needed to start it.
 
+## Choose a package or the sources
+
+To download a built package, open [GitHub releases](https://github.com/steveprudhomme/sw233-flightgear/releases).
+Choose the intended prerelease, read its limitations, then download its SW233 archive under **Assets**.
+The **Source code** archives are used to build the package; they do not contain a package ready to launch.
+The README working version can be newer than the published archives.
+
+If you use a downloaded package:
+
+1. Extract its entire archive into a new folder.
+2. Check that `launch.py`, `manifest.json` and `Aircraft` stay together.
+3. Install Python if its command is unavailable. Pillow is not required to start this package.
+4. Go to [Check paths without starting](#check-paths-without-starting).
+
+In the following commands, replace `build/SW233 pret a voler` with the actual extracted-folder path.
+To build the package from sources, follow the next sections instead.
+
 ## Prepare
 
 Have the project sources, Python 3.11 or later, FlightGear and its data files available.
@@ -186,3 +203,10 @@ Consult the [history](CHANGELOG.md) before comparing their shapes with the worki
 The DOC-60 revision of 3 December 2026 clarifies instructions and preserves launcher options.
 Displayed text was compared with sources; commands and local links were reviewed in both languages.
 No new launch test or beginner trial is claimed for this documentation revision.
+
+## Read or rebuild the manual
+
+The [FR/EN DITA manual](docs/dita/publishing/README.en.md) provides PDF, local HTML5, man pages and GNU Info.
+Its seven topics include an illustrated procedure. Complete workshops remain available separately.
+The `python -m tools.manual_pdf` command produces all four formats; follow the guide for required options and tools.
+No LaTeX engine is required. This documentation build does not start FlightGear.

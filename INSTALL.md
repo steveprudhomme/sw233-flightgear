@@ -6,6 +6,23 @@
 **But :** fabriquer un paquet, vérifier ses chemins et ouvrir la bonne copie dans FlightGear.
 Un paquet est un dossier qui rassemble le planeur et les fichiers nécessaires à son lancement.
 
+## Choisir un paquet ou les sources
+
+Pour télécharger un paquet construit, ouvrir les [publications GitHub](https://github.com/steveprudhomme/sw233-flightgear/releases).
+Choisir la préversion voulue, lire ses limites, puis télécharger son archive SW233 sous **Assets**.
+Les archives **Source code** servent à fabriquer le paquet ; elles ne contiennent pas un paquet prêt à lancer.
+La version de travail du README peut être plus récente que les archives publiées.
+
+Si vous utilisez un paquet téléchargé :
+
+1. Décompresser toute son archive dans un dossier neuf.
+2. Vérifier que `launch.py`, `manifest.json` et `Aircraft` restent ensemble.
+3. Installer Python si sa commande n’est pas disponible. Pillow n’est pas requis pour démarrer ce paquet.
+4. Passer à [Vérifier les chemins sans démarrer](#vérifier-les-chemins-sans-démarrer).
+
+Dans les commandes suivantes, remplacer `build/SW233 pret a voler` par le chemin réel du dossier décompressé.
+Pour fabriquer le paquet depuis les sources, suivre plutôt les sections suivantes.
+
 ## Préparer
 
 Disposer des sources du projet, de Python 3.11 ou plus récent, de FlightGear et de ses données.
@@ -186,3 +203,10 @@ Consulter l’[historique](CHANGELOG.md) avant de comparer leurs formes au modè
 La révision DOC-60 du 3 décembre 2026 clarifie les consignes et conserve les options du lanceur.
 Les textes affichés ont été comparés aux sources ; les commandes et liens locaux ont été relus dans les deux langues.
 Aucun nouvel essai de lancement ni essai avec un débutant n’est revendiqué pour cette révision documentaire.
+
+## Lire ou reconstruire le manuel
+
+Le [manuel DITA FR/EN](docs/dita/publishing/README.md) fournit PDF, HTML5 local, pages man et GNU Info.
+Ses sept sujets incluent une procédure illustrée. Les ateliers complets restent accessibles séparément.
+La commande `python -m tools.manual_pdf` produit les quatre formats ; suivre le guide pour les options et les outils requis.
+Aucun moteur LaTeX n’est requis. Cette publication documentaire ne lance pas FlightGear.

@@ -1157,6 +1157,6 @@ Absolute incidence, dihedral and the NACA section remain open. The current centr
 
 ### VIS-76 — Conserver les gouvernes bleues / Preserve blue control surfaces
 
-- [ ] Corriger la peinture qui recouvre actuellement les gouvernes de profondeur en jaune. / Correct paint that currently covers elevator surfaces in yellow.
-- [ ] Séparer les textures des parties fixes et mobiles, sans modifier les dimensions ou charnières. / Separate fixed and moving textures without changing dimensions or hinges.
-- [ ] Vérifier dessus, dessous et débattement dans FlightGear ; documenter FR/EN et versionner alpha.14. / Check top, bottom and travel in FlightGear; document FR/EN and version alpha.14.
+- [x] Corriger la peinture qui recouvre actuellement les gouvernes de profondeur en jaune. / Correct paint that currently covers elevator surfaces in yellow.
+- [x] Séparer les textures des parties fixes et mobiles, sans modifier les dimensions ou charnières. / Separate fixed and moving textures without changing dimensions or hinges.
+- [x] Vérifier dessus, dessous et débattement dans FlightGear ; documenter FR/EN et versionner alpha.14. / Check top, bottom and travel in FlightGear; document FR/EN and version alpha.14.

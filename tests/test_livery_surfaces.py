@@ -234,7 +234,8 @@ class LiverySurfacesTests(unittest.TestCase):
             with Image.open(self.models / f"livery-{chart}.png") as im:
                 if chart in CHARTS:
                     expected = (
-                        ((24, 24), (60, 60), (114, 114)) if chart.startswith("rudder-")
+                        ((24, 24), (60, 60), (114, 114))
+                        if chart.startswith(("rudder-", "elevator-"))
                         else ((237, 237), (179, 179), (41, 41)))
                     self.assertEqual(im.getextrema(), expected)
 

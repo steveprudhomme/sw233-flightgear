@@ -30,7 +30,7 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-The latest checked candidate is **0.1.0-alpha.13**: [wing twist and checks](docs/en/construction/48-vrillage.md).
+The latest checked candidate is **0.1.0-alpha.14**: [blue elevator surfaces and checks](docs/en/construction/49-profondeur-bleue.md).
 The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
@@ -47,6 +47,11 @@ A successful check only validates the conditions described in its report.
 | Scenery | CYJN, Saint-Jean-sur-Richelieu, for the documented ground start. |
 | Package build | Git, Python 3.11 or later and Pillow 12.0.0. |
 | Hardware | A computer able to run FlightGear. No SW233 minimum memory, processor, graphics or disk requirement has been measured. |
+
+For a package ready to install, open [GitHub releases](https://github.com/steveprudhomme/sw233-flightgear/releases).
+Choose the intended prerelease and its SW233 archive under **Assets**. Read its limitations before downloading.
+The **Source code** archives contain sources; they do not replace the built package.
+The working candidate shown above is not necessarily available to download.
 
 If you already have the sources, open the [installation guide](INSTALL.en.md).
 Otherwise, open PowerShell in a working folder, then follow these four actions.
@@ -105,6 +110,10 @@ A full reset closed FlightGear on the test machine. Restart the simulator until 
 | Review ground contacts | [Tyre on seven ramps (French)](docs/construction/33-pneu-pentes.md) and [wing-tip wheels](docs/en/construction/35-roues-aile.md) |
 | Review instruments | [Illustrated instrument-panel tests (French)](docs/construction/06-peinture.md) |
 | Find methods and translations | [Validation (French)](docs/validation.md) and [FR/EN tracker](docs/i18n/README.md) |
+
+To rebuild the manual, follow the [DITA publication guide](docs/dita/publishing/README.en.md).
+The `python -m tools.manual_pdf` command produces all four formats; the guide provides its options and prerequisites.
+No LaTeX engine is required. Full workshop conversion remains separate work.
 
 Written manual dimensions take precedence over measurements taken from images.
 A stationary capture does not prove behaviour in flight or while rolling.
