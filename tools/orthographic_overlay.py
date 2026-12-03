@@ -15,14 +15,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def coordinates(point, view):
-    """FR : Conserver les mêmes unités sur les deux axes.
+    """FR : Conserver les mÃƒÆ’Ã‚Âªmes unitÃƒÆ’Ã‚Â©s sur les deux axes.
     EN: Keep the same units on both axes.
     """
     x, y, z = point
     return (y, -x) if view == 'top' else (-y, -z)
 
 
-def build(scan, mesh, output):
+def build(scan, mesh, output, version=None):
+    version = version or (ROOT/'VERSION').read_text().strip()
     output.mkdir(parents=True, exist_ok=True)
     base = Image.open(scan).convert('RGBA')
     if base.size != (1855, 2400):
@@ -39,9 +40,10 @@ def build(scan, mesh, output):
               'glass': (0, 100, 180), 'gear': (30, 120, 70)}
     settings = {
         'top': {'target': [(207, 960), (1772, 967)], 'crop': (140, 330, 1810, 1210)},
-        'front': {'target': [(170, 1244), (1359, 1255)], 'crop': (125, 1140, 1400, 1450)},
+        'front': {'target': [(574, 1264), (1359, 1255)], 'crop': (125, 1140, 1400, 1450)},
     }
     report = {'scan_sha256': hashlib.sha256(scan.read_bytes()).hexdigest(),
+              'model_version': version,
               'mesh_sha256': hashlib.sha256(mesh.read_bytes()).hexdigest(),
               'scope': 'A1 outline diagnostic; no geometry changes; underside reference absent',
               'anchor_uncertainty_px': 4, 'views': {}}
@@ -56,6 +58,12 @@ def build(scan, mesh, output):
                       else max(tips, key=lambda p: p[2]))
             anchors.append(coordinates(anchor, view))
         anchors.sort()
+        if view == 'front':
+            # FR : Lâ€™aile gauche du dessin est tronquÃ©e ; utiliser le centre et la demi-aile complÃ¨te.
+            # EN: The drawing's left wing is truncated; use the center and complete half-wing.
+            root_points = {p for _, f in objects['aile1'] for p in f if abs(p[1]-.44)<.00001}
+            center = (0, -max(p[2] for p in root_points))
+            anchors = [center, anchors[1]]
         factor, shift = similarity(anchors, spec['target'])
         def xy(p):
             value = factor * complex(*coordinates(p, view)) + shift
@@ -84,8 +92,8 @@ def build(scan, mesh, output):
         crop = spec['crop']
         for language in ('fr', 'en'):
             fr = language == 'fr'
-            labels = ('Manuel A1', 'Maillage alpha.9', 'Superposition') if fr else (
-                'A1 manual', 'Alpha.9 mesh', 'Overlay')
+            labels = ('Manuel A1', f'Maillage {version}', 'Superposition') if fr else (
+                'A1 manual', f'{version} mesh', 'Overlay')
             w, h = crop[2]-crop[0], crop[3]-crop[1]
             sheet = Image.new('RGB', (w+40, 3*(h+40)+40), 'white')
             pen = ImageDraw.Draw(sheet)
@@ -96,13 +104,16 @@ def build(scan, mesh, output):
             sheet.save(output/f'a1-{view}-{language}.png')
         overlay.crop(crop).convert('RGB').save(output/f'a1-{view}-overlay.png')
         if view == 'top':
-            # FR : Projection seule, sans prétendre disposer d’un plan de dessous.
+            # FR : Projection seule, sans prÃƒÆ’Ã‚Â©tendre disposer dÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢un plan de dessous.
             # EN: Projection only; no claim of an available underside drawing.
             from PIL import ImageOps
             underside = ImageOps.mirror(model.crop(crop).convert('RGB'))
             underside.save(output/'underside-model-only.png')
         report['views'][view] = {
-            'source_anchors_m': anchors, 'target_anchors_px': spec['target'],
+            'source_anchors_m': anchors,
+            'anchor_note': ('center and complete right half-wing; left cut excluded'
+                            if view == 'front' else 'both complete wing tips'),
+            'target_anchors_px': spec['target'],
             'scale_px_per_m': abs(factor), 'uncertainty_m': 4/abs(factor),
             'factor': [factor.real, factor.imag], 'shift': [shift.real, shift.imag],
         }
@@ -115,5 +126,6 @@ if __name__ == '__main__':
     parser.add_argument('--scan', type=Path, required=True)
     parser.add_argument('--mesh', type=Path, default=ROOT/'src/SW233/Models/sw233.ac')
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--version', default=None)
     args = parser.parse_args()
-    print(json.dumps(build(args.scan, args.mesh, args.output), indent=2))
+    print(json.dumps(build(args.scan, args.mesh, args.output, args.version), indent=2))
