@@ -1079,3 +1079,11 @@ Conserver les autres usages éventuels de LaTeX. Documenter toute vérification 
 - [x] Régénérer les images et corriger les conclusions FR/EN. / Regenerate images and correct FR/EN conclusions.
 
 Correction du mainteneur : A1 présente une aile tronquée. L’ancien diagnostic de fuselage décentré était erroné. / Maintainer correction: A1 shows a truncated wing. The previous off-center fuselage diagnosis was incorrect.
+
+### VIS-71 — Retouches de dessus et aérofreins / Top-view corrections and dive brakes
+
+- [ ] Ajouter les aérofreins et ailerons à la comparaison A1 ; distinguer pièce absente du modèle et pièce omise du dessin comparatif. / Add dive brakes and ailerons to A1 comparisons; distinguish absent model parts from omitted overlay groups.
+- [ ] Vérifier emplacement, surfaces et débattements des aérofreins avec le manuel, dessus et dessous, rentrés et sortis. / Check dive-brake placement, areas and travel against the manual, above and below, retracted and deployed.
+- [ ] Reprendre les contours d’ailes et les raccords du fuselage entourés ; conserver les cotes explicites et vérifier les autres vues. / Revise marked wing outlines and fuselage fairings; retain explicit dimensions and check other views.
+- [ ] Vérifier largeur de verrière et placement d’empennage sans déformer le scan ; distinguer calage et géométrie. / Check canopy width and tail placement without distorting the scan; distinguish alignment from geometry.
+- [ ] Documenter FR/EN les mesures, corrections et limites ; tester dans FlightGear, fermer la séance, versionner et publier. / Document FR/EN measurements, changes and limits; test in FlightGear, close the session, version and publish.
