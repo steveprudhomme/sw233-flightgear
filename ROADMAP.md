@@ -885,7 +885,10 @@ Pixel-derived dimensions remain estimates; report discrepancies against written 
 
 Priorité secondaire après les corrections du modèle. / Secondary priority after model corrections.
 
-- [ ] **DOC-59.1** Relire le guide de rédaction et vérifier l’état annoncé. / Review the writing guide and verify reported status.
-- [ ] **DOC-59.2** Structurer le README français : but, état, démarrage, preuves, contribution. / Structure the French README: purpose, status, getting started, evidence, contribution.
-- [ ] **DOC-59.3** Aligner la version anglaise et vérifier les liens et la traduction. / Align the English version and check links and translation.
-- [ ] **DOC-59.4** Relire, consigner les limites, committer et publier. / Review, record limitations, commit and publish.
+- [x] **DOC-59.1** Relire le guide de rédaction et vérifier l’état annoncé. / Review the writing guide and verify reported status.
+- [x] **DOC-59.2** Structurer le README français : but, état, démarrage, preuves, contribution. / Structure the French README: purpose, status, getting started, evidence, contribution.
+- [x] **DOC-59.3** Aligner la version anglaise et vérifier les liens et la traduction. / Align the English version and check links and translation.
+- [x] **DOC-59.4** Relire, consigner les limites, committer et publier. / Review, record limitations, commit and publish.
+
+DOC-59 : accueil FR/EN restructuré ; liens locaux et commandes contrôlés. Audit web et essai avec un débutant non réalisés.
+DOC-59: FR/EN home pages restructured; local links and commands checked. Web audit and beginner trial not performed.
