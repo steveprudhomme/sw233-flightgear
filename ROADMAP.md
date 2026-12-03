@@ -880,3 +880,12 @@ Confirmed visual reference: A12; cross-check details against photographs and H20
 
 Les dimensions tirées des pixels restent des estimations ; signaler les écarts avec les cotes écrites plutôt que de les masquer.
 Pixel-derived dimensions remain estimates; report discrepancies against written dimensions rather than hiding them.
+
+### DOC-59 — Clarifier la page d’accueil / Clarify the project home page
+
+Priorité secondaire après les corrections du modèle. / Secondary priority after model corrections.
+
+- [ ] **DOC-59.1** Relire le guide de rédaction et vérifier l’état annoncé. / Review the writing guide and verify reported status.
+- [ ] **DOC-59.2** Structurer le README français : but, état, démarrage, preuves, contribution. / Structure the French README: purpose, status, getting started, evidence, contribution.
+- [ ] **DOC-59.3** Aligner la version anglaise et vérifier les liens et la traduction. / Align the English version and check links and translation.
+- [ ] **DOC-59.4** Relire, consigner les limites, committer et publier. / Review, record limitations, commit and publish.
