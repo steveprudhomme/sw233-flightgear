@@ -901,3 +901,17 @@ Partial VIS-58: nose, sill and skid corrected; FR/EN workshop37, 122 local tests
 - [ ] **VIS-58.6** Examiner les pages de réglage, relever les angles cotés et distinguer dessin et mesures. / Review rigging pages, record dimensioned angles and distinguish sketches from measurements.
 - [ ] **VIS-58.7** Corriger le profil arrière avec des jonctions continues ; contrôler la dérive et conserver les dimensions confirmées. / Correct the rear profile with continuous joins; check the fin and retain confirmed dimensions.
 - [ ] **VIS-58.8** Régénérer la comparaison, vérifier les ouvertures et les occupants, documenter FR/EN et publier la nouvelle étape. / Regenerate the comparison, check openings and occupants, document FR/EN and publish the next stage.
+
+### DOC-60 — Appliquer les règles à toute la documentation / Apply the rules across documentation
+
+Référence complémentaire : GNU Rebuild The Sky, guide de rédaction consulté le 3 décembre 2026.
+Additional reference: GNU Rebuild The Sky writing guide, consulted on 3 December 2026.
+
+- [ ] **DOC-60.1** Étendre le guide FR/EN : portée complète, WCAG AA et lecture 3.1.5 AAA, anglais STE, Diátaxis et limites ISO. / Extend the FR/EN guide: full scope, WCAG AA and 3.1.5 AAA reading support, STE English, Diátaxis and ISO limits.
+- [ ] **DOC-60.2** Inventorier les manuels, README, guides, versions, formulaires, erreurs et aides ; distinguer révision et validation humaine. / Inventory manuals, READMEs, guides, releases, forms, errors and help; distinguish editorial review from human validation.
+- [ ] **DOC-60.3** Réviser les accès prioritaires FR/EN et les formulaires GitHub ; préserver les commandes, preuves et licences. / Revise priority FR/EN entry points and GitHub forms; preserve commands, evidence and licences.
+- [ ] **DOC-60.4** Poursuivre les révisions par lots ; vérifier liens, libellés, traductions et parcours, puis publier les preuves disponibles. / Continue batch reviews; check links, labels, translations and workflows, then publish available evidence.
+- [ ] **DOC-60.5** Faire vérifier le clavier, le contraste, l’écran étroit et une activité par un débutant ; consigner les résultats réels. / Check keyboard access, contrast, narrow screens and a beginner activity; record actual results.
+
+L’objectif du tutoriel reste 10 ans. Aucun audit global WCAG, STE ou ISO n’est déclaré accompli.
+The tutorial target remains age 10. No complete WCAG, STE or ISO audit is claimed.
