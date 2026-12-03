@@ -957,3 +957,10 @@ Maintainer priority: nose and canopy remain incorrect. Do not close visual accep
 
 VIS-62 : candidat alpha.7, coque fermée et poignée distincte ; 122 tests et 14 contrôles natifs réussis. Forme finale et dimensions de poignée à valider.
 VIS-62: alpha.7 candidate, closed shell and separate handle; 122 tests and 14 native checks passed. Final shape and handle dimensions remain subject to validation.
+
+### VIS-63 — Trois retouches annotées / Three annotated corrections
+
+- [ ] **VIS-63.1** Relever les contours supérieur et inférieur du nez ainsi que le raccord verrière–aile sur A12. / Trace upper and lower nose contours and the canopy–wing join on A12.
+- [ ] **VIS-63.2** Corriger localement les trois écarts ; garder les roues et le calage inchangés. / Correct the three local differences; retain wheel positions and alignment.
+- [ ] **VIS-63.3** Vérifier le maillage et l’ouverture dans FlightGear ; fermer la séance et documenter FR/EN avec images. / Check mesh and opening in FlightGear; close the session and document FR/EN with images.
+- [ ] **VIS-63.4** Versionner, commiter et publier le candidat sans déclarer une acceptation visuelle acquise. / Version, commit and publish the candidate without claiming visual acceptance.
