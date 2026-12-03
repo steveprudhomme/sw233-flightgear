@@ -924,3 +924,17 @@ DOC-60.3: FR/EN manual entry points and troubleshooting added; READMEs and three
 
 DOC-60.4, premier passage : INSTALL FR/EN révisés, commandes conservées et libellés comparés aux sources. Relecture des liens et traductions réussie ; aucun nouvel essai de lancement ni essai débutant. Les autres supports restent à réviser.
 DOC-60.4, first pass: INSTALL FR/EN revised, commands preserved and labels compared with sources. Link and translation review passed; no new launch test or beginner trial. Other content remains to be reviewed.
+
+### DOC-61 — Introduire le manuel DITA 1.3 / Introduce the DITA 1.3 manual
+
+Conserver les pages Markdown existantes. Diátaxis organise les besoins ; DITA fournit des types de sujets XML et des cartes de publication.
+Retain existing Markdown pages. Diátaxis organizes needs; DITA supplies XML topic types and publication maps.
+
+- [ ] **DOC-61.1** Consulter la spécification officielle OASIS DITA 1.3 et les grammaires ; consigner édition, provenance et empreintes. / Consult the official OASIS DITA 1.3 specification and grammars; record edition, provenance and fingerprints.
+- [ ] **DOC-61.2** Créer des cartes FR/EN et les premiers sujets concept, tâche et référence pour accéder au manuel et préparer un paquet. / Create FR/EN maps and initial concept, task and reference topics for manual navigation and package preparation.
+- [ ] **DOC-61.3** Valider les fichiers avec les DTD officielles et contrôler liens, langues et commandes ; distinguer validation XML et qualité éditoriale. / Validate files against official DTDs and check links, languages and commands; distinguish XML validation from editorial quality.
+- [ ] **DOC-61.4** Documenter la reconstruction, les limites et la migration progressive ; actualiser le guide, les accès et l’inventaire. / Document reproduction, limitations and progressive migration; update the guide, entry points and inventory.
+- [ ] **DOC-61.5** Étendre ensuite les sujets sans tronquer les traductions et vérifier une publication accessible avec un lecteur. / Then extend topics without truncating translations and check an accessible publication with a reader.
+
+Un fichier Markdown ne devient pas conforme DITA par sa seule organisation. Les audits d’accessibilité et de compréhension restent distincts.
+A Markdown file does not become DITA-conformant through organization alone. Accessibility and comprehension audits remain separate.
