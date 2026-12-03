@@ -1150,7 +1150,7 @@ The drawing zero station, fuselage horizontal reference and modified NACA sectio
 - [x] Appliquer la variation J1 depuis la station 2 pouces, en conservant le raccord visible de racine. / Apply J1 angle variation from station 2 inches while retaining the visible root junction.
 - [x] Déplacer les aérofreins et les attaches avec l’aile ; garder les roues rigides. / Move dive brakes and attachments with the wing; keep wheels rigid.
 - [x] Mesurer le vrillage exporté, vérifier les charnières et les cotes, puis comparer dans FlightGear. / Measure exported twist, check hinges and dimensions, then compare in FlightGear.
-- [ ] Documenter les limites FR/EN, versionner alpha.13, commiter et publier après contrôles. / Document limits in FR/EN, version alpha.13, commit and publish after checks.
+- [x] Documenter les limites FR/EN, versionner alpha.13, commiter et publier après contrôles. / Document limits in FR/EN, version alpha.13, commit and publish after checks.
 
 L’incidence absolue, le dièdre et le profil NACA restent ouverts. Le raccord central actuel reste une contrainte de maquette.
 Absolute incidence, dihedral and the NACA section remain open. The current central junction remains a model constraint.
@@ -1161,5 +1161,20 @@ Absolute incidence, dihedral and the NACA section remain open. The current centr
 - [x] Séparer les textures des parties fixes et mobiles, sans modifier les dimensions ou charnières. / Separate fixed and moving textures without changing dimensions or hinges.
 - [x] Vérifier dessus, dessous et débattement dans FlightGear ; documenter FR/EN et versionner alpha.14. / Check top, bottom and travel in FlightGear; document FR/EN and version alpha.14.
 
-État de publication au 3 décembre 2026 : alpha.12 est téléchargeable ; alpha.13 et alpha.14 attendent les contrôles finaux avant intégration.
-Publication status on 3 December 2026: alpha.12 is downloadable; alpha.13 and alpha.14 await final checks before integration.
+État de publication au 3 décembre 2026 : alpha.12, alpha.13 et alpha.14 sont intégrées et téléchargeables. Alpha.14 passe 139 tests locaux et les quatre contrôles GitHub.
+Publication status on 3 December 2026: alpha.12, alpha.13 and alpha.14 are merged and downloadable. Alpha.14 passes 139 local tests and four GitHub checks.
+
+
+### VIS-77 — Retouches de la nouvelle vue annotée / New annotated top-view corrections
+
+Référence fournie le 3 décembre 2026 : [image annotée des quatre zones / annotated image of four areas](docs/images/lot77/retouches-annotees.png).
+
+- [ ] Revoir le placement longitudinal et le contour de l’empennage horizontal ; conserver les cotes A2 et distinguer longueur totale et bord arrière du stabilisateur. / Review horizontal-tail longitudinal placement and outline; retain A2 dimensions and distinguish overall length from stabilizer trailing edge.
+- [ ] Comparer les deux changements de pente du bord arrière des ailes avec A1 et J1 ; conserver la station cotée de 135,5 pouces. / Compare both wing trailing-edge transitions with A1 and J1; retain the dimensioned 135.5-inch station.
+- [ ] Revoir la largeur et la courbe du nez ainsi que l’avant de la verrière en vue de dessus, puis contrôler la vue de côté. / Review nose width and curve and the front canopy in top view, then check the side view.
+- [ ] Publier les mesures et leurs incertitudes avant correction ; documenter FR/EN, comparer dans FlightGear et fermer la séance. / Publish measurements and uncertainty before correction; document FR/EN, compare in FlightGear and close the session.
+
+Point de reprise : ces nouvelles retouches ne sont pas réalisées dans alpha.14. Le quota hebdomadaire a atteint 50 % restants.
+Resume point: these new corrections are not implemented in alpha.14. Weekly quota reached 50% remaining.
+La géométrie reste prioritaire ; la conversion complète des ateliers en DITA reste ouverte.
+Geometry remains the priority; full workshop conversion to DITA remains open.
