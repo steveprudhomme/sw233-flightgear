@@ -1,0 +1,31 @@
+.TH "SW233-PACKAGE" "1" "" "SW233" "User Commands"
+.SH NAME
+sw233-package \- Fabriquer un paquet
+.SH SYNOPSIS
+.nf
+python tools/package.py [\-\-output FOLDER] [\-\-preview IMAGE]
+.fi
+.SH DESCRIPTION
+.PP
+À la racine des sources, choisir une destination neuve. Le paquet ne fournit ni FlightGear ni son décor.
+.SH OPTIONS
+.TP
+.B "\-\-output DOSSIER"
+Destination neuve. Refuse une destination existante.
+.TP
+.B "\-\-preview IMAGE"
+Capture JPEG facultative pour le paquet.
+.TP
+.B "\-\-help"
+Afficher l’aide, sans construire le paquet.
+.SH EXAMPLES
+.nf
+python tools/package.py \-\-help
+python tools/package.py \-\-output "build/exemple\-manuel"
+.fi
+.PP
+À la racine des sources, choisir une destination neuve. Le paquet ne fournit ni FlightGear ni son décor.
+.SH SEE ALSO
+sw233-package(1), sw233-launch(1), sw233-manual(1)
+.SH NOTES
+Texte issu de DITA.

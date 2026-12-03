@@ -1,0 +1,47 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="fr-ca"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="Fabriquer un dossier neuf contenant les fichiers du planeur, sans démarrer FlightGear."><title>Préparer un paquet SW233</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="manual.css"></head><body id="prepare-package"><nav class="toc" role="navigation"><ul><li><a href="lire-manuel.html">Lire ce manuel</a></li><li><a href="parcours-manuel.html">Choisir un parcours dans le manuel</a></li><li class="active"><a href="preparer-paquet.html">Préparer un paquet SW233</a></li><li><a href="options-lanceur.html">Options du lanceur</a></li><li><a href="comprendre-paquet.html">Comprendre le paquet SW233</a></li><li><a href="commande-paquet.html">Fabriquer un paquet</a></li><li><a href="commande-manuel.html">Publier le manuel</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+    <h1 class="title topictitle1" id="ariaid-title1">Préparer un paquet SW233</h1>
+    
+    <div class="body taskbody"><p class="shortdesc">Fabriquer un dossier neuf contenant les fichiers du planeur, sans démarrer FlightGear.</p>
+        <section class="section prereq">
+            <p class="p">Disposer des sources SW233 et de Python 3.11 ou plus récent. Savoir ouvrir PowerShell dans un dossier.</p>
+        </section>
+        <section class="section context">
+            <p class="p">Cette tâche prépare le paquet. L’installation de FlightGear et du décor de CYJN se fait séparément.</p>
+        </section>
+        <section><ol class="ol steps"><li class="li step stepexpand">
+                <span class="ph cmd">Dans l’Explorateur, ouvrir le dossier contenant README.md et tools.</span>
+            </li><li class="li step stepexpand">
+                <span class="ph cmd">Dans la barre d’adresse, écrire powershell.</span>
+            </li><li class="li step stepexpand">
+                <span class="ph cmd">Appuyer sur Entrée.</span>
+            </li><li class="li step stepexpand">
+                <span class="ph cmd">Installer l’outil d’images.</span>
+                <div class="itemgroup info">
+                    <pre class="pre codeblock"><code>python -m pip install Pillow==12.0.0</code></pre>
+                </div>
+            </li><li class="li step stepexpand">
+                <span class="ph cmd">Si le dossier de sortie n’existe pas, fabriquer le paquet.</span>
+                <div class="itemgroup info">
+                    <pre class="pre codeblock"><code>python tools/package.py --output "build/SW233 pret a voler"</code></pre>
+                </div>
+            </li></ol></section>
+        <section class="section result">
+            <p class="p">Le dossier build/SW233 pret a voler contient Aircraft/SW233, les textures, la licence, manifest.json, launch.py et start-sw233.cmd.</p>
+            <figure class="fig fignone" id="prepare-package__package-layout"><figcaption><span class="fig--title-label">Figure 1. </span>Comparer les fichiers du paquet</figcaption>
+                
+                <img class="image" src="assets/package-layout.jpg" width="529" alt="Le dossier du paquet contient Aircraft/SW233, launch.py, manifest.json et start-sw233.cmd.">
+                <p class="p">Vue simplifiée du paquet vérifié. Le nom du dossier de sortie peut changer ; conserver les fichiers ensemble.</p>
+            </figure>
+        </section>
+        <section class="section tasktroubleshooting">
+            <p class="p">Si le dossier de sortie existe déjà, choisir un autre nom dans la commande. Le programme refuse de l’écraser.</p>
+        </section>
+        <section class="section postreq">
+            <p class="p">
+                <a class="xref" href="https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/INSTALL.md" target="_blank" rel="external noopener">Pour vérifier les chemins et démarrer, suivre le guide d’installation.</a>
+            </p>
+        </section>
+    </div>
+</article></main></body></html>

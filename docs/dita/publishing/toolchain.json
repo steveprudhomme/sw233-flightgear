@@ -1,0 +1,11 @@
+{
+  "dita_ot": "4.3.5",
+  "archive_url": "https://github.com/dita-ot/dita-ot/releases/download/4.3.5/dita-ot-4.3.5.zip",
+  "archive_sha256": "a2e5a6ce9841e35fffb6363a11c2e5dec23a2f64f3a397940221cbdfe159e21c",
+  "apache_fop": "2.11",
+  "java_major": 17,
+  "texinfo": "7.1",
+  "groff": "1.23.0",
+  "host": "Windows with Ubuntu 24.04 WSL",
+  "latex_required": false
+}

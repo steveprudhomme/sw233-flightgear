@@ -1063,12 +1063,12 @@ Les cotes de surface ne définissent pas un contour unique. L’arrondi, la haut
 
 ### DOC-70 — Publier le manuel depuis DITA / Publish the manual from DITA
 
-- [ ] **DOC-70.1** Inventorier sources et outils ; comparer le contenu LaTeX et DITA. / Inventory sources and tools; compare LaTeX and DITA content.
-- [ ] **DOC-70.2** Compléter les cartes FR/EN ; documenter DITA-OT et FOP. / Complete FR/EN maps; document DITA-OT and FOP.
-- [ ] **DOC-70.3** Fournir une commande unique DITA vers PDF2/FOP, HTML5 hors ligne, man et GNU Info. / Provide one DITA command for PDF2/FOP, offline HTML5, man and GNU Info.
-- [ ] **DOC-70.4** Vérifier XML, grammaire officielle DITA 1.3, contenu et génération complète dans un dossier neuf. / Check XML, official DITA 1.3 grammar, content and complete generation in a fresh folder.
-- [ ] **DOC-70.5** Ouvrir chaque format dans un lecteur adapté ; vérifier accents, images, navigation et liens. / Open each format with a suitable reader; check accents, images, navigation and links.
-- [ ] **DOC-70.6** Retirer LaTeX du manuel après validation du nouveau PDF ; actualiser contribution, guides et preuves FR/EN. / Remove LaTeX from the manual after verifying the new PDF; update FR/EN contribution, guides and evidence.
+- [x] **DOC-70.1** Inventorier sources et outils ; comparer le contenu LaTeX et DITA. / Inventory sources and tools; compare LaTeX and DITA content.
+- [x] **DOC-70.2** Compléter les cartes FR/EN ; documenter DITA-OT et FOP. / Complete FR/EN maps; document DITA-OT and FOP.
+- [x] **DOC-70.3** Fournir une commande unique DITA vers PDF2/FOP, HTML5 hors ligne, man et GNU Info. / Provide one DITA command for PDF2/FOP, offline HTML5, man and GNU Info.
+- [x] **DOC-70.4** Vérifier XML, grammaire officielle DITA 1.3, contenu et génération complète dans un dossier neuf. / Check XML, official DITA 1.3 grammar, content and complete generation in a fresh folder.
+- [x] **DOC-70.5** Ouvrir chaque format dans un lecteur adapté ; vérifier accents, images, navigation et liens. / Open each format with a suitable reader; check accents, images, navigation and links.
+- [x] **DOC-70.6** Retirer LaTeX du manuel après validation du nouveau PDF ; actualiser contribution, guides et preuves FR/EN. / Remove LaTeX from the manual after verifying the new PDF; update FR/EN contribution, guides and evidence.
 
 Conserver les autres usages éventuels de LaTeX. Documenter toute vérification impossible ; ne pas annoncer une génération complète si un format échoue. / Preserve any other LaTeX uses. Document unavailable checks; do not report a complete build when a format fails.
 
@@ -1108,3 +1108,10 @@ Geometry correction and its FlightGear tests remain open.
 
 La correction du vrillage et du profil général de l’aile suivra séparément. Les coefficients de vol ne changent pas dans ce lot.
 Wing twist and overall profile correction will follow separately. Flight coefficients do not change in this stage.
+
+DOC-70 terminé : quatre formats FR/EN produits sans LaTeX. Seize XML validés avec les DTD officielles ; PDF illustrés de huit pages.
+HTML hors ligne, navigation clavier et écran étroit contrôlés ; six pages man rendues ; menus et renvois Info essayés dans Emacs.
+Le manuel couvre sept sujets par langue. La conversion complète des ateliers et les audits globaux restent ouverts.
+DOC-70 complete: four FR/EN formats built without LaTeX. Sixteen XML files validated with official DTDs; eight-page illustrated PDFs.
+Offline HTML, keyboard navigation and narrow screens checked; six man pages rendered; Info menus and cross-references tested in Emacs.
+The manual covers seven topics per language. Full workshop conversion and global audits remain open.

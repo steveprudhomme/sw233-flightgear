@@ -1,0 +1,394 @@
+\input texinfo
+@documentencoding UTF-8
+@documentlanguage en
+@setfilename manual.info
+@settitle SW233 manual
+@node Top
+@top SW233 manual
+@menu
+* manual-overview:: Read this manual
+* manual-paths:: Choose a path through the manual
+* prepare-package:: Prepare an SW233 package
+* launcher-options:: Launcher options
+* package-concept:: Understand the SW233 package
+* package-command:: Build a package
+* manual-command:: Publish the manual
+@end menu
+
+@node manual-overview
+@chapter Read this manual
+This edition is for contributors who can use a terminal. The four topics previously published as PDF are retained.
+
+
+
+        This manual covers reading paths, package preparation, launcher options and publication commands. Illustrated workshops remain linked; they are not reproduced in full here.
+
+
+        HTML, PDF and Info let you read the included topics offline. Links to online workshops need Internet access. Man references describe commands.
+
+
+        
+@quotation
+@strong{Experimental model in FlightGear, alpha.8 candidate}
+
+@image{assets/glider-alpha8,,,Yellow and blue glider viewed from the front quarter, with two occupants and a closed canopy.,jpg}
+Historical model illustration; it does not describe the current working version.
+
+
+@end quotation
+
+        Publication uses DITA-OT and Apache FOP, without LaTeX. No global WCAG or PDF/UA conformance is claimed. A reader trial remains pending.
+
+
+    
+@node manual-paths
+@chapter Choose a path through the manual
+Find a learning activity, procedure, reference or explanation.
+
+
+
+        
+            
+@section Learn
+
+            A tutorial guides you towards a first success. The intended beginner audience is about 10 years old.
+
+
+            Open the @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/docs/en/construction/README.md,illustrated tutorial contents}.
+
+
+        
+        
+            
+@section Complete a task
+
+            A how-to guide helps someone who already knows the basics.
+
+
+            Follow @ref{prepare-package,,Prepare a package}, then the @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/INSTALL.en.md,installation guide}.
+
+
+        
+        
+            
+@section Look up a reference
+
+            A reference gives values, options and their limitations.
+
+
+            Consult the @ref{launcher-options,,launcher options}.
+
+
+        
+        
+            
+@section Understand
+
+            An explanation presents reasons and how things work.
+
+
+            Read @ref{package-concept,,Understand the package}.
+
+
+        
+        
+            
+@section Solve a problem
+
+            Start with the symptom observed in @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/INSTALL.en.md,installation troubleshooting}.
+
+
+            DITA conversion starts with these topics. Linked Markdown pages remain available; the complete manual has not yet been converted.
+
+
+        
+    
+@node prepare-package
+@chapter Prepare an SW233 package
+Build a new folder containing the glider files without starting FlightGear.
+
+
+
+        
+@section Before starting
+
+            Have the SW233 sources and Python 3.11 or later available. Know how to open PowerShell in a folder.
+
+
+        
+        
+@section Scope
+
+            This task prepares the package. FlightGear and CYJN scenery are installed separately.
+
+
+        
+        
+@enumerate
+
+            
+@item 
+                In File Explorer, open the folder containing README.md and tools.
+            
+
+            
+@item 
+                In the address bar, type powershell.
+            
+
+            
+@item 
+                Press Enter.
+            
+
+            
+@item 
+                Install the image tool.
+                
+                    
+@example
+python -m pip install Pillow==12.0.0
+@end example
+
+                
+            
+
+            
+@item 
+                If the output folder does not exist, build the package.
+                
+                    
+@example
+python tools/package.py --output "build/SW233 pret a voler"
+@end example
+
+                
+            
+
+        
+@end enumerate
+
+        
+@section Expected result
+
+            The build/SW233 pret a voler folder contains Aircraft/SW233, textures, the licence, manifest.json, launch.py and start-sw233.cmd.
+
+
+            
+@quotation
+@strong{Compare the package files}
+
+@image{assets/package-layout,,,The package folder contains Aircraft/SW233, launch.py, manifest.json and start-sw233.cmd.,jpg}
+Simplified view of the checked package. The output folder name can change; keep the files together.
+
+
+@end quotation
+
+        
+        
+@section Troubleshooting
+
+            If the output folder already exists, choose another name in the command. The program refuses to overwrite it.
+
+
+        
+        
+@section Next step
+
+            
+                @uref{https://github.com/steveprudhomme/sw233-flightgear/blob/c4c8b25/INSTALL.en.md,To check paths and start, follow the installation guide.}
+            
+
+
+        
+    
+@node launcher-options
+@chapter Launcher options
+Look up the options used to check or start an SW233 package.
+
+
+
+
+        
+            
+@section Synopsis
+
+            
+@example
+python launch.py --fgfs FILE --fg-root FOLDER --scenery FOLDER
+  [--package FOLDER] [--mode ground|air] [--check] [--http-port PORT]
+@end example
+
+        
+        
+@multitable @columnfractions 0.3333333333333333 0.3333333333333333 0.3333333333333333
+@headitem Option @tab Expected value @tab Effect or limitation
+@item --fgfs @tab Path to fgfs.exe @tab FlightGear program, not its shortcut.
+@item --fg-root @tab FlightGear data folder @tab Contains defaults.xml and version.
+@item --scenery @tab Scenery folder @tab Must contain CYJN terrain.
+@item --check @tab No value @tab Checks paths without opening FlightGear.
+@item --mode @tab ground or air @tab ground starts on the ground; air starts at 5,000 feet and 60 knots.
+@item --http-port @tab Integer from 1024 to 65535 @tab For local test benches; server disabled by default.
+@item --package @tab Package folder @tab Defaults to the folder containing launch.py.
+@item --help @tab No value @tab Show help without starting FlightGear.
+@end multitable
+
+        
+            Paths depend on your computer. Option names and the ground and air values are not translated.
+
+
+        
+        
+            
+@section Example
+
+            
+@example
+python "build/exemple-manuel/launch.py" --help
+@end example
+
+            After building the package, this command displays options without opening FlightGear.
+
+
+        
+    
+@node package-concept
+@chapter Understand the SW233 package
+Distinguish working sources from the folder that FlightGear uses.
+
+
+
+        The sources contain project recipes, tests and explanations.
+
+
+        A package collects the files that FlightGear uses to display and simulate the glider.
+
+
+        The recipe adds textures, the licence, manifest and launcher. Copying only the visible model can leave resources missing.
+
+
+        The manifest describes the files. Its fingerprints help detect a change; they do not establish package authenticity.
+
+
+        The launcher checks paths and opens the selected copy. The package contains neither FlightGear nor scenery.
+
+
+        Keep all files together when moving the package.
+
+
+    
+@node package-command
+@chapter Build a package
+Public command: python tools/package.py.
+
+
+
+
+        
+            
+@section Synopsis
+
+            
+@example
+python tools/package.py [--output FOLDER] [--preview IMAGE]
+@end example
+
+        
+        
+            
+@section Options
+
+            
+@multitable @columnfractions 0.5 0.5
+@headitem Option @tab Effect
+@item 
+                        @code{--output FOLDER}
+                     @tab New destination. Rejects an existing destination.
+@item 
+                        @code{--preview IMAGE}
+                     @tab Optional JPEG capture for the package.
+@item 
+                        @code{--help}
+                     @tab Show help without building the package.
+@end multitable
+
+        
+        
+            
+@section Examples
+
+            
+@example
+python tools/package.py --help
+python tools/package.py --output "build/exemple-manuel"
+@end example
+
+            At the source root, choose a new destination. The package supplies neither FlightGear nor scenery.
+
+
+        
+    
+@node manual-command
+@chapter Publish the manual
+Retained public command: python -m tools.manual_pdf.
+
+
+
+
+        
+            
+@section Synopsis
+
+            
+@example
+python -m tools.manual_pdf --output FOLDER --dita-home FOLDER
+  --grammars FOLDER --revision HASH [--language fr|en|all] [--wsl Ubuntu]
+@end example
+
+        
+        
+            
+@section Options
+
+            
+@multitable @columnfractions 0.5 0.5
+@headitem Option @tab Effect
+@item 
+                        @code{--language fr|en|all}
+                     @tab Languages to publish; both by default.
+@item 
+                        @code{--output FOLDER}
+                     @tab New folder required; no merge with old output.
+@item 
+                        @code{--dita-home FOLDER}
+                     @tab DITA-OT 4.3.5 folder.
+@item 
+                        @code{--grammars FOLDER}
+                     @tab Verified official OASIS grammars.
+@item 
+                        @code{--revision HASH}
+                     @tab Published revision for workshop links.
+@item 
+                        @code{--wsl Ubuntu}
+                     @tab On Windows, run the engines in Ubuntu.
+@item 
+                        @code{--help}
+                     @tab Show help without producing files.
+@end multitable
+
+        
+        
+            
+@section Examples
+
+            
+@example
+python -m tools.manual_pdf --help
+@end example
+
+            The command produces PDF, HTML5, man and Info from DITA. It rejects partial output as a successful publication. The historical name no longer means a LaTeX pipeline.
+
+
+        
+    
+@bye

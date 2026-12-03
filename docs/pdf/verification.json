@@ -1,42 +1,5 @@
 {
-  "source_revision": "ed03433",
-  "outputs": {
-    "fr": {
-      "tex": "manuel-fr.tex",
-      "pdf": "manuel-fr.pdf",
-      "pdf_sha256": "f0265a24033fbaa6d588faa0accfa0e3f5dd721d4757e0c7ce7d2972e6ed56f3"
-    },
-    "en": {
-      "tex": "manuel-en.tex",
-      "pdf": "manuel-en.pdf",
-      "pdf_sha256": "ae87d8f8440971f03cd782009984c0c3cc7e5bae0196b2224c728a8c37f1275e"
-    }
-  },
-  "scope": "Initial four DITA topics; workshops linked, not reproduced",
-  "engine": "XeTeX 3.141592653-2.6-0.999998 (TeX Live 2026)",
-  "sources_sha256": {
-    "docs/dita/en/comprendre-paquet.dita": "b70bef99a1152efc4b9300a63f0f67784ca83c986051506d6a94a0dd88e9d9d4",
-    "docs/dita/en/options-lanceur.dita": "74e4c6cbbadf1ab354cad39b0cc07410f01d795893eaaea2f87a16118eceb5fd",
-    "docs/dita/en/parcours-manuel.dita": "1fedac654a7161f268cd4b0483fbefb084b0e6d387020a5c8f7aff1a24eacf29",
-    "docs/dita/en/preparer-paquet.dita": "cab99bac5711c2a9105df12dd9d332a40934dc792da0faf4e369292b8eda14f3",
-    "docs/dita/fr/comprendre-paquet.dita": "0292a01138b9555e29327faf33898fab9a8204aa9fba3096a587267fb9b103ad",
-    "docs/dita/fr/options-lanceur.dita": "2ff12877201316c2dbef20475dbbbd91b4601c4945b5fafe1757f17d303c42d8",
-    "docs/dita/fr/parcours-manuel.dita": "82ad8f5e726ff9fc2442fc70da7977527c08ffac278d9d8cca554435fded9449",
-    "docs/dita/fr/preparer-paquet.dita": "8669672c9fefeca1607bdb87a4276f4d4c015f325096d5dc9f7dfcd9752a4d65",
-    "docs/dita/en/manual.ditamap": "bdac8b37b8725c3543025f370824fa5a9d4b1884753957fd1c6b90cf74016913",
-    "docs/dita/fr/manual.ditamap": "aa2a3d647511a62c0b314693389543fbfc4fc7befa3c5afe87fd2486471e2ab3"
-  },
-  "checks": {
-    "pages": {
-      "fr": 5,
-      "en": 5
-    },
-    "visual_review": "All pages reviewed; French cover and task rechecked after encoding correction",
-    "exact_commands_and_options": "passed in extracted text, both languages",
-    "missing_glyphs_or_overfull_boxes": false,
-    "pdf_ua_tagged": false,
-    "reader_trial": "not performed",
-    "converter_negative_check": "Unsupported element rejected; TeX special characters escaped"
-  },
-  "generator_sha256": "a950d2bae26bd0042228b8cf0fd1cdc58b81fa56264d6b7f177007faec150fe0"
+  "replaced_by": "../dita/publishing/verification.json",
+  "engine": "DITA-OT 4.3.5 / Apache FOP 2.11",
+  "latex_used": false
 }

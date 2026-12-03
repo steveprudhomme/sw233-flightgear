@@ -1,0 +1,59 @@
+<!DOCTYPE html
+  SYSTEM "about:legacy-compat">
+<html lang="en-ca"><head><meta charset="UTF-8"><meta name="copyright" content="(C) Copyright 2026"><meta name="generator" content="DITA-OT"><meta name="description" content="Look up the options used to check or start an SW233 package."><meta name="man-name" content="sw233-launch"><title>Launcher options</title><link rel="stylesheet" type="text/css" href="commonltr.css"><link rel="stylesheet" type="text/css" href="manual.css"></head><body id="launcher-options"><nav class="toc" role="navigation"><ul><li><a href="lire-manuel.html">Read this manual</a></li><li><a href="parcours-manuel.html">Choose a path through the manual</a></li><li><a href="preparer-paquet.html">Prepare an SW233 package</a></li><li class="active"><a href="options-lanceur.html">Launcher options</a></li><li><a href="comprendre-paquet.html">Understand the SW233 package</a></li><li><a href="commande-paquet.html">Build a package</a></li><li><a href="commande-manuel.html">Publish the manual</a></li></ul></nav><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+    <h1 class="title topictitle1" id="ariaid-title1">Launcher options</h1>
+    
+    
+    <div class="body refbody"><p class="shortdesc">Look up the options used to check or start an SW233 package.</p>
+        <section class="section" id="launcher-options__synopsis"><h2 class="title sectiontitle">Synopsis</h2>
+            
+            <pre class="pre codeblock"><code>python launch.py --fgfs FILE --fg-root FOLDER --scenery FOLDER
+  [--package FOLDER] [--mode ground|air] [--check] [--http-port PORT]</code></pre>
+        </section>
+        <table class="simpletable"><colgroup><col style="width:33.33333333333333%"><col style="width:33.33333333333333%"><col style="width:33.33333333333333%"></colgroup><thead><tr class="sthead">
+                <th class="stentry" scope="col" id="launcher-options__stentry__1">Option</th>
+                <th class="stentry" scope="col" id="launcher-options__stentry__2">Expected value</th>
+                <th class="stentry" scope="col" id="launcher-options__stentry__3">Effect or limitation</th>
+            </tr></thead><tbody><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--fgfs</td>
+                <td class="stentry" headers="launcher-options__stentry__2">Path to fgfs.exe</td>
+                <td class="stentry" headers="launcher-options__stentry__3">FlightGear program, not its shortcut.</td>
+            </tr><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--fg-root</td>
+                <td class="stentry" headers="launcher-options__stentry__2">FlightGear data folder</td>
+                <td class="stentry" headers="launcher-options__stentry__3">Contains defaults.xml and version.</td>
+            </tr><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--scenery</td>
+                <td class="stentry" headers="launcher-options__stentry__2">Scenery folder</td>
+                <td class="stentry" headers="launcher-options__stentry__3">Must contain CYJN terrain.</td>
+            </tr><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--check</td>
+                <td class="stentry" headers="launcher-options__stentry__2">No value</td>
+                <td class="stentry" headers="launcher-options__stentry__3">Checks paths without opening FlightGear.</td>
+            </tr><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--mode</td>
+                <td class="stentry" headers="launcher-options__stentry__2">ground or air</td>
+                <td class="stentry" headers="launcher-options__stentry__3">ground starts on the ground; air starts at 5,000 feet and 60 knots.</td>
+            </tr><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--http-port</td>
+                <td class="stentry" headers="launcher-options__stentry__2">Integer from 1024 to 65535</td>
+                <td class="stentry" headers="launcher-options__stentry__3">For local test benches; server disabled by default.</td>
+            </tr><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--package</td>
+                <td class="stentry" headers="launcher-options__stentry__2">Package folder</td>
+                <td class="stentry" headers="launcher-options__stentry__3">Defaults to the folder containing launch.py.</td>
+            </tr><tr class="strow">
+                <td class="stentry" headers="launcher-options__stentry__1">--help</td>
+                <td class="stentry" headers="launcher-options__stentry__2">No value</td>
+                <td class="stentry" headers="launcher-options__stentry__3">Show help without starting FlightGear.</td>
+            </tr></tbody></table>
+        <section class="section">
+            <p class="p">Paths depend on your computer. Option names and the ground and air values are not translated.</p>
+        </section>
+        <section class="section" id="launcher-options__examples"><h2 class="title sectiontitle">Example</h2>
+            
+            <pre class="pre codeblock"><code>python "build/exemple-manuel/launch.py" --help</code></pre>
+            <p class="p">After building the package, this command displays options without opening FlightGear.</p>
+        </section>
+    </div>
+</article></main></body></html>

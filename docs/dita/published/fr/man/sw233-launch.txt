@@ -1,0 +1,54 @@
+[4mSW233-LAUNCH[24m(1)                  User Commands                 [4mSW233-LAUNCH[24m(1)
+
+[1mNAME[0m
+       sw233-launch - Options du lanceur
+
+[1mSYNOPSIS[0m
+       python launch.py --fgfs FILE --fg-root FOLDER --scenery FOLDER
+         [--package FOLDER] [--mode ground|air] [--check] [--http-port PORT]
+
+[1mDESCRIPTION[0m
+       Les  chemins  dépendent  de votre ordinateur. Les noms d’options et les
+       valeurs ground et air ne se traduisent pas.
+
+       Après fabrication du paquet, cette commande affiche  les  options  sans
+       ouvrir FlightGear.
+
+[1mOPTIONS[0m
+       [1m--fgfs [22mChemin de fgfs.exe; Programme FlightGear, pas son raccourci.
+
+       [1m--fg-root[0m
+              Dossier  des  données  FlightGear; Contient defaults.xml et ver‐
+              sion.
+
+       [1m--scenery[0m
+              Dossier des scènes; Doit contenir le terrain de CYJN.
+
+       [1m--check[0m
+              Aucune valeur; Vérifie les chemins sans ouvrir FlightGear.
+
+       [1m--mode [22mground ou air; ground démarre au sol ; air démarre à 5 000 pieds
+              et 60 nœuds.
+
+       [1m--http-port[0m
+              Entier de 1024 à 65535;  Option  réservée  aux  bancs  locaux  ;
+              serveur désactivé par défaut.
+
+       [1m--package[0m
+              Dossier du paquet; Par défaut, le dossier contenant launch.py.
+
+       [1m--help [22mAucune valeur; Afficher l’aide sans démarrer FlightGear.
+
+[1mEXAMPLES[0m
+       python "build/exemple-manuel/launch.py" --help
+
+       Après  fabrication  du  paquet, cette commande affiche les options sans
+       ouvrir FlightGear.
+
+[1mSEE ALSO[0m
+       sw233-package(1), sw233-launch(1), sw233-manual(1)
+
+[1mNOTES[0m
+       Texte issu de DITA.
+
+SW233                                                          [4mSW233-LAUNCH[24m(1)

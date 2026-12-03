@@ -1,0 +1,35 @@
+[4mSW233-PACKAGE[24m(1)                 User Commands                [4mSW233-PACKAGE[24m(1)
+
+[1mNAME[0m
+       sw233-package - Fabriquer un paquet
+
+[1mSYNOPSIS[0m
+       python tools/package.py [--output FOLDER] [--preview IMAGE]
+
+[1mDESCRIPTION[0m
+       À  la  racine  des sources, choisir une destination neuve. Le paquet ne
+       fournit ni FlightGear ni son décor.
+
+[1mOPTIONS[0m
+       [1m--output DOSSIER[0m
+              Destination neuve. Refuse une destination existante.
+
+       [1m--preview IMAGE[0m
+              Capture JPEG facultative pour le paquet.
+
+       [1m--help [22mAfficher l’aide, sans construire le paquet.
+
+[1mEXAMPLES[0m
+       python tools/package.py --help
+       python tools/package.py --output "build/exemple-manuel"
+
+       À la racine des sources, choisir une destination neuve.  Le  paquet  ne
+       fournit ni FlightGear ni son décor.
+
+[1mSEE ALSO[0m
+       sw233-package(1), sw233-launch(1), sw233-manual(1)
+
+[1mNOTES[0m
+       Texte issu de DITA.
+
+SW233                                                         [4mSW233-PACKAGE[24m(1)

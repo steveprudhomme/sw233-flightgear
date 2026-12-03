@@ -1,0 +1,48 @@
+.TH "SW233-LAUNCH" "1" "" "SW233" "User Commands"
+.SH NAME
+sw233-launch \- Launcher options
+.SH SYNOPSIS
+.nf
+python launch.py \-\-fgfs FILE \-\-fg\-root FOLDER \-\-scenery FOLDER
+  [\-\-package FOLDER] [\-\-mode ground|air] [\-\-check] [\-\-http\-port PORT]
+.fi
+.SH DESCRIPTION
+.PP
+Paths depend on your computer. Option names and the ground and air values are not translated.
+.PP
+After building the package, this command displays options without opening FlightGear.
+.SH OPTIONS
+.TP
+.B "\-\-fgfs"
+Path to fgfs.exe; FlightGear program, not its shortcut.
+.TP
+.B "\-\-fg\-root"
+FlightGear data folder; Contains defaults.xml and version.
+.TP
+.B "\-\-scenery"
+Scenery folder; Must contain CYJN terrain.
+.TP
+.B "\-\-check"
+No value; Checks paths without opening FlightGear.
+.TP
+.B "\-\-mode"
+ground or air; ground starts on the ground; air starts at 5,000 feet and 60 knots.
+.TP
+.B "\-\-http\-port"
+Integer from 1024 to 65535; For local test benches; server disabled by default.
+.TP
+.B "\-\-package"
+Package folder; Defaults to the folder containing launch.py.
+.TP
+.B "\-\-help"
+No value; Show help without starting FlightGear.
+.SH EXAMPLES
+.nf
+python "build/exemple\-manuel/launch.py" \-\-help
+.fi
+.PP
+After building the package, this command displays options without opening FlightGear.
+.SH SEE ALSO
+sw233-package(1), sw233-launch(1), sw233-manual(1)
+.SH NOTES
+Text generated from DITA.

@@ -11,7 +11,7 @@
 <step><cmd>Appuyer sur Entrée.</cmd></step>
 <step><cmd>Installer l’outil d’images.</cmd><info><codeblock>python -m pip install Pillow==12.0.0</codeblock></info></step>
 <step><cmd>Si le dossier de sortie n’existe pas, fabriquer le paquet.</cmd><info><codeblock>python tools/package.py --output "build/SW233 pret a voler"</codeblock></info></step></steps>
-<result><p>Le dossier build/SW233 pret a voler contient Aircraft/SW233, les textures, la licence, manifest.json, launch.py et start-sw233.cmd.</p></result>
+<result><p>Le dossier build/SW233 pret a voler contient Aircraft/SW233, les textures, la licence, manifest.json, launch.py et start-sw233.cmd.</p><fig id="package-layout"><title>Comparer les fichiers du paquet</title><image href="../assets/package-layout.jpg" width="140mm"><alt>Le dossier du paquet contient Aircraft/SW233, launch.py, manifest.json et start-sw233.cmd.</alt></image><p>Vue simplifiée du paquet vérifié. Le nom du dossier de sortie peut changer ; conserver les fichiers ensemble.</p></fig></result>
 <tasktroubleshooting><p>Si le dossier de sortie existe déjà, choisir un autre nom dans la commande. Le programme refuse de l’écraser.</p></tasktroubleshooting>
 <postreq><p><xref href="../../../INSTALL.md" format="markdown">Pour vérifier les chemins et démarrer, suivre le guide d’installation.</xref></p></postreq>
 </taskbody>

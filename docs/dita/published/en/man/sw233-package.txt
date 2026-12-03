@@ -1,0 +1,35 @@
+[4mSW233-PACKAGE[24m(1)                 User Commands                [4mSW233-PACKAGE[24m(1)
+
+[1mNAME[0m
+       sw233-package - Build a package
+
+[1mSYNOPSIS[0m
+       python tools/package.py [--output FOLDER] [--preview IMAGE]
+
+[1mDESCRIPTION[0m
+       At the source root, choose a new destination. The package supplies nei‐
+       ther FlightGear nor scenery.
+
+[1mOPTIONS[0m
+       [1m--output FOLDER[0m
+              New destination. Rejects an existing destination.
+
+       [1m--preview IMAGE[0m
+              Optional JPEG capture for the package.
+
+       [1m--help [22mShow help without building the package.
+
+[1mEXAMPLES[0m
+       python tools/package.py --help
+       python tools/package.py --output "build/exemple-manuel"
+
+       At the source root, choose a new destination. The package supplies nei‐
+       ther FlightGear nor scenery.
+
+[1mSEE ALSO[0m
+       sw233-package(1), sw233-launch(1), sw233-manual(1)
+
+[1mNOTES[0m
+       Text generated from DITA.
+
+SW233                                                         [4mSW233-PACKAGE[24m(1)

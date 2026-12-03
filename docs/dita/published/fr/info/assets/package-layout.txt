@@ -1,0 +1,1 @@
+Le dossier du paquet contient Aircraft/SW233, launch.py, manifest.json et start-sw233.cmd.

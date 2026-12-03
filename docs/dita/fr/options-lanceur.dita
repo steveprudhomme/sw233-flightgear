@@ -3,7 +3,8 @@
 <reference id="launcher-options" xml:lang="fr-CA">
 <title>Options du lanceur</title>
 <shortdesc>Retrouver les options utilisées pour vérifier ou démarrer un paquet SW233.</shortdesc>
-<refbody><simpletable>
+<prolog><metadata><othermeta name="man-name" content="sw233-launch"/></metadata></prolog><refbody><section id="synopsis"><title>Syntaxe</title><codeblock>python launch.py --fgfs FILE --fg-root FOLDER --scenery FOLDER
+  [--package FOLDER] [--mode ground|air] [--check] [--http-port PORT]</codeblock></section><simpletable>
 <sthead><stentry>Option</stentry><stentry>Valeur attendue</stentry><stentry>Effet ou limite</stentry></sthead>
 <strow><stentry>--fgfs</stentry><stentry>Chemin de fgfs.exe</stentry><stentry>Programme FlightGear, pas son raccourci.</stentry></strow>
 <strow><stentry>--fg-root</stentry><stentry>Dossier des données FlightGear</stentry><stentry>Contient defaults.xml et version.</stentry></strow>
@@ -11,5 +12,5 @@
 <strow><stentry>--check</stentry><stentry>Aucune valeur</stentry><stentry>Vérifie les chemins sans ouvrir FlightGear.</stentry></strow>
 <strow><stentry>--mode</stentry><stentry>ground ou air</stentry><stentry>ground démarre au sol ; air démarre à 5 000 pieds et 60 nœuds.</stentry></strow>
 <strow><stentry>--http-port</stentry><stentry>Entier de 1024 à 65535</stentry><stentry>Option réservée aux bancs locaux ; serveur désactivé par défaut.</stentry></strow>
-</simpletable><section><p>Les chemins dépendent de votre ordinateur. Les noms d’options et les valeurs ground et air ne se traduisent pas.</p></section></refbody>
+<strow><stentry>--package</stentry><stentry>Dossier du paquet</stentry><stentry>Par défaut, le dossier contenant launch.py.</stentry></strow><strow><stentry>--help</stentry><stentry>Aucune valeur</stentry><stentry>Afficher l’aide sans démarrer FlightGear.</stentry></strow></simpletable><section><p>Les chemins dépendent de votre ordinateur. Les noms d’options et les valeurs ground et air ne se traduisent pas.</p></section><section id="examples"><title>Exemple</title><codeblock>python "build/exemple-manuel/launch.py" --help</codeblock><p>Après fabrication du paquet, cette commande affiche les options sans ouvrir FlightGear.</p></section></refbody>
 </reference>

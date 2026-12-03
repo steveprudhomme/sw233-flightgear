@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-03",
+  "scope": "7 topics per language, not all workshops",
+  "official_dtd": "16 XML files / 8 bilingual pairs accepted",
+  "pdf": {
+    "fr": {
+      "pages": 8,
+      "bookmarks": 8,
+      "internal_links": 10,
+      "external_links": 4,
+      "producer": "Apache FOP Version 2.11",
+      "commands_found": true
+    },
+    "en": {
+      "pages": 8,
+      "bookmarks": 8,
+      "internal_links": 10,
+      "external_links": 4,
+      "producer": "Apache FOP Version 2.11",
+      "commands_found": true
+    }
+  },
+  "html_reader": {
+    "fr": {
+      "pages": [
+        {
+          "file": "commande-manuel.html",
+          "title": "Publier le manuel",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "commande-paquet.html",
+          "title": "Fabriquer un paquet",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "comprendre-paquet.html",
+          "title": "Comprendre le paquet SW233",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "index.html",
+          "title": "Manuel SW233 : premiers sujets DITA",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "lire-manuel.html",
+          "title": "Lire ce manuel",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "options-lanceur.html",
+          "title": "Options du lanceur",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "parcours-manuel.html",
+          "title": "Choisir un parcours dans le manuel",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "preparer-paquet.html",
+          "title": "Préparer un paquet SW233",
+          "overflow": false,
+          "broken_images": 0
+        }
+      ],
+      "internal_navigation": true,
+      "keyboard_focus": "A",
+      "network": "offline"
+    },
+    "en": {
+      "pages": [
+        {
+          "file": "commande-manuel.html",
+          "title": "Publish the manual",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "commande-paquet.html",
+          "title": "Build a package",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "comprendre-paquet.html",
+          "title": "Understand the SW233 package",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "index.html",
+          "title": "SW233 manual: initial DITA topics",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "lire-manuel.html",
+          "title": "Read this manual",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "options-lanceur.html",
+          "title": "Launcher options",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "parcours-manuel.html",
+          "title": "Choose a path through the manual",
+          "overflow": false,
+          "broken_images": 0
+        },
+        {
+          "file": "preparer-paquet.html",
+          "title": "Prepare an SW233 package",
+          "overflow": false,
+          "broken_images": 0
+        }
+      ],
+      "internal_navigation": true,
+      "keyboard_focus": "A",
+      "network": "offline"
+    }
+  },
+  "man_reader": "groff -Kutf8 -Tutf8 -man: six pages rendered successfully",
+  "info_reader": "GNU Info 7.1: Top and topic text read. Emacs 30.2: Top -> manual-paths menu -> prepare-package cross-reference followed successfully in FR and EN.",
+  "examples": [
+    "python tools/package.py --help",
+    "python tools/package.py --output \"build/exemple-manuel\"",
+    "python \"build/exemple-manuel/launch.py\" --help",
+    "python -m tools.manual_pdf --help"
+  ],
+  "tests": "5 focused tests passed",
+  "visual_pdf": "Illustrated procedure page 5 reviewed in FR/EN; previous body-page review retained. Eight pages per language.",
+  "limits": [
+    "No PDF/UA tagging",
+    "No complete WCAG/STE/ISO audit",
+    "No beginner trial",
+    "Poppler reported Symbol/ArialUnicode font fallback warnings; French accents and inspected pages rendered correctly",
+    "No FlightGear run required for publication-only change"
+  ],
+  "ruff": "Targeted check passed",
+  "illustrated_procedure": {
+    "fr": {
+      "pdf_pages": 8,
+      "illustrated_procedure_pages": [
+        5
+      ],
+      "html_offline_images": [
+        {
+          "alt": "Le dossier du paquet contient Aircraft/SW233, launch.py, manifest.json et start-sw233.cmd.",
+          "loaded": true
+        }
+      ],
+      "narrow_screen_overflow": false
+    },
+    "en": {
+      "pdf_pages": 8,
+      "illustrated_procedure_pages": [
+        5
+      ],
+      "html_offline_images": [
+        {
+          "alt": "The package folder contains Aircraft/SW233, launch.py, manifest.json and start-sw233.cmd.",
+          "loaded": true
+        }
+      ],
+      "narrow_screen_overflow": false
+    }
+  }
+}

@@ -100,7 +100,7 @@ La réinitialisation complète a fermé FlightGear sur la machine d’essai. Rel
 |---|---|
 | Choisir entre apprendre, agir, consulter et comprendre | [Manuel en ligne](docs/README.md) |
 | Apprendre dès 10 ans | [Atelier débutant](docs/atelier.md) et [tutoriel illustré](docs/construction/README.md) |
-| Lire hors ligne | [Premiers sujets en PDF FR/EN](docs/pdf/README.md), quatre sujets ; ateliers accessibles par liens |
+| Lire hors ligne | [Manuel FR/EN : PDF, HTML, man et Info](docs/dita/publishing/README.md), sept sujets ; ateliers complets encore séparés |
 | Vérifier les dimensions | [Cotes du manuel](docs/construction/29-dimensions-et-fuselage.md) et [comparaison A12 récente](docs/construction/40-retouches-profil.md) |
 | Examiner les contacts au sol | [Pneu sur sept rampes](docs/construction/33-pneu-pentes.md) et [roues d’aile](docs/construction/35-roues-aile.md) |
 | Examiner les instruments | [Essais illustrés du tableau](docs/construction/06-peinture.md) |
