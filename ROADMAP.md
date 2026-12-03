@@ -839,3 +839,15 @@ Seuil demandé pour cette reprise : arrêter les nouveaux travaux à 50 % de quo
 
 Une projection du maillage n’est pas une capture native. Les proportions du scan et la vue schématique doivent être contrôlées avant de déduire des dimensions.
 Ne pas déformer séparément la largeur et la hauteur pour forcer un accord.
+
+#### Précision sur le choix du plan / Drawing selection
+
+Privilégier le grand plan coté demandé par le mainteneur. Garder les schémas A1 et A12 comme comparaisons complémentaires.
+Le dessin C1, page PDF 52, montre le fuselage 33001-200 et ses stations longitudinales.
+C’est un candidat à confirmer : il décrit la structure tubulaire, pas le contour extérieur complet ni la verrière.
+Vérifier aussi son domaine d’application avant de transférer ses cotes au modèle.
+
+Prefer the large dimensioned drawing requested by the maintainer. Keep A1 and A12 as supplementary comparisons.
+Drawing C1, PDF page 52, shows fuselage assembly 33001-200 and its longitudinal stations.
+This candidate remains to be confirmed: it describes the tubular structure, not the complete outer skin or canopy.
+Check its aircraft applicability before transferring dimensions to the model.
