@@ -964,3 +964,16 @@ VIS-62: alpha.7 candidate, closed shell and separate handle; 122 tests and 14 na
 - [ ] **VIS-63.2** Corriger localement les trois écarts ; garder les roues et le calage inchangés. / Correct the three local differences; retain wheel positions and alignment.
 - [ ] **VIS-63.3** Vérifier le maillage et l’ouverture dans FlightGear ; fermer la séance et documenter FR/EN avec images. / Check mesh and opening in FlightGear; close the session and document FR/EN with images.
 - [ ] **VIS-63.4** Versionner, commiter et publier le candidat sans déclarer une acceptation visuelle acquise. / Version, commit and publish the candidate without claiming visual acceptance.
+
+### DOC-64 — Publier le premier manuel PDF / Publish the initial PDF manual
+
+Le PDF couvre les premiers sujets DITA. Les ateliers restent accessibles par liens ; leur conversion complète reste ouverte.
+The PDF covers the initial DITA topics. Workshops remain available through links; their complete conversion remains open.
+
+- [ ] **DOC-64.1** Relever les outils TeX disponibles et choisir une chaîne sans installation inutile. / Inspect available TeX tools and choose a build without unnecessary installation.
+- [ ] **DOC-64.2** Générer des sources LaTeX FR/EN depuis les cartes DITA, avec navigation, liens et périmètre explicite. / Generate FR/EN LaTeX sources from DITA maps, with navigation, links and explicit scope.
+- [ ] **DOC-64.3** Compiler les PDF et vérifier chaque page, les commandes, les liens et les caractères. / Compile PDFs and check every page, commands, links and characters.
+- [ ] **DOC-64.4** Livrer PDF, sources et recette reproductible ; documenter les limites d’accessibilité sans conformité non vérifiée. / Deliver PDFs, sources and a reproducible build; document accessibility limits without unverified compliance claims.
+
+La validation DITA ne certifie pas le PDF. Un audit PDF/UA et des essais lecteurs restent distincts.
+DITA validation does not certify the PDF. A PDF/UA audit and reader trials remain separate.
