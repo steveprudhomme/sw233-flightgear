@@ -1023,11 +1023,11 @@ DOC-66: FR/EN READMEs reorganized; licence and preview first, states and require
 
 ### PUB-67 — Mettre à jour main / Update main
 
-- [ ] Corriger la mise en forme du test de roue d’aile. / Fix wing-tip test formatting.
-- [ ] Vérifier les contrôles GitHub sur les deux versions Python. / Check GitHub validation on both Python versions.
-- [ ] Intégrer la proposition dans main et vérifier le commit distant. / Merge the proposal into main and verify the remote commit.
+- [x] Corriger la mise en forme du test de roue d’aile. / Fix wing-tip test formatting.
+- [x] Vérifier les contrôles GitHub sur les deux versions Python. / Check GitHub validation on both Python versions.
+- [x] Intégrer la proposition dans main et vérifier le commit distant. / Merge the proposal into main and verify the remote commit.
 
-Les corrections locales VIS-65 restent en préparation. / Local VIS-65 changes remain in preparation.
+Publication vérifiée : proposition 2 intégrée, commit principal `4fb4233`. / Verified publication: proposal 2 merged, main commit `4fb4233`.
 
 VIS-65 : neuf positions imposées dans FlightGear ; séance fermée. Axe estimé et butée constructeur restent à valider.
 VIS-65: nine forced positions in FlightGear; session closed. Estimated hinge and manufacturer travel still need validation.
@@ -1043,9 +1043,9 @@ La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometr
 
 ### CI-68 — Contrôler les commits de chaque envoi / Check each push's commits
 
-- [ ] Limiter le contrôle DCO aux commits de l’envoi, comme pour une proposition. / Scope DCO checks to the pushed commits, as for a pull request.
-- [ ] Conserver la vérification stricte des signatures et signer les futures fusions. / Retain strict sign-off validation and sign future merges.
-- [ ] Vérifier GitHub avant l’intégration suivante. / Verify GitHub before the next merge.
+- [x] Limiter le contrôle DCO aux commits de l’envoi, comme pour une proposition. / Scope DCO checks to the pushed commits, as for a pull request.
+- [x] Conserver la vérification stricte des signatures et signer les futures fusions. / Retain strict sign-off validation and sign future merges.
+- [x] Vérifier GitHub avant l’intégration suivante. / Verify GitHub before the next merge.
 
 Le commit de fusion GitHub a38d671 n’a pas de mention DCO. Aucun historique publié ne sera réécrit. / GitHub merge a38d671 has no DCO trailer. Published history will not be rewritten.
 
@@ -1160,3 +1160,6 @@ Absolute incidence, dihedral and the NACA section remain open. The current centr
 - [x] Corriger la peinture qui recouvre actuellement les gouvernes de profondeur en jaune. / Correct paint that currently covers elevator surfaces in yellow.
 - [x] Séparer les textures des parties fixes et mobiles, sans modifier les dimensions ou charnières. / Separate fixed and moving textures without changing dimensions or hinges.
 - [x] Vérifier dessus, dessous et débattement dans FlightGear ; documenter FR/EN et versionner alpha.14. / Check top, bottom and travel in FlightGear; document FR/EN and version alpha.14.
+
+État de publication au 3 décembre 2026 : alpha.12 est téléchargeable ; alpha.13 et alpha.14 attendent les contrôles finaux avant intégration.
+Publication status on 3 December 2026: alpha.12 is downloadable; alpha.13 and alpha.14 await final checks before integration.
