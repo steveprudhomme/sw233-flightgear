@@ -1051,3 +1051,12 @@ Le commit de fusion GitHub a38d671 n’a pas de mention DCO. Aucun historique pu
 
 VIS-66A terminé : dessus exploitable comme repère de forme ; face décentrée dans A1 ; dessous constructeur absent. Ateliers 42 FR/EN et trois vues natives.
 VIS-66A complete: top usable as a shape reference; front off-center in A1; manufacturer underside absent. FR/EN workshop 42 and three native views.
+
+### VIS-69 — Arrondir l’empennage horizontal / Round the horizontal tail
+
+- [ ] Conserver les 93 pouces d’envergure A2 et ajuster les surfaces projetées aux 11,28 et 9,23 pieds carrés publiés. / Retain A2's 93-inch span and match projected areas to the published 11.28 and 9.23 square feet.
+- [ ] Construire des bouts arrondis estimés et recalculer la charnière géométrique ; synchroniser son animation. / Build estimated rounded tips and recalculate the geometric hinge; synchronize its animation.
+- [ ] Vérifier symétrie, surfaces, continuité et mouvement ; comparer A1 et FlightGear. / Check symmetry, areas, continuity and motion; compare A1 and FlightGear.
+- [ ] Documenter FR/EN, publier alpha.10 et fermer FlightGear. / Document FR/EN, publish alpha.10 and close FlightGear.
+
+Les cotes de surface ne définissent pas un contour unique. L’arrondi, la hauteur et la position longitudinale restent estimés. Coefficients de vol inchangés. / Area dimensions do not define a unique outline. Curvature, height and longitudinal placement remain estimates. Flight coefficients unchanged.
