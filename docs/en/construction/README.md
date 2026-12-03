@@ -101,3 +101,5 @@ Each task states its goal, actions, images and expected result.
 - [38. Join the wing to the rear fuselage](38-profil-arriere.md) : A12 profile and estimated-angle limitations.
 
 - [39. Revise the nose and canopy](39-nez-verriere.md).
+
+- [40. Refine the annotated areas](40-retouches-profil.md).

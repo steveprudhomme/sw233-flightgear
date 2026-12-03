@@ -1,5 +1,12 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.8 — VIS-63
+
+- Six retouches annotées du capot, du vitrage central et du ventre ; train et patin conservés.
+- Six annotated adjustments to nose cover, central glazing and belly; gear and skid retained.
+- Atelier40 FR/EN, comparaison A12 et essai natif ; acceptation visuelle toujours ouverte.
+- FR/EN workshop40, A12 comparison and native test; visual acceptance remains open.
+
 ## En préparation — 0.1.0-alpha.7 — VIS-62
 
 - Coque fermée derrière une poignée de nez distincte ; courbe du vitrage et du capot reprise ensemble.

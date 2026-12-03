@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "fb62cc3830e4a082ca77b12960248f7ccc5c131462c891317f96580da3c20068"
+      "source_sha256": "854e2f5e69a354f71fc2fce1c3c6a8ef57298635d6fbea84e9d988d2cd0e8e2e"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -95,6 +95,11 @@
       "source": "docs/construction/39-nez-verriere.md",
       "translation": "docs/en/construction/39-nez-verriere.md",
       "source_sha256": "a008e279c024ac671f4f415c104120d62d3ec61beeb157933daf47a508c41cc4"
+    },
+    {
+      "source": "docs/construction/40-retouches-profil.md",
+      "translation": "docs/en/construction/40-retouches-profil.md",
+      "source_sha256": "a5a14d918e36ae46478011bf99072624f05aed5d8bab93513dac45ec2c13912f"
     }
   ]
 }

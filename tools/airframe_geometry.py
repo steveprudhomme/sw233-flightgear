@@ -11,15 +11,15 @@ HULL = [
     (0, 0.008, -0.02, 0.008, 0.008, -0.02),
     (0.04, 0.070, -0.04, 0.05, 0.065, 0.02),
     (0.10, 0.130, -0.07, 0.095, 0.12, 0.045),
-    (0.22, 0.22, -0.12, 0.13, 0.20, 0.12),
-    (0.50, 0.33, -0.18, 0.14, 0.30, 0.22),
-    (0.70, 0.38, -0.19, 0.21, 0.36, 0.26),
+    (0.22, 0.22, -0.12, 0.15, 0.20, 0.12),
+    (0.50, 0.33, -0.18, 0.22, 0.30, 0.22),
+    (0.70, 0.38, -0.19, 0.24, 0.36, 0.26),
     (0.95, 0.43, -0.22, 0.25, 0.40, 0.28),
     (1.55, 0.465, -0.27, 0.35, 0.43, 0.245),
-    (2.13, 0.47, -0.29, 0.36, 0.44, 0.22),
-    (2.78, 0.43, -0.24, 0.34, 0.39, 0.19),
-    (3.16, 0.39, -0.21, 0.32, 0.34, 0.15),
-    (3.25, 0.38, -0.20, 0.32, 0.33, 0.14),
+    (2.13, 0.47, -0.29, 0.40, 0.44, 0.22),
+    (2.78, 0.43, -0.24, 0.37, 0.39, 0.19),
+    (3.16, 0.39, -0.21, 0.34, 0.34, 0.15),
+    (3.25, 0.38, -0.20, 0.34, 0.33, 0.14),
     (5, 0.21, -0.12, 0.22, 0.18, 0.10),
     (7.61, 0.065, -0.03, 0.105, 0.05, 0.075),
 ]
@@ -29,7 +29,7 @@ NOSE = [
     (0.04, 0.025, 0),
     (0.10, 0.015, 0),
     (0.22, 0.020, 0),
-    (0.50, 0.030, 0),
+    (0.50, 0.065, 0),
     (0.70, 0.090, 0),
     (0.95, 0.145, 0),
 ]
@@ -84,6 +84,14 @@ def wing_roof(x):
     return ROOT_TOP[-1][2]
 
 
+def roof_rise(x):
+    """FR : Bomber le vitrage central sans déplacer le bord de l'aile.
+    EN: Raise central glazing without moving the wing edge.
+    """
+    blend = max(0, min(1, (x - ROOT_X) / (ROOT_AFT - ROOT_X)))
+    return 0.065 * (1 - blend) + 0.018 * blend
+
+
 def root_fit(x, ring, rim, sill):
     """Blend the front fixed panes into a roof touching both wing-root upper edges."""
     blend = min(1, max(0, (x - 1.55) / (ROOT_X - 1.55)),
@@ -93,7 +101,7 @@ def root_fit(x, ring, rim, sill):
     for i, (px, y, z) in enumerate(ring):
         if 8 <= i <= 24:
             ny = ROOT_Y * cos(i * pi / DIVISIONS) / cos(pi / 4)
-            nz = wing_roof(x) + 0.018 * (1 - (ny / ROOT_Y) ** 2)
+            nz = wing_roof(x) + roof_rise(x) * (1 - (ny / ROOT_Y) ** 2)
         else:
             t = min(i, DIVISIONS - i) / 8
             ny = (rim * (1 - t) + ROOT_Y * t) * (1 if i < 8 else -1)
@@ -123,7 +131,7 @@ def build_root_details(poly, rod):
         # A narrow blue cover follows the exact upper-root contour.
         for a, b in zip(stations, stations[1:]):
             def edge(x, y):
-                return (x, side * y, wing_roof(x) + 0.018 * (1 - (y / ROOT_Y) ** 2) + 0.001)
+                return (x, side * y, wing_roof(x) + roof_rise(x) * (1 - (y / ROOT_Y) ** 2) + 0.001)
             poly('jonction-bleue' + str(side), FRAME_MATERIAL,
                  edge(a, ROOT_Y), edge(b, ROOT_Y), edge(b, ROOT_Y - 0.026),
                  edge(a, ROOT_Y - 0.026))
@@ -132,7 +140,7 @@ def build_root_details(poly, rod):
     def point(y, z):
         x = rear_back_x(y, z)
         if z > 0.70:
-            roof = wing_roof(x) + 0.018 * (1 - (y / ROOT_Y) ** 2) - 0.004
+            roof = wing_roof(x) + roof_rise(x) * (1 - (y / ROOT_Y) ** 2) - 0.004
             z += (z - 0.70) / 0.12 * (roof - 0.82)
         return (x, y, z)
     for a, b in zip(ys, ys[1:]):
@@ -255,8 +263,8 @@ def build_enclosure(poly, rod):
             # FR : Sans décalage longitudinal caché du sommet de chaque section.
             # EN: No hidden longitudinal shift of each section crown.
             crowns = [(CABIN_START, 0.425), (1.075, 0.562), (1.26, 0.659),
-                      (1.51, 0.744), (1.76, 0.792), (1.87, 0.790),
-                      (ROOT_X, wing_roof(ROOT_X) + 0.018)]
+                      (1.51, 0.744), (1.76, 0.800), (1.87, 0.815),
+                      (ROOT_X, wing_roof(ROOT_X) + roof_rise(ROOT_X))]
             crown = interpolate(crowns, x, 1)
             delta = crown - upper[-1][DIVISIONS // 2][2]
             upper[-1] = [(px, y, z + delta * sin(i * pi / DIVISIONS))

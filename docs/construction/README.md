@@ -90,3 +90,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [38. Raccorder l’aile au dos du fuselage](38-profil-arriere.md) : profil A12 et limites des angles estimés.
 
 - [39. Reprendre le nez et la verrière](39-nez-verriere.md).
+
+- [40. Affiner les zones annotées](40-retouches-profil.md).

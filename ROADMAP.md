@@ -960,10 +960,10 @@ VIS-62: alpha.7 candidate, closed shell and separate handle; 122 tests and 14 na
 
 ### VIS-63 — Trois retouches annotées / Three annotated corrections
 
-- [ ] **VIS-63.1** Relever les contours supérieur et inférieur du nez ainsi que le raccord verrière–aile sur A12. / Trace upper and lower nose contours and the canopy–wing join on A12.
-- [ ] **VIS-63.2** Corriger localement les trois écarts ; garder les roues et le calage inchangés. / Correct the three local differences; retain wheel positions and alignment.
-- [ ] **VIS-63.3** Vérifier le maillage et l’ouverture dans FlightGear ; fermer la séance et documenter FR/EN avec images. / Check mesh and opening in FlightGear; close the session and document FR/EN with images.
-- [ ] **VIS-63.4** Versionner, commiter et publier le candidat sans déclarer une acceptation visuelle acquise. / Version, commit and publish the candidate without claiming visual acceptance.
+- [x] **VIS-63.1** Relever les contours supérieur et inférieur du nez ainsi que le raccord verrière–aile sur A12. / Trace upper and lower nose contours and the canopy–wing join on A12.
+- [x] **VIS-63.2** Corriger localement les trois écarts ; garder les roues et le calage inchangés. / Correct the three local differences; retain wheel positions and alignment.
+- [x] **VIS-63.3** Vérifier le maillage et l’ouverture dans FlightGear ; fermer la séance et documenter FR/EN avec images. / Check mesh and opening in FlightGear; close the session and document FR/EN with images.
+- [x] **VIS-63.4** Versionner, commiter et publier le candidat sans déclarer une acceptation visuelle acquise. / Version, commit and publish the candidate without claiming visual acceptance.
 
 ### DOC-64 — Publier le premier manuel PDF / Publish the initial PDF manual
 
@@ -978,4 +978,7 @@ The PDF covers the initial DITA topics. Workshops remain available through links
 La validation DITA ne certifie pas le PDF. Un audit PDF/UA et des essais lecteurs restent distincts.
 DITA validation does not certify the PDF. A PDF/UA audit and reader trials remain separate.
 
-- [ ] **VIS-63.5** Intégrer les trois nouvelles annotations : jonction derrière le patin et deux portions du ventre ; conserver train et semelle. / Apply the three new annotations: junction behind the skid and two belly sections; retain gear and shoe.
+- [x] **VIS-63.5** Intégrer les trois nouvelles annotations : jonction derrière le patin et deux portions du ventre ; conserver train et semelle. / Apply the three new annotations: junction behind the skid and two belly sections; retain gear and shoe.
+
+VIS-63 : candidat alpha.8 vérifié, atelier40 FR/EN ; 122 tests et 14 contrôles natifs réussis. Six zones retouchées, acceptation visuelle encore ouverte.
+VIS-63: alpha.8 candidate checked, FR/EN workshop40; 122 tests and 14 native checks passed. Six adjusted areas, visual acceptance still open.
