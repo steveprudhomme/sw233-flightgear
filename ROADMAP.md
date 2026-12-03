@@ -1049,5 +1049,51 @@ La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometr
 
 Le commit de fusion GitHub a38d671 n’a pas de mention DCO. Aucun historique publié ne sera réécrit. / GitHub merge a38d671 has no DCO trailer. Published history will not be rewritten.
 
-VIS-66A terminé : dessus exploitable comme repère de forme ; face décentrée dans A1 ; dessous constructeur absent. Ateliers 42 FR/EN et trois vues natives.
-VIS-66A complete: top usable as a shape reference; front off-center in A1; manufacturer underside absent. FR/EN workshop 42 and three native views.
+VIS-66A terminé : dessus exploitable comme repère de forme ; face corrigée après identification de l’aile tronquée ; dessous constructeur absent. Ateliers 42 FR/EN et trois vues natives.
+VIS-66A complete: top usable as a shape reference; front corrected after identifying the truncated wing; manufacturer underside absent. FR/EN workshop 42 and three native views.
+
+### VIS-69 — Arrondir l’empennage horizontal / Round the horizontal tail
+
+- [x] Conserver les 93 pouces d’envergure A2 et ajuster les surfaces projetées aux 11,28 et 9,23 pieds carrés publiés. / Retain A2's 93-inch span and match projected areas to the published 11.28 and 9.23 square feet.
+- [x] Construire des bouts arrondis estimés et recalculer la charnière géométrique ; synchroniser son animation. / Build estimated rounded tips and recalculate the geometric hinge; synchronize its animation.
+- [x] Vérifier symétrie, surfaces, continuité et mouvement ; comparer A1 et FlightGear. / Check symmetry, areas, continuity and motion; compare A1 and FlightGear.
+- [x] Documenter FR/EN, publier alpha.10 et fermer FlightGear. / Document FR/EN, publish alpha.10 and close FlightGear.
+
+Les cotes de surface ne définissent pas un contour unique. L’arrondi, la hauteur et la position longitudinale restent estimés. Coefficients de vol inchangés. / Area dimensions do not define a unique outline. Curvature, height and longitudinal placement remain estimates. Flight coefficients unchanged.
+
+### DOC-70 — Publier le manuel depuis DITA / Publish the manual from DITA
+
+- [ ] **DOC-70.1** Inventorier sources et outils ; comparer le contenu LaTeX et DITA. / Inventory sources and tools; compare LaTeX and DITA content.
+- [ ] **DOC-70.2** Compléter les cartes FR/EN ; documenter DITA-OT et FOP. / Complete FR/EN maps; document DITA-OT and FOP.
+- [ ] **DOC-70.3** Fournir une commande unique DITA vers PDF2/FOP, HTML5 hors ligne, man et GNU Info. / Provide one DITA command for PDF2/FOP, offline HTML5, man and GNU Info.
+- [ ] **DOC-70.4** Vérifier XML, grammaire officielle DITA 1.3, contenu et génération complète dans un dossier neuf. / Check XML, official DITA 1.3 grammar, content and complete generation in a fresh folder.
+- [ ] **DOC-70.5** Ouvrir chaque format dans un lecteur adapté ; vérifier accents, images, navigation et liens. / Open each format with a suitable reader; check accents, images, navigation and links.
+- [ ] **DOC-70.6** Retirer LaTeX du manuel après validation du nouveau PDF ; actualiser contribution, guides et preuves FR/EN. / Remove LaTeX from the manual after verifying the new PDF; update FR/EN contribution, guides and evidence.
+
+Conserver les autres usages éventuels de LaTeX. Documenter toute vérification impossible ; ne pas annoncer une génération complète si un format échoue. / Preserve any other LaTeX uses. Document unavailable checks; do not report a complete build when a format fails.
+
+### VIS-66B — Reconnaître l’aile tronquée / Recognize the truncated wing
+
+- [x] Retirer le calage de face utilisant la coupure comme extrémité. / Remove front alignment that treats the cut as a wing tip.
+- [x] Caler sur l’axe du fuselage et la demi-aile complète à droite du dessin ; garder une échelle uniforme. / Align on the fuselage axis and complete right-hand half-wing; retain uniform scale.
+- [x] Régénérer les images et corriger les conclusions FR/EN. / Regenerate images and correct FR/EN conclusions.
+
+Correction du mainteneur : A1 présente une aile tronquée. L’ancien diagnostic de fuselage décentré était erroné. / Maintainer correction: A1 shows a truncated wing. The previous off-center fuselage diagnosis was incorrect.
+
+### VIS-71 — Retouches de dessus et aérofreins / Top-view corrections and dive brakes
+
+- [ ] Ajouter les aérofreins et ailerons à la comparaison A1 ; distinguer pièce absente du modèle et pièce omise du dessin comparatif. / Add dive brakes and ailerons to A1 comparisons; distinguish absent model parts from omitted overlay groups.
+- [ ] Vérifier emplacement, surfaces et débattements des aérofreins avec le manuel, dessus et dessous, rentrés et sortis. / Check dive-brake placement, areas and travel against the manual, above and below, retracted and deployed.
+- [ ] Reprendre les contours d’ailes et les raccords du fuselage entourés ; conserver les cotes explicites et vérifier les autres vues. / Revise marked wing outlines and fuselage fairings; retain explicit dimensions and check other views.
+- [ ] Vérifier largeur de verrière et placement d’empennage sans déformer le scan ; distinguer calage et géométrie. / Check canopy width and tail placement without distorting the scan; distinguish alignment from geometry.
+- [ ] Documenter FR/EN les mesures, corrections et limites ; tester dans FlightGear, fermer la séance, versionner et publier. / Document FR/EN measurements, changes and limits; test in FlightGear, close the session, version and publish.
+
+VIS-71 diagnostic : les deux panneaux supérieurs sont désormais visibles en violet dans la comparaison.
+Les panneaux inférieurs et les ailerons séparés sont absents du maillage alpha.10.
+J1 (PDF 236) et J38 (PDF 273) archivés ; cotes relevées dans [l’atelier 44](docs/construction/44-aerofreins.md).
+La correction géométrique et ses essais FlightGear restent ouverts.
+
+VIS-71 diagnostic: both upper panels now appear in purple in the comparison.
+Lower panels and separate ailerons are absent from the alpha.10 mesh.
+J1 (PDF 236) and J38 (PDF 273) archived; dimensions recorded in [workshop 44](docs/en/construction/44-aerofreins.md).
+Geometry correction and its FlightGear tests remain open.

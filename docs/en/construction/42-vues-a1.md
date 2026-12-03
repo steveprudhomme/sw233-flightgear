@@ -36,20 +36,21 @@ The horizontal tail has clipped corners; the manual shows rounded ends.
 Its outline is also displaced forward. Its width remains close to the drawing.
 These observations guide the next correction; they are not manufacturer dimensions.
 
-## Understand the front-view limitation
+## Recognize the truncated front-view wing
 
-![Front view: wing tips are aligned, but the drawing’s fuselage is left of the model’s fuselage.](../../images/lot66/a1-front-overlay.png)
+![Corrected front view: aligned fuselages, complete half-wing on the right and model wing extending beyond the left cut.](../../images/lot66/a1-front-overlay.png)
 
-*Figure 2 — Wing-tip alignment, without artificially correcting the fuselage position.*
+*Figure 2 — Corrected alignment on the center and complete half-wing. The left cut is not a wing tip.*
 
-The drawing places the fuselage center near pixel 574. The midpoint between wing tips is near 765.
-This approximately 191-pixel difference prevents treating the view as a dimensioned symmetrical drawing.
-The scale is approximately 76.49 pixels per meter. Four pixels represent approximately five centimeters.
-The front and top drawings therefore use different scales.
+The maintainer identified the wing cut in A1. The first comparison incorrectly treated that cut as a wing tip.
+Its alignment and off-center fuselage conclusion were incorrect.
+The corrected anchors are the center near (574, 1264) and complete tip near (1359, 1255) pixels.
+The model center anchor uses the upper wing-root height. The root joins the wing to the fuselage.
+The 7.7724-meter half-span gives approximately 101 pixels per meter, close to the top view's 100.68 pixels per meter.
 
-Do not move the model’s fuselage to match this displacement.
-Check the front shape against another source before changing widths, dihedral or strut locations.
-Dihedral is the upward slope of the wings when looking at the glider from the front.
+The fuselages now align. The model remains slightly wider; struts and wing thickness also show differences.
+Four pixels represent approximately four centimeters. Scan distortion, thick lines and the center anchor add unquantified uncertainty.
+These outlines are visual references; written manufacturer dimensions retain priority.
 
 ## Examine the underside
 

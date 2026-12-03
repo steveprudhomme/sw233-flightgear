@@ -22,7 +22,8 @@ def coordinates(point, view):
     return (y, -x) if view == 'top' else (-y, -z)
 
 
-def build(scan, mesh, output):
+def build(scan, mesh, output, version=None):
+    version = version or (ROOT/'VERSION').read_text().strip()
     output.mkdir(parents=True, exist_ok=True)
     base = Image.open(scan).convert('RGBA')
     if base.size != (1855, 2400):
@@ -33,18 +34,24 @@ def build(scan, mesh, output):
         'body': ('fuselage', 'raccord-arriere', 'derive', 'gouvernail-direction',
                  'empennage-1', 'empennage1', 'profondeur-1', 'profondeur1'),
         'glass': ('pare-brise', 'verriere', 'vitrage-gauche', 'vitrage-droit'),
+        'controls': tuple(n for n in objects if n.startswith(('aerofrein', 'aileron'))),
         'gear': tuple(n for n in objects if n.startswith(('hauban', 'roue', 'patin'))),
     }
     colors = {'wing': (145, 80, 10), 'body': (200, 20, 90),
-              'glass': (0, 100, 180), 'gear': (30, 120, 70)}
+              'glass': (0, 100, 180), 'gear': (30, 120, 70),
+              'controls': (120, 30, 200)}
     settings = {
         'top': {'target': [(207, 960), (1772, 967)], 'crop': (140, 330, 1810, 1210)},
-        'front': {'target': [(170, 1244), (1359, 1255)], 'crop': (125, 1140, 1400, 1450)},
+        'front': {'target': [(574, 1264), (1359, 1255)], 'crop': (125, 1140, 1400, 1450)},
     }
     report = {'scan_sha256': hashlib.sha256(scan.read_bytes()).hexdigest(),
+              'model_version': version,
               'mesh_sha256': hashlib.sha256(mesh.read_bytes()).hexdigest(),
               'scope': 'A1 outline diagnostic; no geometry changes; underside reference absent',
-              'anchor_uncertainty_px': 4, 'views': {}}
+              'anchor_uncertainty_px': 4, 'views': {},
+              'control_objects': list(groups['controls']),
+              'control_note': ('Only existing mesh objects are drawn; '
+                               'missing parts are not reconstructed')}
     for view, spec in settings.items():
         anchors = []
         for side in (-1, 1):
@@ -56,6 +63,12 @@ def build(scan, mesh, output):
                       else max(tips, key=lambda p: p[2]))
             anchors.append(coordinates(anchor, view))
         anchors.sort()
+        if view == 'front':
+            # FR : Aile tronquée : utiliser le centre et la demi-aile complète.
+            # EN: The drawing's left wing is truncated; use the center and complete half-wing.
+            root_points = {p for _, f in objects['aile1'] for p in f if abs(p[1]-.44)<.00001}
+            center = (0, -max(p[2] for p in root_points))
+            anchors = [center, anchors[1]]
         factor, shift = similarity(anchors, spec['target'])
         def xy(p):
             value = factor * complex(*coordinates(p, view)) + shift
@@ -84,8 +97,8 @@ def build(scan, mesh, output):
         crop = spec['crop']
         for language in ('fr', 'en'):
             fr = language == 'fr'
-            labels = ('Manuel A1', 'Maillage alpha.9', 'Superposition') if fr else (
-                'A1 manual', 'Alpha.9 mesh', 'Overlay')
+            labels = ('Manuel A1', f'Maillage {version}', 'Superposition') if fr else (
+                'A1 manual', f'{version} mesh', 'Overlay')
             w, h = crop[2]-crop[0], crop[3]-crop[1]
             sheet = Image.new('RGB', (w+40, 3*(h+40)+40), 'white')
             pen = ImageDraw.Draw(sheet)
@@ -102,7 +115,10 @@ def build(scan, mesh, output):
             underside = ImageOps.mirror(model.crop(crop).convert('RGB'))
             underside.save(output/'underside-model-only.png')
         report['views'][view] = {
-            'source_anchors_m': anchors, 'target_anchors_px': spec['target'],
+            'source_anchors_m': anchors,
+            'anchor_note': ('center and complete right half-wing; left cut excluded'
+                            if view == 'front' else 'both complete wing tips'),
+            'target_anchors_px': spec['target'],
             'scale_px_per_m': abs(factor), 'uncertainty_m': 4/abs(factor),
             'factor': [factor.real, factor.imag], 'shift': [shift.real, shift.imag],
         }
@@ -115,5 +131,6 @@ if __name__ == '__main__':
     parser.add_argument('--scan', type=Path, required=True)
     parser.add_argument('--mesh', type=Path, default=ROOT/'src/SW233/Models/sw233.ac')
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--version', default=None)
     args = parser.parse_args()
-    print(json.dumps(build(args.scan, args.mesh, args.output), indent=2))
+    print(json.dumps(build(args.scan, args.mesh, args.output, args.version), indent=2))

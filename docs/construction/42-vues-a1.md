@@ -36,20 +36,24 @@ L’empennage horizontal possède des coins coupés ; le manuel montre des extr�
 Son contour est aussi décalé vers l’avant. Sa largeur reste proche de celle du dessin.
 Ces observations guident la prochaine correction ; elles ne constituent pas des cotes constructeur.
 
-## Comprendre la limite de la vue de face
+## Reconnaître l’aile tronquée de face
 
-![Vue de face : les extrémités des ailes sont alignées, mais le fuselage du dessin se trouve à gauche de celui du modèle.](../images/lot66/a1-front-overlay.png)
+![Vue de face corrigée : fuselages alignés, demi-aile complète à droite et aile du modèle prolongée au-delà de la coupure à gauche.](../images/lot66/a1-front-overlay.png)
 
-*Figure 2 — Calage sur les extrémités des ailes, sans correction artificielle de la position du fuselage.*
+*Figure 2 — Calage corrigé sur le centre et la demi-aile complète. La coupure à gauche ne représente pas un bout d’aile.*
 
-Le dessin place le centre du fuselage vers le pixel 574. Le milieu entre ses extrémités d’ailes se situe vers 765.
-Cet écart d’environ 191 pixels empêche de traiter cette vue comme un dessin symétrique coté.
-L’échelle obtenue vaut environ 76,49 pixels par mètre. Quatre pixels représentent environ cinq centimètres.
-Le dessin de face et le dessin de dessus n’ont donc pas la même échelle.
+Le mainteneur a signalé la coupure de l’aile dans le dessin A1.
+La première comparaison prenait cette coupure pour une extrémité. Son calage et sa conclusion de fuselage décentré étaient erronés.
 
-Ne pas déplacer le fuselage du modèle pour rejoindre ce décalage.
-Vérifier la forme frontale avec une autre source avant de modifier largeurs, dièdre ou position des haubans.
-Le dièdre est l’inclinaison des ailes vers le haut lorsqu’on regarde le planeur de face.
+Le nouveau calage utilise le centre vers (574 ; 1264) et le bout complet vers (1359 ; 1255) pixels.
+Le repère central du modèle reprend la hauteur supérieure de l’aile à son emplanture.
+L’emplanture est la partie de l’aile qui rejoint le fuselage.
+La demi-envergure vaut 7,7724 mètres. L’échelle uniforme obtenue est d’environ 101 pixels par mètre.
+Elle est proche des 100,68 pixels par mètre de la vue de dessus.
+
+Les fuselages se rejoignent désormais. Le modèle reste un peu plus large ; les haubans et l’épaisseur d’aile présentent aussi des écarts.
+Quatre pixels représentent environ quatre centimètres. Le scan, le trait épais et le repère central ajoutent une incertitude non quantifiée.
+Ces contours servent de repères visuels ; les cotes écrites du manuel restent prioritaires.
 
 ## Examiner le dessous
 
