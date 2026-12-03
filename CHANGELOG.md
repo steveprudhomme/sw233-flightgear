@@ -1,7 +1,9 @@
 # Historique
 
-## En préparation — 0.1.0-alpha.4 — lots46,48,51,52,53,54 55 et56
+## En préparation — 0.1.0-alpha.4 — lots46,48,51,52,53,54,55,56 et57
 
+- VIS-57 : superposition A12 reproductible, atelier36 FR/EN et repères longitudinaux des pilotes.
+- VIS-57: reproducible A12 overlay, FR/EN workshop36 and pilot longitudinal references.
 - Limite mobile déplacée à la jonction de l’aile ; cadres intermédiaires retirés.
 - Montant incliné et bombé continu ; silhouette encore à confirmer.
 - Vitrage fixe raccourci, cloison, siège et personnage arrière rapprochés du repère du hauban.

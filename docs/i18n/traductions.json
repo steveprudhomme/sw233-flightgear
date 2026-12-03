@@ -59,7 +59,12 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "0e1da9e01f94ee3e04b95aaecd9cfadaa967d562629cbcab108e0db63b5263d2"
+      "source_sha256": "22fc2eb815e5d988ce19739ae40957eccaa6f358cb3d0ae91c6791788b57dfd8"
+    },
+    {
+      "source": "docs/construction/36-comparaison-a12.md",
+      "translation": "docs/en/construction/36-comparaison-a12.md",
+      "source_sha256": "7ca52b082a0093a972c0859aadaa7ade9cdc522a09cf727cc526d3174278fa81"
     }
   ]
 }

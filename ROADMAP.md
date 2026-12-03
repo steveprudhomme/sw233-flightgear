@@ -831,11 +831,11 @@ Seuil demandé pour cette reprise : arrêter les nouveaux travaux à 50 % de quo
 
 ### VIS-57 — Superposer le modèle au plan du manuel
 
-- [ ] **VIS-57.1** Identifier la page et la vue du manuel ; vérifier les cotes utilisables et les limites du dessin numérisé.
-- [ ] **VIS-57.2** Projeter le maillage FlightGear sans perspective ; consigner les repères, l’échelle uniforme et les transformations.
-- [ ] **VIS-57.3** Produire la superposition et un détail de la verrière ; montrer aussi les vues séparées pour distinguer les contours.
-- [ ] **VIS-57.4** Vérifier la reproductibilité et les alignements ; identifier les écarts sans présenter le dessin comme un relevé exact.
-- [ ] **VIS-57.5** Documenter la méthode avec images FR/EN, publier les outils et les preuves ; utiliser les écarts pour prioriser les corrections.
+- [x] **VIS-57.1** Identifier la page et la vue du manuel ; vérifier les cotes utilisables et les limites du dessin numérisé.
+- [x] **VIS-57.2** Projeter le maillage FlightGear sans perspective ; consigner les repères, l’échelle uniforme et les transformations.
+- [x] **VIS-57.3** Produire la superposition et un détail de la verrière ; montrer aussi les vues séparées pour distinguer les contours.
+- [x] **VIS-57.4** Vérifier la reproductibilité et les alignements ; identifier les écarts sans présenter le dessin comme un relevé exact.
+- [x] **VIS-57.5** Documenter la méthode avec images FR/EN, publier les outils et les preuves ; utiliser les écarts pour prioriser les corrections.
 
 Une projection du maillage n’est pas une capture native. Les proportions du scan et la vue schématique doivent être contrôlées avant de déduire des dimensions.
 Ne pas déformer séparément la largeur et la hauteur pour forcer un accord.
@@ -863,3 +863,6 @@ The maintainer confirms A12 (PDF page 20) for the first comparison.
 Align the projection with both wheel centres using one uniform scale and one rotation.
 Record picking uncertainty and the resulting attitude. Drawn heights are not certified dimensions.
 C1 remains a supplementary source for structural stations.
+
+VIS-57 livré : atelier36 FR/EN, superposition A12, capture native 2024.1.7, 120 tests locaux réussis. Les corrections de forme restent à réaliser.
+VIS-57 delivered: FR/EN workshop36, A12 overlay, native 2024.1.7 capture, 120 passing local tests. Shape corrections remain pending.
