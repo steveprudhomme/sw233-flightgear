@@ -88,7 +88,7 @@
       "path": "INSTALL.en.md",
       "category": "documentation",
       "status": "to-review",
-      "editorial_review": "pending",
+      "editorial_review": "DOC-60.4 first pass, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },
@@ -96,7 +96,7 @@
       "path": "INSTALL.md",
       "category": "documentation",
       "status": "to-review",
-      "editorial_review": "pending",
+      "editorial_review": "DOC-60.4 first pass, 2026-12-03; full normative audit pending",
       "interface_check": "not-performed",
       "beginner_trial": "not-performed"
     },

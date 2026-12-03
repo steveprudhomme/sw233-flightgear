@@ -921,3 +921,6 @@ DOC-60.1–.2: FR/EN guide extended, tracker and candidate inventory updated. So
 
 DOC-60.3 : accès manuel FR/EN et dépannage ajoutés ; README et trois formulaires GitHub relus. Contrôles sources, traductions et liens locaux réussis. Rendu des formulaires et essai clavier non réalisés.
 DOC-60.3: FR/EN manual entry points and troubleshooting added; READMEs and three GitHub forms reviewed. Source, translation and local-link checks passed. Form rendering and keyboard trial not performed.
+
+DOC-60.4, premier passage : INSTALL FR/EN révisés, commandes conservées et libellés comparés aux sources. Relecture des liens et traductions réussie ; aucun nouvel essai de lancement ni essai débutant. Les autres supports restent à réviser.
+DOC-60.4, first pass: INSTALL FR/EN revised, commands preserved and labels compared with sources. Link and translation review passed; no new launch test or beginner trial. Other content remains to be reviewed.

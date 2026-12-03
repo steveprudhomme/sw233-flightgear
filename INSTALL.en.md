@@ -1,29 +1,63 @@
 # Install and launch SW233
 
-[Français](INSTALL.md) · English
+[Français](INSTALL.md) · English · [Manual](docs/en/README.md)
+
+**Audience:** people who want to try the model on Windows.
+**Goal:** build a package, check its paths and open the correct copy in FlightGear.
+A package is a folder containing the glider and the files needed to start it.
 
 ## Prepare
 
-Install FlightGear and its data, Python 3.11 or later, and scenery for CYJN (Saint-Jean-sur-Richelieu).
-The package includes neither FlightGear nor scenery.
-Windows with FlightGear 2024.1.7 has been checked. Native FlightGear testing on Linux remains pending.
+Have the project sources, Python 3.11 or later, FlightGear and its data files available.
+Also install CYJN scenery, at Saint-Jean-sur-Richelieu.
+The package supplies neither FlightGear nor scenery.
+The [README](README.en.md#prepare-a-first-trial) explains how to obtain the sources.
 
-Open PowerShell **at the repository root**, where README.md and tools are located.
-In File Explorer, open this folder, type `powershell` in the address bar and press Enter.
-The example paths match Steve’s installation. Adapt them for another computer.
+Windows with FlightGear 2024.1.7 has been checked. Native Linux testing remains pending.
+
+1. In File Explorer, open the folder containing `README.md` and `tools`.
+2. In the address bar, type `powershell`.
+3. Press Enter.
+
+**Expected result:** PowerShell opens at the project root, meaning its main folder.
+The following commands start from that folder.
 
 ## Build a new package
 
+1. Install the image tool:
+
 ```powershell
 python -m pip install Pillow==12.0.0
+```
+
+2. If the output folder does not exist, build the package:
+
+```powershell
 python tools/package.py --output "build/SW233 pret a voler"
 ```
 
-The folder contains Aircraft/SW233, generated textures, the licence, a manifest and two launcher entry points.
-An existing destination is rejected. Choose a new output name for each version.
-After building, **the entire folder can be moved**. Keep the launcher beside Aircraft and manifest.json.
+If that folder already exists, choose another name in the command.
+The program refuses to overwrite an existing destination.
+
+**Expected result:** the folder contains `Aircraft/SW233`, textures, the licence, `manifest.json`, `launch.py` and `start-sw233.cmd`.
+The manifest describes the files and helps detect changes.
+The launcher is the program that checks the package and opens FlightGear.
+
+To move the package, move its entire folder.
+Keep the launcher beside `Aircraft` and `manifest.json`.
 
 ## Check paths without starting
+
+The paths below match Steve’s installation. On another computer, replace them with the actual paths.
+
+| Option | Expected folder or file |
+|---|---|
+| `--fgfs` | The `fgfs.exe` program, not its shortcut |
+| `--fg-root` | The FlightGear data folder containing `defaults.xml` and `version` |
+| `--scenery` | The scenery folder containing CYJN terrain |
+
+1. Adapt the three paths in the command.
+2. Run the check command:
 
 ```powershell
 python "build/SW233 pret a voler/launch.py" `
@@ -33,22 +67,29 @@ python "build/SW233 pret a voler/launch.py" `
   --check
 ```
 
-The check verifies package fingerprints, required resources, the executable, fgdata’s defaults.xml and version files,
-CYJN thresholds and the presence of terrain in the area.
-It does not prove the entire scenery is complete. Inspect the landscape after starting.
-It downloads nothing and does not repair files automatically.
+**Expected result:** the terminal displays `Paquet vérifié / Package verified` with your package path.
+It also displays `Scène CYJN détectée / CYJN scenery detected` and the planned command.
+The `--check` option prevents FlightGear from opening.
+
+The check examines package files, resources and the presence of terrain near CYJN.
+It downloads nothing and does not repair files.
+It does not prove that all scenery is complete: inspect the landscape after starting.
 
 ## Start
 
-Remove **--check** from the previous command. The aircraft starts **on the ground** at CYJN,
-with no wind and a fixed demonstration date for comparable lighting.
-No automatic flight controls are enabled. The launcher displays the exact package path and FlightGear command.
+1. If the check succeeds, remove `--check` from the previous command.
+2. Run the modified command.
+3. Read the package path displayed in the terminal.
 
-For a flight check, add **--mode air** to start at 5,000 ft and 60 kt, with no imposed trim or autopilot.
-The glider does not take off by itself from the ground.
+**Expected result:** the glider appears on the ground at CYJN.
+There is no wind and the demonstration date is fixed, to compare lighting.
+No automatic flight controls are enabled. The glider does not take off by itself.
 
-The Windows entry point **start-sw233.cmd** accepts the same arguments and also requires Python in PATH.
-Example from another directory after moving the package:
+To start in flight, add `--mode air` to the command without `--check`.
+The aircraft starts at 5,000 feet and 60 knots, without an autopilot or an imposed trim setting.
+
+On Windows, `start-sw233.cmd` accepts the same options. Python must be accessible from the terminal.
+After moving the package, use actual paths in place of these examples:
 
 ```powershell
 & "C:/Mon dossier/SW233/start-sw233.cmd" `
@@ -57,33 +98,48 @@ Example from another directory after moving the package:
   --scenery "C:/Mon dossier/TerraSync" --check
 ```
 
-These last three folders are examples. Replace them with actual paths.
-Double-clicking without arguments does not configure the installation. Use a terminal to read errors.
-The [illustrated tutorial, workshop 12 (French)](docs/construction/12-installation.md) explains each step.
+Double-clicking without options does not configure paths. Use the terminal to read errors.
+[Illustrated workshop 12 (French)](docs/construction/12-installation.md) explains building and moving the package.
+Its screenshots show an older model version.
 
 ## Checks in FlightGear
 
-- Check the CYJN runway and terrain, then the instrument panel textures.
-- Open **SW233 → Occupants et centrage** with the aircraft stopped on the ground.
-- Try solo, two-seat and Restore settings. Top-row number keys and a decimal point have been validated.
-  Numeric keypad behaviour remains tracked under AUD-01d.
-- Check the usual FlightGear elevator, aileron, rudder and spoiler controls.
-  The launcher does not replace joystick assignments.
+1. Check that the CYJN runway and terrain are present.
+2. Check that the instrument-panel images appear.
+3. If the aircraft is stopped on the ground, open **SW233 → Occupants et centrage**.
+4. Try **Solo 180/0**, **Biplace 180/180** and **Restaurer**, one button at a time.
+5. Check the elevator, aileron, rudder and spoiler controls.
+
+The launcher does not replace joystick settings.
+To enter a load, use the top-row number keys and a decimal point.
+Numeric-keypad behaviour remains tracked under AUD-01d.
+The [occupant sheet (French)](docs/construction/11-occupants.md) states the limits of entered values.
 
 ## Troubleshooting
 
+The following entries describe symptoms. Exact error wording can differ between tools.
+
 | Message or symptom | Action |
 |---|---|
-| Python/PIL not found | Check Python, then install Pillow to build the package. A built package does not need Pillow to start. |
-| Destination already exists | Choose a new output folder. There is no automatic overwrite. |
-| Missing or changed file | Rebuild from source. Do not edit fingerprints to hide the issue. |
-| Executable not found | Provide the full path to fgfs.exe, not a shortcut. |
-| defaults.xml/version missing | Select the FlightGear data root, not its Aircraft directory. |
-| CYJN terrain missing | Install the area in the specified scenery folder, then run --check again. |
-| Ocean despite a successful check | Check the scenery path actually loaded and complete the terrain. One tile does not certify the whole area. |
-| Old version displayed | Read the verified package path and close the old session to avoid confusion. |
+| Python is missing | Check that Python is installed and accessible from the terminal. |
+| PIL or Pillow is missing while building | Run the Pillow installation command above. A built package does not need it to start. |
+| The destination folder already exists | Choose a new output-folder name. |
+| A package file is missing or changed | Rebuild the package from sources. Do not edit fingerprints to hide the problem. |
+| The FlightGear program is missing | Give the full path to `fgfs.exe`, not a shortcut. |
+| `defaults.xml` or `version` is missing | Choose the FlightGear data root, not its `Aircraft` folder. |
+| CYJN terrain is missing | Install the area in the specified scenery folder. Then run the command with `--check` again. |
+| Ocean appears despite a successful check | Check the scenery path loaded in FlightGear. Add the missing terrain. |
+| An older version appears | Read the path after `Paquet vérifié / Package verified`. Close the older session before starting the intended package. |
+
+If the problem persists, [report a problem](https://github.com/steveprudhomme/sw233-flightgear/issues/new?template=bug_report.md).
+Give the version, command used, steps and exact message.
 
 ## Development and test benches
+
+This section is for contributors who check the sources.
+A test bench is a test procedure with defined conditions.
+
+From the project root, run the following lines in order:
 
 ```powershell
 python -m venv .venv
@@ -93,35 +149,40 @@ python -m venv .venv
 python tools/check_workbook.py build/livre-verifie
 ```
 
-On Linux, use `.venv/bin/python`. This instruction does not claim native FlightGear testing on Linux.
-Standalone JSBSim is pinned in requirements-dev.txt. Its version may differ from the embedded engine.
-See [validation (French)](docs/validation.md).
+If `build/livre-verifie` already exists, choose a new folder for tutorial reconstruction.
+On Linux, replace the environment executable with `.venv/bin/python`.
+This adaptation does not constitute a native FlightGear test on Linux.
 
-The HTTP server is disabled by default. For a dedicated local test bench, add **--http-port 18099** and follow workshop 12.
-Manifest fingerprints detect changes; they are not an authenticity signature.
-The source_revision field records the base commit when packaging.
-Identify a package built from modified files by its fingerprints, not just that commit.
+The standalone JSBSim version is pinned in `requirements-dev.txt`. It can differ from the version included in FlightGear.
+Consult the [validation methods (French)](docs/validation.md) to interpret results.
+
+The HTTP server is disabled by default.
+For a dedicated local test bench, add `--http-port 18099`, then follow workshop 12.
+Fingerprints detect a change; they do not prove a package’s authenticity.
+The `source_revision` field identifies the base commit at build time.
+If the sources were modified, also identify the package by its fingerprints.
 
 ## Add a thumbnail and preview
 
-From the repository root, build a new folder using a native JPEG capture:
+**Before starting:** have a native FlightGear JPEG capture of at least 1024 × 600 pixels.
+The image must already exist. The program does not download it.
+
+From the project root, build a new package with the image path:
 
 ```powershell
 python tools/package.py --output build/avec-apercu --preview notes/selecteur/exterior.jpg
 ```
 
-The file must exist and be at least 1024 × 600 pixels. The builder does not download an image.
-Without --preview, it creates a usable package without preview references.
-[Workshop 13 (French)](docs/construction/13-selecteur.md) explains capture, optional download of the published reference,
-and verification in the launcher.
-The package with images is available in [selecteur-15](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/selecteur-15).
-The declared minimum is the tested version, 2024.1.7. No earlier compatibility is claimed.
+If your capture has another name, replace `notes/selecteur/exterior.jpg` in the command.
+Without `--preview`, the package remains usable but does not reference a preview image.
+[Workshop 13 (French)](docs/construction/13-selecteur.md) shows capture and checking in the launcher.
+The declared minimum version is 2024.1.7; earlier compatibility is not claimed.
 
-The [enveloppe-16 package](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/enveloppe-16)
-replaces the preview and corrects the cockpit enclosure.
-Install it in a new folder. Launch commands remain those in this guide.
-See [details and limits (French)](docs/construction/14-enveloppe.md).
+[Older packages](https://github.com/steveprudhomme/sw233-flightgear/releases) retain their own images and limitations.
+Consult the [history](CHANGELOG.md) before comparing their shapes with the working model.
 
-The next geometry version is [panneaux-17](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/panneaux-17).
-Install it in a new folder using the same launch commands.
-See [panels, fixed outlines and limits (French)](docs/construction/15-panneaux.md).
+## Scope of this revision
+
+The DOC-60 revision of 3 December 2026 clarifies instructions and preserves launcher options.
+Displayed text was compared with sources; commands and local links were reviewed in both languages.
+No new launch test or beginner trial is claimed for this documentation revision.
