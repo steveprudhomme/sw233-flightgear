@@ -203,6 +203,15 @@ WING_PROFILE = ((0, 0), (0.09, 0.054), (0.3, 0.072), (0.72, 0.040),
                 (1, 0.002), (0.68, -0.028), (0.19, -0.038))
 
 
+# FR : J1 fixe les stations, cordes et recul du bord avant ; hauteurs encore estimées.
+# EN: J1 defines stations, chords and leading-edge setback; heights remain estimates.
+WING_SECTIONS = (
+    (ROOT_Y, ROOT_X, ROOT_CHORD, ROOT_Z),
+    (135.5*.0254, ROOT_X, 60*.0254, .80),
+    (306*.0254, ROOT_X+9*.0254, 30*.0254, .94),
+)
+
+
 # FR : Inclinaison VIS-58 estimée sur A12 dans les axes de maquette.
 # EN: VIS-58 inclination estimated from A12 in model axes.
 # FR : Ce n'est pas une incidence constructeur ni un paramètre aérodynamique.
@@ -243,7 +252,7 @@ def brake_panel(side, lower=False):
                 break
         else:
             raise ValueError('Brake outside supported wing segment')
-        z = ROOT_Z + (y-ROOT_Y) * (.80-.74)/(3.42-ROOT_Y)
+        z = ROOT_Z + (y-ROOT_Y) * (.80-.74)/(WING_SECTIONS[1][0]-ROOT_Y)
         # FR : Petit dégagement visuel de 1 mm ; ce n’est pas une cote constructeur.
         # EN: Small 1 mm visual clearance; this is not a manufacturer dimension.
         z += ROOT_CHORD * height + (-.001 if lower else .001)

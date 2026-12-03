@@ -113,3 +113,5 @@ Each task states its goal, actions, images and expected result.
 - [44. Check dive brakes against J1](44-aerofreins.md).
 
 - [45. Open the four dive brakes](45-quatre-aerofreins.md).
+
+- [46. Restore the dimensioned wing outline](46-contour-ailes.md).

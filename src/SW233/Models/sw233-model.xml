@@ -151,14 +151,14 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>85</factor>
     <center>
-      <x-m>2.7361069912</x-m>
+      <x-m>2.7360696418</x-m>
       <y-m>-1.9177000000</y-m>
-      <z-m>0.7294726769</z-m>
+      <z-m>0.7292608578</z-m>
     </center>
     <axis>
-      <x>0.0039518363</x>
+      <x>0.0039232675</x>
       <y>-1.1303000000</y>
-      <z>0.0224119772</z>
+      <z>0.0222499558</z>
     </axis>
   </animation>
   <animation>
@@ -167,14 +167,14 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>85</factor>
     <center>
-      <x-m>2.7361069912</x-m>
+      <x-m>2.7360696418</x-m>
       <y-m>1.9177000000</y-m>
-      <z-m>0.7294726769</z-m>
+      <z-m>0.7292608578</z-m>
     </center>
     <axis>
-      <x>-0.0039518363</x>
+      <x>-0.0039232675</x>
       <y>-1.1303000000</y>
-      <z>-0.0224119772</z>
+      <z>-0.0222499558</z>
     </axis>
   </animation>
   <animation>
@@ -183,14 +183,14 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>75</factor>
     <center>
-      <x-m>2.6880811851</x-m>
+      <x-m>2.6880438356</x-m>
       <y-m>-1.9177000000</y-m>
-      <z-m>0.5960639273</z-m>
+      <z-m>0.5958521082</z-m>
     </center>
     <axis>
-      <x>0.0039518363</x>
+      <x>0.0039232675</x>
       <y>-1.1303000000</y>
-      <z>0.0224119772</z>
+      <z>0.0222499558</z>
     </axis>
   </animation>
   <animation>
@@ -199,14 +199,14 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>75</factor>
     <center>
-      <x-m>2.6880811851</x-m>
+      <x-m>2.6880438356</x-m>
       <y-m>1.9177000000</y-m>
-      <z-m>0.5960639273</z-m>
+      <z-m>0.5958521082</z-m>
     </center>
     <axis>
-      <x>-0.0039518363</x>
+      <x>-0.0039232675</x>
       <y>-1.1303000000</y>
-      <z>-0.0224119772</z>
+      <z>-0.0222499558</z>
     </axis>
   </animation>
   <animation>

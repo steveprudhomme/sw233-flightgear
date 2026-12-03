@@ -1,0 +1,82 @@
+{
+  "scan_sha256": "b5a043c3bde947e01ed1ee2985a645f4656c1c1aba1073264edabb926f85fd4a",
+  "model_version": "0.1.0-alpha.12",
+  "mesh_sha256": "509ef182732057db5ae8a38ea6524832ec87594c88d0cb1996073f4ce79e8cca",
+  "scope": "A1 outline diagnostic; no geometry changes; underside reference absent",
+  "anchor_uncertainty_px": 4,
+  "views": {
+    "top": {
+      "source_anchors_m": [
+        [
+          -7.7724,
+          -2.24986
+        ],
+        [
+          7.7724,
+          -2.24986
+        ]
+      ],
+      "anchor_note": "both complete wing tips",
+      "target_anchors_px": [
+        [
+          207,
+          960
+        ],
+        [
+          1772,
+          967
+        ]
+      ],
+      "scale_px_per_m": 100.67776072215648,
+      "uncertainty_m": 0.03973072077992401,
+      "factor": [
+        100.67675364108898,
+        0.45031135813905615
+      ],
+      "shift": [
+        988.4868624877772,
+        1190.0086009469405
+      ]
+    },
+    "front": {
+      "source_anchors_m": [
+        [
+          0,
+          -0.79723
+        ],
+        [
+          7.7724,
+          -0.92588
+        ]
+      ],
+      "anchor_note": "center and complete right half-wing; left cut excluded",
+      "target_anchors_px": [
+        [
+          574,
+          1264
+        ],
+        [
+          1359,
+          1255
+        ]
+      ],
+      "scale_px_per_m": 100.99120875220204,
+      "uncertainty_m": 0.03960740790631227,
+      "factor": [
+        100.98990247189492,
+        0.5136574228049622
+      ],
+      "shift": [
+        573.5904968928172,
+        1344.5121799476688
+      ]
+    }
+  },
+  "control_objects": [
+    "aerofrein-1",
+    "aerofrein-bas-1",
+    "aerofrein1",
+    "aerofrein-bas1"
+  ],
+  "control_note": "Only existing mesh objects are drawn; missing parts are not reconstructed"
+}

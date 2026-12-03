@@ -1,5 +1,12 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.12 — VIS-72
+
+- Contour d’aile J1 : stations, cordes et recul corrigés ; segment extérieur droit.
+- J1 wing outline: corrected stations, chords and setback; straight outer segment.
+- Axes d’aérofreins raccordés ; roues vérifiées ; angles généraux et profil restent ouverts.
+- Dive-brake axes refitted; wheels checked; overall angles and section remain open.
+
 ## En préparation — 0.1.0-alpha.11 — VIS-71B
 
 - Quatre aérofreins aux dimensions J1 ; charnières et courses A2, peinture et grille synchronisées.

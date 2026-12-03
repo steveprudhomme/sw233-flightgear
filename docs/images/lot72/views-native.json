@@ -1,0 +1,20 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/wings-72/package12/Aircraft/SW233",
+  "scope": "perspective FlightGear views; not orthographic dimensional evidence",
+  "rows": [
+    {
+      "view": "top",
+      "pitch_offset_deg": 89.9
+    },
+    {
+      "view": "bottom",
+      "pitch_offset_deg": -89.9
+    },
+    {
+      "view": "front",
+      "pitch_offset_deg": 0
+    }
+  ],
+  "process_exit_code": 1
+}
