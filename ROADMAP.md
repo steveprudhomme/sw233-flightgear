@@ -1060,3 +1060,14 @@ VIS-66A complete: top usable as a shape reference; front off-center in A1; manuf
 - [ ] Documenter FR/EN, publier alpha.10 et fermer FlightGear. / Document FR/EN, publish alpha.10 and close FlightGear.
 
 Les cotes de surface ne définissent pas un contour unique. L’arrondi, la hauteur et la position longitudinale restent estimés. Coefficients de vol inchangés. / Area dimensions do not define a unique outline. Curvature, height and longitudinal placement remain estimates. Flight coefficients unchanged.
+
+### DOC-70 — Publier le manuel depuis DITA / Publish the manual from DITA
+
+- [ ] **DOC-70.1** Inventorier sources et outils ; comparer le contenu LaTeX et DITA. / Inventory sources and tools; compare LaTeX and DITA content.
+- [ ] **DOC-70.2** Compléter les cartes FR/EN ; documenter DITA-OT et FOP. / Complete FR/EN maps; document DITA-OT and FOP.
+- [ ] **DOC-70.3** Fournir une commande unique DITA vers PDF2/FOP, HTML5 hors ligne, man et GNU Info. / Provide one DITA command for PDF2/FOP, offline HTML5, man and GNU Info.
+- [ ] **DOC-70.4** Vérifier XML, grammaire officielle DITA 1.3, contenu et génération complète dans un dossier neuf. / Check XML, official DITA 1.3 grammar, content and complete generation in a fresh folder.
+- [ ] **DOC-70.5** Ouvrir chaque format dans un lecteur adapté ; vérifier accents, images, navigation et liens. / Open each format with a suitable reader; check accents, images, navigation and links.
+- [ ] **DOC-70.6** Retirer LaTeX du manuel après validation du nouveau PDF ; actualiser contribution, guides et preuves FR/EN. / Remove LaTeX from the manual after verifying the new PDF; update FR/EN contribution, guides and evidence.
+
+Conserver les autres usages éventuels de LaTeX. Documenter toute vérification impossible ; ne pas annoncer une génération complète si un format échoue. / Preserve any other LaTeX uses. Document unavailable checks; do not report a complete build when a format fails.
