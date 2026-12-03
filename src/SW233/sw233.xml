@@ -100,9 +100,9 @@
         </contact>
         <contact type="BOGEY" name="left-wing">
             <location name="CONTACT" unit="IN">
-                <x>102.16535433</x>
+                <x>100.50454882</x>
                 <y>-295.5511811</y>
-                <z>19.88188976</z>
+                <z>15.86616614</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>
@@ -115,9 +115,9 @@
         </contact>
         <contact type="BOGEY" name="right-wing">
             <location name="CONTACT" unit="IN">
-                <x>102.16535433</x>
+                <x>100.50454882</x>
                 <y>295.5511811</y>
-                <z>19.88188976</z>
+                <z>15.86616614</z>
             </location>
             <static_friction>0.8</static_friction>
             <dynamic_friction>0.5</dynamic_friction>

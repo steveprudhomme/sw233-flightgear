@@ -86,3 +86,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [36. Comparer le profil au manuel A12](36-comparaison-a12.md) : superposition, repères des pilotes et limites du calage.
 
 - [37. Corriger le nez et le patin](37-nez-patin.md) : semelle courbe, contacts et limites du relevé.
+
+- [38. Raccorder l’aile au dos du fuselage](38-profil-arriere.md) : profil A12 et limites des angles estimés.

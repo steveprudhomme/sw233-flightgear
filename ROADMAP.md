@@ -898,9 +898,9 @@ Partial VIS-58: nose, sill and skid corrected; FR/EN workshop37, 122 local tests
 
 #### VIS-58 suite — Raccord arrière et dérive / Rear fairing and fin
 
-- [ ] **VIS-58.6** Examiner les pages de réglage, relever les angles cotés et distinguer dessin et mesures. / Review rigging pages, record dimensioned angles and distinguish sketches from measurements.
-- [ ] **VIS-58.7** Corriger le profil arrière avec des jonctions continues ; contrôler la dérive et conserver les dimensions confirmées. / Correct the rear profile with continuous joins; check the fin and retain confirmed dimensions.
-- [ ] **VIS-58.8** Régénérer la comparaison, vérifier les ouvertures et les occupants, documenter FR/EN et publier la nouvelle étape. / Regenerate the comparison, check openings and occupants, document FR/EN and publish the next stage.
+- [x] **VIS-58.6** Examiner les pages de réglage, relever les angles cotés et distinguer dessin et mesures. / Review rigging pages, record dimensioned angles and distinguish sketches from measurements.
+- [x] **VIS-58.7** Corriger le profil arrière avec des jonctions continues ; contrôler la dérive et conserver les dimensions confirmées. / Correct the rear profile with continuous joins; check the fin and retain confirmed dimensions.
+- [x] **VIS-58.8** Régénérer la comparaison, vérifier les ouvertures et les occupants, documenter FR/EN et publier la nouvelle étape. / Regenerate the comparison, check openings and occupants, document FR/EN and publish the next stage.
 
 ### DOC-60 — Appliquer les règles à toute la documentation / Apply the rules across documentation
 
@@ -938,3 +938,6 @@ Retain existing Markdown pages. Diátaxis organizes needs; DITA supplies XML top
 
 Un fichier Markdown ne devient pas conforme DITA par sa seule organisation. Les audits d’accessibilité et de compréhension restent distincts.
 A Markdown file does not become DITA-conformant through organization alone. Accessibility and comprehension audits remain separate.
+
+VIS-58.6–8 : candidat alpha.6 et atelier38 FR/EN vérifiés ; angle visuel estimé, incidence constructeur non confirmée. Acceptation visuelle et audit des masses restent ouverts.
+VIS-58.6–8: alpha.6 candidate and FR/EN workshop38 checked; estimated visual angle, manufacturer incidence unconfirmed. Visual acceptance and mass audit remain open.

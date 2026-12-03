@@ -148,9 +148,9 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>85</factor>
     <center>
-      <x-m>2.41</x-m>
+      <x-m>2.42445704</x-m>
       <y-m>-0.98</y-m>
-      <z-m>0.86</z-m>
+      <z-m>0.78524470</z-m>
     </center>
     <axis>
       <x>0</x>
@@ -164,9 +164,9 @@
     <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
     <factor>85</factor>
     <center>
-      <x-m>2.41</x-m>
+      <x-m>2.42445704</x-m>
       <y-m>0.98</y-m>
-      <z-m>0.86</z-m>
+      <z-m>0.78524470</z-m>
     </center>
     <axis>
       <x>0</x>

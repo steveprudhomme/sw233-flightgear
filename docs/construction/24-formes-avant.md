@@ -203,19 +203,43 @@ WING_PROFILE = ((0, 0), (0.09, 0.054), (0.3, 0.072), (0.72, 0.040),
                 (1, 0.002), (0.68, -0.028), (0.19, -0.038))
 
 
+# FR : Inclinaison VIS-58 estimée sur A12 dans les axes de maquette.
+# EN: VIS-58 inclination estimated from A12 in model axes.
+# FR : Ce n'est pas une incidence constructeur ni un paramètre aérodynamique.
+# EN: This is not a manufacturer incidence or an aerodynamic parameter.
+WING_VISUAL_ANGLE = 10 * pi / 180
+
+
+def wing_point(point):
+    """FR : Tourner rigidement autour du bord avant central ; conserver les distances.
+    EN: Rotate rigidly about the central leading edge; preserve distances.
+    """
+    x, y, z = point
+    dx, dz = x - ROOT_X, z - ROOT_Z
+    c, s = cos(WING_VISUAL_ANGLE), sin(WING_VISUAL_ANGLE)
+    return ROOT_X + c*dx + s*dz, y, ROOT_Z - s*dx + c*dz
+
+
+ROOT_TOP = tuple(wing_point((ROOT_X + ROOT_CHORD*f, ROOT_Y, ROOT_Z + ROOT_CHORD*h))
+                 for f, h in WING_PROFILE[:5])
+ROOT_AFT = ROOT_TOP[-1][0]
+
+
 def wing_roof(x):
-    """Same piecewise-linear top contour as the current wing root, not an airfoil claim."""
-    f = max(0, min(1, (x - ROOT_X) / ROOT_CHORD))
-    for (a, za), (b, zb) in zip(WING_PROFILE[:4], WING_PROFILE[1:5]):
-        if f <= b:
-            return ROOT_Z + ROOT_CHORD * (za + (zb - za) * (f - a) / (b - a))
-    return ROOT_Z + ROOT_CHORD * 0.002
+    """FR : Interpoler le toit sur le profil tourné de l'aile.
+    EN: Interpolate the roof along the rotated wing profile.
+    """
+    for a, b in zip(ROOT_TOP, ROOT_TOP[1:]):
+        if x <= b[0]:
+            t = max(0, min(1, (x-a[0])/(b[0]-a[0])))
+            return a[2] + t*(b[2]-a[2])
+    return ROOT_TOP[-1][2]
 
 
 def root_fit(x, ring, rim, sill):
     """Blend the front fixed panes into a roof touching both wing-root upper edges."""
     blend = min(1, max(0, (x - 1.55) / (ROOT_X - 1.55)),
-                max(0, (4.20 - x) / (4.20 - (ROOT_X + ROOT_CHORD))))
+                max(0, (4.20 - x) / (4.20 - ROOT_AFT)))
     blend = blend * blend * (3 - 2 * blend)
     result = []
     for i, (px, y, z) in enumerate(ring):
@@ -238,13 +262,13 @@ def rear_back_x(y, z):
 
 
 def build_root_details(poly, rod):
-    stations = sorted({ROOT_X + ROOT_CHORD * i / 48 for i in range(49)}
-                      | {ROOT_X + ROOT_CHORD * f for f, _ in WING_PROFILE[:5]})
+    stations = sorted({ROOT_X + (ROOT_AFT-ROOT_X) * i / 48 for i in range(49)}
+                      | {p[0] for p in ROOT_TOP})
     for side in (-1, 1):
         # Grey root end cap, visible from inside the cabin, never a yellow open cut.
-        ring = [(ROOT_X + ROOT_CHORD * f, side * ROOT_Y, ROOT_Z + ROOT_CHORD * h)
+        ring = [wing_point((ROOT_X + ROOT_CHORD * f, side * ROOT_Y, ROOT_Z + ROOT_CHORD * h))
                 for f, h in WING_PROFILE]
-        center = (ROOT_X + ROOT_CHORD * 0.40, side * ROOT_Y, ROOT_Z)
+        center = wing_point((ROOT_X + ROOT_CHORD * 0.40, side * ROOT_Y, ROOT_Z))
         for a, b in zip(ring, ring[1:] + ring[:1]):
             poly('habillage-racine' + str(side), 15, center,
                  *( (b, a) if side < 0 else (a, b) ))
@@ -286,16 +310,17 @@ def build_root_details(poly, rod):
     cx, cz, radius = 2.23, 0.755, 0.032
     circle = [(cx + radius * cos(i * pi / 20), -ROOT_Y + 0.002,
                cz + radius * sin(i * pi / 20)) for i in range(40)]
+    circle = [wing_point(p) for p in circle]
     poly('ouverture-racine-gauche', 3, *circle)
     for a, b in zip(circle, circle[1:] + circle[:1]):
         rod('bord-ouverture-gauche', 15, a, b, 0.003)
     for i in range(-3, 4):
         v = i * 0.007
         reach = (radius * radius - v * v) ** 0.5
-        rod('grille-racine-gauche', 2, (cx - reach, -ROOT_Y + 0.004, cz + v),
-            (cx + reach, -ROOT_Y + 0.004, cz + v), 0.001)
-        rod('grille-racine-gauche', 2, (cx + v, -ROOT_Y + 0.004, cz - reach),
-            (cx + v, -ROOT_Y + 0.004, cz + reach), 0.001)
+        rod('grille-racine-gauche', 2, wing_point((cx - reach, -ROOT_Y + 0.004, cz + v)),
+            wing_point((cx + reach, -ROOT_Y + 0.004, cz + v)), 0.001)
+        rod('grille-racine-gauche', 2, wing_point((cx + v, -ROOT_Y + 0.004, cz - reach)),
+            wing_point((cx + v, -ROOT_Y + 0.004, cz + reach)), 0.001)
     for y in (-0.29, 0.29):
         for z in (-0.14, 0.77):
             x = rear_back_x(y, z)
@@ -325,7 +350,7 @@ def interpolate(rows, x, column):
 
 def build_enclosure(poly, rod):
     knots = sorted({r[0] for rows in (HULL, NOSE, CANOPY, FAIRING) for r in rows}
-                   | {ROOT_X + ROOT_CHORD * f for f, _ in WING_PROFILE[:5]})
+                   | {p[0] for p in ROOT_TOP})
     knots = sorted({round(x, 8) for x in knots})
     xs = []
     for a, b in zip(knots, knots[1:]):
@@ -384,9 +409,9 @@ def build_enclosure(poly, rod):
             delta = crown - upper[-1][DIVISIONS // 2][2]
             upper[-1] = [(px, y, z + delta * sin(i * pi / DIVISIONS))
                          for i, (px, y, z) in enumerate(upper[-1])]
-        if x >= ROOT_X + ROOT_CHORD - 1e-8:
+        if x >= ROOT_AFT - 1e-8:
             # Straight aft silhouette; retain the section shape and its sill edges.
-            start = ROOT_X + ROOT_CHORD
+            start = ROOT_AFT
             start_z = wing_roof(start) + 0.018
             end_x, end_z = HULL[-1][0], HULL[-1][5]
             crown = start_z + (end_z - start_z) * (x - start) / (end_x - start)
@@ -511,12 +536,12 @@ def build_tip_wheels(poly, rod):
         def face(name, material, *points):
             # FR : Inverser les faces réfléchies pour garder les normales extérieures.
             # EN: Reverse reflected faces to retain outward normals.
-            vertices = [(x, side * y, z) for x, y, z in points]
+            vertices = [wing_point((x, side * y, z)) for x, y, z in points]
             poly(name + suffix, material, *(vertices if side > 0 else vertices[::-1]))
 
         def bar(name, material, a, b, radius):
-            rod(name + suffix, material, (a[0], side * a[1], a[2]),
-                (b[0], side * b[1], b[2]), radius)
+            rod(name + suffix, material, wing_point((a[0], side * a[1], a[2])),
+                wing_point((b[0], side * b[1], b[2])), radius)
 
         def plate(name, material, outline, low, high):
             # FR : Extruder un contour fermé ; sens horaire dans le plan x,z.

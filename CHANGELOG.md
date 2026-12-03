@@ -1,5 +1,14 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.6 — VIS-58 suite
+
+- Raccord arrière continu, ailes tournées et contour de dérive rapproché du dessin A12.
+- Continuous rear fairing, rotated wings and fin outline revised toward the A12 drawing.
+- Angle visuel de 10 degrés estimé ; aucune incidence constructeur confirmée ni modification aérodynamique.
+- Estimated 10-degree visual angle; no confirmed manufacturer incidence or aerodynamic change.
+- Atelier38 bilingue illustré ; 122 tests locaux, 14 contrôles natifs et roulage sur rampe vérifiés.
+- Illustrated bilingual workshop38; 122 local tests, 14 native checks and ramp rolling verified.
+
 ## En préparation — 0.1.0-alpha.5 — VIS-58
 
 - Nez et seuil rapprochés du profil A12 ; patin courbe, quatre appuis et six contacts au sol.

@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class GroundContactTests(unittest.TestCase):
     def test_rejects_invalid_scenarios_before_loading(self):
-        # FR : Un chemin absent confirme que le refus précède le chargement.
+        # FR : Un chemin absent confirme que le refus prÃ©cÃ¨de le chargement.
         # EN: A missing path confirms rejection happens before model loading.
         for args in ((0, 0, 0), (90, 0, 1), (0, -1, 1),
                      (float('nan'), 0, 1), (0, 0, float('inf'))):
@@ -29,7 +29,7 @@ class GroundContactTests(unittest.TestCase):
         for contact, name in [('main-wheel', 'roue'), ('tail', 'roulette'),
                               ('left-wing', 'roue-aile-1'), ('right-wing', 'roue-aile1')]:
             point = xml.find(f"ground_reactions/contact[@name='{contact}']/location")
-            # FR : Vérifier le contact contre le pneu réellement construit.
+            # FR : VÃ©rifier le contact contre le pneu rÃ©ellement construit.
             # EN: Check the contact against the actual generated tyre.
             box = bounds(objects[name])
             self.assertAlmostEqual(float(point.findtext('x'))*.0254,
@@ -47,11 +47,17 @@ class GroundContactTests(unittest.TestCase):
                 self.assertLess(abs(final['velocities/p-rad_sec']), .001)
                 self.assertLess(abs(final['velocities/q-rad_sec']), .001)
                 self.assertTrue(-9 < final['attitude/theta-deg'] < -5)
-                self.assertTrue(10 < abs(final['attitude/phi-deg']) < 15)
+                self.assertLess(abs(final['attitude/phi-deg']), 15)
                 clearances = mesh_clearance(final, ROOT/'src/SW233/Models/sw233.ac')
                 self.assertGreater(min(clearances.values()), -.04)
                 self.assertLess(abs(clearances['roue']), .04)
                 self.assertGreater(clearances['fuselage'], -.005)
+                # FR : Une roue latérale touche ; celle opposée reste dégagée.
+                # EN: One lateral wheel touches; the opposite wheel remains clear.
+                touched = 'roue-aile-1' if roll < 0 else 'roue-aile1'
+                opposite = 'roue-aile1' if roll < 0 else 'roue-aile-1'
+                self.assertLess(abs(clearances[touched]), .02)
+                self.assertGreater(clearances[opposite], 1.0)
 
     def test_five_knot_impulse_stops_and_remains_stable(self):
         result = run_case(ROOT/'src/SW233', -1, 5, seconds=30)

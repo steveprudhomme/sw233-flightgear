@@ -79,17 +79,20 @@ class EnclosureTests(unittest.TestCase):
 
     def test_aft_crown_is_straight_in_exported_mesh(self):
         _, objects = read_mesh(ROOT/'src/SW233/Models/sw233.ac')
+        root = [p for _, face in objects['aile1'] for p in face if abs(p[1]-.44)<1e-5]
+        start = max(p[0] for p in root)
+        start_z = max(p[2] for p in root if abs(p[0]-start)<1e-5) + .018
         sections = {}
         for name in ('fuselage', 'raccord-arriere'):
             for _, face in objects[name]:
                 for x, y, z in face:
-                    if x >= 3.514 - 1e-6:
+                    if x >= start - 1e-6:
                         sections[x] = max(sections.get(x, float('-inf')), z)
         self.assertGreater(len(sections), 10)
-        self.assertAlmostEqual(sections[3.514], .761048, places=5)
+        self.assertAlmostEqual(sections[min(sections)], start_z, places=4)
         self.assertAlmostEqual(sections[7.61], .075, places=5)
         for x, z in sections.items():
-            expected = .761048 + (.075 - .761048) * (x - 3.514) / (7.61 - 3.514)
+            expected = start_z + (.075 - start_z) * (x - start) / (7.61 - start)
             self.assertLess(abs(z - expected), .00002)
 
     def test_manual_overall_dimensions(self):
@@ -100,4 +103,8 @@ class EnclosureTests(unittest.TestCase):
                 for _, f in objects[n] for p in f]
         self.assertAlmostEqual(max(p[1] for p in wings)-min(p[1] for p in wings), 15.5448)
         self.assertAlmostEqual(max(p[1] for p in tail)-min(p[1] for p in tail), 2.3622)
-        self.assertAlmostEqual(max(p[0] for p in wings)-min(p[0] for p in wings), 1.524)
+        # FR : La corde est une distance, pas sa projection horizontale.
+        # EN: Chord is a distance, not its horizontal projection.
+        root = sorted(set(p for p in wings if abs(p[1]-.44)<1e-5))
+        a,b = root[0],root[-1]
+        self.assertAlmostEqual(((b[0]-a[0])**2+(b[2]-a[2])**2)**.5,1.524,delta=0.00002)

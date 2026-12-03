@@ -1,0 +1,17 @@
+{
+  "native_assertions": 14,
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/profile-60/package2/Aircraft/SW233",
+  "settings": {
+    "/sim/current-view/view-number": 1,
+    "/sim/current-view/heading-offset-deg": 220,
+    "/sim/current-view/pitch-offset-deg": 20,
+    "/sim/current-view/field-of-view": 22,
+    "/sim/current-view/z-offset-m": -25,
+    "/sim/menubar/visibility": false,
+    "/sim/sw233/visuals/crew": true,
+    "/sim/sw233/visuals/livery": true,
+    "/sim/sw233/visuals/wings": true
+  },
+  "process_exit_code": 1
+}

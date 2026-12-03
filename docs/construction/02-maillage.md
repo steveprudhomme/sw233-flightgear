@@ -82,7 +82,7 @@ La recette complète et les choix du lot42 sont dans la [fiche24](24-formes-avan
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE
+from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, wing_point
 
 coque = build_enclosure(poly, rod)
 build_tip_wheels(poly, rod)
@@ -137,29 +137,29 @@ for side in (-1, 1):
     ]:
         rings.append(
             [
-                (le + ch * f, y * side, z + ch * h)
+                wing_point((le + ch * f, y * side, z + ch * h))
                 for f, h in WING_PROFILE
             ]
         )
     for a, b in zip(rings, rings[1:]):
         bridge("aile" + s, 0, a, b)
     poly("aile" + s, 0, *rings[-1])
-    rod("hauban" + s, 1, (2.36, 0.36 * side, -0.43), (2.49, 3.65 * side, 0.795), 0.038)
+    rod("hauban" + s, 1, (2.36, 0.36 * side, -0.43), wing_point((2.49, 3.65 * side, 0.795)), 0.038)
     poly(
         "aerofrein" + s,
         2,
-        (2.41, 0.98 * side, 0.86),
-        (2.41, 2.13 * side, 0.88),
-        (2.54, 2.13 * side, 0.88),
-        (2.54, 0.98 * side, 0.86),
+        wing_point((2.41, 0.98 * side, 0.86)),
+        wing_point((2.41, 2.13 * side, 0.88)),
+        wing_point((2.54, 2.13 * side, 0.88)),
+        wing_point((2.54, 0.98 * side, 0.86)),
     )
     p = [
         (6.85, 0, 0.1),
         (6.87, 1.68 * side, 0.11),
         (7.07, 1.93 * side, 0.11),
         (7.5, 1.93 * side, 0.11),
-        (7.79, 1.67 * side, 0.11),
-        (7.79, 0, 0.1),
+        (7.8486, 1.67 * side, 0.11),
+        (7.8486, 0, 0.1),
     ]
     # Charnière de maquette : x=7,35 m, z=0,11 m (non mesurée).
     p = [(x, y * (1.1811 / 1.93), .11) for x, y, z in p]
@@ -185,11 +185,14 @@ Le contour horizontal est découpé à **x=7,35 m** : partie avant fixe, partie 
 
 Schéma du maillage, sans textures ; dimensions de maquette.
 
-La dérive ferme la longueur de référence à 7,8486 m. Deux cercles reliés dessinent une roue ; notre grande roue a un rayon visuel choisi de 0,245 m. Le dessin de visite situe roue, patin, roulette et haubans ; il ne donne pas ces rayons. Les deux sièges sont en tandem : ne les place pas côte à côte. Le levier orange reste à gauche (y négatif).
+Le bord arrière de l’empennage horizontal fixe maintenant la longueur de référence à 7,8486 m. Deux cercles reliés dessinent une roue ; notre grande roue a un rayon visuel choisi de 0,245 m. Le dessin de visite situe roue, patin, roulette et haubans ; il ne donne pas ces rayons. Les deux sièges sont en tandem : ne les place pas côte à côte. Le levier orange reste à gauche (y négatif).
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-poly("derive", 0, (6.50, 0, 0.09), (7.1, 0, 1.42), (7.83, 0, 1.42), (7.8486, 0, 0.04))
+# FR : Contour estimé sur A12 ; longueur totale conservée au bord de fuite horizontal.
+# EN: Outline estimated from A12; overall length retained at the horizontal trailing edge.
+poly("derive", 0, (6.36, 0, 0.18), (7.13, 0, 1.64), (7.72, 0, 1.61),
+     (7.70, 0, 0.20), (7.60, 0, 0.075))
 for name, x, z, r in [("roue", 1.99 + (88.75 - 66.34) * 0.0254, -0.60, 0.245),
                         ("roulette", 1.99 + (285.0 - 66.34) * 0.0254, -0.27, 0.084)]:
     a = [(x + r * cos(i * pi / 10), -0.075, z + r * sin(i * pi / 10)) for i in range(20)]
