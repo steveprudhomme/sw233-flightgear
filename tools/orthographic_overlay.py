@@ -34,10 +34,12 @@ def build(scan, mesh, output, version=None):
         'body': ('fuselage', 'raccord-arriere', 'derive', 'gouvernail-direction',
                  'empennage-1', 'empennage1', 'profondeur-1', 'profondeur1'),
         'glass': ('pare-brise', 'verriere', 'vitrage-gauche', 'vitrage-droit'),
+        'controls': tuple(n for n in objects if n.startswith(('aerofrein', 'aileron'))),
         'gear': tuple(n for n in objects if n.startswith(('hauban', 'roue', 'patin'))),
     }
     colors = {'wing': (145, 80, 10), 'body': (200, 20, 90),
-              'glass': (0, 100, 180), 'gear': (30, 120, 70)}
+              'glass': (0, 100, 180), 'gear': (30, 120, 70),
+              'controls': (120, 30, 200)}
     settings = {
         'top': {'target': [(207, 960), (1772, 967)], 'crop': (140, 330, 1810, 1210)},
         'front': {'target': [(574, 1264), (1359, 1255)], 'crop': (125, 1140, 1400, 1450)},
@@ -46,7 +48,10 @@ def build(scan, mesh, output, version=None):
               'model_version': version,
               'mesh_sha256': hashlib.sha256(mesh.read_bytes()).hexdigest(),
               'scope': 'A1 outline diagnostic; no geometry changes; underside reference absent',
-              'anchor_uncertainty_px': 4, 'views': {}}
+              'anchor_uncertainty_px': 4, 'views': {},
+              'control_objects': list(groups['controls']),
+              'control_note': ('Only existing mesh objects are drawn; '
+                               'missing parts are not reconstructed')}
     for view, spec in settings.items():
         anchors = []
         for side in (-1, 1):

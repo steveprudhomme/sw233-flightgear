@@ -120,6 +120,11 @@
       "source": "docs/construction/43-empennage-arrondi.md",
       "translation": "docs/en/construction/43-empennage-arrondi.md",
       "source_sha256": "b78452dc6c13a707acf87d7c922afacf2dfac8cab7d291a0d9da41e655eae476"
+    },
+    {
+      "source": "docs/construction/44-aerofreins.md",
+      "translation": "docs/en/construction/44-aerofreins.md",
+      "source_sha256": "eba2ad263a88d87de1ec36dcdae5b74373911e15d27f7c372e474760b8a9a935"
     }
   ]
 }

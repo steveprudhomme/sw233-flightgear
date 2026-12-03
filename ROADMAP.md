@@ -1087,3 +1087,13 @@ Correction du mainteneur : A1 présente une aile tronquée. L’ancien diagnosti
 - [ ] Reprendre les contours d’ailes et les raccords du fuselage entourés ; conserver les cotes explicites et vérifier les autres vues. / Revise marked wing outlines and fuselage fairings; retain explicit dimensions and check other views.
 - [ ] Vérifier largeur de verrière et placement d’empennage sans déformer le scan ; distinguer calage et géométrie. / Check canopy width and tail placement without distorting the scan; distinguish alignment from geometry.
 - [ ] Documenter FR/EN les mesures, corrections et limites ; tester dans FlightGear, fermer la séance, versionner et publier. / Document FR/EN measurements, changes and limits; test in FlightGear, close the session, version and publish.
+
+VIS-71 diagnostic : les deux panneaux supérieurs sont désormais visibles en violet dans la comparaison.
+Les panneaux inférieurs et les ailerons séparés sont absents du maillage alpha.10.
+J1 (PDF 236) et J38 (PDF 273) archivés ; cotes relevées dans [l’atelier 44](docs/construction/44-aerofreins.md).
+La correction géométrique et ses essais FlightGear restent ouverts.
+
+VIS-71 diagnostic: both upper panels now appear in purple in the comparison.
+Lower panels and separate ailerons are absent from the alpha.10 mesh.
+J1 (PDF 236) and J38 (PDF 273) archived; dimensions recorded in [workshop 44](docs/en/construction/44-aerofreins.md).
+Geometry correction and its FlightGear tests remain open.
