@@ -1071,3 +1071,11 @@ Les cotes de surface ne définissent pas un contour unique. L’arrondi, la haut
 - [ ] **DOC-70.6** Retirer LaTeX du manuel après validation du nouveau PDF ; actualiser contribution, guides et preuves FR/EN. / Remove LaTeX from the manual after verifying the new PDF; update FR/EN contribution, guides and evidence.
 
 Conserver les autres usages éventuels de LaTeX. Documenter toute vérification impossible ; ne pas annoncer une génération complète si un format échoue. / Preserve any other LaTeX uses. Document unavailable checks; do not report a complete build when a format fails.
+
+### VIS-66B — Reconnaître l’aile tronquée / Recognize the truncated wing
+
+- [ ] Retirer le calage de face utilisant la coupure comme extrémité. / Remove front alignment that treats the cut as a wing tip.
+- [ ] Caler sur l’axe du fuselage et la demi-aile complète à droite du dessin ; garder une échelle uniforme. / Align on the fuselage axis and complete right-hand half-wing; retain uniform scale.
+- [ ] Régénérer les images et corriger les conclusions FR/EN. / Regenerate images and correct FR/EN conclusions.
+
+Correction du mainteneur : A1 présente une aile tronquée. L’ancien diagnostic de fuselage décentré était erroné. / Maintainer correction: A1 shows a truncated wing. The previous off-center fuselage diagnosis was incorrect.
