@@ -1138,3 +1138,9 @@ This stage addresses the planform. Incidence, twist, dihedral and the NACA secti
 
 La station zéro du plan, le repère horizontal du fuselage et le profil NACA modifié demandent une justification distincte.
 The drawing zero station, fuselage horizontal reference and modified NACA section need separate justification.
+
+### PUB-74 — Distribuer alpha.12 / Distribute alpha.12
+
+- [ ] Construire le paquet depuis le commit principal vérifié, avec aperçu FlightGear. / Build the package from the verified main commit, with a FlightGear preview.
+- [ ] Vérifier les empreintes du manifeste et le contenu ZIP. / Check manifest fingerprints and ZIP contents.
+- [ ] Publier une préversion SemVer immuable avec notes FR/EN, paquet et manuels PDF. / Publish an immutable SemVer prerelease with FR/EN notes, package and PDF manuals.
