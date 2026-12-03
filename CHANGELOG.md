@@ -1,5 +1,13 @@
 # Historique
 
+## 0.1.0-alpha.14
+
+- FR : Restaurer la peinture bleue des deux gouvernes de profondeur ; stabilisateur fixe jaune, géométrie et charnières inchangées.
+- EN: Restore blue paint on both elevator surfaces; fixed stabilizer remains yellow, geometry and hinges unchanged.
+- FR : Clarifier les téléchargements et les quatre formats du manuel dans README et INSTALL.
+- EN: Clarify downloads and the four manual formats in README and INSTALL.
+
+
 ## 0.1.0-alpha.13
 
 - FR : Vrillage relatif J1, raccord central conservé et roues rigides ; contacts au sol recalés sur les pneus.

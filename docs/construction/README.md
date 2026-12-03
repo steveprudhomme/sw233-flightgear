@@ -108,3 +108,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [47 — Mesurer les angles des ailes](47-angles-ailes.md)
 
 - [48 — Ajouter le vrillage des ailes](48-vrillage.md)
+
+- [49 — Garder les gouvernes bleues](49-profondeur-bleue.md)

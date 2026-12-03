@@ -119,3 +119,5 @@ Each task states its goal, actions, images and expected result.
 - [47 — Measure wing angles](47-angles-ailes.md)
 
 - [48 — Add wing twist](48-vrillage.md)
+
+- [49 — Keep elevator surfaces blue](49-profondeur-bleue.md)

@@ -4,7 +4,7 @@
     {
       "source": "INSTALL.md",
       "translation": "INSTALL.en.md",
-      "source_sha256": "a661be89331ddb186f17b3981d9866d0d9578bcb5c436af29067e6b02551d569"
+      "source_sha256": "981e3e25e0e53efd6063fce9530ede9115c19673c8124a7afe9e8fcf8557caec"
     },
     {
       "source": "CONTRIBUTING.md",
@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "4e13ddaf8d11306550bdc801d4f1e4e5fb706d3b5692d38797c84433b02647d2"
+      "source_sha256": "2ddab43c45eaa07d02844c96359368a49825aad442c991adfb1574d22feb9c87"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "1b915c3abc7ba72231ab9287bab4efefa783772d80caa09be7f1d1afd1ca9f59"
+      "source_sha256": "f36d75dde9c7e58abebfce3d645f94d72d12756daa7fbbfdf3b754a5f44647b3"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -155,6 +155,11 @@
       "source": "docs/construction/48-vrillage.md",
       "translation": "docs/en/construction/48-vrillage.md",
       "source_sha256": "3b91e18c9a1997fcc342f266ba05606b5500e52bc0299e3d5e111383b118f831"
+    },
+    {
+      "source": "docs/construction/49-profondeur-bleue.md",
+      "translation": "docs/en/construction/49-profondeur-bleue.md",
+      "source_sha256": "c8e21a917627af936877f380f439d53e691d9e3ffc6af98df53842fa57fb6aa4"
     }
   ]
 }

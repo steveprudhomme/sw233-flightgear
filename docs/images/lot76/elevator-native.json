@@ -1,0 +1,23 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/paint-76/package14/Aircraft/SW233",
+  "scope": "perspective FlightGear views; not orthographic dimensional evidence",
+  "rows": [
+    {
+      "view": "negative",
+      "forced_position_rad": -0.4014257279586958,
+      "effective_position_rad": -0.401426
+    },
+    {
+      "view": "neutral",
+      "forced_position_rad": 0,
+      "effective_position_rad": 0
+    },
+    {
+      "view": "positive",
+      "forced_position_rad": 0.4014257279586958,
+      "effective_position_rad": 0.401426
+    }
+  ],
+  "process_exit_code": 1
+}

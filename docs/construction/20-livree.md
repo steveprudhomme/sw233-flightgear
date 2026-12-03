@@ -255,6 +255,10 @@ CHARTS = {
 
 CHARTS["rudder-left"] = CHARTS["fin-left"]
 CHARTS["rudder-right"] = CHARTS["fin-right"]
+# FR : Les gouvernes bleues partagent le repère du stabilisateur, pas sa peinture.
+# EN: Blue elevators share the stabilizer frame, but not its paint.
+CHARTS["elevator-top"] = CHARTS["tail-top"]
+CHARTS["elevator-bottom"] = CHARTS["tail-bottom"]
 
 
 def chart_uv(point, chart):
@@ -378,6 +382,7 @@ def build_surfaces(path):
             axis = 2 if vertical else 1
             chart_family = (
                 "rudder" if source == "gouvernail-direction" else
+                "elevator" if source.startswith("profondeur") else
                 "fin" if vertical else "wing" if source.startswith("aerofrein") else "tail"
             )
             for sign, side in [
@@ -493,7 +498,8 @@ def finish_livery(models: Path):
         image = (
             paint(chart)
             if chart in ("left", "right")
-            else Image.new("RGB", CHARTS[chart][2], BLUE if chart.startswith("rudder-") else YELLOW)
+            else Image.new("RGB", CHARTS[chart][2],
+                           BLUE if chart.startswith(("rudder-", "elevator-")) else YELLOW)
         )
         image.save(models / f"livery-{chart}.png")
         grid(chart).save(models / f"livery-grid-{chart}.png")
@@ -555,4 +561,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("models", type=Path, help="Generated package Models directory")
     print(json.dumps(finish_livery(parser.parse_args().models), indent=2))
+
 ```
