@@ -109,3 +109,5 @@ Each task states its goal, actions, images and expected result.
 - [42. Compare top and front views](42-vues-a1.md).
 
 - [43. Round the horizontal tail](43-empennage-arrondi.md).
+
+- [44. Check dive brakes against J1](44-aerofreins.md).

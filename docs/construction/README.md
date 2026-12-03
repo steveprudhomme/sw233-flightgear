@@ -98,3 +98,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [42. Comparer le dessus et la face](42-vues-a1.md).
 
 - [43. Arrondir l’empennage horizontal](43-empennage-arrondi.md).
+
+- [44. Vérifier les aérofreins sur J1](44-aerofreins.md).
