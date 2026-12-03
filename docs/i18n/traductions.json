@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "ad530a7ddb7265632dfd2c17e4b436a555936862a3a37becaf9e9ad4861f8f51"
+      "source_sha256": "436df9dbd54a8fdb558e6391093d7ff87994cda86b7267323a14c781f6218a11"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "854e2f5e69a354f71fc2fce1c3c6a8ef57298635d6fbea84e9d988d2cd0e8e2e"
+      "source_sha256": "436afd07957c9e75f78bf8d8b7434ef5ecc8ec64f69bba2ad3943d7b3bd2c469"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -105,6 +105,11 @@
       "source": "docs/pdf/README.md",
       "translation": "docs/pdf/README.en.md",
       "source_sha256": "30eaf73576676be5f3220a1a3d4cc1e51b54a2046d1cac392d0e4c51953af001"
+    },
+    {
+      "source": "docs/construction/41-gouvernail.md",
+      "translation": "docs/en/construction/41-gouvernail.md",
+      "source_sha256": "5d15505c5e30a3610d5b59fba0b85ebc01fae8f764d605311edc355f17136177"
     }
   ]
 }

@@ -44,7 +44,7 @@ class PackageTests(unittest.TestCase):
             "aerofrein-1", "aerofrein1", "poignee-frein", "compas-rose", "alt-calage",
             "profondeur-1", "profondeur1", "alt-pression", "radio-frequence",
             "radio-bouton-gauche", "radio-bouton-droit", "plaquettes-fr", "plaquettes-en",
-            "fuselage", "pare-brise", "poignee-verriere", "roue",
+            "fuselage", "pare-brise", "poignee-verriere", "roue", "gouvernail-direction",
         })
         texts = {node.findtext("name"): node for node in model.findall("text")}
         self.assertEqual(set(texts), {"alt-pression", "alt-unite", "radio-frequence"})
@@ -73,7 +73,8 @@ class PackageTests(unittest.TestCase):
                                  {"/sim/sw233/visuals/livery", "/sim/sw233/visuals/uv-grid"})
                 self.assertEqual({n.text for n in animation.findall("object-name")}, {
                     "fuselage", "aile-1", "aile1", "aerofrein-1", "aerofrein1",
-                    "empennage-1", "empennage1", "profondeur-1", "profondeur1", "derive"})
+                    "empennage-1", "empennage1", "profondeur-1", "profondeur1", "derive",
+                    "gouvernail-direction"})
             elif kind == "select":
                 self.assertEqual(animation.findtext("condition/equals/property"),
                                  "sim/sw233/language")

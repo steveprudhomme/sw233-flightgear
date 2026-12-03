@@ -1,5 +1,14 @@
 # Historique
 
+## En préparation — 0.1.0-alpha.9 — VIS-65
+
+- Gouvernail bleu distinct, animé avec sa partie supérieure ; dérive fixe et contour neutre conservés.
+- Separate animated blue rudder with its upper horn; fixed fin and neutral outline retained.
+- Neuf positions natives dans trois modes ; butée historique de 0,35 rad conservée, contre 30 degrés dans le manuel.
+- Nine native positions across three modes; historical 0.35 rad stop retained, versus 30 degrees in the manual.
+- Atelier 41 FR/EN illustré ; axe estimé, validation de vol et acceptation visuelle ouvertes.
+- Illustrated FR/EN workshop 41; estimated hinge, flight validation and visual acceptance remain open.
+
 ## En préparation — 0.1.0-alpha.8 — VIS-63
 
 - Six retouches annotées du capot, du vitrage central et du ventre ; train et patin conservés.

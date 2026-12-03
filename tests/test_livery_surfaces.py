@@ -42,7 +42,7 @@ class LiverySurfacesTests(unittest.TestCase):
 
     def test_all_requested_surfaces_and_layers_exist(self):
         self.assertEqual({s["source"] for s in self.surfaces}, set(SURFACES))
-        self.assertEqual(self.report["objects"], 46)
+        self.assertEqual(self.report["objects"], 50)
         text = (self.models / "livery.ac").read_text()
         names = [line[6:-1] for line in text.splitlines() if line.startswith('name "')]
         self.assertEqual(len(names), len(set(names)))
@@ -114,7 +114,7 @@ class LiverySurfacesTests(unittest.TestCase):
                     self.assertGreater(n[1], 0)
                 elif s["name"].endswith("-bottom"):
                     self.assertLess(n[1], 0)
-                elif s["source"] == "derive":
+                elif s["source"] in ("derive", "gouvernail-direction"):
                     self.assertGreater(n[2] if s["name"].endswith("-left") else -n[2], 0)
                 for p in face:
                     delta = [s["shifted"][p][i] - p[i] for i in range(3)]
@@ -129,7 +129,7 @@ class LiverySurfacesTests(unittest.TestCase):
         )
         self.assertEqual(
             sum(c["replacement_faces"] for c in coverage.values()),
-            sum(c["source_faces"] for c in coverage.values()) + 7,
+            sum(c["source_faces"] for c in coverage.values()) + 9,
         )
         for source in SURFACES:
             original = read_object(self.models / "sw233.ac", source)
@@ -178,6 +178,7 @@ class LiverySurfacesTests(unittest.TestCase):
         rotations = [a for a in painted.findall("animation") if a.findtext("type") == "rotate"]
         self.assertEqual(len(rotations), len(MOVING))
         for name in MOVING:
+            sides = ("left", "right") if name == "gouvernail-direction" else ("top", "bottom")
             original = next(
                 a
                 for a in source.findall("animation")
@@ -187,7 +188,7 @@ class LiverySurfacesTests(unittest.TestCase):
             actual = next(
                 a
                 for a in rotations
-                if "uv-" + name + "-top" in [v.text for v in a.findall("object-name")]
+                if "uv-" + name + "-" + sides[0] in [v.text for v in a.findall("object-name")]
             )
             self.assertEqual(self.rotation_payload(original), self.rotation_payload(actual))
             self.assertEqual(
@@ -195,7 +196,7 @@ class LiverySurfacesTests(unittest.TestCase):
                 {
                     mode + "-" + name + "-" + side
                     for mode in ("uv", "livery")
-                    for side in ("top", "bottom")
+                    for side in sides
                 },
             )
 
@@ -232,7 +233,10 @@ class LiverySurfacesTests(unittest.TestCase):
                 self.assertEqual(im.getpixel((im.width // 2, im.height - 1)), (255, 48, 48))
             with Image.open(self.models / f"livery-{chart}.png") as im:
                 if chart in CHARTS:
-                    self.assertEqual(im.getextrema(), ((237, 237), (179, 179), (41, 41)))
+                    expected = (
+                        ((24, 24), (60, 60), (114, 114)) if chart.startswith("rudder-")
+                        else ((237, 237), (179, 179), (41, 41)))
+                    self.assertEqual(im.getextrema(), expected)
 
     def test_missing_rotation_fails_instead_of_freezing_a_control_skin(self):
         with TemporaryDirectory(prefix="SW233 missing rotation ") as temp:

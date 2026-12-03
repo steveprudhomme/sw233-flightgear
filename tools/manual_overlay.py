@@ -56,6 +56,7 @@ def build(scan, mesh, output):
             "patin",
             "poignee-nez",
             "derive",
+            "gouvernail-direction",
             "empennage-1",
             "empennage1",
             "profondeur-1",
