@@ -851,3 +851,15 @@ Prefer the large dimensioned drawing requested by the maintainer. Keep A1 and A1
 Drawing C1, PDF page 52, shows fuselage assembly 33001-200 and its longitudinal stations.
 This candidate remains to be confirmed: it describes the tubular structure, not the complete outer skin or canopy.
 Check its aircraft applicability before transferring dimensions to the model.
+
+#### Référence confirmée / Confirmed reference
+
+Le mainteneur confirme A12 (page PDF 20) comme premier comparatif.
+Caler la projection sur les centres des roues, avec une seule échelle et une rotation.
+Consigner l’incertitude du pointage et l’assiette obtenue. Les hauteurs dessinées ne sont pas des cotes certifiées.
+C1 reste une référence complémentaire pour les stations de structure.
+
+The maintainer confirms A12 (PDF page 20) for the first comparison.
+Align the projection with both wheel centres using one uniform scale and one rotation.
+Record picking uncertainty and the resulting attitude. Drawn heights are not certified dimensions.
+C1 remains a supplementary source for structural stations.
