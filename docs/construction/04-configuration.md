@@ -357,21 +357,21 @@ Le bord avant garde sa place, le bord arrière monte. Propriété 0 = rentré ; 
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein-1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>85</factor>
-    <center>
-      <x-m>2.7355387326</x-m>
-      <y-m>-1.9177000000</y-m>
-      <z-m>0.7329829104</z-m>
-    </center>
-    <axis>
-      <x>0.0034849998</x>
-      <y>-1.1303000000</y>
-      <z>0.0250922055</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein-1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>85</factor>
+  <center>
+    <x-m>2.7355387326</x-m>
+    <y-m>-1.9177000000</y-m>
+    <z-m>0.7329829104</z-m>
+  </center>
+  <axis>
+    <x>0.0034849998</x>
+    <y>-1.1303000000</y>
+    <z>0.0250922055</z>
+  </axis>
+</animation>
 ```
 
 ## Aérofrein droit
@@ -381,61 +381,61 @@ Le y du pivot change de signe car on change d’aile, mais on garde le même sen
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>85</factor>
-    <center>
-      <x-m>2.7355387326</x-m>
-      <y-m>1.9177000000</y-m>
-      <z-m>0.7329829104</z-m>
-    </center>
-    <axis>
-      <x>-0.0034849998</x>
-      <y>-1.1303000000</y>
-      <z>-0.0250922055</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>85</factor>
+  <center>
+    <x-m>2.7355387326</x-m>
+    <y-m>1.9177000000</y-m>
+    <z-m>0.7329829104</z-m>
+  </center>
+  <axis>
+    <x>-0.0034849998</x>
+    <y>-1.1303000000</y>
+    <z>-0.0250922055</z>
+  </axis>
+</animation>
 ```
 
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein-bas-1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>75</factor>
-    <center>
-      <x-m>2.6892265747</x-m>
-      <y-m>-1.9177000000</y-m>
-      <z-m>0.5989696403</z-m>
-    </center>
-    <axis>
-      <x>0.0034849998</x>
-      <y>-1.1303000000</y>
-      <z>0.0250922055</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein-bas-1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>75</factor>
+  <center>
+    <x-m>2.6892265747</x-m>
+    <y-m>-1.9177000000</y-m>
+    <z-m>0.5989696403</z-m>
+  </center>
+  <axis>
+    <x>0.0048009271</x>
+    <y>-1.1303000000</y>
+    <z>0.0246446570</z>
+  </axis>
+</animation>
 ```
 
 <!-- atelier-fichier: src/SW233/Models/sw233-model.xml -->
 ```xml
   <animation>
-    <type>rotate</type>
-    <object-name>aerofrein-bas1</object-name>
-    <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
-    <factor>75</factor>
-    <center>
-      <x-m>2.6892265747</x-m>
-      <y-m>1.9177000000</y-m>
-      <z-m>0.5989696403</z-m>
-    </center>
-    <axis>
-      <x>-0.0034849998</x>
-      <y>-1.1303000000</y>
-      <z>-0.0250922055</z>
-    </axis>
-  </animation>
+  <type>rotate</type>
+  <object-name>aerofrein-bas1</object-name>
+  <property>fdm/jsbsim/fcs/speedbrake-pos-norm</property>
+  <factor>75</factor>
+  <center>
+    <x-m>2.6892265747</x-m>
+    <y-m>1.9177000000</y-m>
+    <z-m>0.5989696403</z-m>
+  </center>
+  <axis>
+    <x>-0.0048009271</x>
+    <y>-1.1303000000</y>
+    <z>-0.0246446570</z>
+  </axis>
+</animation>
 ```
 
 ## Levier dans le cockpit
