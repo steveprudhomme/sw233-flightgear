@@ -1049,8 +1049,8 @@ La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometr
 
 Le commit de fusion GitHub a38d671 n’a pas de mention DCO. Aucun historique publié ne sera réécrit. / GitHub merge a38d671 has no DCO trailer. Published history will not be rewritten.
 
-VIS-66A terminé : dessus exploitable comme repère de forme ; face décentrée dans A1 ; dessous constructeur absent. Ateliers 42 FR/EN et trois vues natives.
-VIS-66A complete: top usable as a shape reference; front off-center in A1; manufacturer underside absent. FR/EN workshop 42 and three native views.
+VIS-66A terminé : dessus exploitable comme repère de forme ; face corrigée après identification de l’aile tronquée ; dessous constructeur absent. Ateliers 42 FR/EN et trois vues natives.
+VIS-66A complete: top usable as a shape reference; front corrected after identifying the truncated wing; manufacturer underside absent. FR/EN workshop 42 and three native views.
 
 ### VIS-69 — Arrondir l’empennage horizontal / Round the horizontal tail
 
@@ -1074,8 +1074,8 @@ Conserver les autres usages éventuels de LaTeX. Documenter toute vérification 
 
 ### VIS-66B — Reconnaître l’aile tronquée / Recognize the truncated wing
 
-- [ ] Retirer le calage de face utilisant la coupure comme extrémité. / Remove front alignment that treats the cut as a wing tip.
-- [ ] Caler sur l’axe du fuselage et la demi-aile complète à droite du dessin ; garder une échelle uniforme. / Align on the fuselage axis and complete right-hand half-wing; retain uniform scale.
-- [ ] Régénérer les images et corriger les conclusions FR/EN. / Regenerate images and correct FR/EN conclusions.
+- [x] Retirer le calage de face utilisant la coupure comme extrémité. / Remove front alignment that treats the cut as a wing tip.
+- [x] Caler sur l’axe du fuselage et la demi-aile complète à droite du dessin ; garder une échelle uniforme. / Align on the fuselage axis and complete right-hand half-wing; retain uniform scale.
+- [x] Régénérer les images et corriger les conclusions FR/EN. / Regenerate images and correct FR/EN conclusions.
 
 Correction du mainteneur : A1 présente une aile tronquée. L’ancien diagnostic de fuselage décentré était erroné. / Maintainer correction: A1 shows a truncated wing. The previous off-center fuselage diagnosis was incorrect.

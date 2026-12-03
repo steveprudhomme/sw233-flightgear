@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def coordinates(point, view):
-    """FR : Conserver les mÃƒÆ’Ã‚Âªmes unitÃƒÆ’Ã‚Â©s sur les deux axes.
+    """FR : Conserver les mêmes unités sur les deux axes.
     EN: Keep the same units on both axes.
     """
     x, y, z = point
@@ -59,7 +59,7 @@ def build(scan, mesh, output, version=None):
             anchors.append(coordinates(anchor, view))
         anchors.sort()
         if view == 'front':
-            # FR : Lâ€™aile gauche du dessin est tronquÃ©e ; utiliser le centre et la demi-aile complÃ¨te.
+            # FR : Aile tronquée : utiliser le centre et la demi-aile complète.
             # EN: The drawing's left wing is truncated; use the center and complete half-wing.
             root_points = {p for _, f in objects['aile1'] for p in f if abs(p[1]-.44)<.00001}
             center = (0, -max(p[2] for p in root_points))
@@ -104,7 +104,7 @@ def build(scan, mesh, output, version=None):
             sheet.save(output/f'a1-{view}-{language}.png')
         overlay.crop(crop).convert('RGB').save(output/f'a1-{view}-overlay.png')
         if view == 'top':
-            # FR : Projection seule, sans prÃƒÆ’Ã‚Â©tendre disposer dÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢un plan de dessous.
+            # FR : Projection seule, sans prétendre disposer d’un plan de dessous.
             # EN: Projection only; no claim of an available underside drawing.
             from PIL import ImageOps
             underside = ImageOps.mirror(model.crop(crop).convert('RGB'))
