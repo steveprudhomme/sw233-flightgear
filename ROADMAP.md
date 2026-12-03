@@ -822,3 +822,20 @@ Les séances FlightGear créées sont fermées ; aucun processus `fgfs` ne reste
 
 Reprise proposée : traduire le relevé dimensionnel A2/A12, poursuivre les autres ateliers et la révision des modules encore marqués « À réviser ».
 La silhouette de verrière reste à faire accepter. La version alpha.4 reste non publiée.
+
+
+### Priorité du 3 décembre 2026 — fidélité initiale et comparaison au manuel
+
+La fidélité du planeur reprend la priorité. La traduction générale passe au second plan ; les nouvelles explications restent bilingues.
+Seuil demandé pour cette reprise : arrêter les nouveaux travaux à 50 % de quota restant. Compteur initial : 100 % restants.
+
+### VIS-57 — Superposer le modèle au plan du manuel
+
+- [ ] **VIS-57.1** Identifier la page et la vue du manuel ; vérifier les cotes utilisables et les limites du dessin numérisé.
+- [ ] **VIS-57.2** Projeter le maillage FlightGear sans perspective ; consigner les repères, l’échelle uniforme et les transformations.
+- [ ] **VIS-57.3** Produire la superposition et un détail de la verrière ; montrer aussi les vues séparées pour distinguer les contours.
+- [ ] **VIS-57.4** Vérifier la reproductibilité et les alignements ; identifier les écarts sans présenter le dessin comme un relevé exact.
+- [ ] **VIS-57.5** Documenter la méthode avec images FR/EN, publier les outils et les preuves ; utiliser les écarts pour prioriser les corrections.
+
+Une projection du maillage n’est pas une capture native. Les proportions du scan et la vue schématique doivent être contrôlées avant de déduire des dimensions.
+Ne pas déformer séparément la largeur et la hauteur pour forcer un accord.
