@@ -1040,3 +1040,11 @@ VIS-65: nine forced positions in FlightGear; session closed. Estimated hinge and
 - [ ] Mesurer les écarts restants, documenter FR/EN et conserver les limites du scan. / Measure remaining differences, document FR/EN and retain scan limitations.
 
 La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometry remains unchanged during this diagnostic.
+
+### CI-68 — Contrôler les commits de chaque envoi / Check each push's commits
+
+- [ ] Limiter le contrôle DCO aux commits de l’envoi, comme pour une proposition. / Scope DCO checks to the pushed commits, as for a pull request.
+- [ ] Conserver la vérification stricte des signatures et signer les futures fusions. / Retain strict sign-off validation and sign future merges.
+- [ ] Vérifier GitHub avant l’intégration suivante. / Verify GitHub before the next merge.
+
+Le commit de fusion GitHub a38d671 n’a pas de mention DCO. Aucun historique publié ne sera réécrit. / GitHub merge a38d671 has no DCO trailer. Published history will not be rewritten.
