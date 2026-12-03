@@ -103,3 +103,7 @@ Each task states its goal, actions, images and expected result.
 - [39. Revise the nose and canopy](39-nez-verriere.md).
 
 - [40. Refine the annotated areas](40-retouches-profil.md).
+
+- [41. Separate the rudder](41-gouvernail.md).
+
+- [42. Compare top and front views](42-vues-a1.md).

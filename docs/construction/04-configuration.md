@@ -20,7 +20,7 @@ Commence par une seule racine PropertyList. Dans sim, la description est le titr
         <description>Schweizer SGS 2-33 — Cadets de l’aviation royale du Canada (prototype)</description>
         <author>Steve Prud'Homme et contributeurs SW233</author>
         <long-description>Prototype libre du Schweizer SGS 2-33 pour FlightGear. Licence GPL-3.0-only. Aerateur central et bagues anemometre, altimetre et variometre en relief 3D fixe. Radio COM1 generique : affichage actif, reglages 1 MHz et 25 kHz ; audio non valide. Calage altimetre lisible en inHg. Compas anime avec boitier arrondi, joint et vis en relief ; rose texturee et caracteres lisses. Tableau noir affine, vis et supports de cartes textures. Plaquettes et listes FR/EN par menu ou Ctrl+L ; initiales mnemotechniques rouges, cartes de droite degagees. Nez plein a capot bombe, flancs rehausses, raccord opaque prolonge sous aile ; cadres bleus, joints et fixations en relief. Vitrage central ajuste aux ailes, raccords bleus, faces internes grises et dossier arriere moule avec passage de sangle ; grille gauche de fonction non confirmee. Formes estimees ; verriere avant ouvrante au sol par menu ou poignee ; porte arriere fixe ; commandes et masses configurables ; modele de vol experimental. Projet aux couleurs des Cadets de l'aviation royale du Canada : livree jaune/bleu C-FYLP provisoire, non attestee actuelle. Deux personnages originaux bleu/vert, CEC St-Jean ; insignes generiques sans grade. Niveau de detail allege a distance. Grille UV par menu pour verifier ailes, empennages et spoilers. Reflets de ciel statique sous ALS, transparence de repli. Teste sous Windows avec FlightGear 2024.1.7 ; Linux non valide.</long-description>
-        <aircraft-version>0.1.0-alpha.8</aircraft-version>
+        <aircraft-version>0.1.0-alpha.9</aircraft-version>
         <minimum-fg-version>2024.1.7</minimum-fg-version>
         <flight-model>jsb</flight-model>
         <aero>sw233</aero>
@@ -171,6 +171,7 @@ Les deux aiguilles lisent **instrumentation/altimeter/indicated-altitude-ft**. L
     <object-name>profondeur-1</object-name>
     <object-name>profondeur1</object-name>
     <object-name>derive</object-name>
+    <object-name>gouvernail-direction</object-name>
     <condition><and>
       <not><property>/sim/sw233/visuals/livery</property></not>
       <not><property>/sim/sw233/visuals/uv-grid</property></not>
@@ -483,6 +484,16 @@ Ajoute ce dernier bloc avant la fermeture finale. Le bouton utilise *knob* et *s
     <factor>57.29577951308232</factor>
     <center><x-m>7.35</x-m><y-m>0</y-m><z-m>0.11</z-m></center>
     <axis><x>0</x><y>1</y><z>0</z></axis>
+  </animation>
+  <!-- FR : Axe de maquette estimé ; suivre la position effective, en radians. -->
+  <!-- EN: Estimated model hinge; follow effective position in radians. -->
+  <animation>
+    <type>rotate</type>
+    <object-name>gouvernail-direction</object-name>
+    <property>fdm/jsbsim/fcs/rudder-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>7.08</x-m><y-m>0</y-m><z-m>0.11903225806451613</z-m></center>
+    <axis><x>0.37</x><y>0</y><z>1.3709677419354839</z></axis>
   </animation>
   <!-- Functional pressure readout; layout estimated, not an identified instrument replica. -->
   <text>

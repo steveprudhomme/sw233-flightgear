@@ -92,3 +92,7 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [39. Reprendre le nez et la verrière](39-nez-verriere.md).
 
 - [40. Affiner les zones annotées](40-retouches-profil.md).
+
+- [41. Séparer le gouvernail de direction](41-gouvernail.md).
+
+- [42. Comparer le dessus et la face](42-vues-a1.md).

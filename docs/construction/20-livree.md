@@ -236,8 +236,9 @@ SURFACES = (
     "profondeur-1",
     "profondeur1",
     "derive",
+    "gouvernail-direction",
 )
-MOVING = ("aerofrein-1", "aerofrein1", "profondeur-1", "profondeur1")
+MOVING = ("aerofrein-1", "aerofrein1", "profondeur-1", "profondeur1", "gouvernail-direction")
 # Chart axes are expressed in AC3D coordinates (aft, up, left).
 CHARTS = {
     "wing-top": ((2, -1, -7.7724, 7.7724), (0, -1, -3.56, -1.99), (4096, 512)),
@@ -248,6 +249,9 @@ CHARTS = {
     "fin-left": ((0, 1, 6.36, 7.72), (1, 1, 0.075, 1.64), (1024, 1024)),
     "fin-right": ((0, -1, -7.72, -6.36), (1, 1, 0.075, 1.64), (1024, 1024)),
 }
+
+CHARTS["rudder-left"] = CHARTS["fin-left"]
+CHARTS["rudder-right"] = CHARTS["fin-right"]
 
 
 def chart_uv(point, chart):
@@ -367,9 +371,10 @@ def build_surfaces(path):
             for side, polygons in groups.items():
                 add(source, side, polygons, "wing-" + side, shifted)
         else:
-            vertical = source == "derive"
+            vertical = source in ("derive", "gouvernail-direction")
             axis = 2 if vertical else 1
             chart_family = (
+                "rudder" if source == "gouvernail-direction" else
                 "fin" if vertical else "wing" if source.startswith("aerofrein") else "tail"
             )
             for sign, side in [
@@ -485,7 +490,7 @@ def finish_livery(models: Path):
         image = (
             paint(chart)
             if chart in ("left", "right")
-            else Image.new("RGB", CHARTS[chart][2], YELLOW)
+            else Image.new("RGB", CHARTS[chart][2], BLUE if chart.startswith("rudder-") else YELLOW)
         )
         image.save(models / f"livery-{chart}.png")
         grid(chart).save(models / f"livery-grid-{chart}.png")

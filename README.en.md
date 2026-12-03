@@ -30,8 +30,8 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-The latest checked candidate described here is **0.1.0-alpha.8**: [VIS-63 changes and checks](docs/en/construction/40-retouches-profil.md).
-Version **0.1.0-alpha.9** is in preparation; its changes have not yet been validated at this stage.
+The latest checked candidate is **0.1.0-alpha.9**: [moving rudder and check limitations](docs/en/construction/41-gouvernail.md).
+The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
 The project advances through correction batches, checks and reports. No fixed release schedule is announced.

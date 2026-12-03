@@ -30,8 +30,8 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat vérifié décrit ici est **0.1.0-alpha.8** : [retouches et contrôles du lot VIS-63](docs/construction/40-retouches-profil.md).
-La version **0.1.0-alpha.9** est en préparation ; ses changements ne sont pas encore validés à ce stade.
+Le dernier candidat contrôlé est **0.1.0-alpha.9** : [gouvernail mobile et limites des contrôles](docs/construction/41-gouvernail.md).
+Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
 Le projet avance par lots de corrections, avec des contrôles et des comptes rendus. Aucune cadence fixe de publication n’est annoncée.

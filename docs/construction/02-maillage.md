@@ -191,8 +191,20 @@ Le bord arrière de l’empennage horizontal fixe maintenant la longueur de réf
 ```python
 # FR : Contour estimé sur A12 ; longueur totale conservée au bord de fuite horizontal.
 # EN: Outline estimated from A12; overall length retained at the horizontal trailing edge.
-poly("derive", 0, (6.36, 0, 0.18), (7.13, 0, 1.64), (7.72, 0, 1.61),
-     (7.70, 0, 0.20), (7.60, 0, 0.075))
+# FR : Découpe estimée sur G1 ; contour extérieur inchangé au neutre.
+# EN: Split estimated from G1; outer outline remains unchanged at neutral.
+front = (6.36, 0, 0.18)
+top_front, top_back = (7.13, 0, 1.64), (7.72, 0, 1.61)
+back, heel = (7.70, 0, 0.20), (7.60, 0, 0.075)
+hinge_low = (7.08, 0, 0.18 + (0.075-0.18)*(7.08-6.36)/(7.60-6.36))
+hinge_high = (7.45, 0, 1.49)
+leading = (6.36 + (7.13-6.36)*(1.49-0.18)/(1.64-0.18), 0, 1.49)
+trailing = (7.70 + (7.72-7.70)*(1.49-0.20)/(1.61-0.20), 0, 1.49)
+poly("derive", 0, front, leading, hinge_high, hinge_low)
+# FR : Le bec supérieur et la pale arrière tournent comme une seule pièce.
+# EN: The upper balance horn and rear blade rotate as one part.
+poly("gouvernail-direction", 14, leading, top_front, top_back, trailing, hinge_high)
+poly("gouvernail-direction", 14, hinge_low, hinge_high, trailing, back, heel)
 for name, x, z, r in [("roue", 1.99 + (88.75 - 66.34) * 0.0254, -0.60, 0.245),
                         ("roulette", 1.99 + (285.0 - 66.34) * 0.0254, -0.27, 0.084)]:
     a = [(x + r * cos(i * pi / 10), -0.075, z + r * sin(i * pi / 10)) for i in range(20)]

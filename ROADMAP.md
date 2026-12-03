@@ -988,11 +988,11 @@ DOC-64: five-page FR/EN PDFs produced from four DITA topics with existing XeLaTe
 
 ### VIS-65 — Gouvernail de direction distinct / Separate rudder
 
-- [ ] **VIS-65.1** Examiner G1 et A2 du manuel ; distinguer contour estimé, axe de maquette et débattement publié. / Review manual G1 and A2; distinguish estimated outline, model hinge axis and published travel.
-- [ ] **VIS-65.2** Séparer dérive et gouvernail avec partie supérieure avancée ; conserver le contour au neutre. / Separate fin and rudder with an upper balance horn; preserve the neutral outline.
-- [ ] **VIS-65.3** Relier la rotation visuelle à la position effective de direction ; synchroniser peinture et grille. / Link visual rotation to effective rudder position; synchronize paint and grid.
-- [ ] **VIS-65.4** Vérifier la conservation des surfaces, le sens de rotation et les trois positions dans FlightGear. / Check surface preservation, rotation direction and three positions in FlightGear.
-- [ ] **VIS-65.5** Documenter FR/EN avec images, versionner, fermer la séance et publier. / Document FR/EN with images, version, close the session and publish.
+- [x] **VIS-65.1** Examiner G1 et A2 du manuel ; distinguer contour estimé, axe de maquette et débattement publié. / Review manual G1 and A2; distinguish estimated outline, model hinge axis and published travel.
+- [x] **VIS-65.2** Séparer dérive et gouvernail avec partie supérieure avancée ; conserver le contour au neutre. / Separate fin and rudder with an upper balance horn; preserve the neutral outline.
+- [x] **VIS-65.3** Relier la rotation visuelle à la position effective de direction ; synchroniser peinture et grille. / Link visual rotation to effective rudder position; synchronize paint and grid.
+- [x] **VIS-65.4** Vérifier la conservation des surfaces, le sens de rotation et les trois positions dans FlightGear. / Check surface preservation, rotation direction and three positions in FlightGear.
+- [x] **VIS-65.5** Documenter FR/EN avec images, versionner, fermer la séance et publier. / Document FR/EN with images, version, close the session and publish.
 
 Portée : les coefficients et butées du modèle de vol restent inchangés dans cette étape visuelle. La différence avec les 30 degrés publiés reste explicite.
 Scope: flight-model coefficients and stops remain unchanged in this visual stage. The difference from the published 30 degrees stays explicit.
@@ -1028,3 +1028,26 @@ DOC-66: FR/EN READMEs reorganized; licence and preview first, states and require
 - [ ] Intégrer la proposition dans main et vérifier le commit distant. / Merge the proposal into main and verify the remote commit.
 
 Les corrections locales VIS-65 restent en préparation. / Local VIS-65 changes remain in preparation.
+
+VIS-65 : neuf positions imposées dans FlightGear ; séance fermée. Axe estimé et butée constructeur restent à valider.
+VIS-65: nine forced positions in FlightGear; session closed. Estimated hinge and manufacturer travel still need validation.
+
+### VIS-66A — Caler les vues A1 / Align the A1 views
+
+- [x] Archiver la planche A1 (page PDF 10) et ses repères mesurés ; séparer les deux échelles. / Archive A1 (PDF page 10) and measured anchors; separate the two scales.
+- [x] Caler chaque vue sur les extrémités des ailes, avec une transformation uniforme. / Align each view with wing-tip anchors using a uniform transform.
+- [x] Produire dessus et face superposés ; fournir le dessous du modèle sans inventer un dessin constructeur. / Overlay top and front views; provide model underside without inventing a manufacturer drawing.
+- [x] Mesurer les écarts restants, documenter FR/EN et conserver les limites du scan. / Measure remaining differences, document FR/EN and retain scan limitations.
+
+La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometry remains unchanged during this diagnostic.
+
+### CI-68 — Contrôler les commits de chaque envoi / Check each push's commits
+
+- [ ] Limiter le contrôle DCO aux commits de l’envoi, comme pour une proposition. / Scope DCO checks to the pushed commits, as for a pull request.
+- [ ] Conserver la vérification stricte des signatures et signer les futures fusions. / Retain strict sign-off validation and sign future merges.
+- [ ] Vérifier GitHub avant l’intégration suivante. / Verify GitHub before the next merge.
+
+Le commit de fusion GitHub a38d671 n’a pas de mention DCO. Aucun historique publié ne sera réécrit. / GitHub merge a38d671 has no DCO trailer. Published history will not be rewritten.
+
+VIS-66A terminé : dessus exploitable comme repère de forme ; face décentrée dans A1 ; dessous constructeur absent. Ateliers 42 FR/EN et trois vues natives.
+VIS-66A complete: top usable as a shape reference; front off-center in A1; manufacturer underside absent. FR/EN workshop 42 and three native views.

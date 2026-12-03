@@ -1,0 +1,53 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/rudder-65/package1/Aircraft/SW233",
+  "scope": "forced effective-angle property with null FDM; not a pilot-control test",
+  "rows": [
+    {
+      "mode": "original",
+      "angle_rad": -0.35,
+      "image": "original--35.jpg"
+    },
+    {
+      "mode": "original",
+      "angle_rad": 0,
+      "image": "original-0.jpg"
+    },
+    {
+      "mode": "original",
+      "angle_rad": 0.35,
+      "image": "original-35.jpg"
+    },
+    {
+      "mode": "paint",
+      "angle_rad": -0.35,
+      "image": "paint--35.jpg"
+    },
+    {
+      "mode": "paint",
+      "angle_rad": 0,
+      "image": "paint-0.jpg"
+    },
+    {
+      "mode": "paint",
+      "angle_rad": 0.35,
+      "image": "paint-35.jpg"
+    },
+    {
+      "mode": "grid",
+      "angle_rad": -0.35,
+      "image": "grid--35.jpg"
+    },
+    {
+      "mode": "grid",
+      "angle_rad": 0,
+      "image": "grid-0.jpg"
+    },
+    {
+      "mode": "grid",
+      "angle_rad": 0.35,
+      "image": "grid-35.jpg"
+    }
+  ],
+  "process_exit_code": 1
+}
