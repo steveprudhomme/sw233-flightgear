@@ -941,3 +941,13 @@ A Markdown file does not become DITA-conformant through organization alone. Acce
 
 VIS-58.6–8 : candidat alpha.6 et atelier38 FR/EN vérifiés ; angle visuel estimé, incidence constructeur non confirmée. Acceptation visuelle et audit des masses restent ouverts.
 VIS-58.6–8: alpha.6 candidate and FR/EN workshop38 checked; estimated visual angle, manufacturer incidence unconfirmed. Visual acceptance and mass audit remain open.
+
+### VIS-62 — Reprendre le nez et la courbe de verrière / Revise nose and canopy curve
+
+Priorité confirmée par le mainteneur : le nez et la verrière restent incorrects. Ne pas clôturer leur acceptation visuelle.
+Maintainer priority: nose and canopy remain incorrect. Do not close visual acceptance.
+
+- [ ] **VIS-62.1** Relever le contour A12 au calage inchangé ; comparer les photos et distinguer silhouette et cotes. / Trace A12 with unchanged alignment; compare photographs and distinguish outline from dimensions.
+- [ ] **VIS-62.2** Corriger ensemble le nez, le raccord transparent et la courbe de verrière ; conserver une jonction fermée. / Correct nose, glazing junction and canopy curve together; preserve a closed join.
+- [ ] **VIS-62.3** Vérifier les cadres, les occupants et toute la course d’ouverture dans FlightGear ; fermer les séances. / Check frames, occupants and full opening travel in FlightGear; close sessions.
+- [ ] **VIS-62.4** Publier une comparaison avant/après, les limites et le tutoriel FR/EN ; versionner et commiter. / Publish before/after comparison, limitations and FR/EN tutorial; version and commit.
