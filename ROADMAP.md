@@ -1034,10 +1034,10 @@ VIS-65: nine forced positions in FlightGear; session closed. Estimated hinge and
 
 ### VIS-66A — Caler les vues A1 / Align the A1 views
 
-- [ ] Archiver la planche A1 (page PDF 10) et ses repères mesurés ; séparer les deux échelles. / Archive A1 (PDF page 10) and measured anchors; separate the two scales.
-- [ ] Caler chaque vue sur les extrémités des ailes, avec une transformation uniforme. / Align each view with wing-tip anchors using a uniform transform.
-- [ ] Produire dessus et face superposés ; fournir le dessous du modèle sans inventer un dessin constructeur. / Overlay top and front views; provide model underside without inventing a manufacturer drawing.
-- [ ] Mesurer les écarts restants, documenter FR/EN et conserver les limites du scan. / Measure remaining differences, document FR/EN and retain scan limitations.
+- [x] Archiver la planche A1 (page PDF 10) et ses repères mesurés ; séparer les deux échelles. / Archive A1 (PDF page 10) and measured anchors; separate the two scales.
+- [x] Caler chaque vue sur les extrémités des ailes, avec une transformation uniforme. / Align each view with wing-tip anchors using a uniform transform.
+- [x] Produire dessus et face superposés ; fournir le dessous du modèle sans inventer un dessin constructeur. / Overlay top and front views; provide model underside without inventing a manufacturer drawing.
+- [x] Mesurer les écarts restants, documenter FR/EN et conserver les limites du scan. / Measure remaining differences, document FR/EN and retain scan limitations.
 
 La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometry remains unchanged during this diagnostic.
 
@@ -1048,3 +1048,6 @@ La géométrie alpha.9 reste inchangée pendant ce diagnostic. / Alpha.9 geometr
 - [ ] Vérifier GitHub avant l’intégration suivante. / Verify GitHub before the next merge.
 
 Le commit de fusion GitHub a38d671 n’a pas de mention DCO. Aucun historique publié ne sera réécrit. / GitHub merge a38d671 has no DCO trailer. Published history will not be rewritten.
+
+VIS-66A terminé : dessus exploitable comme repère de forme ; face décentrée dans A1 ; dessous constructeur absent. Ateliers 42 FR/EN et trois vues natives.
+VIS-66A complete: top usable as a shape reference; front off-center in A1; manufacturer underside absent. FR/EN workshop 42 and three native views.
