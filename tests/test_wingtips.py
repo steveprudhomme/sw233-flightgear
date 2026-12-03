@@ -32,7 +32,8 @@ class WingtipTests(unittest.TestCase):
             points = [p for _, face in faces for p in face]
             cx = (max(p[0] for p in points)+min(p[0] for p in points))/2
             cz = (max(p[2] for p in points)+min(p[2] for p in points))/2
-            self.assertAlmostEqual(max(((p[0]-cx)**2+(p[2]-cz)**2)**.5 for p in points),.045,delta=0.00001)
+            radius = max(((p[0]-cx)**2+(p[2]-cz)**2)**.5 for p in points)
+            self.assertAlmostEqual(radius, .045, delta=0.00001)
             self.assertAlmostEqual(max(p[1] for p in points) - min(p[1] for p in points), 0.03)
 
     def test_attachment_reaches_wing_skin(self):
