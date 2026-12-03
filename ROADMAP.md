@@ -895,3 +895,9 @@ DOC-59: FR/EN home pages restructured; local links and commands checked. Web aud
 
 VIS-58 partiel : nez, seuil et patin corrigés ; atelier37 FR/EN, 122 tests locaux et 14 assertions natives réussis. Roulage cas2 vérifié. Raccord arrière, dérive et audit des stations des masses restent ouverts.
 Partial VIS-58: nose, sill and skid corrected; FR/EN workshop37, 122 local tests and 14 native assertions passed. Case2 rolling checked. Rear fairing, fin and mass-station audit remain open.
+
+#### VIS-58 suite — Raccord arrière et dérive / Rear fairing and fin
+
+- [ ] **VIS-58.6** Examiner les pages de réglage, relever les angles cotés et distinguer dessin et mesures. / Review rigging pages, record dimensioned angles and distinguish sketches from measurements.
+- [ ] **VIS-58.7** Corriger le profil arrière avec des jonctions continues ; contrôler la dérive et conserver les dimensions confirmées. / Correct the rear profile with continuous joins; check the fin and retain confirmed dimensions.
+- [ ] **VIS-58.8** Régénérer la comparaison, vérifier les ouvertures et les occupants, documenter FR/EN et publier la nouvelle étape. / Regenerate the comparison, check openings and occupants, document FR/EN and publish the next stage.
