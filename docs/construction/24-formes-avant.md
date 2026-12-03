@@ -219,14 +219,57 @@ WING_SECTIONS = (
 WING_VISUAL_ANGLE = 10 * pi / 180
 
 
-def wing_point(point):
-    """FR : Tourner rigidement autour du bord avant central ; conserver les distances.
-    EN: Rotate rigidly about the central leading edge; preserve distances.
+def wing_twist(span):
+    """FR : Vrillage J1 relatif au raccord visible conservé, en radians.
+    EN: J1 twist relative to the retained visible junction, in radians.
+    """
+    stations = ((2*.0254, 0), (135.5*.0254, 1.685), (306*.0254, 3))
+
+    def angle(y):
+        y = max(stations[0][0], min(stations[-1][0], y))
+        for (a, u), (b, v) in zip(stations, stations[1:]):
+            if y <= b:
+                return u+(v-u)*(y-a)/(b-a)
+        return stations[-1][1]
+
+    return (angle(max(ROOT_Y, abs(span)))-angle(ROOT_Y))*pi/180
+
+
+def wing_point(point, rigid_span=None):
+    """FR : Ajouter le vrillage relatif autour de la ligne de corde à 30 %.
+    EN: Add relative twist around the 30% chord line.
+
+    FR : rigid_span conserve la forme des ensembles de roue.
+    EN: rigid_span preserves wheel assembly shape.
     """
     x, y, z = point
-    dx, dz = x - ROOT_X, z - ROOT_Z
-    c, s = cos(WING_VISUAL_ANGLE), sin(WING_VISUAL_ANGLE)
-    return ROOT_X + c*dx + s*dz, y, ROOT_Z - s*dx + c*dz
+    span = max(ROOT_Y, min(WING_SECTIONS[-1][0], abs(y if rigid_span is None else rigid_span)))
+    for (a, le, ch, height), (b, le2, ch2, height2) in zip(WING_SECTIONS, WING_SECTIONS[1:]):
+        if span <= b:
+            t = (span-a)/(b-a)
+            px = le+t*(le2-le)+.3*(ch+t*(ch2-ch))
+            pz = height+t*(height2-height)
+            break
+    twist = wing_twist(span)
+    ct, st = cos(twist), sin(twist)
+    dx, dz = x-px, z-pz
+    x, z = px+ct*dx-st*dz, pz+st*dx+ct*dz
+    dx, dz = x-ROOT_X, z-ROOT_Z
+    c, sn = cos(WING_VISUAL_ANGLE), sin(WING_VISUAL_ANGLE)
+    return ROOT_X+c*dx+sn*dz, y, ROOT_Z-sn*dx+c*dz
+
+
+def wing_local(point):
+    """FR : Inverser le repère d’une section pour contrôler ses cotes.
+    EN: Invert a section frame to check its dimensions.
+    """
+    x, y, z = point
+    origin = wing_point((0, y, 0))
+    along = wing_point((1, y, 0))
+    up = wing_point((0, y, 1))
+    delta = (x-origin[0], z-origin[2])
+    return (sum(delta[k]*(along[j]-origin[j]) for k,j in enumerate((0,2))), y,
+            sum(delta[k]*(up[j]-origin[j]) for k,j in enumerate((0,2))))
 
 
 # FR : J1, stations en pouces ; positions longitudinales depuis le bord avant.
@@ -609,12 +652,12 @@ def build_tip_wheels(poly, rod):
         def face(name, material, *points):
             # FR : Inverser les faces réfléchies pour garder les normales extérieures.
             # EN: Reverse reflected faces to retain outward normals.
-            vertices = [wing_point((x, side * y, z)) for x, y, z in points]
+            vertices = [wing_point((x, side * y, z), TIP_SPAN) for x, y, z in points]
             poly(name + suffix, material, *(vertices if side > 0 else vertices[::-1]))
 
         def bar(name, material, a, b, radius):
-            rod(name + suffix, material, wing_point((a[0], side * a[1], a[2])),
-                wing_point((b[0], side * b[1], b[2])), radius)
+            rod(name + suffix, material, wing_point((a[0], side * a[1], a[2]), TIP_SPAN),
+                wing_point((b[0], side * b[1], b[2]), TIP_SPAN), radius)
 
         def plate(name, material, outline, low, high):
             # FR : Extruder un contour fermé ; sens horaire dans le plan x,z.
@@ -715,6 +758,7 @@ def build_skid(poly):
                 raise ValueError('Skid support intersects the shoe')
             rings.append(ring(x, 0.075, shoe, belly))
         prism('patin', 3, rings)
+
 ```
 
 ## 8. Reconstruire et essayer

@@ -1134,22 +1134,22 @@ This stage addresses the planform. Incidence, twist, dihedral and the NACA secti
 - [x] Relever les incidences, le vrillage et le dièdre de J1 avec leurs stations. / Record J1 incidence, twist and dihedral with their stations.
 - [x] Mesurer les angles du maillage exporté et distinguer incidence de corde et pente du longeron. / Measure exported mesh angles and distinguish chord incidence from spar slope.
 - [x] Documenter les écarts FR/EN et les pièces dépendantes avant de modifier le repère. / Document differences in FR/EN and dependent parts before changing the reference frame.
-- [ ] Ajouter un contrôle reproductible et publier le diagnostic ; garder la correction géométrique explicitement ouverte. / Add a reproducible check and publish the diagnosis; keep the geometry correction explicitly open.
+- [x] Ajouter un contrôle reproductible et publier le diagnostic ; garder la correction géométrique explicitement ouverte. / Add a reproducible check and publish the diagnosis; keep the geometry correction explicitly open.
 
 La station zéro du plan, le repère horizontal du fuselage et le profil NACA modifié demandent une justification distincte.
 The drawing zero station, fuselage horizontal reference and modified NACA section need separate justification.
 
 ### PUB-74 — Distribuer alpha.12 / Distribute alpha.12
 
-- [ ] Construire le paquet depuis le commit principal vérifié, avec aperçu FlightGear. / Build the package from the verified main commit, with a FlightGear preview.
-- [ ] Vérifier les empreintes du manifeste et le contenu ZIP. / Check manifest fingerprints and ZIP contents.
-- [ ] Publier une préversion SemVer immuable avec notes FR/EN, paquet et manuels PDF. / Publish an immutable SemVer prerelease with FR/EN notes, package and PDF manuals.
+- [x] Construire le paquet depuis le commit principal vérifié, avec aperçu FlightGear. / Build the package from the verified main commit, with a FlightGear preview.
+- [x] Vérifier les empreintes du manifeste et le contenu ZIP. / Check manifest fingerprints and ZIP contents.
+- [x] Publier une préversion SemVer immuable avec notes FR/EN, paquet et manuels PDF. / Publish an immutable SemVer prerelease with FR/EN notes, package and PDF manuals.
 
 ### VIS-75 — Ajouter le vrillage relatif / Add relative wing twist
 
-- [ ] Appliquer la variation J1 depuis la station 2 pouces, en conservant le raccord visible de racine. / Apply J1 angle variation from station 2 inches while retaining the visible root junction.
-- [ ] Déplacer les aérofreins et les attaches avec l’aile ; garder les roues rigides. / Move dive brakes and attachments with the wing; keep wheels rigid.
-- [ ] Mesurer le vrillage exporté, vérifier les charnières et les cotes, puis comparer dans FlightGear. / Measure exported twist, check hinges and dimensions, then compare in FlightGear.
+- [x] Appliquer la variation J1 depuis la station 2 pouces, en conservant le raccord visible de racine. / Apply J1 angle variation from station 2 inches while retaining the visible root junction.
+- [x] Déplacer les aérofreins et les attaches avec l’aile ; garder les roues rigides. / Move dive brakes and attachments with the wing; keep wheels rigid.
+- [x] Mesurer le vrillage exporté, vérifier les charnières et les cotes, puis comparer dans FlightGear. / Measure exported twist, check hinges and dimensions, then compare in FlightGear.
 - [ ] Documenter les limites FR/EN, versionner alpha.13, commiter et publier après contrôles. / Document limits in FR/EN, version alpha.13, commit and publish after checks.
 
 L’incidence absolue, le dièdre et le profil NACA restent ouverts. Le raccord central actuel reste une contrainte de maquette.

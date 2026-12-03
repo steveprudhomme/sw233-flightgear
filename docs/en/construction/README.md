@@ -117,3 +117,5 @@ Each task states its goal, actions, images and expected result.
 - [46. Restore the dimensioned wing outline](46-contour-ailes.md).
 
 - [47 — Measure wing angles](47-angles-ailes.md)
+
+- [48 — Add wing twist](48-vrillage.md)

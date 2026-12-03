@@ -6,17 +6,14 @@ import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-from tools.airframe_geometry import ROOT_X, ROOT_Z, WING_VISUAL_ANGLE
+from tools.airframe_geometry import ROOT_X, wing_local
 from tools.parts_atlas import read_mesh
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def unrotate(p):
-    x, y, z = p
-    c, s = math.cos(WING_VISUAL_ANGLE), math.sin(WING_VISUAL_ANGLE)
-    dx, dz = x-ROOT_X, z-ROOT_Z
-    return ROOT_X+c*dx-s*dz, y, ROOT_Z+s*dx+c*dz
+    return wing_local(p)
 
 
 class DiveBrakeTests(unittest.TestCase):

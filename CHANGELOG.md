@@ -1,5 +1,13 @@
 # Historique
 
+## 0.1.0-alpha.13
+
+- FR : Vrillage relatif J1, raccord central conservé et roues rigides ; contacts au sol recalés sur les pneus.
+- EN: J1 relative twist, retained central junction and rigid wheels; ground contacts aligned with tyres.
+- FR : Incidence absolue, dièdre et profil NACA encore ouverts ; aucune validation de vol revendiquée.
+- EN: Absolute incidence, dihedral and NACA section remain open; no flight validation claimed.
+
+
 ## En préparation — 0.1.0-alpha.12 — VIS-72
 
 - Contour d’aile J1 : stations, cordes et recul corrigés ; segment extérieur droit.
