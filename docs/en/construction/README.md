@@ -132,3 +132,5 @@ Each task states its goal, actions, images and expected result.
 - [54 — Measure the ailerons before splitting the wing](54-releves-ailerons.md)
 
 - [55 — Build the moving ailerons](55-ailerons-mobiles.md)
+
+[56 — Canopy survey and five positions](56-releves-verriere.md).

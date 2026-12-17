@@ -1237,7 +1237,7 @@ VIS-77D : [atelier 53 FR](docs/construction/53-peau-aerofreins.md) / [EN worksho
 - [x] Appliquer les courses A2 de 38° vers le haut et 18° vers le bas ; garder les sorties de simulation et l’animation cohérentes. / Apply A2 travel of 38° up and 18° down; keep simulation outputs and animation consistent.
 - [x] Vérifier dimensions, surfaces, symétrie au neutre, extrémités et sens du roulis ; comparer les réponses de simulation avant/après. / Check dimensions, areas, neutral symmetry, endpoints and roll direction; compare simulated responses before/after.
 - [x] Comparer au manuel par superposition et dans FlightGear : neutre, commande gauche, commande droite, dessus et dessous ; fermer les séances. / Compare with the manual through overlays and FlightGear: neutral, left command, right command, upper and lower views; close sessions.
-- [ ] Documenter les choix et limites FR/EN, reconstruire le tutoriel, tester puis publier une préversion SemVer après contrôles GitHub. / Document choices and limits in FR/EN, rebuild the tutorial, test, then publish a SemVer prerelease after GitHub checks.
+- [x] Documenter les choix et limites FR/EN, reconstruire le tutoriel, tester puis publier une préversion SemVer après contrôles GitHub. / Document choices and limits in FR/EN, rebuild the tutorial, test, then publish a SemVer prerelease after GitHub checks.
 
 État préalable : aucun aileron mobile dans le maillage ; sorties actuelles symétriques de ±0,35 rad, différentes des courses A2.
 Initial state: no moving ailerons in the mesh; current symmetric outputs of ±0.35 rad differ from A2 travel.
@@ -1252,9 +1252,30 @@ VIS-78A : [relevés FR](docs/construction/54-releves-ailerons.md) / [EN survey](
 - [x] Construire des volumes fermés et retirer la peau fixe correspondante, sans modifier le contour extérieur au neutre. / Build closed volumes and remove the corresponding fixed skin, without changing the neutral outer outline.
 - [x] Vérifier les quatre objets, leur symétrie et les courses A2 ; synchroniser commandes, textures et animation. / Check four objects, symmetry and A2 travel; synchronize controls, textures and animation.
 - [x] Mesurer les dégagements et comparer avant/après dans les mêmes vues, puis dans FlightGear. / Measure clearances and compare before/after in the same views, then in FlightGear.
-- [ ] Publier alpha.18 après documentation FR/EN, reconstruction du tutoriel, contrôles et fermeture de FlightGear. / Publish alpha.18 after FR/EN documentation, workbook rebuild, checks and FlightGear shutdown.
+- [x] Publier alpha.18 après documentation FR/EN, reconstruction du tutoriel, contrôles et fermeture de FlightGear. / Publish alpha.18 after FR/EN documentation, workbook rebuild, checks and FlightGear shutdown.
 
 La largeur des jeux n’est pas cotée dans les planches examinées. La position du joint sur J2 doit rester distincte d’une mesure de jeu.
 Gap widths are not dimensioned in the examined drawings. The J2 joint location must remain distinct from a gap measurement.
 
 VIS-78B : [atelier 55 FR](docs/construction/55-ailerons-mobiles.md) / [EN workshop 55](docs/en/construction/55-ailerons-mobiles.md). Les jeux, le profil et la réponse de vol restent des approximations ; charnières et tringles détaillées restent ouvertes. / Clearances, section and flight response remain approximations; detailed hinges and rods remain open.
+
+
+VIS-78B publié : [alpha.18](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.18), révision `b2052f0`. Les 148 tests et quatre contrôles GitHub ont réussi. Archive et empreintes vérifiées ; cinq fichiers de géométrie, d’animation et de vol identiques au paquet testé dans FlightGear.
+VIS-78B published: alpha.18, revision `b2052f0`. All 148 tests and four GitHub checks passed. Archive and hashes verified; five geometry, animation and flight files match the FlightGear-tested package.
+
+### VIS-79 — Revoir la verrière et l’espace arrière / Review canopy and rear space
+
+Ce lot reprend VIS-05c.3, C46-06/07 et VIS-58.4. La porte arrière reste un travail distinct de la verrière avant.
+This stage resumes VIS-05c.3, C46-06/07 and VIS-58.4. The rear door remains separate work from the front canopy.
+
+- [x] **VIS-79A — Relevés / Survey.** Relire les planches de verrière, A1 et A12 ; retrouver les photographies et les annotations du mainteneur. Mesurer le bombé, le montant incliné, le raccord d’aile et la limite arrière. Distinguer les cotes écrites des estimations graphiques. / Reread canopy drawings, A1 and A12; locate photographs and maintainer annotations. Measure crown, sloping frame, wing junction and rear limit. Distinguish written dimensions from graphic estimates.
+- [ ] **VIS-79B — Diagnostic / Diagnosis.** Superposer dessus et profil sans déformer le scan. Relever la cloison, le siège, le passager et le hauban dans un même repère ; ne pas confondre le centre de gravité du pilote avec son dossier. Publier les écarts et les incertitudes avant correction. / Overlay top and side without distorting the scan. Locate the bulkhead, seat, occupant and strut in one frame; do not treat the pilot centre of gravity as a backrest position. Publish differences and uncertainty before correction.
+- [ ] **VIS-79C — Correction / Correction.** Corriger les écarts établis par le diagnostic. Faire suivre vitrage, cadres, joints et pièces voisines ; garder le vitrage central entre les ailes et la poignée de nez distincte. Préserver les pièces déjà cotées. / Correct differences established by the diagnosis. Keep glazing, frames, seals and adjacent parts aligned; retain central glazing between wings and the separate nose handle. Preserve dimensioned parts.
+- [ ] **VIS-79D — Ouverture / Opening.** Vérifier 0, 25, 50, 75 et 100 % dans FlightGear, vues extérieure et intérieure, avec et sans occupants. Rechercher les traversées du nez, du tableau, de l’aile et des occupants. Distinguer constat visuel et test géométrique. Vérifier refus en vol et commande répétée ; fermer les séances. / Check 0, 25, 50, 75 and 100% in FlightGear, inside and outside, with and without occupants. Check interference with nose, panel, wing and occupants. Distinguish visual findings from geometry tests. Check airborne refusal and repeated commands; close sessions.
+- [ ] **VIS-79E — Publication / Publication.** Mettre à jour recettes et documentation illustrée FR/EN. Exécuter les contrôles concernés, reconstruire le tutoriel, puis publier une nouvelle préversion SemVer si le modèle change. Garder ouverts les points non démontrés. / Update recipes and illustrated FR/EN documentation. Run relevant checks, rebuild the workbook, then publish a new SemVer prerelease if the model changes. Keep unproven items open.
+
+Quota après alpha.18 : 73 % hebdomadaires restants ; poursuite vers le seuil demandé de 50 %.
+Quota after alpha.18: 73% weekly remaining; continue towards the requested 50% threshold.
+
+VIS-79A : [atelier 56 FR](docs/construction/56-releves-verriere.md) / [EN workshop 56](docs/en/construction/56-releves-verriere.md). E15 et E16 relus ; calage de proportions distinct des cotes. Trente captures alpha.18 et 14 assertions natives archivées. / E15 and E16 reviewed; proportion alignment kept separate from dimensions. Thirty alpha.18 captures and 14 native assertions archived.
+VIS-79B/D restent ouverts : préciser les écarts du cadre avant, les dégagements géométriques près de la racine et les gros plans intérieurs arrière avant correction. / VIS-79B/D remain open: resolve front-frame differences, root geometric clearance and rear interior close-ups before correction.

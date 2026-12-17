@@ -15,5 +15,13 @@ setprop("/gear/gear/wow",0);setprop("/velocities/groundspeed-kt",0);check(!c.req
 setprop("/gear/gear/wow",1);c.request(1);for(var i=0;i<65;i+=1)c.step(0.05);check(c.position==1,"fully open");
 c.toggle();check(c.target==0,"handle toggles close");c.reset();check(c.position==0,"reset from open");
 check(!c.stationary(nil,0) and !c.stationary(1,nil),"missing data denied");
-setprop("/gear/gear/wow",saved[0]);setprop("/velocities/groundspeed-kt",saved[1]);setprop("/sim/freeze/master",saved[2]);setprop("/sim/freeze/clock",saved[3]);
+# FR : Le modèle de vol nul peut ne pas créer le contact au sol. Restaurer son absence.
+# EN: The null flight model can omit ground contact. Restore its absence.
+var paths = ["/gear/gear/wow", "/velocities/groundspeed-kt", "/sim/freeze/master", "/sim/freeze/clock"];
+for (var i=0; i<size(paths); i+=1) {
+    if (saved[i] == nil) {
+        var node = props.globals.getNode(paths[i]);
+        if (node != nil) node.remove();
+    } else setprop(paths[i], saved[i]);
+}
 setprop("/sim/sw233/canopy/tests-passed",count);

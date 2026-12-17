@@ -1,0 +1,200 @@
+{
+  "version": "2024.1.7",
+  "aircraft": "D:/SW233-work/release-80/package/Aircraft/SW233",
+  "method": "Static position fixtures, not timed animation measurements",
+  "frames": [
+    {
+      "image": "exterieur-equipage-0-000.jpg",
+      "position": 0,
+      "crew": 0,
+      "sha256": "f8109534392343aceec92d71e1c05a547a2e0826609286e9350064fd9df2e742"
+    },
+    {
+      "image": "exterieur-equipage-0-025.jpg",
+      "position": 0.25,
+      "crew": 0,
+      "sha256": "adda9595cbb1528320735d95aa73abb2f69cf650d7bd9fb8beee5224b091fc74"
+    },
+    {
+      "image": "exterieur-equipage-0-050.jpg",
+      "position": 0.5,
+      "crew": 0,
+      "sha256": "d49da3a1d054603f3377623037e7ef758db8329377dafe4fe8809a1270320a8c"
+    },
+    {
+      "image": "exterieur-equipage-0-075.jpg",
+      "position": 0.75,
+      "crew": 0,
+      "sha256": "c3b15d66bac674b0106cd958e9d30adbd3055ca8d68263f03bdffd248dab8a23"
+    },
+    {
+      "image": "exterieur-equipage-0-100.jpg",
+      "position": 1,
+      "crew": 0,
+      "sha256": "aad3850db4edb14854eaca3630226d8fc8c8401659cb4146677961a43010c345"
+    },
+    {
+      "image": "exterieur-equipage-1-000.jpg",
+      "position": 0,
+      "crew": 1,
+      "sha256": "0491d96fe86a0f14c780df1ec974a3cb33806456e864ca7d52f4405a62033bd9"
+    },
+    {
+      "image": "exterieur-equipage-1-025.jpg",
+      "position": 0.25,
+      "crew": 1,
+      "sha256": "ec74f9af839888f4697d33c2e88efb9e1d82c3157a15309a8dd514b1ea165152"
+    },
+    {
+      "image": "exterieur-equipage-1-050.jpg",
+      "position": 0.5,
+      "crew": 1,
+      "sha256": "729a949316c38001892ad682fe68047e0775357024f9c0bbda0981f03ea9c50c"
+    },
+    {
+      "image": "exterieur-equipage-1-075.jpg",
+      "position": 0.75,
+      "crew": 1,
+      "sha256": "dc029ec724cfae1bf12fc9ae290a7db2f667dc2c8bbb81f680d4277798fe3672"
+    },
+    {
+      "image": "exterieur-equipage-1-100.jpg",
+      "position": 1,
+      "crew": 1,
+      "sha256": "230bfaf1738f33ae0bf7dd0c49d8b84883e2b13bfd62c15a2fa44978b245cad6"
+    },
+    {
+      "image": "cockpit-equipage-0-000.jpg",
+      "position": 0,
+      "crew": 0,
+      "sha256": "e5d5de68d30750a298612a37a7900ea32385629a6cb333704f9afc4b76aa36ff"
+    },
+    {
+      "image": "cockpit-equipage-0-025.jpg",
+      "position": 0.25,
+      "crew": 0,
+      "sha256": "ee0fec144c014a65622b36f0a2ea8452255308df7bfe9903a6a4e0d6b0a4801a"
+    },
+    {
+      "image": "cockpit-equipage-0-050.jpg",
+      "position": 0.5,
+      "crew": 0,
+      "sha256": "ea3fbf48ca6699da1e0e95a5b8127a3856559676a0898c8ce4b665bb6fcad8bd"
+    },
+    {
+      "image": "cockpit-equipage-0-075.jpg",
+      "position": 0.75,
+      "crew": 0,
+      "sha256": "444242f79a6e55d3fcfa5c4c159ec1854de5cf21e4ab81d1e031bcbdb970290b"
+    },
+    {
+      "image": "cockpit-equipage-0-100.jpg",
+      "position": 1,
+      "crew": 0,
+      "sha256": "1bbf749b5cc3b4d701e2aa551cf0d9aec335ae1c7de8e454bf1440da466bba66"
+    },
+    {
+      "image": "cockpit-equipage-1-000.jpg",
+      "position": 0,
+      "crew": 1,
+      "sha256": "c4c2ae0a5720811eb9f11265c24fa8bb331a7fa77085223d1b46b1ebeb5502fe"
+    },
+    {
+      "image": "cockpit-equipage-1-025.jpg",
+      "position": 0.25,
+      "crew": 1,
+      "sha256": "9343344ec47c273c677b4b90d32773b30b0eb502eaaf246a04511efffd1449fa"
+    },
+    {
+      "image": "cockpit-equipage-1-050.jpg",
+      "position": 0.5,
+      "crew": 1,
+      "sha256": "7e0da6d3da9c733bca88f061f0af40bfac393a00de228e589491f75423cd55ce"
+    },
+    {
+      "image": "cockpit-equipage-1-075.jpg",
+      "position": 0.75,
+      "crew": 1,
+      "sha256": "7a76f5c30f99219d808fc423d144da10fe3295407bbb7fb548ab58a2e984cb2f"
+    },
+    {
+      "image": "cockpit-equipage-1-100.jpg",
+      "position": 1,
+      "crew": 1,
+      "sha256": "e53bfb6b099d4e49f2106d06c1b93c364550c91f8d23e976f25149f48fe72b0c"
+    },
+    {
+      "image": "dessus-equipage-0-000.jpg",
+      "position": 0,
+      "crew": 0,
+      "sha256": "e6736f821084ec93d83673c6e3fad25cabd024948838d7f5630d67e94bad10f5"
+    },
+    {
+      "image": "dessus-equipage-0-025.jpg",
+      "position": 0.25,
+      "crew": 0,
+      "sha256": "33f1ec40a487f03d8549f93f8eb4bf683e58a3887943597be8a0349fb69a9c54"
+    },
+    {
+      "image": "dessus-equipage-0-050.jpg",
+      "position": 0.5,
+      "crew": 0,
+      "sha256": "9ba3ba3fec03d2ee4ea20391453350ff843f03215c9b88ecf8996ed498a3efde"
+    },
+    {
+      "image": "dessus-equipage-0-075.jpg",
+      "position": 0.75,
+      "crew": 0,
+      "sha256": "981f8671a7a47106acaac8ca67a04ea67b25e826b6bc39de7a3aac1605bf0efd"
+    },
+    {
+      "image": "dessus-equipage-0-100.jpg",
+      "position": 1,
+      "crew": 0,
+      "sha256": "4a933bff430add92527d2d5bf9c84c603d50a8b3b31c464f70721b35947e18d9"
+    },
+    {
+      "image": "dessus-equipage-1-000.jpg",
+      "position": 0,
+      "crew": 1,
+      "sha256": "4e14ec520ea3cf5ddeff0e0b66439637dc2d805c6a30093e78a4803153b34669"
+    },
+    {
+      "image": "dessus-equipage-1-025.jpg",
+      "position": 0.25,
+      "crew": 1,
+      "sha256": "c6e8302bf1c313ab3db709afa3340ac2ab22e9da8c3e088180dca5f93108c61f"
+    },
+    {
+      "image": "dessus-equipage-1-050.jpg",
+      "position": 0.5,
+      "crew": 1,
+      "sha256": "a3961d7ca91f4d2563d96a4ee78b95d99bc7bc201f517d0beeea1acc293de722"
+    },
+    {
+      "image": "dessus-equipage-1-075.jpg",
+      "position": 0.75,
+      "crew": 1,
+      "sha256": "21ca90e277174f1bed7e4a683331f5c0e4cbb0c8046c7539ad623879a338e8a3"
+    },
+    {
+      "image": "dessus-equipage-1-100.jpg",
+      "position": 1,
+      "crew": 1,
+      "sha256": "12998df5939940c4719c32cc3755c07e21b8cc1e19328fc21178a727c47ebb0d"
+    }
+  ],
+  "native_assertions": 14,
+  "fixture_setup": {
+    "flight_model": "null",
+    "elevator_rad": 0,
+    "rudder_rad": 0,
+    "aileron_left_rad": 0,
+    "aileron_right_rad": 0,
+    "front_mass_lb": 170,
+    "rear_mass_lb": 150,
+    "altitude_ft": 5000,
+    "note": "Static test values, not aircraft loading validation"
+  },
+  "owned_process_closed": true
+}
