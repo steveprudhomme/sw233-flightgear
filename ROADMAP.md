@@ -1169,13 +1169,13 @@ Publication status on 3 December 2026: alpha.12, alpha.13 and alpha.14 are merge
 
 Référence fournie le 3 décembre 2026 : [image annotée des quatre zones / annotated image of four areas](docs/images/lot77/retouches-annotees.png).
 
-- [ ] Revoir le placement longitudinal et le contour de l’empennage horizontal ; conserver les cotes A2 et distinguer longueur totale et bord arrière du stabilisateur. / Review horizontal-tail longitudinal placement and outline; retain A2 dimensions and distinguish overall length from stabilizer trailing edge.
+- [x] Revoir le placement longitudinal et le contour de l’empennage horizontal ; conserver les cotes A2 et distinguer longueur totale et bord arrière du stabilisateur. / Review horizontal-tail longitudinal placement and outline; retain A2 dimensions and distinguish overall length from stabilizer trailing edge.
 - [ ] Comparer les deux changements de pente du bord arrière des ailes avec A1 et J1 ; conserver la station cotée de 135,5 pouces. / Compare both wing trailing-edge transitions with A1 and J1; retain the dimensioned 135.5-inch station.
-- [ ] Revoir la largeur et la courbe du nez ainsi que l’avant de la verrière en vue de dessus, puis contrôler la vue de côté. / Review nose width and curve and the front canopy in top view, then check the side view.
-- [ ] Publier les mesures et leurs incertitudes avant correction ; documenter FR/EN, comparer dans FlightGear et fermer la séance. / Publish measurements and uncertainty before correction; document FR/EN, compare in FlightGear and close the session.
+- [x] Revoir la largeur et la courbe du nez ainsi que l’avant de la verrière en vue de dessus, puis contrôler la vue de côté. / Review nose width and curve and the front canopy in top view, then check the side view.
+- [x] Publier les mesures et leurs incertitudes avant correction ; documenter FR/EN, comparer dans FlightGear et fermer la séance. / Publish measurements and uncertainty before correction; document FR/EN, compare in FlightGear and close the session.
 
-Point de reprise : ces nouvelles retouches ne sont pas réalisées dans alpha.14. Le quota hebdomadaire a atteint 50 % restants.
-Resume point: these new corrections are not implemented in alpha.14. Weekly quota reached 50% remaining.
+État au 16 décembre : empennage corrigé dans alpha.15, largeur du nez et raccord avant dans alpha.16. Les cassures d’ailes restent à contrôler.
+Status on 16 December: tail corrected in alpha.15, nose width and front junction in alpha.16. Wing transitions still need checking.
 La géométrie reste prioritaire ; la conversion complète des ateliers en DITA reste ouverte.
 Geometry remains the priority; full workshop conversion to DITA remains open.
 
@@ -1207,9 +1207,21 @@ Publication VIS-77B : [alpha.15](https://github.com/steveprudhomme/sw233-flightg
 - [x] Réduire les excès de largeur établis sans déplacer la pointe, les roues ou les repères du profil A12. / Reduce established excess width without moving the tip, wheels or A12 profile landmarks.
 - [x] Raccorder coque, vitrage, cadres et charnières ; contrôler l’espace intérieur et les instruments. / Join hull, glazing, frames and hinges; check interior clearance and instruments.
 - [x] Superposer dessus et profil avant/après ; vérifier la verrière fermée, intermédiaire et ouverte dans FlightGear. / Overlay top and side before/after; check closed, intermediate and open canopy in FlightGear.
-- [ ] Fermer les séances, tester, documenter FR/EN et publier la prochaine préversion SemVer. / Close sessions, test, document in FR/EN and publish the next SemVer prerelease.
+- [x] Fermer les séances, tester, documenter FR/EN et publier la prochaine préversion SemVer. / Close sessions, test, document in FR/EN and publish the next SemVer prerelease.
 
 Premiers relevés : près de x = 0,94 m, A1 donne environ 0,715 m de largeur contre 0,858 m pour le maillage. À x = 0,35 m, les contours sont proches. Incertitude graphique à conserver.
 Initial readings: near x = 0.94 m, A1 gives about 0.715 m width against 0.858 m for the mesh. At x = 0.35 m, outlines are close. Retain graphic uncertainty.
 
-Résultats géométriques VIS-77C : [atelier 52 FR](docs/construction/52-largeur-nez.md) / [EN workshop 52](docs/en/construction/52-largeur-nez.md). Publication à suivre. / Publication follows.
+Résultats géométriques VIS-77C : [atelier 52 FR](docs/construction/52-largeur-nez.md) / [EN workshop 52](docs/en/construction/52-largeur-nez.md). Publication : [alpha.16](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.16), révision / revision `1429f13`. 143 tests et quatre contrôles GitHub réussis. / 143 tests and four GitHub checks passed.
+
+### VIS-77D — Contrôler les cassures d’ailes et les aérofreins / Check wing transitions and dive brakes
+
+- [ ] Relire J1, A2 et J38 ; conserver la station 135,5 pouces et séparer cotes écrites et lecture A1. / Reread J1, A2 and J38; retain the 135.5-inch station and distinguish written dimensions from A1 readings.
+- [ ] Publier deux gros plans des cassures avec les repères et la marge de lecture ; expliquer tout écart non corrigé. / Publish two transition close-ups with landmarks and reading margin; explain any uncorrected difference.
+- [ ] Contrôler les quatre panneaux : positions, dimensions, sens d’ouverture, angles et raccords fermés sur la peau. / Check all four panels: positions, dimensions, opening direction, angles and closed skin junctions.
+- [ ] Capturer les positions rentrées, intermédiaires et sorties depuis le dessus et le dessous dans FlightGear ; fermer le processus. / Capture retracted, intermediate and extended positions from above and below in FlightGear; close the process.
+- [ ] Corriger seulement les défauts établis, puis tester et documenter FR/EN ; nouvelle version SemVer si le modèle change. / Correct established defects only, then test and document in FR/EN; use a new SemVer version if the model changes.
+- [ ] Séparer le bilan de ce contrôle du futur travail sur les ailerons, le dièdre et le profil NACA. / Separate this check from future aileron, dihedral and NACA section work.
+
+Quota vérifié après alpha.16 : 80 % hebdomadaires restants ; poursuite vers le seuil demandé de 50 %.
+Quota checked after alpha.16: 80% weekly remaining; continue towards the requested 50% threshold.
