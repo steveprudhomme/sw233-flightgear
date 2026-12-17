@@ -1,0 +1,254 @@
+{
+  "version": "0.1.0-alpha.17",
+  "source_sha256": {
+    "src/SW233/Models/sw233.ac": "5430861f6a5b98a5f3e825f0f8d51bb16b50cc8f7573c820087cb0ddc6c0a26e",
+    "src/SW233/sw233.xml": "8116e1064382e9104d8ab054bc4d8ee9152ac11e1c061c323ca2fb5b77b5c3e8"
+  },
+  "manual": {
+    "source": "Maintenance manual J1 and A2",
+    "ends": [
+      {
+        "station_in": 162,
+        "station_m": 4.1148,
+        "width_in": 12.45,
+        "width_m": 0.31622999999999996,
+        "wing_chord_m": 1.4055659824046922,
+        "hinge_fraction_from_width": 0.7750158982511924,
+        "width_at_77_5_percent_m": 0.31625234604105573,
+        "width_rounding_difference_m": 2.234604105577631e-05
+      },
+      {
+        "station_in": 296,
+        "station_m": 7.5184,
+        "width_in": 7.15,
+        "width_m": 0.18161,
+        "wing_chord_m": 0.806692082111437,
+        "hinge_fraction_from_width": 0.774870729455217,
+        "width_at_77_5_percent_m": 0.18150571847507332,
+        "width_rounding_difference_m": -0.00010428152492666931
+      }
+    ],
+    "span_each_m": 3.4036,
+    "total_area_from_rounded_widths_ft2": 18.23888888888889,
+    "total_area_written_ft2": 18.24,
+    "area_difference_ft2": -0.001111111111107732,
+    "travel_up_deg": 38,
+    "travel_down_deg": 18,
+    "travel_tolerance_deg": 2,
+    "assembly_note": "J48 shows inboard and outboard assemblies on each side; joint and hinge details need separate modelling."
+  },
+  "aileron_objects": [],
+  "scope": "Dimension cross-check and simulation diagnostic; not an aircraft performance acceptance test.",
+  "flight_response": [
+    {
+      "command": -5,
+      "trim": {
+        "alpha_deg": 3.668439525954975,
+        "gamma_deg": -4.68513900294691,
+        "elevator_norm": -0.7138337745420092,
+        "glide_ratio": 12.201990063189157,
+        "speed_kts": 50,
+        "altitude_ft": 5000
+      },
+      "weight_lbs": 970.0,
+      "initial": {
+        "left_deg": -20.05352282957881,
+        "right_deg": 20.05352282957881,
+        "roll_coefficient": -0.0245,
+        "yaw_coefficient": 0.006999999999999999,
+        "roll_rate_deg_s": 0.0,
+        "bank_deg": 0.0,
+        "speed_kts": 50.000000000003496
+      },
+      "after_2_seconds": {
+        "left_deg": -20.05352282957881,
+        "right_deg": 20.05352282957881,
+        "roll_coefficient": -0.0006056084897031293,
+        "yaw_coefficient": 0.001077160205412396,
+        "roll_rate_deg_s": -9.808219095971637,
+        "bank_deg": -17.502270315662926,
+        "speed_kts": 49.4959156027933
+      }
+    },
+    {
+      "command": -1,
+      "trim": {
+        "alpha_deg": 3.668439525954975,
+        "gamma_deg": -4.68513900294691,
+        "elevator_norm": -0.7138337745420092,
+        "glide_ratio": 12.201990063189157,
+        "speed_kts": 50,
+        "altitude_ft": 5000
+      },
+      "weight_lbs": 970.0,
+      "initial": {
+        "left_deg": -20.05352282957881,
+        "right_deg": 20.05352282957881,
+        "roll_coefficient": -0.0245,
+        "yaw_coefficient": 0.006999999999999999,
+        "roll_rate_deg_s": 0.0,
+        "bank_deg": 0.0,
+        "speed_kts": 50.000000000003496
+      },
+      "after_2_seconds": {
+        "left_deg": -20.05352282957881,
+        "right_deg": 20.05352282957881,
+        "roll_coefficient": -0.0006056084897031293,
+        "yaw_coefficient": 0.001077160205412396,
+        "roll_rate_deg_s": -9.808219095971637,
+        "bank_deg": -17.502270315662926,
+        "speed_kts": 49.4959156027933
+      }
+    },
+    {
+      "command": -0.2,
+      "trim": {
+        "alpha_deg": 3.668439525954975,
+        "gamma_deg": -4.68513900294691,
+        "elevator_norm": -0.7138337745420092,
+        "glide_ratio": 12.201990063189157,
+        "speed_kts": 50,
+        "altitude_ft": 5000
+      },
+      "weight_lbs": 970.0,
+      "initial": {
+        "left_deg": -4.010704565915762,
+        "right_deg": 4.010704565915762,
+        "roll_coefficient": -0.0049,
+        "yaw_coefficient": 0.0014,
+        "roll_rate_deg_s": 0.0,
+        "bank_deg": 0.0,
+        "speed_kts": 50.000000000003496
+      },
+      "after_2_seconds": {
+        "left_deg": -4.010704565915762,
+        "right_deg": 4.010704565915762,
+        "roll_coefficient": -0.00011969271273010694,
+        "yaw_coefficient": 0.0002088550263382304,
+        "roll_rate_deg_s": -1.9750317382683438,
+        "bank_deg": -3.5077802020255655,
+        "speed_kts": 49.89201275081212
+      }
+    },
+    {
+      "command": 0,
+      "trim": {
+        "alpha_deg": 3.668439525954975,
+        "gamma_deg": -4.68513900294691,
+        "elevator_norm": -0.7138337745420092,
+        "glide_ratio": 12.201990063189157,
+        "speed_kts": 50,
+        "altitude_ft": 5000
+      },
+      "weight_lbs": 970.0,
+      "initial": {
+        "left_deg": 0.0,
+        "right_deg": -0.0,
+        "roll_coefficient": 0.0,
+        "yaw_coefficient": 0.0,
+        "roll_rate_deg_s": 0.0,
+        "bank_deg": 0.0,
+        "speed_kts": 50.000000000003496
+      },
+      "after_2_seconds": {
+        "left_deg": 0.0,
+        "right_deg": -0.0,
+        "roll_coefficient": -1.7231739868580894e-09,
+        "yaw_coefficient": -1.018438544358898e-07,
+        "roll_rate_deg_s": 7.940395769941879e-05,
+        "bank_deg": -1.1462059900705433e-05,
+        "speed_kts": 50.00944309939433
+      }
+    },
+    {
+      "command": 0.2,
+      "trim": {
+        "alpha_deg": 3.668439525954975,
+        "gamma_deg": -4.68513900294691,
+        "elevator_norm": -0.7138337745420092,
+        "glide_ratio": 12.201990063189157,
+        "speed_kts": 50,
+        "altitude_ft": 5000
+      },
+      "weight_lbs": 970.0,
+      "initial": {
+        "left_deg": 4.010704565915762,
+        "right_deg": -4.010704565915762,
+        "roll_coefficient": 0.0049,
+        "yaw_coefficient": -0.0014,
+        "roll_rate_deg_s": 0.0,
+        "bank_deg": 0.0,
+        "speed_kts": 50.000000000003496
+      },
+      "after_2_seconds": {
+        "left_deg": 4.010704565915762,
+        "right_deg": -4.010704565915762,
+        "roll_coefficient": 0.00011969004356556304,
+        "yaw_coefficient": -0.00020905965479185045,
+        "roll_rate_deg_s": 1.9751881967784288,
+        "bank_deg": 3.5077553656184044,
+        "speed_kts": 49.89194908148188
+      }
+    },
+    {
+      "command": 1,
+      "trim": {
+        "alpha_deg": 3.668439525954975,
+        "gamma_deg": -4.68513900294691,
+        "elevator_norm": -0.7138337745420092,
+        "glide_ratio": 12.201990063189157,
+        "speed_kts": 50,
+        "altitude_ft": 5000
+      },
+      "weight_lbs": 970.0,
+      "initial": {
+        "left_deg": 20.05352282957881,
+        "right_deg": -20.05352282957881,
+        "roll_coefficient": 0.0245,
+        "yaw_coefficient": -0.006999999999999999,
+        "roll_rate_deg_s": 0.0,
+        "bank_deg": 0.0,
+        "speed_kts": 50.000000000003496
+      },
+      "after_2_seconds": {
+        "left_deg": 20.05352282957881,
+        "right_deg": -20.05352282957881,
+        "roll_coefficient": 0.000605623129664147,
+        "yaw_coefficient": -0.0010773982947165812,
+        "roll_rate_deg_s": 9.808375993171381,
+        "bank_deg": 17.502261632405908,
+        "speed_kts": 49.495885797604636
+      }
+    },
+    {
+      "command": 5,
+      "trim": {
+        "alpha_deg": 3.668439525954975,
+        "gamma_deg": -4.68513900294691,
+        "elevator_norm": -0.7138337745420092,
+        "glide_ratio": 12.201990063189157,
+        "speed_kts": 50,
+        "altitude_ft": 5000
+      },
+      "weight_lbs": 970.0,
+      "initial": {
+        "left_deg": 20.05352282957881,
+        "right_deg": -20.05352282957881,
+        "roll_coefficient": 0.0245,
+        "yaw_coefficient": -0.006999999999999999,
+        "roll_rate_deg_s": 0.0,
+        "bank_deg": 0.0,
+        "speed_kts": 50.000000000003496
+      },
+      "after_2_seconds": {
+        "left_deg": 20.05352282957881,
+        "right_deg": -20.05352282957881,
+        "roll_coefficient": 0.000605623129664147,
+        "yaw_coefficient": -0.0010773982947165812,
+        "roll_rate_deg_s": 9.808375993171381,
+        "bank_deg": 17.502261632405908,
+        "speed_kts": 49.495885797604636
+      }
+    }
+  ]
+}
