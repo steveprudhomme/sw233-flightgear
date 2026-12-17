@@ -14,7 +14,7 @@ class EnclosureTests(unittest.TestCase):
         _, objects = read_mesh(ROOT/'src/SW233/Models/sw233.ac')
         edges = Counter()
         for name in ('fuselage', 'porte-peau', 'verriere', 'raccord-arriere',
-                     'pare-brise', 'vitrage-droit', 'vitrage-gauche'):
+                     'pare-brise', 'vitrage-droit', 'vitrage-gauche', 'raccord-vitre-droit'):
             for _, polygon in objects[name]:
                 for a, b in zip(polygon, polygon[1:]+polygon[:1]):
                     edges[tuple(sorted((a, b)))] += 1
@@ -39,11 +39,16 @@ class EnclosureTests(unittest.TestCase):
         for name in ('pare-brise', 'vitrage-gauche', 'vitrage-droit'):
             self.assertTrue(objects[name])
             for _, v in objects[name]:
-                a = [v[1][i]-v[0][i] for i in range(3)]
-                b = [v[2][i]-v[0][i] for i in range(3)]
-                cross = [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2],
-                         a[0]*b[1]-a[1]*b[0]]
-                self.assertGreater(sum(c*c for c in cross), 1e-12)
+                # FR : Les points de raccord peuvent être colinéaires ; vérifier toute la face.
+                # EN: Seam vertices can be collinear; check the complete face.
+                area2 = 0
+                for q, r in zip(v[1:], v[2:]):
+                    a = [q[i]-v[0][i] for i in range(3)]
+                    b = [r[i]-v[0][i] for i in range(3)]
+                    cross = [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2],
+                             a[0]*b[1]-a[1]*b[0]]
+                    area2 += sum(c*c for c in cross)**.5
+                self.assertGreater(area2, 1e-12)
         points = [p for _, v in objects['pare-brise'] for p in v]
         self.assertAlmostEqual(max(p[0] for p in points), 1.99)
         # FR : E1/E4 et photos : une porte droite, une fenêtre gauche distincte.
@@ -55,7 +60,7 @@ class EnclosureTests(unittest.TestCase):
         import math
         _, objects = read_mesh(ROOT/'src/SW233/Models/sw233.ac')
         for names in [('fuselage', 'porte-peau'), ('pare-brise', 'verriere', 'raccord-arriere',
-                                      'vitrage-droit', 'vitrage-gauche')]:
+                                      'vitrage-droit', 'vitrage-gauche', 'raccord-vitre-droit')]:
             points = {tuple(round(c, 5) for c in p)
                       for name in names for _, face in objects[name] for p in face}
             self.assertTrue(all(math.isfinite(c) for p in points for c in p))
@@ -69,7 +74,7 @@ class EnclosureTests(unittest.TestCase):
                     # EN: The right cut adds vertices, not a new shape.
                     # FR : Chaque sommet gauche original garde son équivalent droit.
                     # EN: Every original left vertex retains its right counterpart.
-                    if 'porte-peau' in names and y > 0:
+                    if y > 0:
                         continue
                     self.assertTrue(any(abs(y + other_y) <= 0.000011
                                         and abs(z - other_z) <= 0.000011

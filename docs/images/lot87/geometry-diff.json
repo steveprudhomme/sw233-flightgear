@@ -1,0 +1,26 @@
+{
+  "before_sha256": "2dc44b59ddfd2ec586d5770a6de7f5575a8861b669844a3727a5faa26dd0b90a",
+  "after_sha256": "26c33c6fbd8f984c6050d6955b3279bc3b0a1f2b2277be17a2b2ab8477adfa35",
+  "added": [
+    "cadre-porte",
+    "charnieres-porte-fixes",
+    "charnieres-porte-mobiles",
+    "doublure-porte",
+    "poignee-porte",
+    "raccord-vitre-droit",
+    "vis-porte"
+  ],
+  "removed": [],
+  "changed": [
+    "arceaux",
+    "bordures-cockpit",
+    "fixations-cadres",
+    "fuselage",
+    "joints-verriere",
+    "pare-brise",
+    "raccord-arriere",
+    "vis-mobiles",
+    "vitrage-droit"
+  ],
+  "unchanged": 106
+}

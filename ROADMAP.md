@@ -1365,7 +1365,26 @@ The alpha.21 outline and plates E4/E7 supply references. This stage prepares a s
 - [x] Transférer la peinture et la grille de contrôle avec les mêmes coordonnées de texture. Vérifier la couverture et la sélection des couches. / Transfer paint and inspection grid with identical texture coordinates. Check coverage and layer selection.
 - [x] Vérifier absence de trous, doubles faces et perte de surface. Comparer les silhouettes avant/après par superposition. / Check for holes, duplicate faces and surface loss. Compare before/after silhouette overlays.
 - [x] Vérifier les modes brut, peint et quadrillé dans FlightGear, puis fermer la séance. Garder porte et vitrage fermés. / Check plain, painted and grid modes in FlightGear, then close the session. Keep door and glazing closed.
-- [ ] Synchroniser les recettes et documenter FR/EN avec images. Publier alpha.22 après tests et contrôle du paquet. / Synchronize recipes and document FR/EN with images. Publish alpha.22 after tests and package checks.
+- [x] Synchroniser les recettes et documenter FR/EN avec images. Publier alpha.22 après tests et contrôle du paquet. / Synchronize recipes and document FR/EN with images. Publish alpha.22 after tests and package checks.
 
 VIS-49C.1 : panneau distinct de 17 faces, 113 groupes inchangés. 164 tests réussis, tutoriel reconstruit, douze captures natives et séance fermée. Atelier 62 FR/EN ; publication alpha.22 en attente de CI.
 VIS-49C.1: separate 17-face panel, 113 groups unchanged. 164 passing tests, workbook rebuilt, twelve native captures and session closed. FR/EN workshop 62; alpha.22 publication awaits CI.
+
+
+Alpha.22 publiée : [version GitHub](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.22), révision `7624d86`. Quatre contrôles GitHub réussis, paquet et quatre fichiers publiés vérifiés.
+Alpha.22 published at revision `7624d86`. Four GitHub checks passed; package and four uploaded assets verified.
+
+### VIS-49C.2/D — Préparer et vérifier le mouvement de porte / Prepare and check door movement
+
+E4 et E7 identifient deux charnières sous le montant avant. Le vitrage latéral actuel rejoint le dessus de l’aile ; sa partie haute doit être examinée avant rotation.
+E4 and E7 identify two hinges below the forward edge. Current side glazing reaches the wing upper surface; its upper part requires inspection before rotation.
+
+- [x] Définir un axe d’essai sur les deux charnières représentées. Séparer valeurs documentées, positions relevées et course estimée. / Define a trial axis through the two illustrated hinges. Separate documented values, traced positions and estimated travel.
+- [x] Mesurer les contacts du vitrage actuel avec les ailes pendant une rotation extérieure. Conserver témoins et limites du contrôle. / Measure current glazing contacts with wings during outward rotation. Retain witnesses and check limitations.
+- [x] Délimiter vitre latérale mobile et raccord fixe sous l’aile. Séparer cadres, joints et fixations ; garder la coque fermée à zéro. / Bound the moving side window and fixed wing junction. Separate frames, seals and fittings; retain a closed shell at zero.
+- [x] Vérifier le mouvement avec aile, hauban, verrière, siège et occupants. Corriger les intersections attestées avant exposition d’une commande. / Check motion against wing, strut, canopy, seat and occupants. Correct confirmed intersections before exposing a control.
+- [x] Si les dégagements sont établis, ajouter une commande au sol indépendante de la verrière. Contrôler ouverture, fermeture, arrêt et refus en vol. / If clearances are established, add a ground control independent of the canopy. Check opening, closing, stopping and in-flight refusal.
+- [x] Comparer aux photos, aux planches et dans FlightGear ; fermer les séances. Documenter FR/EN, vérifier les recettes et publier une préversion si le modèle change. / Compare photographs, manual plates and FlightGear; close sessions. Document FR/EN, check recipes and publish a prerelease if the model changes.
+
+VIS-49C.2/D, alpha.23 : [atelier 63 FR](docs/construction/63-ouverture-porte.md) / [EN workshop 63](docs/en/construction/63-ouverture-porte.md). Porte mobile avec commande indépendante au sol ; doublure, cadres et fixations séparés. 166 tests réussis, tutoriel reconstruit, 46 paires FR/EN, 167 poses sans traversée détectée et séparation latérale des occupants contrôlée. Quinze assertions natives et 46 captures FlightGear ; séances fermées. Publication en attente de CI. Axe, course, jeux et petites dimensions estimés ; clic physique et fidélité réelle du mécanisme restent ouverts.
+VIS-49C.2/D, alpha.23: moving door with independent ground control; separate liner, frames and fittings. 166 passing tests, rebuilt workbook, 46 FR/EN pairs, 167 poses without detected crossings and checked lateral occupant separation. Fifteen native assertions and 46 FlightGear captures; sessions closed. Publication awaits CI. Estimated axis, travel, gaps and small dimensions; physical clicks and real mechanism fidelity remain open.

@@ -1,0 +1,611 @@
+{
+  "mesh_sha256": "f97b8df12ffe78480f8d439212cdb3e9caabafb909c51ec80f8184c138dca2e4",
+  "center": [
+    1.84,
+    0.455,
+    0.22599
+  ],
+  "axis": [
+    0,
+    -0.02551,
+    0.43
+  ],
+  "step_deg": 1,
+  "canopy_degrees": 0,
+  "trial_maximum_deg": 90,
+  "rows": [
+    {
+      "angle_deg": 0,
+      "contacts": [
+        {
+          "part": "vitrage-droit",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 1,
+          "witness": [
+            1.9139793249810446,
+            0.4404040120398888,
+            0.4794924869350462
+          ]
+        },
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 5,
+          "witness": [
+            1.837533200316892,
+            0.44313280126756843,
+            0.22510587101317456
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.41561
+    },
+    {
+      "angle_deg": 1,
+      "contacts": [
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 5,
+          "witness": [
+            1.8377437880125576,
+            0.4431023325912364,
+            0.22503250954006432
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.4269403202067952
+    },
+    {
+      "angle_deg": 2,
+      "contacts": [
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 5,
+          "witness": [
+            1.837954616959967,
+            0.4430746124596745,
+            0.22496576592232317
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.436011533693519
+    },
+    {
+      "angle_deg": 3,
+      "contacts": [
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 5,
+          "witness": [
+            1.8381656525851247,
+            0.443049636634483,
+            0.2249056299548717
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.4360259475167394
+    },
+    {
+      "angle_deg": 4,
+      "contacts": [
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 3,
+          "witness": [
+            1.8383768605850817,
+            0.44302740083479275,
+            0.22485209133037487
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.4360461207220472
+    },
+    {
+      "angle_deg": 5,
+      "contacts": [
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 3,
+          "witness": [
+            1.8385882069147033,
+            0.4430079007433173,
+            0.2248051396538126
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.4360720471644885
+    },
+    {
+      "angle_deg": 6,
+      "contacts": [
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 3,
+          "witness": [
+            1.8387996577733963,
+            0.4429911320119745,
+            0.22476476445601637
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.43610371894661787
+    },
+    {
+      "angle_deg": 7,
+      "contacts": [
+        {
+          "part": "contour-porte1",
+          "obstacle": "vis-mobiles",
+          "state": "face-crossing",
+          "count": 2,
+          "witness": [
+            1.8389784982619701,
+            0.442873711576293,
+            0.22448204340699682
+          ]
+        }
+      ],
+      "minimum_right_y_m": 0.4361411264209037
+    },
+    {
+      "angle_deg": 8,
+      "contacts": [],
+      "minimum_right_y_m": 0.4361842581926669
+    },
+    {
+      "angle_deg": 9,
+      "contacts": [],
+      "minimum_right_y_m": 0.4362331011235519
+    },
+    {
+      "angle_deg": 10,
+      "contacts": [],
+      "minimum_right_y_m": 0.4362876403355289
+    },
+    {
+      "angle_deg": 11,
+      "contacts": [],
+      "minimum_right_y_m": 0.4363478592154256
+    },
+    {
+      "angle_deg": 12,
+      "contacts": [],
+      "minimum_right_y_m": 0.4364137394199878
+    },
+    {
+      "angle_deg": 13,
+      "contacts": [],
+      "minimum_right_y_m": 0.43648526088146694
+    },
+    {
+      "angle_deg": 14,
+      "contacts": [],
+      "minimum_right_y_m": 0.4365624018137331
+    },
+    {
+      "angle_deg": 15,
+      "contacts": [],
+      "minimum_right_y_m": 0.436645138718911
+    },
+    {
+      "angle_deg": 16,
+      "contacts": [],
+      "minimum_right_y_m": 0.4367334463945378
+    },
+    {
+      "angle_deg": 17,
+      "contacts": [],
+      "minimum_right_y_m": 0.4368272979412401
+    },
+    {
+      "angle_deg": 18,
+      "contacts": [],
+      "minimum_right_y_m": 0.4369266647709275
+    },
+    {
+      "angle_deg": 19,
+      "contacts": [],
+      "minimum_right_y_m": 0.43703151661550127
+    },
+    {
+      "angle_deg": 20,
+      "contacts": [],
+      "minimum_right_y_m": 0.4371418215360737
+    },
+    {
+      "angle_deg": 21,
+      "contacts": [],
+      "minimum_right_y_m": 0.4372575459326975
+    },
+    {
+      "angle_deg": 22,
+      "contacts": [],
+      "minimum_right_y_m": 0.43737865455460034
+    },
+    {
+      "angle_deg": 23,
+      "contacts": [],
+      "minimum_right_y_m": 0.43750511051092283
+    },
+    {
+      "angle_deg": 24,
+      "contacts": [],
+      "minimum_right_y_m": 0.43763687528195566
+    },
+    {
+      "angle_deg": 25,
+      "contacts": [],
+      "minimum_right_y_m": 0.4377739087308732
+    },
+    {
+      "angle_deg": 26,
+      "contacts": [],
+      "minimum_right_y_m": 0.4379161691159593
+    },
+    {
+      "angle_deg": 27,
+      "contacts": [],
+      "minimum_right_y_m": 0.4380636131033227
+    },
+    {
+      "angle_deg": 28,
+      "contacts": [],
+      "minimum_right_y_m": 0.4382161957800964
+    },
+    {
+      "angle_deg": 29,
+      "contacts": [],
+      "minimum_right_y_m": 0.43837387066811906
+    },
+    {
+      "angle_deg": 30,
+      "contacts": [],
+      "minimum_right_y_m": 0.4385365897380923
+    },
+    {
+      "angle_deg": 31,
+      "contacts": [],
+      "minimum_right_y_m": 0.43870430342421113
+    },
+    {
+      "angle_deg": 32,
+      "contacts": [],
+      "minimum_right_y_m": 0.43887696063926207
+    },
+    {
+      "angle_deg": 33,
+      "contacts": [],
+      "minimum_right_y_m": 0.43905450879018487
+    },
+    {
+      "angle_deg": 34,
+      "contacts": [],
+      "minimum_right_y_m": 0.43923689379409275
+    },
+    {
+      "angle_deg": 35,
+      "contacts": [],
+      "minimum_right_y_m": 0.43942406009474677
+    },
+    {
+      "angle_deg": 36,
+      "contacts": [],
+      "minimum_right_y_m": 0.4396159506794786
+    },
+    {
+      "angle_deg": 37,
+      "contacts": [],
+      "minimum_right_y_m": 0.43981250709655734
+    },
+    {
+      "angle_deg": 38,
+      "contacts": [],
+      "minimum_right_y_m": 0.44001366947299414
+    },
+    {
+      "angle_deg": 39,
+      "contacts": [],
+      "minimum_right_y_m": 0.4402193765327804
+    },
+    {
+      "angle_deg": 40,
+      "contacts": [],
+      "minimum_right_y_m": 0.4404295656155532
+    },
+    {
+      "angle_deg": 41,
+      "contacts": [],
+      "minimum_right_y_m": 0.44064417269568157
+    },
+    {
+      "angle_deg": 42,
+      "contacts": [],
+      "minimum_right_y_m": 0.44086313240177
+    },
+    {
+      "angle_deg": 43,
+      "contacts": [],
+      "minimum_right_y_m": 0.44108637803657097
+    },
+    {
+      "angle_deg": 44,
+      "contacts": [],
+      "minimum_right_y_m": 0.44131384159730147
+    },
+    {
+      "angle_deg": 45,
+      "contacts": [],
+      "minimum_right_y_m": 0.44154545379635735
+    },
+    {
+      "angle_deg": 46,
+      "contacts": [],
+      "minimum_right_y_m": 0.4417811440824192
+    },
+    {
+      "angle_deg": 47,
+      "contacts": [],
+      "minimum_right_y_m": 0.4420208406619426
+    },
+    {
+      "angle_deg": 48,
+      "contacts": [],
+      "minimum_right_y_m": 0.4422644705210275
+    },
+    {
+      "angle_deg": 49,
+      "contacts": [],
+      "minimum_right_y_m": 0.4425119594476587
+    },
+    {
+      "angle_deg": 50,
+      "contacts": [],
+      "minimum_right_y_m": 0.4427632320543117
+    },
+    {
+      "angle_deg": 51,
+      "contacts": [],
+      "minimum_right_y_m": 0.44301821180091633
+    },
+    {
+      "angle_deg": 52,
+      "contacts": [],
+      "minimum_right_y_m": 0.4432768210181718
+    },
+    {
+      "angle_deg": 53,
+      "contacts": [],
+      "minimum_right_y_m": 0.44353898093120525
+    },
+    {
+      "angle_deg": 54,
+      "contacts": [],
+      "minimum_right_y_m": 0.4438046116835676
+    },
+    {
+      "angle_deg": 55,
+      "contacts": [],
+      "minimum_right_y_m": 0.4440736323615585
+    },
+    {
+      "angle_deg": 56,
+      "contacts": [],
+      "minimum_right_y_m": 0.44434596101887336
+    },
+    {
+      "angle_deg": 57,
+      "contacts": [],
+      "minimum_right_y_m": 0.44462151470156497
+    },
+    {
+      "angle_deg": 58,
+      "contacts": [],
+      "minimum_right_y_m": 0.4449002094733124
+    },
+    {
+      "angle_deg": 59,
+      "contacts": [],
+      "minimum_right_y_m": 0.4451819604409882
+    },
+    {
+      "angle_deg": 60,
+      "contacts": [],
+      "minimum_right_y_m": 0.44546668178051835
+    },
+    {
+      "angle_deg": 61,
+      "contacts": [],
+      "minimum_right_y_m": 0.44575428676302464
+    },
+    {
+      "angle_deg": 62,
+      "contacts": [],
+      "minimum_right_y_m": 0.44604468778124334
+    },
+    {
+      "angle_deg": 63,
+      "contacts": [],
+      "minimum_right_y_m": 0.4463377963762111
+    },
+    {
+      "angle_deg": 64,
+      "contacts": [],
+      "minimum_right_y_m": 0.4466335232642105
+    },
+    {
+      "angle_deg": 65,
+      "contacts": [],
+      "minimum_right_y_m": 0.4469317783639667
+    },
+    {
+      "angle_deg": 66,
+      "contacts": [],
+      "minimum_right_y_m": 0.44723247082408696
+    },
+    {
+      "angle_deg": 67,
+      "contacts": [],
+      "minimum_right_y_m": 0.44753550905073514
+    },
+    {
+      "angle_deg": 68,
+      "contacts": [],
+      "minimum_right_y_m": 0.4478408007355318
+    },
+    {
+      "angle_deg": 69,
+      "contacts": [],
+      "minimum_right_y_m": 0.44814825288367227
+    },
+    {
+      "angle_deg": 70,
+      "contacts": [],
+      "minimum_right_y_m": 0.44845777184225394
+    },
+    {
+      "angle_deg": 71,
+      "contacts": [],
+      "minimum_right_y_m": 0.44870515022467305
+    },
+    {
+      "angle_deg": 72,
+      "contacts": [],
+      "minimum_right_y_m": 0.4488892470184752
+    },
+    {
+      "angle_deg": 73,
+      "contacts": [],
+      "minimum_right_y_m": 0.4490751923869761
+    },
+    {
+      "angle_deg": 74,
+      "contacts": [],
+      "minimum_right_y_m": 0.4492629296894151
+    },
+    {
+      "angle_deg": 75,
+      "contacts": [],
+      "minimum_right_y_m": 0.44934015909541475
+    },
+    {
+      "angle_deg": 76,
+      "contacts": [],
+      "minimum_right_y_m": 0.44931624495297373
+    },
+    {
+      "angle_deg": 77,
+      "contacts": [],
+      "minimum_right_y_m": 0.44929395388625376
+    },
+    {
+      "angle_deg": 78,
+      "contacts": [],
+      "minimum_right_y_m": 0.44927329268532973
+    },
+    {
+      "angle_deg": 79,
+      "contacts": [],
+      "minimum_right_y_m": 0.4492542676438035
+    },
+    {
+      "angle_deg": 80,
+      "contacts": [],
+      "minimum_right_y_m": 0.44923688455688715
+    },
+    {
+      "angle_deg": 81,
+      "contacts": [],
+      "minimum_right_y_m": 0.4492211487196372
+    },
+    {
+      "angle_deg": 82,
+      "contacts": [],
+      "minimum_right_y_m": 0.44920706492534224
+    },
+    {
+      "angle_deg": 83,
+      "contacts": [],
+      "minimum_right_y_m": 0.44919463746406235
+    },
+    {
+      "angle_deg": 84,
+      "contacts": [],
+      "minimum_right_y_m": 0.44918387012132266
+    },
+    {
+      "angle_deg": 85,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491747661769601
+    },
+    {
+      "angle_deg": 86,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491673284041243
+    },
+    {
+      "angle_deg": 87,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491615590684329
+    },
+    {
+      "angle_deg": 88,
+      "contacts": [],
+      "minimum_right_y_m": 0.44915745992728145
+    },
+    {
+      "angle_deg": 89,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491550322293081
+    },
+    {
+      "angle_deg": 90,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491542767140131
+    }
+  ],
+  "moving": [
+    "porte-peau",
+    "vitrage-droit",
+    "contour-porte1",
+    "cadre-porte",
+    "doublure-porte",
+    "vis-porte",
+    "charnieres-porte-mobiles",
+    "poignee-porte"
+  ],
+  "obstacles": [
+    "aile1",
+    "aile-1",
+    "hauban1",
+    "dossier-arriere-moule",
+    "sieges",
+    "pare-brise",
+    "cadre-mobile",
+    "arceaux",
+    "habillage-racine1",
+    "longerons-verriere",
+    "joint-mobile",
+    "vis-mobiles",
+    "poignee-verriere"
+  ],
+  "tolerance_m": 2e-05,
+  "limitations": [
+    "Estimated axis and trial travel, not manufacturer dimensions.",
+    "Discrete poses; coplanar contact and continuous sweep not certified.",
+    "Occupant clearance requires their separate exported mesh."
+  ]
+}

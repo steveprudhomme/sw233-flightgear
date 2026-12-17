@@ -34,11 +34,26 @@ var select_list = func(index) {
     gui.showDialog("checklist");
 };
 var canopy_line = nil;
+var door_line = nil;
+var canopy_status = func {
+    var fr = getprop(path) == "fr";
+    var state = getprop("/sim/sw233/canopy/status");
+    return (fr ? "Verrière : " : "Canopy: ") ~ (state == nil ? (fr ? "Inconnue" : "Unknown") : state);
+};
+# FR : Afficher aussi la porte indépendante. EN: Also show the independent door.
+var door_status = func {
+    var fr = getprop(path) == "fr";
+    var state = getprop("/sim/sw233/door/status");
+    return (fr ? "Porte : " : "Door: ") ~ (state == nil ? (fr ? "Inconnue" : "Unknown") : state);
+};
+setlistener("/sim/sw233/door/status", func {
+    if (door_line != nil) door_line.setText(door_status());
+});
 setlistener("/sim/sw233/canopy/status", func {
-    if (canopy_line != nil) canopy_line.setText(getprop("/sim/sw233/canopy/status"));
+    if (canopy_line != nil) canopy_line.setText(canopy_status());
 });
 var render_checklist = func(surface) {
-    canopy_line = nil;
+    canopy_line = nil; door_line = nil;
     surface.set("view[0]",780).set("view[1]",500);
     surface.setColorBackground(0.96,0.96,0.93,1);
     var group = surface.createGroup();
@@ -66,11 +81,12 @@ var render_checklist = func(surface) {
             or name == "C - Verrière" or name == "C - Verrière verrouillée" or name == "Canopy") {
             var line = group.createChild("text").setFont("LiberationFonts/LiberationSans-Regular.ttf")
                 .setFontSize(17).set("fill","#333333").setTranslation(36,87+row*51);
-            line.setText(getprop("/sim/sw233/canopy/status"));
+            line.setText(canopy_status());
             canopy_line = line;
         } else text(value,36,87+row*51,17,"#333333");
         row += 1;
     }
-    text(getprop(path) == "fr" ? "Simulation — Porte arrière fixe — Français" : "Simulation — Rear door fixed — English",
-         18,488,15,"#444444");
+    door_line = group.createChild("text").setFont("LiberationFonts/LiberationSans-Regular.ttf")
+        .setFontSize(15).set("fill","#444444").setTranslation(18,488);
+    door_line.setText(door_status());
 };

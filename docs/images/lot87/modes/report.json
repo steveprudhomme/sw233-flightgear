@@ -1,0 +1,258 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "native_assertions": 15,
+  "frames": [
+    {
+      "image": "door-plain-canopy-0-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "plain",
+      "canopy": 0,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "3abe8ec12b06a28f728aae9bcfe774da14111df49dcbc32bd26f53caef3e569e"
+    },
+    {
+      "image": "door-plain-canopy-0-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "plain",
+      "canopy": 0,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "4d656284b0dd80de1a3c71924cbb77f3934c0bc05daeae27eedd5e816eead465"
+    },
+    {
+      "image": "door-plain-canopy-0-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "plain",
+      "canopy": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "7124b831e4caa79eeaad0950c5c693a29fa047deacbf9f5665dd38e2a6ee0985"
+    },
+    {
+      "image": "door-plain-canopy-1-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "plain",
+      "canopy": 1,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "8bc1952fdf62eed9bc447b4d411065aba420b0dd4a60e06d4ada4c745210e581"
+    },
+    {
+      "image": "door-plain-canopy-1-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "plain",
+      "canopy": 1,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "ff4c8e420d15f524236a0339df8c5c459d7af3a4ac594187b0db6756a5e9fa03"
+    },
+    {
+      "image": "door-plain-canopy-1-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "plain",
+      "canopy": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "0bc7895cba02e32be2015d7648ec207fc27d708273e7141c8fc320845656a34b"
+    },
+    {
+      "image": "door-paint-canopy-0-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "paint",
+      "canopy": 0,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "7e5c07b1ba0f3e92467e3887fef392abfb7d38d28e56b5fb5c05fa2bcda6e296"
+    },
+    {
+      "image": "door-paint-canopy-0-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "paint",
+      "canopy": 0,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "df0bd0808831f1605d396e36618a8bdf815d71a78823ffb1eb4f18f480ec64d4"
+    },
+    {
+      "image": "door-paint-canopy-0-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "paint",
+      "canopy": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "0dd6b6dcc83e7b8224a7fd8fe814c18173ba13595e7a99062feaa0de77d0febd"
+    },
+    {
+      "image": "door-paint-canopy-1-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "paint",
+      "canopy": 1,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "d190b6b2644292a637bea0dd054a430c9eea4052ab4bf935a688cd8bc9484dec"
+    },
+    {
+      "image": "door-paint-canopy-1-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "paint",
+      "canopy": 1,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "6c02f84faa0c42e137e900053acb37ada31a7ebb6fd5b03c112d05b3a109186f"
+    },
+    {
+      "image": "door-paint-canopy-1-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "paint",
+      "canopy": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "0df053363906753a6878ee6d5560f21516f3d9f8f668b8d7d2d52372a4b701d2"
+    },
+    {
+      "image": "door-grid-canopy-0-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "grid",
+      "canopy": 0,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "2ee4eab24a7d6cdc9d1b97a9221aacc2824421b1e8512560d936fa8b4093a74e"
+    },
+    {
+      "image": "door-grid-canopy-0-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "grid",
+      "canopy": 0,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "d59535a83f8d4af3ae58d046d9df3f7c756b276179448db2af9bffa4b2ee2fcd"
+    },
+    {
+      "image": "door-grid-canopy-0-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "grid",
+      "canopy": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "5d96eb44cb907c1ac33339c512aea78ced71d8d90c14a2da096a3d4d82824728"
+    },
+    {
+      "image": "door-grid-canopy-1-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "grid",
+      "canopy": 1,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "9811b78e0083dbbac26883b24aa2e5b69b4b838172935c38352b727650f3b884"
+    },
+    {
+      "image": "door-grid-canopy-1-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "grid",
+      "canopy": 1,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "acedc7d25be59519fa1f1ecc7b51a7f143375f4982bec4484bd89cbf9f73982d"
+    },
+    {
+      "image": "door-grid-canopy-1-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "mode": "grid",
+      "canopy": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "9d151d5fde05dffd37eed82744939c0707c63cc7c802e3c661eb8e1de12d9bf9"
+    }
+  ]
+}

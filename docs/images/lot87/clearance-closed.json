@@ -1,0 +1,507 @@
+{
+  "mesh_sha256": "26c33c6fbd8f984c6050d6955b3279bc3b0a1f2b2277be17a2b2ab8477adfa35",
+  "center": [
+    1.84,
+    0.455,
+    0.22599
+  ],
+  "axis": [
+    0,
+    -0.02551,
+    0.43
+  ],
+  "step_deg": 1,
+  "canopy_degrees": 0,
+  "trial_maximum_deg": 90,
+  "rows": [
+    {
+      "angle_deg": 0,
+      "contacts": [],
+      "minimum_right_y_m": 0.41855
+    },
+    {
+      "angle_deg": 1,
+      "contacts": [],
+      "minimum_right_y_m": 0.4294269777163889
+    },
+    {
+      "angle_deg": 2,
+      "contacts": [],
+      "minimum_right_y_m": 0.4369344703875585
+    },
+    {
+      "angle_deg": 3,
+      "contacts": [],
+      "minimum_right_y_m": 0.43717520974135726
+    },
+    {
+      "angle_deg": 4,
+      "contacts": [],
+      "minimum_right_y_m": 0.43742152133301504
+    },
+    {
+      "angle_deg": 5,
+      "contacts": [],
+      "minimum_right_y_m": 0.437673330133635
+    },
+    {
+      "angle_deg": 6,
+      "contacts": [],
+      "minimum_right_y_m": 0.43793055943981707
+    },
+    {
+      "angle_deg": 7,
+      "contacts": [],
+      "minimum_right_y_m": 0.43819313089702283
+    },
+    {
+      "angle_deg": 8,
+      "contacts": [],
+      "minimum_right_y_m": 0.4384609645234428
+    },
+    {
+      "angle_deg": 9,
+      "contacts": [],
+      "minimum_right_y_m": 0.43873397873435976
+    },
+    {
+      "angle_deg": 10,
+      "contacts": [],
+      "minimum_right_y_m": 0.43901209036700034
+    },
+    {
+      "angle_deg": 11,
+      "contacts": [],
+      "minimum_right_y_m": 0.4392952147058672
+    },
+    {
+      "angle_deg": 12,
+      "contacts": [],
+      "minimum_right_y_m": 0.4395832655085439
+    },
+    {
+      "angle_deg": 13,
+      "contacts": [],
+      "minimum_right_y_m": 0.4398761550319656
+    },
+    {
+      "angle_deg": 14,
+      "contacts": [],
+      "minimum_right_y_m": 0.4401737940591462
+    },
+    {
+      "angle_deg": 15,
+      "contacts": [],
+      "minimum_right_y_m": 0.4404760919263547
+    },
+    {
+      "angle_deg": 16,
+      "contacts": [],
+      "minimum_right_y_m": 0.44057903662726666
+    },
+    {
+      "angle_deg": 17,
+      "contacts": [],
+      "minimum_right_y_m": 0.4406531299536106
+    },
+    {
+      "angle_deg": 18,
+      "contacts": [],
+      "minimum_right_y_m": 0.44073157745073227
+    },
+    {
+      "angle_deg": 19,
+      "contacts": [],
+      "minimum_right_y_m": 0.4408143552227642
+    },
+    {
+      "angle_deg": 20,
+      "contacts": [],
+      "minimum_right_y_m": 0.44090143805479504
+    },
+    {
+      "angle_deg": 21,
+      "contacts": [],
+      "minimum_right_y_m": 0.44099279942055064
+    },
+    {
+      "angle_deg": 22,
+      "contacts": [],
+      "minimum_right_y_m": 0.44108841149047395
+    },
+    {
+      "angle_deg": 23,
+      "contacts": [],
+      "minimum_right_y_m": 0.4411882451402022
+    },
+    {
+      "angle_deg": 24,
+      "contacts": [],
+      "minimum_right_y_m": 0.4412922699594387
+    },
+    {
+      "angle_deg": 25,
+      "contacts": [],
+      "minimum_right_y_m": 0.44140045426121566
+    },
+    {
+      "angle_deg": 26,
+      "contacts": [],
+      "minimum_right_y_m": 0.44151276509154685
+    },
+    {
+      "angle_deg": 27,
+      "contacts": [],
+      "minimum_right_y_m": 0.4416291682394653
+    },
+    {
+      "angle_deg": 28,
+      "contacts": [],
+      "minimum_right_y_m": 0.44174962824744457
+    },
+    {
+      "angle_deg": 29,
+      "contacts": [],
+      "minimum_right_y_m": 0.44187410842219926
+    },
+    {
+      "angle_deg": 30,
+      "contacts": [],
+      "minimum_right_y_m": 0.44200257084586236
+    },
+    {
+      "angle_deg": 31,
+      "contacts": [],
+      "minimum_right_y_m": 0.44213497638753513
+    },
+    {
+      "angle_deg": 32,
+      "contacts": [],
+      "minimum_right_y_m": 0.4422712847152069
+    },
+    {
+      "angle_deg": 33,
+      "contacts": [],
+      "minimum_right_y_m": 0.4424114543080407
+    },
+    {
+      "angle_deg": 34,
+      "contacts": [],
+      "minimum_right_y_m": 0.4425554424690206
+    },
+    {
+      "angle_deg": 35,
+      "contacts": [],
+      "minimum_right_y_m": 0.442703205337958
+    },
+    {
+      "angle_deg": 36,
+      "contacts": [],
+      "minimum_right_y_m": 0.44282139759939293
+    },
+    {
+      "angle_deg": 37,
+      "contacts": [],
+      "minimum_right_y_m": 0.4429390242258922
+    },
+    {
+      "angle_deg": 38,
+      "contacts": [],
+      "minimum_right_y_m": 0.4430603120232029
+    },
+    {
+      "angle_deg": 39,
+      "contacts": [],
+      "minimum_right_y_m": 0.44318522404588695
+    },
+    {
+      "angle_deg": 40,
+      "contacts": [],
+      "minimum_right_y_m": 0.4433137222445322
+    },
+    {
+      "angle_deg": 41,
+      "contacts": [],
+      "minimum_right_y_m": 0.4434457674773426
+    },
+    {
+      "angle_deg": 42,
+      "contacts": [],
+      "minimum_right_y_m": 0.4435813195220611
+    },
+    {
+      "angle_deg": 43,
+      "contacts": [],
+      "minimum_right_y_m": 0.4437203370882217
+    },
+    {
+      "angle_deg": 44,
+      "contacts": [],
+      "minimum_right_y_m": 0.44386277782972705
+    },
+    {
+      "angle_deg": 45,
+      "contacts": [],
+      "minimum_right_y_m": 0.4440085983577475
+    },
+    {
+      "angle_deg": 46,
+      "contacts": [],
+      "minimum_right_y_m": 0.44415775425393755
+    },
+    {
+      "angle_deg": 47,
+      "contacts": [],
+      "minimum_right_y_m": 0.4443102000839663
+    },
+    {
+      "angle_deg": 48,
+      "contacts": [],
+      "minimum_right_y_m": 0.4444658894113573
+    },
+    {
+      "angle_deg": 49,
+      "contacts": [],
+      "minimum_right_y_m": 0.44462477481163304
+    },
+    {
+      "angle_deg": 50,
+      "contacts": [],
+      "minimum_right_y_m": 0.4447868078867615
+    },
+    {
+      "angle_deg": 51,
+      "contacts": [],
+      "minimum_right_y_m": 0.4449519392798984
+    },
+    {
+      "angle_deg": 52,
+      "contacts": [],
+      "minimum_right_y_m": 0.44512011869042173
+    },
+    {
+      "angle_deg": 53,
+      "contacts": [],
+      "minimum_right_y_m": 0.4452912948892538
+    },
+    {
+      "angle_deg": 54,
+      "contacts": [],
+      "minimum_right_y_m": 0.4454654157344662
+    },
+    {
+      "angle_deg": 55,
+      "contacts": [],
+      "minimum_right_y_m": 0.44564242818716276
+    },
+    {
+      "angle_deg": 56,
+      "contacts": [],
+      "minimum_right_y_m": 0.4458222783276357
+    },
+    {
+      "angle_deg": 57,
+      "contacts": [],
+      "minimum_right_y_m": 0.4460049113717899
+    },
+    {
+      "angle_deg": 58,
+      "contacts": [],
+      "minimum_right_y_m": 0.44619027168783093
+    },
+    {
+      "angle_deg": 59,
+      "contacts": [],
+      "minimum_right_y_m": 0.4463783028132109
+    },
+    {
+      "angle_deg": 60,
+      "contacts": [],
+      "minimum_right_y_m": 0.4465689474718275
+    },
+    {
+      "angle_deg": 61,
+      "contacts": [],
+      "minimum_right_y_m": 0.446762147591471
+    },
+    {
+      "angle_deg": 62,
+      "contacts": [],
+      "minimum_right_y_m": 0.44695784432151325
+    },
+    {
+      "angle_deg": 63,
+      "contacts": [],
+      "minimum_right_y_m": 0.44715597805083457
+    },
+    {
+      "angle_deg": 64,
+      "contacts": [],
+      "minimum_right_y_m": 0.44735648842598164
+    },
+    {
+      "angle_deg": 65,
+      "contacts": [],
+      "minimum_right_y_m": 0.4475593143695518
+    },
+    {
+      "angle_deg": 66,
+      "contacts": [],
+      "minimum_right_y_m": 0.4477643940987979
+    },
+    {
+      "angle_deg": 67,
+      "contacts": [],
+      "minimum_right_y_m": 0.4479716651444477
+    },
+    {
+      "angle_deg": 68,
+      "contacts": [],
+      "minimum_right_y_m": 0.4481645091503435
+    },
+    {
+      "angle_deg": 69,
+      "contacts": [],
+      "minimum_right_y_m": 0.4483427260916563
+    },
+    {
+      "angle_deg": 70,
+      "contacts": [],
+      "minimum_right_y_m": 0.44852295808323633
+    },
+    {
+      "angle_deg": 71,
+      "contacts": [],
+      "minimum_right_y_m": 0.44870515022467305
+    },
+    {
+      "angle_deg": 72,
+      "contacts": [],
+      "minimum_right_y_m": 0.4488892470184752
+    },
+    {
+      "angle_deg": 73,
+      "contacts": [],
+      "minimum_right_y_m": 0.4490751923869761
+    },
+    {
+      "angle_deg": 74,
+      "contacts": [],
+      "minimum_right_y_m": 0.4492629296894151
+    },
+    {
+      "angle_deg": 75,
+      "contacts": [],
+      "minimum_right_y_m": 0.44934015909541475
+    },
+    {
+      "angle_deg": 76,
+      "contacts": [],
+      "minimum_right_y_m": 0.44931624495297373
+    },
+    {
+      "angle_deg": 77,
+      "contacts": [],
+      "minimum_right_y_m": 0.44929395388625376
+    },
+    {
+      "angle_deg": 78,
+      "contacts": [],
+      "minimum_right_y_m": 0.44927329268532973
+    },
+    {
+      "angle_deg": 79,
+      "contacts": [],
+      "minimum_right_y_m": 0.4492542676438035
+    },
+    {
+      "angle_deg": 80,
+      "contacts": [],
+      "minimum_right_y_m": 0.44923688455688715
+    },
+    {
+      "angle_deg": 81,
+      "contacts": [],
+      "minimum_right_y_m": 0.4492211487196372
+    },
+    {
+      "angle_deg": 82,
+      "contacts": [],
+      "minimum_right_y_m": 0.44920706492534224
+    },
+    {
+      "angle_deg": 83,
+      "contacts": [],
+      "minimum_right_y_m": 0.44919463746406235
+    },
+    {
+      "angle_deg": 84,
+      "contacts": [],
+      "minimum_right_y_m": 0.44918387012132266
+    },
+    {
+      "angle_deg": 85,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491747661769601
+    },
+    {
+      "angle_deg": 86,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491673284041243
+    },
+    {
+      "angle_deg": 87,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491615590684329
+    },
+    {
+      "angle_deg": 88,
+      "contacts": [],
+      "minimum_right_y_m": 0.44915745992728145
+    },
+    {
+      "angle_deg": 89,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491550322293081
+    },
+    {
+      "angle_deg": 90,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491542767140131
+    }
+  ],
+  "moving": [
+    "porte-peau",
+    "vitrage-droit",
+    "contour-porte1",
+    "cadre-porte",
+    "doublure-porte",
+    "vis-porte",
+    "charnieres-porte-mobiles",
+    "poignee-porte"
+  ],
+  "obstacles": [
+    "aile1",
+    "aile-1",
+    "hauban1",
+    "dossier-arriere-moule",
+    "sieges",
+    "pare-brise",
+    "cadre-mobile",
+    "arceaux",
+    "habillage-racine1",
+    "longerons-verriere",
+    "joint-mobile",
+    "vis-mobiles",
+    "poignee-verriere",
+    "fuselage",
+    "raccord-vitre-droit",
+    "charnieres-porte-fixes"
+  ],
+  "tolerance_m": 2e-05,
+  "limitations": [
+    "Estimated axis and trial travel, not manufacturer dimensions.",
+    "Discrete poses; coplanar contact and continuous sweep not certified.",
+    "Occupant clearance requires their separate exported mesh."
+  ]
+}

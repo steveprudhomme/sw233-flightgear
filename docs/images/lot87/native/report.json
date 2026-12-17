@@ -1,0 +1,246 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "native_assertions": 15,
+  "frames": [
+    {
+      "image": "door-135-crew-0-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 0,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "1e6c5c23518ea60d579b2d2aa3dab2a89b3a141b09b4a6be94ea64d5dfee245f"
+    },
+    {
+      "image": "door-135-crew-0-025.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 0,
+      "door": 0.25,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "07f5e630407131472713cf9f94d232d5b00e8e3f5b71ee780e8d1ed296fbef84"
+    },
+    {
+      "image": "door-135-crew-0-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 0,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "343415516872353e4a5e69292db361b67d1132f09004be3003a8c4eeef5aeef1"
+    },
+    {
+      "image": "door-135-crew-0-075.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 0,
+      "door": 0.75,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "a69780df2433145fc2d4a4ac47fd89218abf718a27a41467c3a1641f0743c39c"
+    },
+    {
+      "image": "door-135-crew-0-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "705f975ddbaa6bef52df441925960d12304b4789f5226a006714e66d27a31a47"
+    },
+    {
+      "image": "door-135-crew-1-000.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "10c7f97244a2d2525b55314afd7ea93fc011e5fa2ee7d9d82e96d4317be5cccd"
+    },
+    {
+      "image": "door-135-crew-1-025.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "door": 0.25,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "b495ead97862e1d9382f4317d22470693942dfdcc08ec6b3a76a427a0f823cb4"
+    },
+    {
+      "image": "door-135-crew-1-050.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "006d91c75471bd09134292462208725ba1da18cf1d517d6539d41afac5c2ae75"
+    },
+    {
+      "image": "door-135-crew-1-075.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "door": 0.75,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "d5580165dbd21bc2c20308c7f0dfc93a71c1b55895ac75bf7551a2d9862e22c9"
+    },
+    {
+      "image": "door-135-crew-1-100.jpg",
+      "heading": 135,
+      "pitch": -5,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "490a6939df1a824e6a021030d34113a5e7250d3e8368d5cfa972df5aff8793a0"
+    },
+    {
+      "image": "door-90-crew-0-000.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 0,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "c002f5cd2894bd5f4bd4443e4511dd1d0fd4eea7f7e0344e9ff2126502e2a509"
+    },
+    {
+      "image": "door-90-crew-0-025.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 0,
+      "door": 0.25,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "97ec544f37808cde40f142ffb458670ee2f29504f80faed194d620a0245bf81f"
+    },
+    {
+      "image": "door-90-crew-0-050.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 0,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "7e03ff1aae1bd478482f9dd228a7a4c42276014139ca6d88a377ebae53fa5816"
+    },
+    {
+      "image": "door-90-crew-0-075.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 0,
+      "door": 0.75,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "864c76f2670ac074f2cfa2578fa76560e985c08405f67091cbcf785bfd25b243"
+    },
+    {
+      "image": "door-90-crew-0-100.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "39b5c7ed51c3d7e05e67e4e10a5fce2f95a6bd7b1effff62f0743881488d6898"
+    },
+    {
+      "image": "door-90-crew-1-000.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 1,
+      "door": 0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "47d006ebb06966cb4c223d4384c0e0ab70583d6fa985edc66deba1d52ab1f076"
+    },
+    {
+      "image": "door-90-crew-1-025.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 1,
+      "door": 0.25,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "3ad1eaf10213f7890db1d27669b2576ea1b5e7be871b70df12c85bb846850f94"
+    },
+    {
+      "image": "door-90-crew-1-050.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 1,
+      "door": 0.5,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "725026656140056f59e74cbde0c626ea7559eb838fe07320f18e0dc5dcf28f5e"
+    },
+    {
+      "image": "door-90-crew-1-075.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 1,
+      "door": 0.75,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "e0e227ca4d5c668f3a7e45600c61c015e70990fe449b86e404245adce5f34786"
+    },
+    {
+      "image": "door-90-crew-1-100.jpg",
+      "heading": 90,
+      "pitch": -8,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "8ff604a52a61b961512c07b6c4cf220c0c2e1dbc0d7b3144fd3874f6c63d1649"
+    }
+  ]
+}

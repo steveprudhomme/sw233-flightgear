@@ -1,0 +1,147 @@
+{
+  "mesh_sha256": "26c33c6fbd8f984c6050d6955b3279bc3b0a1f2b2277be17a2b2ab8477adfa35",
+  "center": [
+    1.84,
+    0.455,
+    0.22599
+  ],
+  "axis": [
+    0,
+    -0.02551,
+    0.43
+  ],
+  "step_deg": 5,
+  "canopy_degrees": 50.0,
+  "trial_maximum_deg": 90,
+  "rows": [
+    {
+      "angle_deg": 0,
+      "contacts": [],
+      "minimum_right_y_m": 0.41855
+    },
+    {
+      "angle_deg": 5,
+      "contacts": [],
+      "minimum_right_y_m": 0.437673330133635
+    },
+    {
+      "angle_deg": 10,
+      "contacts": [],
+      "minimum_right_y_m": 0.43901209036700034
+    },
+    {
+      "angle_deg": 15,
+      "contacts": [],
+      "minimum_right_y_m": 0.4404760919263547
+    },
+    {
+      "angle_deg": 20,
+      "contacts": [],
+      "minimum_right_y_m": 0.44090143805479504
+    },
+    {
+      "angle_deg": 25,
+      "contacts": [],
+      "minimum_right_y_m": 0.44140045426121566
+    },
+    {
+      "angle_deg": 30,
+      "contacts": [],
+      "minimum_right_y_m": 0.44200257084586236
+    },
+    {
+      "angle_deg": 35,
+      "contacts": [],
+      "minimum_right_y_m": 0.442703205337958
+    },
+    {
+      "angle_deg": 40,
+      "contacts": [],
+      "minimum_right_y_m": 0.4433137222445322
+    },
+    {
+      "angle_deg": 45,
+      "contacts": [],
+      "minimum_right_y_m": 0.4440085983577475
+    },
+    {
+      "angle_deg": 50,
+      "contacts": [],
+      "minimum_right_y_m": 0.4447868078867615
+    },
+    {
+      "angle_deg": 55,
+      "contacts": [],
+      "minimum_right_y_m": 0.44564242818716276
+    },
+    {
+      "angle_deg": 60,
+      "contacts": [],
+      "minimum_right_y_m": 0.4465689474718275
+    },
+    {
+      "angle_deg": 65,
+      "contacts": [],
+      "minimum_right_y_m": 0.4475593143695518
+    },
+    {
+      "angle_deg": 70,
+      "contacts": [],
+      "minimum_right_y_m": 0.44852295808323633
+    },
+    {
+      "angle_deg": 75,
+      "contacts": [],
+      "minimum_right_y_m": 0.44934015909541475
+    },
+    {
+      "angle_deg": 80,
+      "contacts": [],
+      "minimum_right_y_m": 0.44923688455688715
+    },
+    {
+      "angle_deg": 85,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491747661769601
+    },
+    {
+      "angle_deg": 90,
+      "contacts": [],
+      "minimum_right_y_m": 0.4491542767140131
+    }
+  ],
+  "moving": [
+    "porte-peau",
+    "vitrage-droit",
+    "contour-porte1",
+    "cadre-porte",
+    "doublure-porte",
+    "vis-porte",
+    "charnieres-porte-mobiles",
+    "poignee-porte"
+  ],
+  "obstacles": [
+    "aile1",
+    "aile-1",
+    "hauban1",
+    "dossier-arriere-moule",
+    "sieges",
+    "pare-brise",
+    "cadre-mobile",
+    "arceaux",
+    "habillage-racine1",
+    "longerons-verriere",
+    "joint-mobile",
+    "vis-mobiles",
+    "poignee-verriere",
+    "fuselage",
+    "raccord-vitre-droit",
+    "charnieres-porte-fixes"
+  ],
+  "tolerance_m": 2e-05,
+  "limitations": [
+    "Estimated axis and trial travel, not manufacturer dimensions.",
+    "Discrete poses; coplanar contact and continuous sweep not certified.",
+    "Occupant clearance requires their separate exported mesh."
+  ]
+}
