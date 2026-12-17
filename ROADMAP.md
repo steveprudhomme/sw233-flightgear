@@ -1244,3 +1244,15 @@ Initial state: no moving ailerons in the mesh; current symmetric outputs of ±0.
 Quota après alpha.17 : 78 % hebdomadaires restants. / Quota after alpha.17: 78% weekly remaining.
 
 VIS-78A : [relevés FR](docs/construction/54-releves-ailerons.md) / [EN survey](docs/en/construction/54-releves-ailerons.md). Sept réponses initiales JSBSim archivées ; aucune modification du modèle. / Seven initial JSBSim responses archived; no model change.
+
+### VIS-78B — Construire les éléments mobiles / Build moving assemblies
+
+- [ ] Utiliser J48/J49 pour séparer les éléments intérieur et extérieur ; vérifier le joint sur J2. / Use J48/J49 to separate inboard and outboard assemblies; check the joint on J2.
+- [ ] Placer les axes près du bord avant inférieur montré par J49 ; documenter les dégagements estimés. / Place axes near the lower leading edge shown by J49; document estimated clearances.
+- [ ] Construire des volumes fermés et retirer la peau fixe correspondante, sans modifier le contour extérieur au neutre. / Build closed volumes and remove the corresponding fixed skin, without changing the neutral outer outline.
+- [ ] Vérifier les quatre objets, leur symétrie et les courses A2 ; synchroniser commandes, textures et animation. / Check four objects, symmetry and A2 travel; synchronize controls, textures and animation.
+- [ ] Mesurer les dégagements et comparer avant/après dans les mêmes vues, puis dans FlightGear. / Measure clearances and compare before/after in the same views, then in FlightGear.
+- [ ] Publier alpha.18 après documentation FR/EN, reconstruction du tutoriel, contrôles et fermeture de FlightGear. / Publish alpha.18 after FR/EN documentation, workbook rebuild, checks and FlightGear shutdown.
+
+La largeur des jeux n’est pas cotée dans les planches examinées. La position du joint sur J2 doit rester distincte d’une mesure de jeu.
+Gap widths are not dimensioned in the examined drawings. The J2 joint location must remain distinct from a gap measurement.
