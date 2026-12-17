@@ -1294,3 +1294,6 @@ A preliminary exported-vertex probe finds moving-frame, seal and fastener points
 
 VIS-79A est intégré par la proposition nº 14, révision `dc658d1`. Quota vérifié : 71 % hebdomadaires restants.
 VIS-79A is merged through pull request 14, revision `dc658d1`. Checked quota: 71% weekly remaining.
+
+VIS-79B.1, diagnostic : [atelier 57 FR](docs/construction/57-contacts-verriere.md) / [EN workshop 57](docs/en/construction/57-contacts-verriere.md). Les 137 positions confirment des sommets intérieurs jusqu’à 10 % et des traversées de faces jusqu’à 12 %. Neuf cas géométriques connus réussissent. Les contacts coplanaires et le mouvement continu restent hors certification. Correction, superpositions et nouveaux essais FlightGear restent ouverts ; alpha.18 inchangée.
+VIS-79B.1 diagnosis: 137 positions confirm interior vertices through 10% and face crossings through 12%. Nine known geometry cases pass. Coplanar contacts and continuous motion remain uncertified. Correction, overlays and new FlightGear tests remain open; alpha.18 unchanged.

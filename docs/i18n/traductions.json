@@ -195,6 +195,11 @@
       "source": "docs/construction/56-releves-verriere.md",
       "translation": "docs/en/construction/56-releves-verriere.md",
       "source_sha256": "7909b896c39273adcb1b8dc8c6c98bb9944bca14654070b4a1a70068711373ec"
+    },
+    {
+      "source": "docs/construction/57-contacts-verriere.md",
+      "translation": "docs/en/construction/57-contacts-verriere.md",
+      "source_sha256": "d53c08d1c2e1e469c2b007f4930545bbe203024e58508b53faa5875ffe219327"
     }
   ]
 }
