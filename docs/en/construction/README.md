@@ -134,3 +134,6 @@ Each task states its goal, actions, images and expected result.
 - [55 — Build the moving ailerons](55-ailerons-mobiles.md)
 
 [56 — Canopy survey and five positions](56-releves-verriere.md).
+
+- [57 — Locate frame contacts](57-contacts-verriere.md)
+- [58 — Clear the moving frame](58-degagement-cadre.md)

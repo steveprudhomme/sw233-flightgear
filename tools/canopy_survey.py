@@ -19,7 +19,7 @@ DRAWING_ANCHORS = ((280, 1468), (973, 1468))
 ANCHOR_STATIONS = (.95, 1.84)
 
 
-def survey(output):
+def survey(output, include_frame=False):
     """FR : Publier une comparaison de proportions et les bornes du modèle.
     EN: Publish a proportion comparison and model extents.
     """
@@ -50,6 +50,11 @@ def survey(output):
     line.putalpha(edge)
     overlay = Image.alpha_composite(overlay, line).convert('RGB')
     pen = ImageDraw.Draw(overlay)
+    if include_frame:
+        # FR : Ajouter le cadre mobile en brun ; garder le même calage du vitrage.
+        # EN: Add the moving frame in brown; retain the same glazing alignment.
+        for _, face in objects['cadre-mobile']:
+            pen.polygon([project(p, factor, shift) for p in face], fill=(160, 75, 10))
     for x, y in DRAWING_ANCHORS:
         pen.ellipse((x-5, y-5, x+5, y+5), outline=(170, 0, 40), width=2)
     crop = (180, 980, 1140, 1510)
@@ -59,12 +64,16 @@ def survey(output):
         pen = ImageDraw.Draw(sheet)
         title = 'E15 : proportions, pas dimensions' if fr else 'E15: proportions, not dimensions'
         pen.text((30, 15), title, font=font(26), fill='black')
-        for i, (canvas, label) in enumerate(((base, 'E15'), (overlay, 'E15 + alpha.18'))):
+        version = (ROOT/'VERSION').read_text().strip()
+        for i, (canvas, label) in enumerate(((base, 'E15'), (overlay, 'E15 + '+version))):
             y = 60+i*565
             pen.text((30, y), label, font=font(20), fill='black')
             sheet.paste(canvas.crop(crop), (30, y+28))
         note = ('Bleu : vitrage mobile. Rouge : deux coins utilisés pour le calage.' if fr else
                 'Blue: moving glazing. Red: two corners used for alignment.')
+        if include_frame:
+            note = ('Bleu : vitrage. Brun : cadre mobile. Rouge : repères de calage.' if fr else
+                    'Blue: glazing. Brown: moving frame. Red: alignment anchors.')
         pen.text((30, 1190), note, font=font(17), fill='black')
         sheet.save(output/f'e15-canopy-{lang}.png')
     names = ('pare-brise', 'verriere', 'vitrage-gauche', 'vitrage-droit',
@@ -72,7 +81,7 @@ def survey(output):
     extents = {name: bounds(objects[name]) for name in names}
     crown = max(points, key=lambda p: p[2])
     report = dict(
-        version=(ROOT/'VERSION').read_text().strip(),
+        version=(ROOT/'VERSION').read_text().strip(), moving_frame_included=include_frame,
         mesh_sha256=hashlib.sha256(mesh.read_bytes()).hexdigest(),
         scan_sha256=hashlib.sha256(scan.read_bytes()).hexdigest(),
         printed_page='E15', pdf_page=149,
@@ -95,5 +104,6 @@ def survey(output):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--frame', action='store_true')
     args = parser.parse_args()
-    print(json.dumps(survey(args.output), indent=2))
+    print(json.dumps(survey(args.output, args.frame), indent=2))

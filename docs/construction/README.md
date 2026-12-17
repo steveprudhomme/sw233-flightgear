@@ -123,3 +123,6 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [55 — Construire les ailerons mobiles](55-ailerons-mobiles.md)
 
 [56 — Relevés de verrière et cinq positions](56-releves-verriere.md).
+
+- [57 — Localiser les contacts du cadre](57-contacts-verriere.md)
+- [58 — Dégager le cadre mobile](58-degagement-cadre.md)
