@@ -74,7 +74,7 @@ class PackageTests(unittest.TestCase):
                 self.assertEqual({p.text for p in animation.findall("condition/and/not/property")},
                                  {"/sim/sw233/visuals/livery", "/sim/sw233/visuals/uv-grid"})
                 self.assertEqual({n.text for n in animation.findall("object-name")}, {
-                    "fuselage", "aile-1", "aile1", "aerofrein-1", "aerofrein1",
+                    "fuselage", "porte-peau", "aile-1", "aile1", "aerofrein-1", "aerofrein1",
                     "empennage-1", "empennage1", "profondeur-1", "profondeur1", "derive",
                     "gouvernail-direction", "aerofrein-bas-1", "aerofrein-bas1",
                     "aileron-inner-1", "aileron-outer-1", "aileron-inner1", "aileron-outer1"})

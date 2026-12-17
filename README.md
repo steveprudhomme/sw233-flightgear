@@ -31,7 +31,7 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.21** : [contour triangulaire de porte droite](docs/construction/61-contour-porte.md).
+Le dernier candidat contrôlé est **0.1.0-alpha.22** : [contour triangulaire de porte droite](docs/construction/61-contour-porte.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
@@ -192,3 +192,5 @@ Le projet utilise [SemVer](VERSIONING.md) et [GPL-3.0-only](LICENSE.md).
 Les ressources historiques FlightGear et JSBSim ne sont pas redistribuées ni relicenciées ici.
 Les versions diffusées sous MIT conservent leur [notice historique](LICENSES/MIT-historical.txt).
 Les fichiers produits avec une assistance IA demandent aussi une revue humaine, notamment aéronautique.
+
+[Séparation du panneau de porte](docs/construction/62-peau-porte.md).

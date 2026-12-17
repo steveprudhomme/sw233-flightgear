@@ -1360,9 +1360,12 @@ Alpha.21 published at revision `4ef01bd`. Four GitHub checks, 64 package files a
 Le contour alpha.21 et les planches E4/E7 servent de références. Ce lot prépare une pièce distincte ; il ne fixe pas encore sa course.
 The alpha.21 outline and plates E4/E7 supply references. This stage prepares a separate part; it does not establish its travel.
 
-- [ ] Découper les faces du flanc droit suivant le triangle existant. Conserver leur surface, leurs positions et leurs raccords. / Split right-side faces along the existing triangle. Preserve surface, positions and seams.
-- [ ] Créer un groupe distinct pour la peau inférieure. Ne laisser aucune copie fixe sous ce panneau. / Create a separate lower-skin group. Leave no fixed copy under this panel.
-- [ ] Transférer la peinture et la grille de contrôle avec les mêmes coordonnées de texture. Vérifier la couverture et la sélection des couches. / Transfer paint and inspection grid with identical texture coordinates. Check coverage and layer selection.
-- [ ] Vérifier absence de trous, doubles faces et perte de surface. Comparer les silhouettes avant/après par superposition. / Check for holes, duplicate faces and surface loss. Compare before/after silhouette overlays.
-- [ ] Vérifier les modes brut, peint et quadrillé dans FlightGear, puis fermer la séance. Garder porte et vitrage fermés. / Check plain, painted and grid modes in FlightGear, then close the session. Keep door and glazing closed.
+- [x] Découper les faces du flanc droit suivant le triangle existant. Conserver leur surface, leurs positions et leurs raccords. / Split right-side faces along the existing triangle. Preserve surface, positions and seams.
+- [x] Créer un groupe distinct pour la peau inférieure. Ne laisser aucune copie fixe sous ce panneau. / Create a separate lower-skin group. Leave no fixed copy under this panel.
+- [x] Transférer la peinture et la grille de contrôle avec les mêmes coordonnées de texture. Vérifier la couverture et la sélection des couches. / Transfer paint and inspection grid with identical texture coordinates. Check coverage and layer selection.
+- [x] Vérifier absence de trous, doubles faces et perte de surface. Comparer les silhouettes avant/après par superposition. / Check for holes, duplicate faces and surface loss. Compare before/after silhouette overlays.
+- [x] Vérifier les modes brut, peint et quadrillé dans FlightGear, puis fermer la séance. Garder porte et vitrage fermés. / Check plain, painted and grid modes in FlightGear, then close the session. Keep door and glazing closed.
 - [ ] Synchroniser les recettes et documenter FR/EN avec images. Publier alpha.22 après tests et contrôle du paquet. / Synchronize recipes and document FR/EN with images. Publish alpha.22 after tests and package checks.
+
+VIS-49C.1 : panneau distinct de 17 faces, 113 groupes inchangés. 164 tests réussis, tutoriel reconstruit, douze captures natives et séance fermée. Atelier 62 FR/EN ; publication alpha.22 en attente de CI.
+VIS-49C.1: separate 17-face panel, 113 groups unchanged. 164 passing tests, workbook rebuilt, twelve native captures and session closed. FR/EN workshop 62; alpha.22 publication awaits CI.

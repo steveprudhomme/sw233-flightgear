@@ -26,6 +26,7 @@
   <animation>
     <type>select</type>
     <object-name>fuselage</object-name>
+    <object-name>porte-peau</object-name>
     <object-name>aile-1</object-name>
     <object-name>aile1</object-name>
     <object-name>aileron-inner-1</object-name>

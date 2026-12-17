@@ -344,6 +344,79 @@ def right_shell_y(rings, x, z):
     raise ValueError('Point outside right shell / Point hors du flanc droit')
 
 
+def split_door_skin(rings, front, rear):
+    """FR : Partitionner le flanc sans déplacer sa surface triangulée.
+    EN: Partition the side without moving its triangulated surface.
+    """
+    tip_z = front[2] - 0.430
+
+    def clip(face, distance, positive):
+        result = []
+        for a, b in zip(face, face[1:] + face[:1]):
+            da, db = distance(a), distance(b)
+            ina, inb = da >= -1e-12, db >= -1e-12
+            if not positive:
+                ina, inb = da <= 1e-12, db <= 1e-12
+            if ina:
+                result.append(a)
+            if ina != inb:
+                t = da / (da-db)
+                result.append(tuple(a[i]+t*(b[i]-a[i]) for i in range(3)))
+        # FR : Retirer les sommets répétés et les résidus sans surface.
+        # EN: Remove repeated vertices and zero-area remnants.
+        clean = []
+        for p in result:
+            if not clean or sum((p[i]-clean[-1][i])**2 for i in range(3)) > 1e-20:
+                clean.append(p)
+        if len(clean) > 1 and sum((clean[0][i]-clean[-1][i])**2 for i in range(3)) < 1e-20:
+            clean.pop()
+        area = abs(sum(a[0]*b[2]-b[0]*a[2] for a, b in zip(clean, clean[1:]+clean[:1])))
+        return clean if len(clean) >= 3 and area > 1e-12 else []
+
+    planes = (lambda p: p[0]-front[0], lambda p: rear[0]-p[0],
+              lambda p: p[2]-tip_z-(rear[2]-tip_z)*(p[0]-front[0])/(rear[0]-front[0]))
+    panels = []
+    for a, b in zip(rings, rings[1:]):
+        face = [a[-2], a[-1], b[-1], b[-2]]
+        pieces = []
+        if b[-1][0] <= front[0]+1e-10 or a[-1][0] >= rear[0]-1e-10:
+            pieces.append(('fuselage', face))
+        else:
+            for ids in ((0, 1, 2), (0, 2, 3)):
+                inside = [face[i] for i in ids]
+                for plane in planes:
+                    outside = clip(inside, plane, False)
+                    if outside:
+                        pieces.append(('fuselage', outside))
+                    inside = clip(inside, plane, True)
+                    if not inside:
+                        break
+                if inside:
+                    pieces.append(('porte-peau', inside))
+        panels.append(pieces)
+    # FR : Partager chaque nouveau sommet avec la face voisine, sans jonction en T.
+    # EN: Share each new vertex with the adjacent face, avoiding T-junctions.
+    points = set(p for pieces in panels for _, face in pieces for p in face)
+    result = []
+    for pieces in panels:
+        joined = []
+        for name, face in pieces:
+            boundary = []
+            for a, b in zip(face, face[1:]+face[:1]):
+                delta = tuple(b[i]-a[i] for i in range(3))
+                length2 = sum(v*v for v in delta)
+                edge = [(0, a)]
+                for p in points:
+                    t = sum((p[i]-a[i])*delta[i] for i in range(3))/length2
+                    residual = sum((p[i]-a[i]-t*delta[i])**2 for i in range(3))
+                    if 1e-9 < t < 1-1e-9 and residual < 1e-18:
+                        edge.append((t, p))
+                boundary.extend(p for _, p in sorted(edge))
+            joined.append((name, boundary))
+        result.append(joined)
+    return result
+
+
 def build_enclosure(poly, rod):
     knots = sorted({r[0] for rows in (HULL, NOSE, CANOPY, FAIRING) for r in rows}
                    | {p[0] for p in ROOT_TOP})
@@ -464,10 +537,18 @@ def build_enclosure(poly, rod):
             shift = 0.025 * t * t * (3 - 2 * t)
             upper[k] = [(x - shift * sin(i * pi / DIVISIONS), y, z)
                         for i, (x, y, z) in enumerate(upper[k])]
+    front_id = min(range(len(xs)), key=lambda k: abs(xs[k] - ROOT_X))
+    rear_id = min(range(len(xs)), key=lambda k: abs(xs[k] - CABIN_END))
+    front, rear = lower[front_id][-1], lower[rear_id][-1]
+    door_skin = split_door_skin(lower, front, rear)
     rod("poignee-nez", 9, (0, 0, -0.02), (0.20, 0, -0.02), 0.012)
     for k, (a, b) in enumerate(zip(lower, lower[1:])):
         for j in range(len(a) - 1):
-            poly("fuselage", 0, a[j], a[j + 1], b[j + 1], b[j])
+            if j == len(a)-2:
+                for name, face in door_skin[k]:
+                    poly(name, 0, *face)
+            else:
+                poly("fuselage", 0, a[j], a[j + 1], b[j + 1], b[j])
         front = xs[k + 1] <= CABIN_START
         cabin = xs[k] >= CABIN_START and xs[k + 1] <= CABIN_END
         a, b = upper[k], upper[k + 1]

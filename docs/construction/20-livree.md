@@ -227,6 +227,7 @@ def paint(side):
 # All dimensions below belong to THIS MODEL, not a measurement of real C-FYLP.
 SURFACES = (
     "fuselage",
+    "porte-peau",
     "aile-1",
     "aile1",
     "aileron-inner-1",
@@ -328,7 +329,7 @@ def audit_coverage(path, surfaces):
             if surface["source"] == source
             for face in surface["polygons"]
         ]
-        multiplier = 1 if source == "fuselage" or source.startswith("aile") else 2
+        multiplier = 1 if source in ("fuselage", "porte-peau") or source.startswith("aile") else 2
         expected = Counter(canonical_face(face) for face in original)
         expected = Counter({face: count * multiplier for face, count in expected.items()})
         if Counter(canonical_face(face) for face in generated) != expected:
@@ -365,7 +366,7 @@ def build_surfaces(path):
 
     for source in SURFACES:
         faces = read_object(path, source)
-        if source == "fuselage":
+        if source in ("fuselage", "porte-peau"):
             shifted = shifted_vertices(faces)
             groups = {"left": [], "right": [], "seam": []}
             for face in faces:
@@ -467,7 +468,8 @@ def model_text(surfaces):
             for face in polygons:
                 flags = (
                     "0x30"
-                    if surface["source"] == "fuselage" or surface["source"].startswith("aile")
+                    if (surface["source"] in ("fuselage", "porte-peau")
+                        or surface["source"].startswith("aile"))
                     else "0x10"
                 )
                 lines += [f"SURF {flags}", "mat 0", f"refs {len(face)}"]

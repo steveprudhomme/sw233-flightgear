@@ -1,0 +1,17 @@
+{
+  "before_sha256": "c4afe99399e0daf575e3254a97ae1f59f36e84729d0b3facb8fbe82d070fc8e8",
+  "after_sha256": "2c841558279462dd640f4e7f06abc3849ad137b036a79289e80a9a5d65d81a09",
+  "unchanged_groups": 113,
+  "changed": [
+    "fuselage"
+  ],
+  "added": [
+    "porte-peau"
+  ],
+  "before_shell_area_m2": 12.453101046048225,
+  "after_combined_area_m2": 12.453100748275082,
+  "area_difference_m2": -2.9777314303203184e-07,
+  "panel_faces": 17,
+  "panel_area_m2": 0.139986986962868,
+  "method": "Triangle-fan area on exported five-decimal coordinates; no manufacturer area claim."
+}

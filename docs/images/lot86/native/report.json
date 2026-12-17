@@ -1,0 +1,152 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "door-90-plain-000.jpg",
+      "heading": 90,
+      "mode": "plain",
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "81f176f7696dfc2ad42969a542cbe50e691e5f584fab631a04770578996a61ad"
+    },
+    {
+      "image": "door-90-plain-100.jpg",
+      "heading": 90,
+      "mode": "plain",
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "d7835080b949d065ea3dd8ca5e8224e0f3a3d15e34f433666351a1631fba4b81"
+    },
+    {
+      "image": "door-90-paint-000.jpg",
+      "heading": 90,
+      "mode": "paint",
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "52631aba52436e55979edfa362a906beada3790727d5a92dda3698f978d3f5e9"
+    },
+    {
+      "image": "door-90-paint-100.jpg",
+      "heading": 90,
+      "mode": "paint",
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "d12d338d8eca90dec58bcd7455251b7ec6eaef298d76ae878304dda2927f4579"
+    },
+    {
+      "image": "door-90-grid-000.jpg",
+      "heading": 90,
+      "mode": "grid",
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "042ce068449e55c013b6f0f00d4809190eb85577489ac2b5fd63eb81aff87881"
+    },
+    {
+      "image": "door-90-grid-100.jpg",
+      "heading": 90,
+      "mode": "grid",
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "bd22fc02f3901a3a67bfa47827d49d99957218b440b86a4e16beec5205bdc2f8"
+    },
+    {
+      "image": "door-270-plain-000.jpg",
+      "heading": 270,
+      "mode": "plain",
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "4bc8def35a46b73d13c5287b48bcbdc32a6ddca5174e29a9e7f8696a2c1871d8"
+    },
+    {
+      "image": "door-270-plain-100.jpg",
+      "heading": 270,
+      "mode": "plain",
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "e6ec7de429e4a50f237e86622cdf351169c69de08d4a2b949b985229cb4b3009"
+    },
+    {
+      "image": "door-270-paint-000.jpg",
+      "heading": 270,
+      "mode": "paint",
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "53d2dc7586f43f27dc3b81df173fa0a46d801845e7b0c6eb5f91ba7ed2d88450"
+    },
+    {
+      "image": "door-270-paint-100.jpg",
+      "heading": 270,
+      "mode": "paint",
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "4ec03a4152454bc8f9ce78b1e8df7fcffceee8ea5df5fa336baae917a198b174"
+    },
+    {
+      "image": "door-270-grid-000.jpg",
+      "heading": 270,
+      "mode": "grid",
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "92f7e3bb9a58bb27dcf9034588eb855e90a533b0f880ef40b72db2b45a5e2ca1"
+    },
+    {
+      "image": "door-270-grid-100.jpg",
+      "heading": 270,
+      "mode": "grid",
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "9a05d7c2b401c63ec0d8ff6c8e7f080b713a19fd971fb7f89280bce65843db93"
+    }
+  ],
+  "version": "0.1.0-alpha.22",
+  "process_closed": true,
+  "mesh_sha256": "2c841558279462dd640f4e7f06abc3849ad137b036a79289e80a9a5d65d81a09"
+}

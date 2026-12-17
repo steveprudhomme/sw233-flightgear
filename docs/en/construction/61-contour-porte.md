@@ -59,7 +59,7 @@ Requirements: Python and development dependencies. From the repository root:
 1. Check projection and door layout.
 
 ```powershell
-python -m unittest tests.test_rear_door -v
+python -m unittest discover -s tests -p test_rear_door.py -v
 ```
 
 2. Rebuild the workbook in a new folder.
@@ -68,7 +68,7 @@ python -m unittest tests.test_rear_door -v
 python -m tools.check_workbook build/door-outline-workbook
 ```
 
-The first check must pass two tests. The second must report a rebuild identical to the delivered sources.
+Since alpha.22, the first check must pass four tests. The second must report a rebuild identical to the delivered sources.
 
 ## Remaining work
 

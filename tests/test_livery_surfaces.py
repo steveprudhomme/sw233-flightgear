@@ -42,7 +42,7 @@ class LiverySurfacesTests(unittest.TestCase):
 
     def test_all_requested_surfaces_and_layers_exist(self):
         self.assertEqual({s["source"] for s in self.surfaces}, set(SURFACES))
-        self.assertEqual(self.report["objects"], 82)
+        self.assertEqual(self.report["objects"], 84)
         text = (self.models / "livery.ac").read_text()
         names = [line[6:-1] for line in text.splitlines() if line.startswith('name "')]
         self.assertEqual(len(names), len(set(names)))
@@ -151,12 +151,12 @@ class LiverySurfacesTests(unittest.TestCase):
             if line.startswith('name "'):
                 name = line[6:-1]
             elif line.startswith("SURF "):
-                closed = "-fuselage-" in name or "-aile" in name
+                closed = "-fuselage-" in name or "-porte-peau-" in name or "-aile" in name
                 self.assertEqual(line, "SURF 0x30" if closed else "SURF 0x10", name)
         # Single-sheet pieces have two exact coplanar opposite faces. Only one
         # can face a given camera, because each uses single-sided rendering.
         for source in SURFACES:
-            if source == "fuselage" or source.startswith("aile"):
+            if source in ("fuselage", "porte-peau") or source.startswith("aile"):
                 continue
             pair = [s for s in self.surfaces if s["source"] == source]
             for a, b in zip(pair[0]["polygons"], pair[1]["polygons"]):

@@ -1,5 +1,14 @@
 # Historique
 
+## 0.1.0-alpha.22
+
+- FR : Séparer la peau triangulaire de porte sans changer la silhouette fermée ; conserver peinture et grille.
+- EN: Separate the triangular door skin without changing the closed silhouette; retain paint and grid.
+- FR : Vérifier les raccords, 113 autres groupes inchangés et douze vues FlightGear. La porte reste fixe.
+- EN: Check seams, 113 unchanged groups and twelve FlightGear views. The door remains fixed.
+- FR : Ajouter deux tests et l’atelier 62 bilingue ; corriger la commande de test de l’atelier 61.
+- EN: Add two tests and bilingual workshop 62; correct the test command in workshop 61.
+
 ## 0.1.0-alpha.21
 
 - FR : Remplacer le U de la porte droite par un triangle posé sur la coque ; retirer le faux contour gauche.
