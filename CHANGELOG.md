@@ -1,5 +1,12 @@
 # Historique
 
+## 0.1.0-alpha.15
+
+- FR : Reculer l’empennage horizontal de 0,174 m avec sa charnière et ses textures ; conserver surfaces et envergure A2.
+- EN: Move the horizontal tail aft by 0.174 m with its hinge and textures; retain A2 areas and span.
+- FR : Superpositions A1/A12 et essais FlightGear ; définition constructeur des extrémités de longueur encore incertaine.
+- EN: A1/A12 overlays and FlightGear checks; manufacturer length endpoint definition remains uncertain.
+
 ## 0.1.0-alpha.14
 
 - FR : Restaurer la peinture bleue des deux gouvernes de profondeur ; stabilisateur fixe jaune, géométrie et charnières inchangées.

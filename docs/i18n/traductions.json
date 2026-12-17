@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "f36d75dde9c7e58abebfce3d645f94d72d12756daa7fbbfdf3b754a5f44647b3"
+      "source_sha256": "48cc43c3ab5fc07a375311e5a64e2bb6bdb429bcaeb089d646afe8891ba8325c"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -165,6 +165,11 @@
       "source": "docs/construction/50-reperes-contours.md",
       "translation": "docs/en/construction/50-reperes-contours.md",
       "source_sha256": "f727fbbce6dd844ac4f6e87b5749ae259f1e979ce9f10226d65304d2e98831ca"
+    },
+    {
+      "source": "docs/construction/51-position-empennage.md",
+      "translation": "docs/en/construction/51-position-empennage.md",
+      "source_sha256": "f97d0374b4aae79e4fa5cafbc6b3ff94f10ff431dfa16765794f948c85cb45d3"
     }
   ]
 }
