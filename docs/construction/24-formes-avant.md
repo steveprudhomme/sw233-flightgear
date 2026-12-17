@@ -610,7 +610,15 @@ def build_enclosure(poly, rod):
     poly("fuselage", 0, *(lower[-1] + upper[-1][1:-1]))
     cabin_ids = [i for i, x in enumerate(xs) if CABIN_START <= x <= CABIN_END]
 
+    def inset_trim(p):
+        # FR : Jeu estimé du cadre arrière ; ce déplacement ne modifie pas l'aile.
+        # EN: Estimated rear-frame clearance; this displacement does not change the wing.
+        blend = max(0, min(1, (p[0] - 1.60) / 0.24))
+        return (p[0] - 0.020 * blend, p[1], p[2])
+
     def trim(name, a, b, radius, moving=False):
+        if moving:
+            a, b = inset_trim(a), inset_trim(b)
         # Rubber bead behind the blue metal frame; offsets are model estimates.
         def back(p):
             return (p[0] - 0.016, p[1], p[2])
@@ -626,6 +634,8 @@ def build_enclosure(poly, rod):
         for a, b in zip(upper[k], upper[k][1:]):
             trim("arceaux", a, b, 0.014, x <= ROOT_X)
         for p in upper[k][::4]:
+            if x <= ROOT_X:
+                p = inset_trim(p)
             rod(
                 "vis-mobiles" if x <= ROOT_X else "fixations-cadres",
                 9,

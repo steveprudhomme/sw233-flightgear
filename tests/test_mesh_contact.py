@@ -2,6 +2,7 @@
 EN: Known geometry cases, independent of the glider.
 """
 import unittest
+from pathlib import Path
 
 import numpy as np
 
@@ -55,3 +56,15 @@ class ContactTests(unittest.TestCase):
         first = np.array(((0., 0, 0), (2, 0, 0), (0, 2, 0)))
         assert crossing(first, first+np.array((0, 0, 1))) is None
         assert crossing(first, first) is None
+
+    def test_exported_canopy_clears_wings_at_sampled_positions(self):
+        from tools.canopy_contact import audit
+
+        root = Path(__file__).resolve().parents[1]
+        report = audit(root/'src/SW233/Models/sw233.ac',
+                       root/'src/SW233/Models/sw233-model.xml', check_faces=True)
+        self.assertEqual(len(report['rows']), 137)
+        for row in report['rows']:
+            with self.subTest(percent=row['percent']):
+                self.assertEqual(row['hits'], [])
+                self.assertEqual(row['proper_face_crossings'], [])

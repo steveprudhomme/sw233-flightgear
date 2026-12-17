@@ -1,0 +1,156 @@
+{
+  "version": "0.1.0-alpha.19",
+  "moving_frame_included": true,
+  "mesh_sha256": "c240b55db7c71ba9a951f62154d516ef13390b7c1c2daa97a5d33c1969404a52",
+  "scan_sha256": "fcd2bcd3e0c458cb4c3574a91ecb4e1570c6d9f2dc20d80c135240918bb4ff2e",
+  "printed_page": "E15",
+  "pdf_page": 149,
+  "model_anchors_x_minus_z": [
+    [
+      0.95,
+      -0.28
+    ],
+    [
+      1.84,
+      -0.22599
+    ]
+  ],
+  "graphic_anchors_px": [
+    [
+      280,
+      1468
+    ],
+    [
+      973,
+      1468
+    ]
+  ],
+  "scale_px_per_model_m": 777.2218565428116,
+  "rotation_deg": -3.4727580286916275,
+  "bounds_xyz_m": {
+    "pare-brise": [
+      [
+        0.95,
+        1.99
+      ],
+      [
+        -0.44081,
+        0.44081
+      ],
+      [
+        0.22599,
+        0.81493
+      ]
+    ],
+    "verriere": [
+      [
+        1.99,
+        2.49
+      ],
+      [
+        -0.44081,
+        0.44081
+      ],
+      [
+        0.74,
+        0.85755
+      ]
+    ],
+    "vitrage-gauche": [
+      [
+        1.84,
+        2.49
+      ],
+      [
+        -0.44081,
+        -0.41961
+      ],
+      [
+        0.2051,
+        0.79723
+      ]
+    ],
+    "vitrage-droit": [
+      [
+        1.84,
+        2.49
+      ],
+      [
+        0.41961,
+        0.44081
+      ],
+      [
+        0.2051,
+        0.79723
+      ]
+    ],
+    "dossier-arriere-moule": [
+      [
+        2.42,
+        2.48554
+      ],
+      [
+        -0.33,
+        0.33
+      ],
+      [
+        -0.19,
+        0.81953
+      ]
+    ],
+    "sieges": [
+      [
+        1.52,
+        2.37
+      ],
+      [
+        -0.27,
+        0.27
+      ],
+      [
+        -0.22,
+        0.13
+      ]
+    ],
+    "hauban-1": [
+      [
+        2.32203,
+        2.53042
+      ],
+      [
+        -3.66241,
+        -0.34759
+      ],
+      [
+        -0.46591,
+        0.74435
+      ]
+    ],
+    "hauban1": [
+      [
+        2.32203,
+        2.53042
+      ],
+      [
+        0.34759,
+        3.66241
+      ],
+      [
+        -0.46591,
+        0.74435
+      ]
+    ]
+  },
+  "moving_glass_highest_vertex_xyz_m": [
+    1.86429,
+    0.0,
+    0.81493
+  ],
+  "limitations": [
+    "E15 has no external canopy dimensions; scale comes from current model corners.",
+    "This alignment compares shape only and cannot validate absolute length or height.",
+    "E15 outlines include frame and glass; the blue union includes glazing only.",
+    "Illustrated hardware can obscure the glass curve; no automatic error score.",
+    "Static projected geometry; no crew or opening collision validation."
+  ]
+}

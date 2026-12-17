@@ -1,5 +1,14 @@
 # Historique
 
+## 0.1.0-alpha.19
+
+- FR : Avancer progressivement le cadre arrière mobile, son joint et ses vis ; supprimer les contacts détectés avec l’aile.
+- EN: Gradually move the rear moving frame, seal and screws forward; remove detected wing contacts.
+- FR : Vérifier 137 positions, superpositions E15/A12, 50 captures FlightGear et 14 assertions natives. Le déplacement maximal de 20 mm reste estimé.
+- EN: Check 137 positions, E15/A12 overlays, 50 FlightGear captures and 14 native assertions. Maximum 20 mm displacement remains estimated.
+- FR : Conserver ouvertes la silhouette complète, les surfaces coplanaires et la vérification continue du mouvement.
+- EN: Keep the full silhouette, coplanar surfaces and continuous-motion verification open.
+
 ## 0.1.0-alpha.18
 
 - FR : Séparer quatre éléments d’aileron fermés ; animer leurs textures avec les courses A2 de 38° en haut et 18° en bas.

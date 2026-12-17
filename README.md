@@ -31,7 +31,7 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.18** : [ailerons mobiles et contrôles](docs/construction/55-ailerons-mobiles.md).
+Le dernier candidat contrôlé est **0.1.0-alpha.19** : [dégagement du cadre de verrière](docs/construction/58-degagement-cadre.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
