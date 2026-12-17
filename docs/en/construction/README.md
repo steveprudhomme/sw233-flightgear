@@ -137,3 +137,5 @@ Each task states its goal, actions, images and expected result.
 
 - [57 — Locate frame contacts](57-contacts-verriere.md)
 - [58 — Clear the moving frame](58-degagement-cadre.md)
+
+- [59 — Slope the front canopy rim](59-bord-avant-verriere.md)

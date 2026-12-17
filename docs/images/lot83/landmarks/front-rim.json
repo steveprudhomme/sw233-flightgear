@@ -1,0 +1,77 @@
+{
+  "method": "Same two sill anchors before and after; uniform scale and rotation.",
+  "limitation": "Graphic estimates only. Photo perspective is not corrected.",
+  "photo_source": "details-lot-02/verriere-bombe-annote.png",
+  "models": {
+    "before": {
+      "mesh_sha256": "22a6a9ff8c019a7a66fd003203cd10d4153b97a0cc06b1af1c8031bc06237bf0",
+      "common_vertices": 33,
+      "front_crown_xyz_m": [
+        0.95,
+        0.0,
+        0.425
+      ],
+      "observations": {
+        "E15": {
+          "projected_px": [
+            273.17348647488507,
+            1355.5097752758331
+          ],
+          "target_px": [
+            257.0,
+            1354.0
+          ],
+          "distance_px": 16.24380146815416,
+          "reading_margin_px": 8
+        },
+        "photo": {
+          "projected_px": [
+            397.1408287103542,
+            102.25684961645646
+          ],
+          "target_px": [
+            400.0,
+            102.0
+          ],
+          "distance_px": 2.8706849686109317,
+          "reading_margin_px": 3
+        }
+      }
+    },
+    "after": {
+      "mesh_sha256": "8e6b8a5bd9076ab3dc5e53791979f974a28bd417d1cd2ef041362580aaed5b71",
+      "common_vertices": 33,
+      "front_crown_xyz_m": [
+        0.925,
+        0.0,
+        0.425
+      ],
+      "observations": {
+        "E15": {
+          "projected_px": [
+            253.77862014313223,
+            1356.6867603663702
+          ],
+          "target_px": [
+            257.0,
+            1354.0
+          ],
+          "distance_px": 4.1947549926701555,
+          "reading_margin_px": 8
+        },
+        "photo": {
+          "projected_px": [
+            400.71723394889614,
+            102.10871663548303
+          ],
+          "target_px": [
+            400.0,
+            102.0
+          ],
+          "distance_px": 0.7254266636124547,
+          "reading_margin_px": 3
+        }
+      }
+    }
+  }
+}
