@@ -1,0 +1,11 @@
+{
+  "crew_mesh_sha256": "d9447b4c480c9465be480a0436c50b160cf57e22d3f05988c2d8ee899890bbb2",
+  "crew_maximum_y_m": 0.246638,
+  "door_minimum_y_m": 0.41855,
+  "separation_y_m": 0.17191199999999998,
+  "door_mesh_sha256": "26c33c6fbd8f984c6050d6955b3279bc3b0a1f2b2277be17a2b2ab8477adfa35",
+  "poses": 91,
+  "limitations": [
+    "Exported occupant geometry at its fixed model pose only."
+  ]
+}

@@ -81,7 +81,8 @@ def survey(scan, output, mesh=None, label=None):
                       'Exploded part illustration, not an orthographic dimensional drawing.',
                       'Two sill anchors only; other geometry is not fitted independently.',
                       'No opening angle or absolute door width inferred from E4.',
-                      ('Separate lower skin; door remains fixed.' if 'porte-peau' in objects else
+                      ('Separate lower skin; this projection shows the closed pose only.'
+                       if 'porte-peau' in objects else
                        'Current contour is decorative; fuselage is not cut out.')])
     (output/'door-survey.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
     return report

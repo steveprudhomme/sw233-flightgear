@@ -14,6 +14,7 @@
     <object-name>pare-brise</object-name>
     <object-name>verriere</object-name>
     <object-name>vitrage-droit</object-name>
+    <object-name>raccord-vitre-droit</object-name>
     <object-name>vitrage-gauche</object-name>
   </effect>
   <effect>
@@ -417,5 +418,25 @@
     <factor>57.29577951308232</factor>
     <center><x-m>3.110948724028</x-m><y-m>4.114876837520</y-m><z-m>0.616164388361</z-m></center>
     <axis><x>-0.075934529013</x><y>0.995906590267</y><z>0.049030712477</z></axis>
+  </animation>
+  <!-- FR : Axe et course estimés, contrôlés sur le modèle. EN: Estimated axis and travel. -->
+  <animation>
+    <type>rotate</type>
+    <object-name>porte-peau</object-name><object-name>vitrage-droit</object-name>
+    <object-name>contour-porte1</object-name><object-name>cadre-porte</object-name>
+    <object-name>doublure-porte</object-name><object-name>vis-porte</object-name>
+    <object-name>charnieres-porte-mobiles</object-name><object-name>poignee-porte</object-name>
+    <property>/sim/sw233/door/position</property><factor>90</factor>
+    <center><x-m>1.84</x-m><y-m>0.455</y-m><z-m>0.22599</z-m></center>
+    <axis><x>0</x><y>-0.02551</y><z>0.430</z></axis>
+  </animation>
+  <animation>
+    <type>pick</type><object-name>poignee-porte</object-name>
+    <action><button>0</button><repeatable>false</repeatable>
+      <binding><command>nasal</command><script>sw233_door.toggle();</script></binding>
+    </action>
+    <hovered><binding><command>set-tooltip</command>
+      <tooltip-id>sw233-door</tooltip-id><label>Porte / Door</label>
+    </binding></hovered>
   </animation>
 </PropertyList>

@@ -181,6 +181,8 @@ class LiverySurfacesTests(unittest.TestCase):
             sides = ("left", "right") if name == "gouvernail-direction" else ("top", "bottom")
             if name.startswith("aileron"):
                 sides = ("top", "bottom", "tip")
+            if name == "porte-peau":
+                sides = ("right",)
             original = next(
                 a
                 for a in source.findall("animation")

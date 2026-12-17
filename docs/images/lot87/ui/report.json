@@ -1,0 +1,62 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "native_assertions": 15,
+  "frames": [
+    {
+      "image": "door-dialog-fr-0.jpg",
+      "language": "fr",
+      "door": 0,
+      "status": "Ferm\u00e9e et verrouill\u00e9e",
+      "sha256": "515ca8e8a341ca53c076c4ddbfe1c88a803febe2a989e342d2737b3aaf808ab9"
+    },
+    {
+      "image": "door-checklist-fr-0.jpg",
+      "language": "fr",
+      "door": 0,
+      "status": "Ferm\u00e9e et verrouill\u00e9e",
+      "sha256": "c1f61d02de3a45ba520988d285c939bfff1901fc1a1ac2285a5edfb4fbedfbd8"
+    },
+    {
+      "image": "door-dialog-fr-1.jpg",
+      "language": "fr",
+      "door": 1,
+      "status": "Ouverte",
+      "sha256": "aaaeee82e4a1b356db5a1f850745fe5c82352835a99ff3393b52d9a615f3d2bc"
+    },
+    {
+      "image": "door-checklist-fr-1.jpg",
+      "language": "fr",
+      "door": 1,
+      "status": "Ouverte",
+      "sha256": "1fd301810a2f9a843794ff09e5f2b9ff8a132641cc1cfcc95c2a2639e527285e"
+    },
+    {
+      "image": "door-dialog-en-0.jpg",
+      "language": "en",
+      "door": 0,
+      "status": "Closed and locked",
+      "sha256": "247c19add82a628f4365c447f6a4dcb717937857764aa999a8df3dedbfb37ca3"
+    },
+    {
+      "image": "door-checklist-en-0.jpg",
+      "language": "en",
+      "door": 0,
+      "status": "Closed and locked",
+      "sha256": "439569bc291134ed36429443018459b9c609463c403090be39932be82d39f520"
+    },
+    {
+      "image": "door-dialog-en-1.jpg",
+      "language": "en",
+      "door": 1,
+      "status": "Open",
+      "sha256": "97cdb170921f6cfa432974981b980e471fe3b595691ec62cc173f3f899cca683"
+    },
+    {
+      "image": "door-checklist-en-1.jpg",
+      "language": "en",
+      "door": 1,
+      "status": "Open",
+      "sha256": "91de8689c422387393b13357c4bd86a4664bce66c00485646f1a883ffecd5799"
+    }
+  ]
+}

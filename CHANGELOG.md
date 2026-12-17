@@ -1,5 +1,16 @@
 # Historique
 
+## 0.1.0-alpha.23
+
+- FR : Ouvrir la porte arrière droite au sol ; séparer vitre mobile, raccord fixe, doublure et cadres.
+- EN: Open the right rear door on the ground; separate moving window, fixed junction, liner and frames.
+- FR : Ajouter arrêt, refus en mouvement ou en vol, verrou simulé et état indépendant dans les listes FR/EN.
+- EN: Add stop, rolling and airborne denial, simulated lock and independent status in FR/EN checklists.
+- FR : Replacer les vis avant hors du passage ; contrôler 167 poses, occupants et modes peints dans FlightGear.
+- EN: Move forward screws clear of the path; check 167 poses, occupants and paint modes in FlightGear.
+- FR : Atelier 63 bilingue illustré. Course de 90°, durée de 3 s et petites dimensions estimées ; fidélité réelle non certifiée.
+- EN: Illustrated bilingual workshop 63. Estimated 90° travel, 3 s duration and small dimensions; real-world fidelity not certified.
+
 ## 0.1.0-alpha.22
 
 - FR : Séparer la peau triangulaire de porte sans changer la silhouette fermée ; conserver peinture et grille.

@@ -496,34 +496,36 @@ def right_shell_y(rings, x, z):
     raise ValueError('Point outside right shell / Point hors du flanc droit')
 
 
+def clip_profile(face, distance, positive):
+    result = []
+    for a, b in zip(face, face[1:] + face[:1]):
+        da, db = distance(a), distance(b)
+        ina, inb = da >= -1e-12, db >= -1e-12
+        if not positive:
+            ina, inb = da <= 1e-12, db <= 1e-12
+        if ina:
+            result.append(a)
+        if ina != inb:
+            t = da / (da-db)
+            result.append(tuple(a[i]+t*(b[i]-a[i]) for i in range(3)))
+    # FR : Retirer les sommets répétés et les résidus sans surface.
+    # EN: Remove repeated vertices and zero-area remnants.
+    clean = []
+    for p in result:
+        if not clean or sum((p[i]-clean[-1][i])**2 for i in range(3)) > 1e-20:
+            clean.append(p)
+    if len(clean) > 1 and sum((clean[0][i]-clean[-1][i])**2 for i in range(3)) < 1e-20:
+        clean.pop()
+    area = abs(sum(a[0]*b[2]-b[0]*a[2] for a, b in zip(clean, clean[1:]+clean[:1])))
+    return clean if len(clean) >= 3 and area > 1e-12 else []
+
+
 def split_door_skin(rings, front, rear):
     """FR : Partitionner le flanc sans déplacer sa surface triangulée.
     EN: Partition the side without moving its triangulated surface.
     """
     tip_z = front[2] - 0.430
 
-    def clip(face, distance, positive):
-        result = []
-        for a, b in zip(face, face[1:] + face[:1]):
-            da, db = distance(a), distance(b)
-            ina, inb = da >= -1e-12, db >= -1e-12
-            if not positive:
-                ina, inb = da <= 1e-12, db <= 1e-12
-            if ina:
-                result.append(a)
-            if ina != inb:
-                t = da / (da-db)
-                result.append(tuple(a[i]+t*(b[i]-a[i]) for i in range(3)))
-        # FR : Retirer les sommets répétés et les résidus sans surface.
-        # EN: Remove repeated vertices and zero-area remnants.
-        clean = []
-        for p in result:
-            if not clean or sum((p[i]-clean[-1][i])**2 for i in range(3)) > 1e-20:
-                clean.append(p)
-        if len(clean) > 1 and sum((clean[0][i]-clean[-1][i])**2 for i in range(3)) < 1e-20:
-            clean.pop()
-        area = abs(sum(a[0]*b[2]-b[0]*a[2] for a, b in zip(clean, clean[1:]+clean[:1])))
-        return clean if len(clean) >= 3 and area > 1e-12 else []
 
     planes = (lambda p: p[0]-front[0], lambda p: rear[0]-p[0],
               lambda p: p[2]-tip_z-(rear[2]-tip_z)*(p[0]-front[0])/(rear[0]-front[0]))
@@ -537,10 +539,10 @@ def split_door_skin(rings, front, rear):
             for ids in ((0, 1, 2), (0, 2, 3)):
                 inside = [face[i] for i in ids]
                 for plane in planes:
-                    outside = clip(inside, plane, False)
+                    outside = clip_profile(inside, plane, False)
                     if outside:
                         pieces.append(('fuselage', outside))
-                    inside = clip(inside, plane, True)
+                    inside = clip_profile(inside, plane, True)
                     if not inside:
                         break
                 if inside:
@@ -566,6 +568,41 @@ def split_door_skin(rings, front, rear):
                 boundary.extend(p for _, p in sorted(edge))
             joined.append((name, boundary))
         result.append(joined)
+    return result
+
+
+def door_window_top(x):
+    """FR : Limite inférieure du raccord fixe, avec jeu estimé de 20 mm.
+    EN: Lower limit of the fixed junction, with estimated 20 mm clearance.
+    """
+    floor = sorted(wing_point((ROOT_X + ROOT_CHORD*f, ROOT_Y, ROOT_Z + ROOT_CHORD*h))
+                   for f, h in (WING_PROFILE[i] for i in (0, 6, 5, 4)))
+    return max(a[2]+(b[2]-a[2])*(x-a[0])/(b[0]-a[0])
+               for a, b in zip(floor[:2], floor[1:3]))-.020
+
+
+def split_side_window(face):
+    """FR : Garder fixe le raccord vitré au-dessus du dessous de l'aile.
+    EN: Keep the glazed junction above the wing underside fixed.
+    """
+    # FR : Profil de l'aile exportée ; jeu de 20 mm estimé, non coté.
+    # EN: Exported wing profile; estimated 20 mm clearance, not dimensioned.
+    floor = sorted(wing_point((ROOT_X + ROOT_CHORD*f, ROOT_Y, ROOT_Z + ROOT_CHORD*h))
+                   for f, h in (WING_PROFILE[i] for i in (0, 6, 5, 4)))
+    fixed, result = list(face), []
+    # FR : Le vitrage s'arrête avant le troisième segment du dessous d'aile.
+    # EN: Glazing ends before the third wing-underside segment.
+    for a, b in zip(floor[:2], floor[1:3]):
+        def distance(p):
+            return p[2]-(a[2]+(b[2]-a[2])*(p[0]-a[0])/(b[0]-a[0])-.020)
+        mobile = clip_profile(fixed, distance, False)
+        if mobile:
+            result.append(('vitrage-droit', 4, mobile))
+        fixed = clip_profile(fixed, distance, True)
+        if not fixed:
+            break
+    if fixed:
+        result.append(('raccord-vitre-droit', 4, fixed))
     return result
 
 
@@ -694,6 +731,8 @@ def build_enclosure(poly, rod):
     front, rear = lower[front_id][-1], lower[rear_id][-1]
     door_skin = split_door_skin(lower, front, rear)
     rod("poignee-nez", 9, (0, 0, -0.02), (0.20, 0, -0.02), 0.012)
+    upper_faces = []
+    cut_points = set()
     for k, (a, b) in enumerate(zip(lower, lower[1:])):
         for j in range(len(a) - 1):
             if j == len(a)-2:
@@ -719,8 +758,68 @@ def build_enclosure(poly, rod):
             else:
                 name = "verriere"
             m = 0 if name in ("fuselage", "raccord-arriere") else 4
-            poly(name, m, a[j], a[j + 1], b[j + 1])
-            poly(name, m, a[j], b[j + 1], b[j])
+            for face in ([a[j], a[j + 1], b[j + 1]], [a[j], b[j + 1], b[j]]):
+                if name == 'vitrage-droit':
+                    pieces = split_side_window(face)
+                    cut_points.update(p for _, _, part in pieces for p in part if p not in face)
+                    upper_faces.extend(pieces)
+                else:
+                    upper_faces.append((name, m, face))
+    # FR : Insérer les points de découpe sur les faces adjacentes aussi.
+    # EN: Insert cut points on adjacent faces as well.
+    window_edges = {}
+    for name, material, face in upper_faces:
+        boundary = []
+        for a, b in zip(face, face[1:]+face[:1]):
+            delta = tuple(b[i]-a[i] for i in range(3))
+            length2 = sum(v*v for v in delta)
+            edge = [(0, a)]
+            for p in cut_points:
+                t = sum((p[i]-a[i])*delta[i] for i in range(3))/length2
+                residual = sum((p[i]-a[i]-t*delta[i])**2 for i in range(3))
+                if 1e-9 < t < 1-1e-9 and residual < 1e-18:
+                    edge.append((t, p))
+            boundary.extend(p for _, p in sorted(edge))
+        poly(name, material, *boundary)
+        if name == 'vitrage-droit':
+            for a, b in zip(boundary, boundary[1:]+boundary[:1]):
+                edge = tuple(sorted(tuple(round(v, 8) for v in p) for p in (a, b)))
+                window_edges[edge] = window_edges.get(edge, 0)+1
+    # FR : Cadre propre à la porte ; section de 12 mm estimée.
+    # EN: Separate door frame; estimated 12 mm section.
+    for (a, b), count in window_edges.items():
+        if count == 1:
+            def inset(p):
+                x, y, z = p
+                front_ring = upper[front_id][:9]
+                front_x = front_ring[-1][0]
+                for first, last in zip(front_ring, front_ring[1:]):
+                    if first[2]-1e-7 <= z <= last[2]+1e-7:
+                        t = (z-first[2])/(last[2]-first[2])
+                        front_x = first[0]+t*(last[0]-first[0])
+                        break
+                if abs(x-front_x) < 1e-6:
+                    x += .012
+                elif abs(x-CABIN_END) < 1e-6:
+                    x -= .012
+                if abs(z-door_window_top(p[0])) < 1e-6:
+                    z -= .006
+                return (x, y+.006, z)
+            rod('cadre-porte', FRAME_MATERIAL, inset(a), inset(b), .006)
+    # FR : Doublure intérieure grise ; séparation de 4 mm estimée.
+    # EN: Grey inner liner; estimated 4 mm separation.
+    door_front, door_rear = lower[front_id][-1], lower[rear_id][-1]
+    cx = (2*door_front[0]+door_rear[0])/3
+    cz = (2*door_front[2]+door_rear[2]-.430)/3
+    # FR : Marge estimée : doublure réduite à 94 % autour du centre du triangle.
+    # EN: Estimated margin: liner scaled to 94% about the triangle centre.
+    def liner_point(p):
+        x, z = cx+.94*(p[0]-cx), cz+.94*(p[2]-cz)
+        return (x, right_shell_y(lower, x, z)-.004, z)
+    for pieces in door_skin:
+        for name, face in pieces:
+            if name == 'porte-peau':
+                poly('doublure-porte', 15, *(liner_point(p) for p in reversed(face)))
     # Upper and lower boundaries share every cap edge, including the flat tail deck.
     poly("fuselage", 0, *reversed(lower[0] + upper[0][1:-1]))
     poly("fuselage", 0, *(lower[-1] + upper[-1][1:-1]))
@@ -744,12 +843,29 @@ def build_enclosure(poly, rod):
 
     for k in cabin_ids[:-1]:
         for j in (0, DIVISIONS):
+            if j == 0 and xs[k] >= ROOT_X:
+                continue  # FR : Seuil porté par la porte. EN: Door carries this sill.
             trim("bordures-cockpit", upper[k][j], upper[k + 1][j], 0.014, xs[k] < ROOT_X)
     for x in (CABIN_START, ROOT_X, CABIN_END):
         k = min(range(len(xs)), key=lambda i: abs(xs[i] - x))
-        for a, b in zip(upper[k], upper[k][1:]):
+        for j, (a, b) in enumerate(zip(upper[k], upper[k][1:])):
+            if x == CABIN_END and j < 8:
+                limit = door_window_top(x)+.016
+                if b[2] <= limit:
+                    continue
+                if a[2] < limit:
+                    t = (limit-a[2])/(b[2]-a[2])
+                    a = tuple(a[i]+t*(b[i]-a[i]) for i in range(3))
             trim("arceaux", a, b, 0.014, x <= ROOT_X)
         for p in upper[k][::4]:
+            if x == CABIN_END and p[1] > 0 and p[2] < door_window_top(x):
+                rod('vis-porte', 9, (p[0]-.019, p[1]+.006, p[2]),
+                    (p[0]-.012, p[1]+.006, p[2]), .0035)
+                continue
+            if x == ROOT_X and p[1] > 0:
+                # FR : Vis côté avant du montant, hors du passage de porte.
+                # EN: Screws on the forward side of the post, clear of the door.
+                p = (p[0]-.022, p[1], p[2])
             if x <= ROOT_X:
                 p = inset_trim(p)
             rod(
@@ -803,6 +919,21 @@ def build_enclosure(poly, rod):
             line.append((x, right_shell_y(lower, x, z) + 0.003, z))
         for p, q in zip(line, line[1:]):
             rod("contour-porte1", 3, p, q, 0.0025)
+    # FR : Charnières extérieures estimées ; E4 confirme deux points d'attache.
+    # EN: Estimated external hinges; E4 confirms two attachment points.
+    hinge_axis = (0, -.02551, .430)
+    length = sum(v*v for v in hinge_axis)**.5
+    direction = tuple(v/length for v in hinge_axis)
+    for center in ((1.84, .455, .22599), (1.84, .48051, -.20401)):
+        def along(t):
+            return tuple(center[i]+t*direction[i] for i in range(3))
+        rod('charnieres-porte-fixes', 9, along(-.018), along(-.0065), .0055)
+        rod('charnieres-porte-mobiles', 9, along(-.006), along(.006), .0055)
+        rod('charnieres-porte-fixes', 9, along(.0065), along(.018), .0055)
+    # FR : Poignée de simulation ; dimensions estimées, variante de verrou à confirmer.
+    # EN: Simulation handle; estimated dimensions, latch variant remains unconfirmed.
+    rod('poignee-porte', 9, (2.18, .445, .27), (2.18, .468, .27), .003)
+    rod('poignee-porte', 9, (2.18, .468, .27), (2.25, .468, .27), .003)
     build_root_details(poly, rod)
     return HULL
 

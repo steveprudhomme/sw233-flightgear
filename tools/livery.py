@@ -112,7 +112,7 @@ SURFACES = (
     "derive",
     "gouvernail-direction",
 )
-MOVING = ("aileron-inner-1", "aileron-outer-1", "aileron-inner1", "aileron-outer1",
+MOVING = ("porte-peau", "aileron-inner-1", "aileron-outer-1", "aileron-inner1", "aileron-outer1",
           "aerofrein-1", "aerofrein1", "aerofrein-bas-1", "aerofrein-bas1",
           "profondeur-1", "profondeur1", "gouvernail-direction")
 # Chart axes are expressed in AC3D coordinates (aft, up, left).

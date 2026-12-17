@@ -25,13 +25,13 @@ Il ne remplace pas l’instruction au vol réel.
 | **En cours** | Fidélité des formes, des dimensions et du vol selon le manuel et les photos. |
 | **En cours** | Comparaisons dessus et face sur A1, vues natives du dessous ; suite des documents bilingues et du manuel. |
 
-La porte arrière reste fixe. La course de verrière et plusieurs dimensions de petits éléments restent estimées.
+La porte arrière droite et la verrière avant s’ouvrent au sol. Leurs courses et plusieurs petites dimensions restent estimées.
 La **livrée** désigne la décoration du planeur. SW233 est le nom du projet, pas celui du constructeur.
 La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâches ouvertes.
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.22** : [contour triangulaire de porte droite](docs/construction/61-contour-porte.md).
+Le dernier candidat contrôlé est **0.1.0-alpha.23** : [ouverture de la porte arrière droite](docs/construction/63-ouverture-porte.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 

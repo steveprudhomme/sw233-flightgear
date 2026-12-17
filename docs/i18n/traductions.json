@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "c071b56a6e7d5b184daac38bb0f8c7cbb825a06e7379c6663dbdf62204e61062"
+      "source_sha256": "ca8e2d5be3cc4c556fbef2e68c1c53636529c78b1a7d7843e1a47e139be9f1a1"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "13ef2b4e1156f6bc14dd8181fb3409babe903801fa46b9d33ab2ae9c3b601ec5"
+      "source_sha256": "81adfc426ab9f7c269ff62a33f46fdafc2a689a553335a7d33706a2de1583913"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -225,6 +225,11 @@
       "source": "docs/construction/62-peau-porte.md",
       "translation": "docs/en/construction/62-peau-porte.md",
       "source_sha256": "a85bb6bed9fc867cf7fe2d2750b6a2034aa15f76b059c1504d94639d83afce8f"
+    },
+    {
+      "source": "docs/construction/63-ouverture-porte.md",
+      "translation": "docs/en/construction/63-ouverture-porte.md",
+      "source_sha256": "95fd49e9d0447434f58f0b5e5d0b24c76f5dd25f424f590d051d4fd1eae7ffa8"
     }
   ]
 }
