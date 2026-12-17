@@ -128,3 +128,5 @@ Each task states its goal, actions, images and expected result.
 - [52 — Refine the nose and connect the canopy](52-largeur-nez.md)
 
 - [53 — Clear the dive brakes](53-peau-aerofreins.md)
+
+- [54 — Measure the ailerons before splitting the wing](54-releves-ailerons.md)

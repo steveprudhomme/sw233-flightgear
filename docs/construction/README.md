@@ -117,3 +117,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [52 — Affiner le nez et raccorder la verrière](52-largeur-nez.md)
 
 - [53 — Dégager les aérofreins](53-peau-aerofreins.md)
+
+- [54 — Relever les ailerons avant leur découpe](54-releves-ailerons.md)

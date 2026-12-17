@@ -1174,8 +1174,8 @@ Référence fournie le 3 décembre 2026 : [image annotée des quatre zones / ann
 - [x] Revoir la largeur et la courbe du nez ainsi que l’avant de la verrière en vue de dessus, puis contrôler la vue de côté. / Review nose width and curve and the front canopy in top view, then check the side view.
 - [x] Publier les mesures et leurs incertitudes avant correction ; documenter FR/EN, comparer dans FlightGear et fermer la séance. / Publish measurements and uncertainty before correction; document FR/EN, compare in FlightGear and close the session.
 
-État au 16 décembre : empennage corrigé dans alpha.15, largeur du nez et raccord avant dans alpha.16. Les cassures d’ailes restent à contrôler.
-Status on 16 December: tail corrected in alpha.15, nose width and front junction in alpha.16. Wing transitions still need checking.
+État au 16 décembre : empennage corrigé dans alpha.15, largeur du nez et raccord avant dans alpha.16. Les cassures d’ailes sont contrôlées dans VIS-77D ; leurs écarts graphiques restent documentés.
+Status on 16 December: tail corrected in alpha.15, nose width and front junction in alpha.16. Wing transitions were checked in VIS-77D; graphic differences remain documented.
 La géométrie reste prioritaire ; la conversion complète des ateliers en DITA reste ouverte.
 Geometry remains the priority; full workshop conversion to DITA remains open.
 
@@ -1220,10 +1220,27 @@ Résultats géométriques VIS-77C : [atelier 52 FR](docs/construction/52-largeur
 - [x] Publier deux gros plans des cassures avec les repères et la marge de lecture ; expliquer tout écart non corrigé. / Publish two transition close-ups with landmarks and reading margin; explain any uncorrected difference.
 - [x] Contrôler les quatre panneaux : positions, dimensions, sens d’ouverture, angles et raccords fermés sur la peau. / Check all four panels: positions, dimensions, opening direction, angles and closed skin junctions.
 - [x] Capturer les positions rentrées, intermédiaires et sorties depuis le dessus et le dessous dans FlightGear ; fermer le processus. / Capture retracted, intermediate and extended positions from above and below in FlightGear; close the process.
-- [ ] Corriger seulement les défauts établis, puis tester et documenter FR/EN ; nouvelle version SemVer si le modèle change. / Correct established defects only, then test and document in FR/EN; use a new SemVer version if the model changes.
+- [x] Corriger seulement les défauts établis, puis tester et documenter FR/EN ; nouvelle version SemVer si le modèle change. / Correct established defects only, then test and document in FR/EN; use a new SemVer version if the model changes.
 - [x] Séparer le bilan de ce contrôle du futur travail sur les ailerons, le dièdre et le profil NACA. / Separate this check from future aileron, dihedral and NACA section work.
 
 Quota vérifié après alpha.16 : 80 % hebdomadaires restants ; poursuite vers le seuil demandé de 50 %.
 Quota checked after alpha.16: 80% weekly remaining; continue towards the requested 50% threshold.
 
-VIS-77D : [atelier 53 FR](docs/construction/53-peau-aerofreins.md) / [EN workshop 53](docs/en/construction/53-peau-aerofreins.md). Enfoncement corrigé par subdivision de la peau ; publication alpha.17 en préparation. / Penetration corrected by skin subdivision; alpha.17 publication in preparation.
+VIS-77D : [atelier 53 FR](docs/construction/53-peau-aerofreins.md) / [EN workshop 53](docs/en/construction/53-peau-aerofreins.md). Enfoncement corrigé par subdivision de la peau ; publication [alpha.17](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.17), révision `8559136`. / Penetration corrected by skin subdivision; alpha.17 published, revision `8559136`.
+
+### VIS-78 — Séparer et commander les ailerons / Separate and operate the ailerons
+
+- [x] Relire J1, A2 et les dessins d’assemblage d’ailerons ; relever stations 162 et 296 pouces, largeurs et surface totale. / Reread J1, A2 and aileron assembly drawings; record stations 162 and 296 inches, widths and total area.
+- [x] Vérifier la ligne de charnière avec les largeurs 12,45 et 7,15 pouces ; distinguer fraction de corde et angle. / Check the hinge line against 12.45-inch and 7.15-inch widths; distinguish chord fraction from angle.
+- [ ] Préciser le joint intérieur/extérieur montré par J48 et J2, puis découper les volumes mobiles avec faces de fermeture ; conserver le contour au neutre. / Locate the inboard/outboard joint shown by J48 and J2, then cut moving volumes with closing faces; retain the neutral outline.
+- [ ] Relier chaque aileron à sa charnière et faire suivre livrée, grille et comparaisons orthographiques. / Connect each aileron to its hinge and retain livery, grid and orthographic comparisons.
+- [ ] Appliquer les courses A2 de 38° vers le haut et 18° vers le bas ; garder les sorties de simulation et l’animation cohérentes. / Apply A2 travel of 38° up and 18° down; keep simulation outputs and animation consistent.
+- [ ] Vérifier dimensions, surfaces, symétrie au neutre, extrémités et sens du roulis ; comparer les réponses de simulation avant/après. / Check dimensions, areas, neutral symmetry, endpoints and roll direction; compare simulated responses before/after.
+- [ ] Comparer au manuel par superposition et dans FlightGear : neutre, commande gauche, commande droite, dessus et dessous ; fermer les séances. / Compare with the manual through overlays and FlightGear: neutral, left command, right command, upper and lower views; close sessions.
+- [ ] Documenter les choix et limites FR/EN, reconstruire le tutoriel, tester puis publier une préversion SemVer après contrôles GitHub. / Document choices and limits in FR/EN, rebuild the tutorial, test, then publish a SemVer prerelease after GitHub checks.
+
+État préalable : aucun aileron mobile dans le maillage ; sorties actuelles symétriques de ±0,35 rad, différentes des courses A2.
+Initial state: no moving ailerons in the mesh; current symmetric outputs of ±0.35 rad differ from A2 travel.
+Quota après alpha.17 : 78 % hebdomadaires restants. / Quota after alpha.17: 78% weekly remaining.
+
+VIS-78A : [relevés FR](docs/construction/54-releves-ailerons.md) / [EN survey](docs/en/construction/54-releves-ailerons.md). Sept réponses initiales JSBSim archivées ; aucune modification du modèle. / Seven initial JSBSim responses archived; no model change.

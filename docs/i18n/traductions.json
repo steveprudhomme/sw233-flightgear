@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "c1ed4b1564d0c866f754f3d947cc871e0cd25e79b2178823425019639614d710"
+      "source_sha256": "38ba9e6c01164bc0c6125dbb86bdc33892105654735c98233f453c03872fbdd8"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -180,6 +180,11 @@
       "source": "docs/construction/53-peau-aerofreins.md",
       "translation": "docs/en/construction/53-peau-aerofreins.md",
       "source_sha256": "8490555b9b0dccf4293c64d717cd7f45be78d0638b2b648e9da81345fc6db51c"
+    },
+    {
+      "source": "docs/construction/54-releves-ailerons.md",
+      "translation": "docs/en/construction/54-releves-ailerons.md",
+      "source_sha256": "2a0004712beebb2335e6cb20fa6b7d5ebb310f4e831668bfd8848cb22b8900d9"
     }
   ]
 }
