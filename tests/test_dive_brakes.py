@@ -7,6 +7,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from tools.airframe_geometry import ROOT_X, wing_local
+from tools.dive_brake_audit import measure
 from tools.parts_atlas import read_mesh
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,3 +58,14 @@ class DiveBrakeTests(unittest.TestCase):
             hinge_x = ROOT_X+(29 if sign == 1 else 28.05)*.0254
             free = max(points, key=lambda p: sign*p[0])
             self.assertGreater(sign*(free[0]-hinge_x), .1)
+
+
+    def test_closed_panels_clear_exported_skin(self):
+        # FR : Les deux diagonales de chaque quad sont prises en compte.
+        # EN: Both diagonals of each quad are considered.
+        report = measure(ROOT/'src/SW233/Models/sw233.ac')
+        for panel in report['panels']:
+            with self.subTest(panel=panel['name']):
+                self.assertEqual(panel['penetrating_samples'], 0)
+                self.assertGreater(panel['minimum_gap_m'], .0002)
+                self.assertLess(panel['maximum_gap_m'], .002)

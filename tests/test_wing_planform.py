@@ -23,6 +23,9 @@ class WingPlanformTests(unittest.TestCase):
 
     def test_j1_stations_chords_and_setback(self):
         rows = self.sections()
+        self.assertGreater(len(rows), 3)
+        rows = [row for row in rows if any(abs(row[0]-y) < 1e-5
+                                         for y in (.44, 3.4417, 7.7724))]
         self.assertEqual(len(rows), 3)
         for (y,le,chord),(station,setback,width) in zip(
                 rows[1:], ((3.4417,0,1.524),(7.7724,.2286,.762))):

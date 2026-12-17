@@ -1170,7 +1170,7 @@ Publication status on 3 December 2026: alpha.12, alpha.13 and alpha.14 are merge
 Référence fournie le 3 décembre 2026 : [image annotée des quatre zones / annotated image of four areas](docs/images/lot77/retouches-annotees.png).
 
 - [x] Revoir le placement longitudinal et le contour de l’empennage horizontal ; conserver les cotes A2 et distinguer longueur totale et bord arrière du stabilisateur. / Review horizontal-tail longitudinal placement and outline; retain A2 dimensions and distinguish overall length from stabilizer trailing edge.
-- [ ] Comparer les deux changements de pente du bord arrière des ailes avec A1 et J1 ; conserver la station cotée de 135,5 pouces. / Compare both wing trailing-edge transitions with A1 and J1; retain the dimensioned 135.5-inch station.
+- [x] Comparer les deux changements de pente du bord arrière des ailes avec A1 et J1 ; conserver la station cotée de 135,5 pouces. / Compare both wing trailing-edge transitions with A1 and J1; retain the dimensioned 135.5-inch station.
 - [x] Revoir la largeur et la courbe du nez ainsi que l’avant de la verrière en vue de dessus, puis contrôler la vue de côté. / Review nose width and curve and the front canopy in top view, then check the side view.
 - [x] Publier les mesures et leurs incertitudes avant correction ; documenter FR/EN, comparer dans FlightGear et fermer la séance. / Publish measurements and uncertainty before correction; document FR/EN, compare in FlightGear and close the session.
 
@@ -1216,12 +1216,14 @@ Résultats géométriques VIS-77C : [atelier 52 FR](docs/construction/52-largeur
 
 ### VIS-77D — Contrôler les cassures d’ailes et les aérofreins / Check wing transitions and dive brakes
 
-- [ ] Relire J1, A2 et J38 ; conserver la station 135,5 pouces et séparer cotes écrites et lecture A1. / Reread J1, A2 and J38; retain the 135.5-inch station and distinguish written dimensions from A1 readings.
-- [ ] Publier deux gros plans des cassures avec les repères et la marge de lecture ; expliquer tout écart non corrigé. / Publish two transition close-ups with landmarks and reading margin; explain any uncorrected difference.
-- [ ] Contrôler les quatre panneaux : positions, dimensions, sens d’ouverture, angles et raccords fermés sur la peau. / Check all four panels: positions, dimensions, opening direction, angles and closed skin junctions.
-- [ ] Capturer les positions rentrées, intermédiaires et sorties depuis le dessus et le dessous dans FlightGear ; fermer le processus. / Capture retracted, intermediate and extended positions from above and below in FlightGear; close the process.
+- [x] Relire J1, A2 et J38 ; conserver la station 135,5 pouces et séparer cotes écrites et lecture A1. / Reread J1, A2 and J38; retain the 135.5-inch station and distinguish written dimensions from A1 readings.
+- [x] Publier deux gros plans des cassures avec les repères et la marge de lecture ; expliquer tout écart non corrigé. / Publish two transition close-ups with landmarks and reading margin; explain any uncorrected difference.
+- [x] Contrôler les quatre panneaux : positions, dimensions, sens d’ouverture, angles et raccords fermés sur la peau. / Check all four panels: positions, dimensions, opening direction, angles and closed skin junctions.
+- [x] Capturer les positions rentrées, intermédiaires et sorties depuis le dessus et le dessous dans FlightGear ; fermer le processus. / Capture retracted, intermediate and extended positions from above and below in FlightGear; close the process.
 - [ ] Corriger seulement les défauts établis, puis tester et documenter FR/EN ; nouvelle version SemVer si le modèle change. / Correct established defects only, then test and document in FR/EN; use a new SemVer version if the model changes.
-- [ ] Séparer le bilan de ce contrôle du futur travail sur les ailerons, le dièdre et le profil NACA. / Separate this check from future aileron, dihedral and NACA section work.
+- [x] Séparer le bilan de ce contrôle du futur travail sur les ailerons, le dièdre et le profil NACA. / Separate this check from future aileron, dihedral and NACA section work.
 
 Quota vérifié après alpha.16 : 80 % hebdomadaires restants ; poursuite vers le seuil demandé de 50 %.
 Quota checked after alpha.16: 80% weekly remaining; continue towards the requested 50% threshold.
+
+VIS-77D : [atelier 53 FR](docs/construction/53-peau-aerofreins.md) / [EN workshop 53](docs/en/construction/53-peau-aerofreins.md). Enfoncement corrigé par subdivision de la peau ; publication alpha.17 en préparation. / Penetration corrected by skin subdivision; alpha.17 publication in preparation.

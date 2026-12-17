@@ -1,0 +1,101 @@
+{
+  "model_version": "0.1.0-alpha.17",
+  "scan_sha256": "b5a043c3bde947e01ed1ee2985a645f4656c1c1aba1073264edabb926f85fd4a",
+  "mesh_sha256": "5430861f6a5b98a5f3e825f0f8d51bb16b50cc8f7573c820087cb0ddc6c0a26e",
+  "picking_uncertainty_px": 4,
+  "single_pick_uncertainty_m": 0.03973072077992401,
+  "conservative_difference_uncertainty_m": 0.07946144155984802,
+  "landmarks": [
+    {
+      "name": "nose",
+      "model_xyz_m": [
+        0.174,
+        0.00566,
+        -0.01434
+      ],
+      "scan_xy_px": [
+        991,
+        1175
+      ],
+      "projected_xy_px": [
+        989.1358036127837,
+        1172.324257629561
+      ],
+      "target_x_m": 0.14750579303091477,
+      "aft_correction_m": -0.02649420696908522
+    },
+    {
+      "name": "tail-leading",
+      "model_xyz_m": [
+        7.14596,
+        0,
+        0.11
+      ],
+      "scan_xy_px": [
+        996,
+        470
+      ],
+      "projected_xy_px": [
+        991.7055259636663,
+        470.40740955174726
+      ],
+      "target_x_m": 7.1501974183860195,
+      "aft_correction_m": 0.0042374183860198755
+    },
+    {
+      "name": "tail-trailing",
+      "model_xyz_m": [
+        8.0226,
+        0,
+        0.11
+      ],
+      "scan_xy_px": [
+        996,
+        379
+      ],
+      "projected_xy_px": [
+        992.1002869126653,
+        382.1501402398229
+      ],
+      "target_x_m": 8.054062274665881,
+      "aft_correction_m": 0.031462274665880585
+    },
+    {
+      "name": "wing-transition--1",
+      "model_xyz_m": [
+        3.50618,
+        -3.4417,
+        0.56487
+      ],
+      "scan_xy_px": [
+        641,
+        828
+      ],
+      "projected_xy_px": [
+        643.5673086820029,
+        835.298807318203
+      ],
+      "target_x_m": 3.578561936198237,
+      "aft_correction_m": 0.07238193619823674
+    },
+    {
+      "name": "wing-transition-1",
+      "model_xyz_m": [
+        3.50618,
+        3.4417,
+        0.56487
+      ],
+      "scan_xy_px": [
+        1345,
+        831
+      ],
+      "projected_xy_px": [
+        1336.565674695075,
+        838.3984805208172
+      ],
+      "target_x_m": 3.580040716604186,
+      "aft_correction_m": 0.07386071660418603
+    }
+  ],
+  "note": "Projection tool does not alter the input mesh. Scan distortion is not estimated."
+}

@@ -126,3 +126,5 @@ Each task states its goal, actions, images and expected result.
 - [51 — Reposition the horizontal tail](51-position-empennage.md)
 
 - [52 — Refine the nose and connect the canopy](52-largeur-nez.md)
+
+- [53 — Clear the dive brakes](53-peau-aerofreins.md)

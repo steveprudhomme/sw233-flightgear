@@ -14,6 +14,48 @@ from tools.parts_atlas import font, read_mesh
 ROOT = Path(__file__).resolve().parents[1]
 
 
+
+def transition_closeups(output, report):
+    """FR : Agrandir les deux cassures sans changer le calage de la superposition.
+    EN: Enlarge both transitions without changing overlay registration.
+    """
+    source = Image.open(output/'a1-top-overlay.png').convert('RGB')
+    rows = [row for row in report['landmarks'] if row['name'].startswith('wing-transition')]
+    for language in ('fr', 'en'):
+        canvas = Image.new('RGB', (1160, 620), 'white')
+        pen = ImageDraw.Draw(canvas)
+        title = ('Cassures du bord arrière : A1 et maillage' if language == 'fr'
+                 else 'Trailing-edge transitions: A1 and mesh')
+        pen.text((20, 15), title, font=font(25), fill='black')
+        for index, row in enumerate(rows):
+            cx, cy = (row['scan_xy_px'][0]-140, row['scan_xy_px'][1]-330)
+            crop = source.crop((cx-90, cy-55, cx+90, cy+65)).resize((540, 360))
+            draw = ImageDraw.Draw(crop)
+            # FR : Cercle vert de huit pixels du scan : marge de différence retenue.
+            # EN: Green circle of eight scan pixels: selected difference margin.
+            draw.ellipse((246, 141, 294, 189), outline='green', width=3)
+            mx = (row['projected_xy_px'][0]-row['scan_xy_px'][0]+90)*3
+            my = (row['projected_xy_px'][1]-row['scan_xy_px'][1]+55)*3
+            draw.line((mx-7, my, mx+7, my), fill='red', width=3)
+            draw.line((mx, my-7, mx, my+7), fill='red', width=3)
+            left = 20+index*580
+            canvas.paste(crop, (left, 70))
+            labels = (('Côté y négatif', 'Côté y positif') if language == 'fr'
+                      else ('Negative-y side', 'Positive-y side'))
+            label = labels[index]
+            pen.text((left, 450), label, font=font(22), fill='black')
+            value = row['aft_correction_m']*100
+            delta = f'Delta x: {value:.1f} cm; J1: 135.5 in'
+            pen.text((left, 485), delta, font=font(21), fill='black')
+        lines = (['Rouge : repère du modèle ; cercle vert : marge de lecture A1.',
+                  'Le cercle ne constitue pas une tolérance constructeur.'] if language == 'fr' else
+                 ['Red: model landmark; green circle: A1 reading margin.',
+                  'The circle is not a manufacturer tolerance.'])
+        for index, line in enumerate(lines):
+            pen.text((20, 540+index*30), line, font=font(21), fill='black')
+        canvas.save(output/f'wing-transitions-{language}.png')
+
+
 def audit(output):
     """FR : Garder le calage par extrémités d'aile et afficher les repères lus.
     EN: Keep wing-tip alignment and display manually selected landmarks.
@@ -71,6 +113,7 @@ def audit(output):
         pen.rectangle((0, canvas.height-35, canvas.width, canvas.height), fill='white')
         pen.text((12, canvas.height-30), label, font=font(20), fill='black')
         canvas.save(output/f'audit-{language}.png')
+    transition_closeups(output, report)
     return report
 
 

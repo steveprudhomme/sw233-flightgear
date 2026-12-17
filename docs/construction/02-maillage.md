@@ -82,7 +82,7 @@ La recette complète et les choix du lot42 sont dans la [fiche24](24-formes-avan
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, WING_SECTIONS, wing_point, brake_panel
+from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, wing_mesh_sections, wing_point, brake_panel
 
 coque = build_enclosure(poly, rod)
 build_tip_wheels(poly, rod)
@@ -129,7 +129,7 @@ L’[atelier 29](29-dimensions-et-fuselage.md) explique aussi la largeur corrig�
 for side in (-1, 1):
     s = str(side)
     rings = []
-    for y, le, ch, z in WING_SECTIONS:
+    for y, le, ch, z in wing_mesh_sections():
         rings.append(
             [
                 wing_point((le + ch * f, y * side, z + ch * h))
@@ -996,3 +996,6 @@ Ses dimensions et son étalonnage restent inchangés. Ces positions sont des est
 English: the panel width becomes 0.68 m. The vertical-speed instrument moves 40 mm towards the centre.
 Its dial, bezel, screws, glass, texture and pivot move together.
 Its size and calibration remain unchanged. These positions are model estimates.
+
+Lot79 : des sections intermédiaires suivent le vrillage, avec un espacement maximal de 0,25 m. Les cotes J1 restent inchangées.
+English: intermediate sections follow the twist, with a maximum spacing of 0.25 m. J1 dimensions remain unchanged.

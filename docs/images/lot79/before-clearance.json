@@ -1,0 +1,35 @@
+{
+  "mesh_sha256": "d18ea0f50c026b0d17473b00cc9dca4e66529034a13ef5e31a27a00e127eca3c",
+  "panels": [
+    {
+      "name": "aerofrein-1",
+      "samples": 612,
+      "minimum_gap_m": -0.0033703603920887115,
+      "maximum_gap_m": 4.9297607241372e-05,
+      "penetrating_samples": 607
+    },
+    {
+      "name": "aerofrein-bas-1",
+      "samples": 612,
+      "minimum_gap_m": -0.003924034127798071,
+      "maximum_gap_m": -0.00010319729125229937,
+      "penetrating_samples": 612
+    },
+    {
+      "name": "aerofrein1",
+      "samples": 612,
+      "minimum_gap_m": -0.0033703603920887115,
+      "maximum_gap_m": 4.9297607241372e-05,
+      "penetrating_samples": 607
+    },
+    {
+      "name": "aerofrein-bas1",
+      "samples": 612,
+      "minimum_gap_m": -0.003924034127798071,
+      "maximum_gap_m": -0.00010319729125229937,
+      "penetrating_samples": 612
+    }
+  ],
+  "method": "Vertical gaps; both quad diagonals; sampled, not continuous collision proof.",
+  "limitation": "Closed position only; a positive gap is a visual model allowance."
+}
