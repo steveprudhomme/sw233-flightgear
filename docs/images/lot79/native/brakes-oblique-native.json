@@ -1,0 +1,26 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis79/package17/Aircraft/SW233",
+  "scope": "perspective FlightGear views; not orthographic dimensional evidence",
+  "rows": [
+    {
+      "capture": "lower-lit-0",
+      "forced_position": 0,
+      "effective_position": 0,
+      "roll_deg": 180
+    },
+    {
+      "capture": "lower-lit-0.5",
+      "forced_position": 0.5,
+      "effective_position": 0.5,
+      "roll_deg": 180
+    },
+    {
+      "capture": "lower-lit-1",
+      "forced_position": 1,
+      "effective_position": 1,
+      "roll_deg": 180
+    }
+  ],
+  "process_exit_code": 1
+}

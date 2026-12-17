@@ -115,3 +115,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [51 — Replacer l’empennage horizontal](51-position-empennage.md)
 
 - [52 — Affiner le nez et raccorder la verrière](52-largeur-nez.md)
+
+- [53 — Dégager les aérofreins](53-peau-aerofreins.md)

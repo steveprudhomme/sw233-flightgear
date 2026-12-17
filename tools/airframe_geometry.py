@@ -1,7 +1,7 @@
 """VIS-05b/c estimated curved enclosure; no changes to aerodynamic geometry."""
 
 from bisect import bisect_right
-from math import cos, exp, pi, sin
+from math import ceil, cos, exp, pi, sin
 
 # x, lower half-width, lower centre, lower height, rim half-width, sill.
 # Model estimates. A smaller sampling interval is not increased measurement accuracy.
@@ -123,6 +123,28 @@ def wing_local(point):
 # FR : J1, stations en pouces ; positions longitudinales depuis le bord avant.
 # EN: J1, stations in inches; longitudinal positions from the leading edge.
 BRAKE_INNER, BRAKE_OUTER = 75.5 * .0254, 120 * .0254
+
+
+
+def wing_mesh_sections():
+    """FR : Découper la peau vrillée sans changer les stations cotées J1.
+    EN: Subdivide the twisted skin without changing J1 dimensioned stations.
+
+    FR : Le pas de 0,25 m est un choix de maillage, pas une cote constructeur.
+    EN: The 0.25 m step is a mesh choice, not a manufacturer dimension.
+    """
+    anchors = sorted({row[0] for row in WING_SECTIONS} | {BRAKE_INNER, BRAKE_OUTER})
+    stations = []
+    for a, b in zip(anchors, anchors[1:]):
+        count = ceil((b-a)/.25)
+        stations.extend(a+(b-a)*i/count for i in range(count))
+    stations.append(anchors[-1])
+    for y in stations:
+        for (a, le, chord, z), (b, le2, chord2, z2) in zip(WING_SECTIONS, WING_SECTIONS[1:]):
+            if a <= y <= b:
+                t = (y-a)/(b-a)
+                yield y, le+t*(le2-le), chord+t*(chord2-chord), z+t*(z2-z)
+                break
 
 
 def brake_panel(side, lower=False):

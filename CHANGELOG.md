@@ -1,5 +1,12 @@
 # Historique
 
+## 0.1.0-alpha.17
+
+- FR : Affiner les sections de peau d’aile pour dégager les quatre aérofreins fermés ; cotes et charnières conservées.
+- EN: Refine wing skin sections to clear all four closed dive brakes; retain dimensions and hinges.
+- FR : Ajouter un contrôle des intersections et les gros plans A1 ; documenter l’écart graphique restant et les essais FlightGear.
+- EN: Add an intersection check and A1 close-ups; document the remaining graphic difference and FlightGear checks.
+
 ## 0.1.0-alpha.16
 
 - FR : Affiner progressivement le nez selon cinq sections A1 ; raccorder verre, cadres et axe de verrière.

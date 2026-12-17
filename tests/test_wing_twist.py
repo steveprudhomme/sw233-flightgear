@@ -17,7 +17,9 @@ class WingTwistTests(unittest.TestCase):
         root_twist = 1.685*(.44/.0254-2)/(135.5-2)
         expected = (0, 1.685-root_twist, 3-root_twist)
         for wing in report['wings'].values():
-            rows = wing['sections']
+            rows = [row for row in wing['sections']
+                    if any(abs(row['station_m']-y) < 1e-5 for y in (.44, 3.4417, 7.7724))]
+            self.assertEqual(len(rows), 3)
             for row, target in zip(rows, expected):
                 difference = rows[0]['chord_angle_model_deg']-row['chord_angle_model_deg']
                 self.assertAlmostEqual(difference, target, delta=.002)
