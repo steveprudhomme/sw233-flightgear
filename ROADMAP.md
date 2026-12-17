@@ -1279,3 +1279,21 @@ Quota after alpha.18: 73% weekly remaining; continue towards the requested 50% t
 
 VIS-79A : [atelier 56 FR](docs/construction/56-releves-verriere.md) / [EN workshop 56](docs/en/construction/56-releves-verriere.md). E15 et E16 relus ; calage de proportions distinct des cotes. Trente captures alpha.18 et 14 assertions natives archivées. / E15 and E16 reviewed; proportion alignment kept separate from dimensions. Thirty alpha.18 captures and 14 native assertions archived.
 VIS-79B/D restent ouverts : préciser les écarts du cadre avant, les dégagements géométriques près de la racine et les gros plans intérieurs arrière avant correction. / VIS-79B/D remain open: resolve front-frame differences, root geometric clearance and rear interior close-ups before correction.
+
+
+### VIS-79B.1 — Mesurer puis supprimer le contact cadre/aile / Measure and remove frame/wing contact
+
+Le sondage préliminaire des sommets exportés trouve des points du cadre, du joint et des vis mobiles dans le volume de l’aile. Le contact apparaît près de la fermeture, entre 0 et 10 % dans ce sondage. Ce résultat doit être confirmé par un contrôle reproductible ; il ne mesure pas encore toutes les collisions de l’appareil.
+A preliminary exported-vertex probe finds moving-frame, seal and fastener points inside the wing volume. Contact occurs near closure, between 0 and 10% in this probe. Confirm this finding with a reproducible check; it does not yet measure all aircraft collisions.
+
+- [ ] Construire un contrôle indépendant sur les triangles exportés, avec points témoins, tolérance et cas de vérification connus. Identifier chaque pièce en contact. / Build an independent check on exported triangles, with witness points, tolerance and known verification cases. Identify each contacting part.
+- [ ] Examiner les contacts entre 0 et 100 %, avec pas plus fins près de la fermeture. Distinguer sommet intérieur, face croisée et simple tangence. / Examine contact from 0 to 100%, with finer steps near closure. Distinguish interior vertices, intersecting faces and simple tangency.
+- [ ] Corriger le raccord du cadre, du joint et des fixations en gardant les ailes cotées. Faire suivre le vitrage si nécessaire, sans ouvrir une fente visible au neutre. Documenter tout jeu choisi comme estimation. / Correct the frame, seal and fastener junction while retaining dimensioned wings. Move glazing if needed without leaving a visible neutral gap. Document chosen clearances as estimates.
+- [ ] Refaire superpositions E15/A12 et gros plans FlightGear au neutre, au début du mouvement et à pleine ouverture. Contrôler les occupants, puis fermer les séances. / Repeat E15/A12 overlays and FlightGear close-ups at neutral, early motion and full opening. Check occupants, then close sessions.
+- [ ] Synchroniser recettes, tests et documentation FR/EN ; publier alpha.19 seulement après contrôles et vérification du paquet. / Synchronize recipes, tests and FR/EN documentation; publish alpha.19 only after checks and package verification.
+
+VIS-79A est intégré par la proposition nº 14, révision `dc658d1`. Quota vérifié : 71 % hebdomadaires restants.
+VIS-79A is merged through pull request 14, revision `dc658d1`. Checked quota: 71% weekly remaining.
+
+VIS-79B.1, diagnostic : [atelier 57 FR](docs/construction/57-contacts-verriere.md) / [EN workshop 57](docs/en/construction/57-contacts-verriere.md). Les 137 positions confirment des sommets intérieurs jusqu’à 10 % et des traversées de faces jusqu’à 12 %. Neuf cas géométriques connus réussissent. Les contacts coplanaires et le mouvement continu restent hors certification. Correction, superpositions et nouveaux essais FlightGear restent ouverts ; alpha.18 inchangée.
+VIS-79B.1 diagnosis: 137 positions confirm interior vertices through 10% and face crossings through 12%. Nine known geometry cases pass. Coplanar contacts and continuous motion remain uncertified. Correction, overlays and new FlightGear tests remain open; alpha.18 unchanged.
