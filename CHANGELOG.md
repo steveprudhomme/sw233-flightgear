@@ -1,5 +1,14 @@
 # Historique
 
+## 0.1.0-alpha.20
+
+- FR : Incliner le petit bord avant de la verrière de 25 mm estimés ; faire suivre le nez, le verre, le cadre et les fixations.
+- EN: Slope the small front canopy rim by an estimated 25 mm; keep nose, glass, frame and fasteners connected.
+- FR : Conserver le bombé photographique et le dégagement des ailes ; comparer E15, A12, A1 et la photo sans changer les repères.
+- EN: Retain the photographic crown and wing clearance; compare E15, A12, A1 and the photograph without changing anchors.
+- FR : Ajouter deux tests de raccord, l’atelier 59 bilingue et 50 captures natives. La silhouette complète reste soumise à validation.
+- EN: Add two junction tests, bilingual workshop 59 and 50 native captures. Full silhouette acceptance remains open.
+
 ## 0.1.0-alpha.19
 
 - FR : Avancer progressivement le cadre arrière mobile, son joint et ses vis ; supprimer les contacts détectés avec l’aile.

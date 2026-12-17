@@ -581,6 +581,17 @@ def build_enclosure(poly, rod):
             continue
         lower[k] = [(x, y * scale, z) for x, y, z in lower[k]]
         upper[k] = [(x, y * scale, z) for x, y, z in upper[k]]
+    # FR : Incliner le bord avant selon E15 et la photo de profil ; 25 mm estimés.
+    # EN: Slope the front rim from E15 and the side photo; estimated 25 mm.
+    # FR : Déplacer les sections partagées du nez et du verre, sans changer le seuil.
+    # EN: Move shared nose and glass sections without changing the sill.
+    for k, station in enumerate(xs):
+        if 0.50 < station < 1.075:
+            t = ((station - 0.50) / (CABIN_START - 0.50) if station <= CABIN_START
+                 else (1.075 - station) / (1.075 - CABIN_START))
+            shift = 0.025 * t * t * (3 - 2 * t)
+            upper[k] = [(x - shift * sin(i * pi / DIVISIONS), y, z)
+                        for i, (x, y, z) in enumerate(upper[k])]
     rod("poignee-nez", 9, (0, 0, -0.02), (0.20, 0, -0.02), 0.012)
     for k, (a, b) in enumerate(zip(lower, lower[1:])):
         for j in range(len(a) - 1):

@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "d47f6c4bce15a12a9850b12dd04ba773952bbee9da7b419dec79ca5a64ae0782"
+      "source_sha256": "e3de6ca24706765baab23fd0252253e7b460b729c6f3e4d05fd9ecc1502105b7"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "2cdb3fc98c7b4f1ca0bf50d04a36cc00b81ba768f4804d37a897fd26eb1d875f"
+      "source_sha256": "d01433f5267fcd3d2cffa713a7ac14837270e742c4616bc5404b094be5b143ee"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -205,6 +205,11 @@
       "source": "docs/construction/58-degagement-cadre.md",
       "translation": "docs/en/construction/58-degagement-cadre.md",
       "source_sha256": "fef614166acab2b177b1c53386752c4914fd18101a7b21194f6af6d9e65450b6"
+    },
+    {
+      "source": "docs/construction/59-bord-avant-verriere.md",
+      "translation": "docs/en/construction/59-bord-avant-verriere.md",
+      "source_sha256": "f7e769ce60d04b0737ccf357159a64943b0801eab7e8ce158a0b3a6075759810"
     }
   ]
 }
