@@ -1203,11 +1203,13 @@ Publication VIS-77B : [alpha.15](https://github.com/steveprudhomme/sw233-flightg
 
 ### VIS-77C — Affiner le nez et son raccord de verrière / Refine nose and canopy junction
 
-- [ ] Comparer les largeurs A1 à cinq sections ; séparer les estimations graphiques des cotes C1/C2/C7. / Compare A1 widths at five sections; separate graphic estimates from C1/C2/C7 dimensions.
-- [ ] Réduire les excès de largeur établis sans déplacer la pointe, les roues ou les repères du profil A12. / Reduce established excess width without moving the tip, wheels or A12 profile landmarks.
-- [ ] Raccorder coque, vitrage, cadres et charnières ; contrôler l’espace intérieur et les instruments. / Join hull, glazing, frames and hinges; check interior clearance and instruments.
-- [ ] Superposer dessus et profil avant/après ; vérifier la verrière fermée, intermédiaire et ouverte dans FlightGear. / Overlay top and side before/after; check closed, intermediate and open canopy in FlightGear.
+- [x] Comparer les largeurs A1 à cinq sections ; séparer les estimations graphiques des cotes C1/C2/C7. / Compare A1 widths at five sections; separate graphic estimates from C1/C2/C7 dimensions.
+- [x] Réduire les excès de largeur établis sans déplacer la pointe, les roues ou les repères du profil A12. / Reduce established excess width without moving the tip, wheels or A12 profile landmarks.
+- [x] Raccorder coque, vitrage, cadres et charnières ; contrôler l’espace intérieur et les instruments. / Join hull, glazing, frames and hinges; check interior clearance and instruments.
+- [x] Superposer dessus et profil avant/après ; vérifier la verrière fermée, intermédiaire et ouverte dans FlightGear. / Overlay top and side before/after; check closed, intermediate and open canopy in FlightGear.
 - [ ] Fermer les séances, tester, documenter FR/EN et publier la prochaine préversion SemVer. / Close sessions, test, document in FR/EN and publish the next SemVer prerelease.
 
 Premiers relevés : près de x = 0,94 m, A1 donne environ 0,715 m de largeur contre 0,858 m pour le maillage. À x = 0,35 m, les contours sont proches. Incertitude graphique à conserver.
 Initial readings: near x = 0.94 m, A1 gives about 0.715 m width against 0.858 m for the mesh. At x = 0.35 m, outlines are close. Retain graphic uncertainty.
+
+Résultats géométriques VIS-77C : [atelier 52 FR](docs/construction/52-largeur-nez.md) / [EN workshop 52](docs/en/construction/52-largeur-nez.md). Publication à suivre. / Publication follows.

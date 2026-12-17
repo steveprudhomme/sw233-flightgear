@@ -544,6 +544,21 @@ def build_enclosure(poly, rod):
             shift = 0.174 * (1 - x / CABIN_START) ** 2
             lower[k] = [(px + shift, y, z) for px, y, z in lower[k]]
             upper[k] = [(px + shift, y, z) for px, y, z in upper[k]]
+    # FR : Largeurs A1 estimées ; conserver x/z et toutes les coutures partagées.
+    # EN: Estimated A1 widths; retain x/z and all shared seams.
+    for k, station in enumerate(xs):
+        if station <= CABIN_START:
+            x = lower[k][0][0]
+            t = max(0, min(1, (x - 0.35) / 0.60))
+            scale = 1 - 0.1625 * t * t * (3 - 2 * t)
+        elif station <= ROOT_X:
+            x, old_y, _ = upper[k][0]
+            target_rim = 0.335 + 0.105 * (x - 0.95) / 0.89
+            scale = target_rim / abs(old_y)
+        else:
+            continue
+        lower[k] = [(x, y * scale, z) for x, y, z in lower[k]]
+        upper[k] = [(x, y * scale, z) for x, y, z in upper[k]]
     rod("poignee-nez", 9, (0, 0, -0.02), (0.20, 0, -0.02), 0.012)
     for k, (a, b) in enumerate(zip(lower, lower[1:])):
         for j in range(len(a) - 1):
@@ -607,6 +622,9 @@ def build_enclosure(poly, rod):
         (1.54, 0.472, 0.290),
         (1.56, 0.445, 0.265),
     ]
+    # FR : La poignée suit le déplacement latéral du seuil avant.
+    # EN: The latch follows the lateral movement of the front sill.
+    latch = [(x, y - 0.065 * (1 - (x - 0.95) / 0.89), z) for x, y, z in latch]
     for a, b in zip(latch, latch[1:]):
         rod("poignee-verriere", 11, a, b, 0.006)
     # FR : Deux charnières sur le nouvel axe incliné du seuil gauche.
@@ -614,7 +632,7 @@ def build_enclosure(poly, rod):
     for x in (1.02, 1.78):
         def hinge(px):
             t = (px - 0.95) / 0.89
-            return (px, -0.40 - 0.04 * t, 0.28 - 0.06 * t)
+            return (px, -0.335 - 0.105 * t, 0.28 - 0.06 * t)
         rod("charnieres-fixes", 9, hinge(x - 0.025), hinge(x + 0.025), 0.012)
     for side in (-1, 1):
         selected = [(x, *[interpolate(HULL, x, i) for i in range(1, 6)])
@@ -758,7 +776,6 @@ def build_skid(poly):
                 raise ValueError('Skid support intersects the shoe')
             rings.append(ring(x, 0.075, shoe, belly))
         prism('patin', 3, rings)
-
 ```
 
 ## 8. Reconstruire et essayer

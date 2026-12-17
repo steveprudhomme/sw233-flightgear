@@ -44,7 +44,7 @@ def finish_panel(models: Path):
                  font=ImageFont.load_default(size=size))
 
     for y, z, r, title in [(-.22,.087,.083,"ALT  /  FT"), (.17,.14,.075,"AIR SPEED  /  MPH"),
-                            (.295,.022,.063,"VERTICAL SPEED")]:
+                            (.255,.022,.063,"VERTICAL SPEED")]:
         # All three instrument rims and their fasteners are separate 3D objects.
         label(y,z-r-.018,title,17)
     # Original identification plaque below the altimeter: artistic placement,
@@ -231,7 +231,7 @@ def finish_panel(models: Path):
                   'emis .14 .14 .14 spec .025 .025 .025 shi 6 trans 0\n'+tag, 1)
     for name,texture,ymin,zmin,span_y,span_z in [
         ("tableau","panel.png",-.4,-.1,.8,.4),("ias-fond","ias.png",.095,.065,.15,.15),
-        ("vsi-fond","vsi.png",.232,-.041,.126,.126),
+        ("vsi-fond","vsi.png",.192,-.041,.126,.126),
         ("alt-fond","alt.png",-.303,.004,.166,.166),
         ("radio-face","radio.png",-.172,.158,.062,.062),
     ]:

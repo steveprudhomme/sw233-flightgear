@@ -113,3 +113,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 
 - [50 — Mesurer les repères A1](50-reperes-contours.md)
 - [51 — Replacer l’empennage horizontal](51-position-empennage.md)
+
+- [52 — Affiner le nez et raccorder la verrière](52-largeur-nez.md)

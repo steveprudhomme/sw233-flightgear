@@ -1,0 +1,64 @@
+{
+  "version": "0.1.0-alpha.16",
+  "mesh_sha256": "d18ea0f50c026b0d17473b00cc9dca4e66529034a13ef5e31a27a00e127eca3c",
+  "scan_sha256": "b5a043c3bde947e01ed1ee2985a645f4656c1c1aba1073264edabb926f85fd4a",
+  "sections": [
+    {
+      "scan_row_px": 1095,
+      "scan_edges_px": [
+        955,
+        1027
+      ],
+      "x_m": 0.9421122600901332,
+      "scan_width_m": 0.7151529740386322,
+      "mesh_width_m": 0.7189826332129771,
+      "excess_width_m": 0.003829659174344857
+    },
+    {
+      "scan_row_px": 1110,
+      "scan_edges_px": [
+        956,
+        1026
+      ],
+      "x_m": 0.7931235475165297,
+      "scan_width_m": 0.6952876136486702,
+      "mesh_width_m": 0.6931602877631113,
+      "excess_width_m": -0.0021273258855588617
+    },
+    {
+      "scan_row_px": 1125,
+      "scan_edges_px": [
+        957,
+        1025
+      ],
+      "x_m": 0.6441348349429263,
+      "scan_width_m": 0.6754222532587082,
+      "mesh_width_m": 0.6678383188021567,
+      "excess_width_m": -0.007583934456551478
+    },
+    {
+      "scan_row_px": 1140,
+      "scan_edges_px": [
+        961,
+        1021
+      ],
+      "x_m": 0.49514612236932276,
+      "scan_width_m": 0.5959608116988602,
+      "mesh_width_m": 0.6100325757012913,
+      "excess_width_m": 0.014071764002431153
+    },
+    {
+      "scan_row_px": 1155,
+      "scan_edges_px": [
+        967,
+        1015
+      ],
+      "x_m": 0.34615740979571935,
+      "scan_width_m": 0.47676864935908814,
+      "mesh_width_m": 0.47042800827866893,
+      "excess_width_m": -0.006340641080419207
+    }
+  ],
+  "width_reading_margin_m": 0.07946144155984802,
+  "limitation": "Graphic widths, not manufacturer dimensions; scan distortion unknown."
+}
