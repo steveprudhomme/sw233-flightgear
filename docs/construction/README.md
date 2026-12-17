@@ -130,3 +130,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [59 — Incliner le bord avant de la verrière](59-bord-avant-verriere.md)
 
 - [60 — Relever la porte arrière](60-releves-porte.md)
+
+- [61 — Corriger le contour de porte](61-contour-porte.md)

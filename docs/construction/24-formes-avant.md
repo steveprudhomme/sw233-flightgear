@@ -472,6 +472,30 @@ def interpolate(rows, x, column):
     )
 
 
+def right_shell_y(rings, x, z):
+    """FR : Projeter un point sur les triangles du flanc droit transformé.
+    EN: Project a point onto the transformed right-side triangles.
+
+    FR : Les deux derniers sommets relient le bouchain au seuil.
+    EN: The last two vertices connect the chine to the sill.
+    """
+    for a, b in zip(rings, rings[1:]):
+        if not a[0][0] - 1e-8 <= x <= b[0][0] + 1e-8:
+            continue
+        corners = (a[-2], a[-1], b[-1], b[-2])
+        for ids in ((0, 1, 2), (0, 2, 3)):
+            p, q, r = [corners[i] for i in ids]
+            ux, uz, vx, vz = q[0]-p[0], q[2]-p[2], r[0]-p[0], r[2]-p[2]
+            det = ux*vz - uz*vx
+            if abs(det) < 1e-12:
+                continue
+            dx, dz = x-p[0], z-p[2]
+            u, v = (dx*vz-dz*vx)/det, (ux*dz-uz*dx)/det
+            if u >= -1e-8 and v >= -1e-8 and u+v <= 1+1e-8:
+                return p[1]+u*(q[1]-p[1])+v*(r[1]-p[1])
+    raise ValueError('Point outside right shell / Point hors du flanc droit')
+
+
 def build_enclosure(poly, rod):
     knots = sorted({r[0] for rows in (HULL, NOSE, CANOPY, FAIRING) for r in rows}
                    | {p[0] for p in ROOT_TOP})
@@ -677,18 +701,27 @@ def build_enclosure(poly, rod):
             t = (px - 0.95) / 0.89
             return (px, -0.335 - 0.105 * t, 0.28 - 0.06 * t)
         rod("charnieres-fixes", 9, hinge(x - 0.025), hinge(x + 0.025), 0.012)
-    for side in (-1, 1):
-        selected = [(x, *[interpolate(HULL, x, i) for i in range(1, 6)])
-                    for x in (ROOT_X - 0.15, 2.13, CABIN_END)]
-        line = [
-            (x, side * (r * (1 + cos(pi / 6)) / 2 + 0.002), z - h * 0.25)
-            for x, r, z, h, rim, sill in selected
-        ]
-        first, last = selected[0], selected[-1]
-        contour = [(first[0], side * (first[4] + 0.002), first[5])] + line
-        contour += [(last[0], side * (last[4] + 0.002), last[5])]
-        for a, b in zip(contour, contour[1:]):
-            rod("contour-porte" + str(side), 3, a, b, 0.0025)
+    # FR : E1/E4 et photos : porte droite à panneau inférieur triangulaire.
+    # EN: E1/E4 and photographs: right door with a triangular lower panel.
+    # FR : La fenêtre gauche n'est pas une deuxième porte de fuselage.
+    # EN: The left window is not a second fuselage door.
+    front_id = min(range(len(xs)), key=lambda k: abs(xs[k] - ROOT_X))
+    rear_id = min(range(len(xs)), key=lambda k: abs(xs[k] - CABIN_END))
+    front, rear = lower[front_id][-1], lower[rear_id][-1]
+    # FR : Profondeur de 430 mm estimée sur E4, non cotée par le constructeur.
+    # EN: A 430 mm depth estimated from E4, not a manufacturer dimension.
+    tip = (front[0], front[1], front[2] - 0.430)
+    for a, b in ((front, tip), (tip, rear)):
+        count = max(1, ceil(((b[0]-a[0])**2 + (b[2]-a[2])**2)**0.5 / 0.020))
+        line = []
+        for i in range(count + 1):
+            t = i/count
+            x, z = a[0]+t*(b[0]-a[0]), a[2]+t*(b[2]-a[2])
+            # FR : Relief de joint estimé : centre à 3 mm du flanc.
+            # EN: Estimated seal relief: centre 3 mm above the side surface.
+            line.append((x, right_shell_y(lower, x, z) + 0.003, z))
+        for p, q in zip(line, line[1:]):
+            rod("contour-porte1", 3, p, q, 0.0025)
     build_root_details(poly, rod)
     return HULL
 

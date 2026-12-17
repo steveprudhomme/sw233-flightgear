@@ -11,16 +11,18 @@ from PIL import Image, ImageDraw
 from tools.airframe_geometry import HULL, interpolate
 from tools.manual_overlay import similarity
 from tools.parts_atlas import font, read_mesh
+from tools.versioning import project_version
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def survey(scan, output):
+def survey(scan, output, mesh=None, label=None):
     """FR : Caler deux coins du seuil ; conserver une échelle uniforme.
     EN: Align two sill corners; retain a uniform scale.
     """
     output.mkdir(parents=True, exist_ok=True)
-    mesh = ROOT / 'src/SW233/Models/sw233.ac'
+    mesh = mesh or ROOT / 'src/SW233/Models/sw233.ac'
+    label = label or project_version()
     _, objects = read_mesh(mesh)
     # FR : E4 tourné de 90 degrés, nez à droite ; coordonnées du scan de 2000 px.
     # EN: E4 rotated clockwise, nose right; coordinates refer to the 2000 px scan.
@@ -60,15 +62,15 @@ def survey(scan, output):
                  'Current door on E4', font=font(28), fill='black')
         crop = composed.crop((100, 120, 1080, 1680)).resize((675, 1075))
         sheet.paste(crop, (160, 65))
-        lines = (['Bleu : modèle alpha.20. Noir : dessin du manuel.',
+        lines = ([f'Bleu : modèle {label}. Noir : manuel.',
                   'Violet : charnières du dessin. Échelle graphique seulement.']
                  if language == 'fr' else
-                 ['Blue: alpha.20 model. Black: manual drawing.',
+                 [f'Blue: {label} model. Black: manual drawing.',
                   'Purple: drawing hinges. Graphic scale only.'])
         for i, line in enumerate(lines):
             pen.text((20, 1150+i*30), line, font=font(21), fill='black')
         sheet.save(output/f'e4-door-{language}.png')
-    report = dict(mesh_sha256=hashlib.sha256(mesh.read_bytes()).hexdigest(),
+    report = dict(version_label=label, mesh_sha256=hashlib.sha256(mesh.read_bytes()).hexdigest(),
                   scan_sha256=hashlib.sha256(scan.read_bytes()).hexdigest(),
                   source='Maintenance manual PDF 138, printed E4, metal door, serial 380 up',
                   model_sill_anchors=model, drawing_sill_anchors_px=anchors,
@@ -86,5 +88,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--scan', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--mesh', type=Path)
+    parser.add_argument('--label')
     args = parser.parse_args()
-    print(json.dumps(survey(args.scan, args.output), indent=2))
+    print(json.dumps(survey(args.scan, args.output, args.mesh, args.label), indent=2))

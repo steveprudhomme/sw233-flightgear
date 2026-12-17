@@ -141,3 +141,5 @@ Each task states its goal, actions, images and expected result.
 - [59 — Slope the front canopy rim](59-bord-avant-verriere.md)
 
 - [60 — Survey the rear door](60-releves-porte.md)
+
+- [61 — Correct the door outline](61-contour-porte.md)

@@ -1,0 +1,93 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "door-90-crew-0-000.jpg",
+      "heading": 90,
+      "crew": 0,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "23f463c7dc0dc17b82c09a18a03893425aa7649d5e7a99c9c6313d3cb3b96db7"
+    },
+    {
+      "image": "door-90-crew-0-100.jpg",
+      "heading": 90,
+      "crew": 0,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "96aae8046815cf44cf942be06fc34fb6650851e1893715037c5a00bd30441bc8"
+    },
+    {
+      "image": "door-90-crew-1-000.jpg",
+      "heading": 90,
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "0bf9863cc6156cc465738543d2bb4695508e859a5fe58f7fed6ad2429497f3e6"
+    },
+    {
+      "image": "door-90-crew-1-100.jpg",
+      "heading": 90,
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "e88fd4e7d4bf53d438beec45bb8891a7b0058b02272f197fb08159319295d6a0"
+    },
+    {
+      "image": "door-270-crew-0-000.jpg",
+      "heading": 270,
+      "crew": 0,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "4be85a25bb0786cb0945e484e67ddde188f8f7830c7057202b5db92413d7f947"
+    },
+    {
+      "image": "door-270-crew-0-100.jpg",
+      "heading": 270,
+      "crew": 0,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "46f9d8b5e58f148ba864685ccd7da81317da0954028eade46ad0ad2be695e939"
+    },
+    {
+      "image": "door-270-crew-1-000.jpg",
+      "heading": 270,
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "5ee20621d5a615f6df3e5ecbc3ef9737a38cf1271cf30b4ae642502d39807c60"
+    },
+    {
+      "image": "door-270-crew-1-100.jpg",
+      "heading": 270,
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "4955ee8f8272cdfe4e35350d746893e729338fee272a164a33ce080b1976bcf2"
+    }
+  ]
+}
