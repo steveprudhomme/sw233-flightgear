@@ -1,0 +1,96 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "door-90-crew-0-000.jpg",
+      "heading": 90,
+      "crew": 0,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "9ee55b51a618af683384ce2724d594a65c142d52a5e88a52d1460711a563f3a4"
+    },
+    {
+      "image": "door-90-crew-0-100.jpg",
+      "heading": 90,
+      "crew": 0,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "e6e48c94cc921b6aa87a33cca0656481ca5f0e0b5bb67ab0e5f21a4a30415368"
+    },
+    {
+      "image": "door-90-crew-1-000.jpg",
+      "heading": 90,
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "ddc84fca63b68b77eae38b486ec5761f6819e1a1aea0e39ffed04debbfcda309"
+    },
+    {
+      "image": "door-90-crew-1-100.jpg",
+      "heading": 90,
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "d6aa1bd173d37d5161267462f872a0d325470e8d3cb083e8bdbbba145e0d7a28"
+    },
+    {
+      "image": "door-270-crew-0-000.jpg",
+      "heading": 270,
+      "crew": 0,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "836599bf1297d22def88ff92420ad52f2e6f9cad19730dc70d490aefead0bb03"
+    },
+    {
+      "image": "door-270-crew-0-100.jpg",
+      "heading": 270,
+      "crew": 0,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "c478b5782ff2ea25a6e1dee2e4be9209590b4a6205bcde4d80235fa73dbecafe"
+    },
+    {
+      "image": "door-270-crew-1-000.jpg",
+      "heading": 270,
+      "crew": 1,
+      "canopy": 0.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "4d855181ab5b0509e39ab830e15cfbba2178f0bfe1207cdcba053a4880b8aa92"
+    },
+    {
+      "image": "door-270-crew-1-100.jpg",
+      "heading": 270,
+      "crew": 1,
+      "canopy": 1.0,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "ded9d7f72b99a49b5f1291c9ef431e97c74634a05aa4a5f5dc4739b17b9b15ce"
+    }
+  ],
+  "candidate_version": "0.1.0-alpha.21",
+  "candidate_mesh_sha256": "12827b6d1329dca09fab240ef3fa83f2f083c22fe6c053b4b6b457cee475c306",
+  "process_closed": true
+}

@@ -1,5 +1,14 @@
 # Historique
 
+## 0.1.0-alpha.21
+
+- FR : Remplacer le U de la porte droite par un triangle posé sur la coque ; retirer le faux contour gauche.
+- EN: Replace the right door U with a triangle on the shell; remove the false left outline.
+- FR : Profondeur de 430 mm estimée sur E4 ; 113 autres groupes inchangés. La porte reste fixe.
+- EN: A 430 mm depth estimated from E4; 113 other groups unchanged. The door remains fixed.
+- FR : Ajouter deux tests, les comparaisons avant/après E4 et FlightGear, et l’atelier 61 bilingue.
+- EN: Add two tests, before/after E4 and FlightGear comparisons, and bilingual workshop 61.
+
 ## 0.1.0-alpha.20
 
 - FR : Incliner le petit bord avant de la verrière de 25 mm estimés ; faire suivre le nez, le verre, le cadre et les fixations.

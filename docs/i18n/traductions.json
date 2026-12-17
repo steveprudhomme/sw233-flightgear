@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "e3de6ca24706765baab23fd0252253e7b460b729c6f3e4d05fd9ecc1502105b7"
+      "source_sha256": "e16bc45bbb60c96bb2a393cf5f0587e025600c9f4906ca5d4a368236390bdf04"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "d45f413041d820e36cb22223ff5df363dc742e587b53471d9b7382e9130749dc"
+      "source_sha256": "7718dd5cc4357763f98e198748e6ea4330c9e30e955ca31cbf140e9e76f85fc7"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -215,6 +215,11 @@
       "source": "docs/construction/60-releves-porte.md",
       "translation": "docs/en/construction/60-releves-porte.md",
       "source_sha256": "7ac34da70781937137ac9d10b67d601028b7921fadc6e3d6b889fdaa3730136d"
+    },
+    {
+      "source": "docs/construction/61-contour-porte.md",
+      "translation": "docs/en/construction/61-contour-porte.md",
+      "source_sha256": "1adb2c9f98c151d6a86f29b2223783b653b4bfc290eb29968a849d6b15d955f6"
     }
   ]
 }

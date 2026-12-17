@@ -46,8 +46,10 @@ class EnclosureTests(unittest.TestCase):
                 self.assertGreater(sum(c*c for c in cross), 1e-12)
         points = [p for _, v in objects['pare-brise'] for p in v]
         self.assertAlmostEqual(max(p[0] for p in points), 1.99)
-        self.assertIn('contour-porte-1', objects)
-        self.assertIn('contour-porte1', objects)
+        # FR : E1/E4 et photos : une porte droite, une fenêtre gauche distincte.
+        # EN: E1/E4 and photographs: one right door, a separate left window.
+        self.assertNotIn('contour-porte-1', set(objects))
+        self.assertIn('contour-porte1', set(objects))
 
     def test_curved_shell_is_symmetric_and_finite(self):
         import math

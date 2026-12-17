@@ -31,7 +31,7 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-The latest checked candidate is **0.1.0-alpha.20**: [front canopy rim slope](docs/en/construction/59-bord-avant-verriere.md).
+The latest checked candidate is **0.1.0-alpha.21**: [triangular right door outline](docs/en/construction/61-contour-porte.md).
 The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
