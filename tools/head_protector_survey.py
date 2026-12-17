@@ -30,7 +30,8 @@ def survey(mesh, output):
         centre_section_xyz_m=section,
         limitations=['Exported model dimensions only; no manufacturer dimensions inferred.',
                      'Central section uses exported vertices; the strap opening interrupts it.',
-                     'Native framing checked separately; dark lighting does not validate moulding.'])
+                     'Native framing checked separately; '
+                     'dark lighting does not validate moulding.'])
     (output/'survey.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
 
 
