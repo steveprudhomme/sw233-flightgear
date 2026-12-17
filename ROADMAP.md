@@ -1286,11 +1286,11 @@ VIS-79B/D restent ouverts : préciser les écarts du cadre avant, les dégagemen
 Le sondage préliminaire des sommets exportés trouve des points du cadre, du joint et des vis mobiles dans le volume de l’aile. Le contact apparaît près de la fermeture, entre 0 et 10 % dans ce sondage. Ce résultat doit être confirmé par un contrôle reproductible ; il ne mesure pas encore toutes les collisions de l’appareil.
 A preliminary exported-vertex probe finds moving-frame, seal and fastener points inside the wing volume. Contact occurs near closure, between 0 and 10% in this probe. Confirm this finding with a reproducible check; it does not yet measure all aircraft collisions.
 
-- [ ] Construire un contrôle indépendant sur les triangles exportés, avec points témoins, tolérance et cas de vérification connus. Identifier chaque pièce en contact. / Build an independent check on exported triangles, with witness points, tolerance and known verification cases. Identify each contacting part.
+- [x] Construire un contrôle indépendant sur les triangles exportés, avec points témoins, tolérance et cas de vérification connus. Identifier chaque pièce en contact. / Build an independent check on exported triangles, with witness points, tolerance and known verification cases. Identify each contacting part.
 - [ ] Examiner les contacts entre 0 et 100 %, avec pas plus fins près de la fermeture. Distinguer sommet intérieur, face croisée et simple tangence. / Examine contact from 0 to 100%, with finer steps near closure. Distinguish interior vertices, intersecting faces and simple tangency.
-- [ ] Corriger le raccord du cadre, du joint et des fixations en gardant les ailes cotées. Faire suivre le vitrage si nécessaire, sans ouvrir une fente visible au neutre. Documenter tout jeu choisi comme estimation. / Correct the frame, seal and fastener junction while retaining dimensioned wings. Move glazing if needed without leaving a visible neutral gap. Document chosen clearances as estimates.
-- [ ] Refaire superpositions E15/A12 et gros plans FlightGear au neutre, au début du mouvement et à pleine ouverture. Contrôler les occupants, puis fermer les séances. / Repeat E15/A12 overlays and FlightGear close-ups at neutral, early motion and full opening. Check occupants, then close sessions.
-- [ ] Synchroniser recettes, tests et documentation FR/EN ; publier alpha.19 seulement après contrôles et vérification du paquet. / Synchronize recipes, tests and FR/EN documentation; publish alpha.19 only after checks and package verification.
+- [x] Corriger le raccord du cadre, du joint et des fixations en gardant les ailes cotées. Faire suivre le vitrage si nécessaire, sans ouvrir une fente visible au neutre. Documenter tout jeu choisi comme estimation. / Correct the frame, seal and fastener junction while retaining dimensioned wings. Move glazing if needed without leaving a visible neutral gap. Document chosen clearances as estimates.
+- [x] Refaire superpositions E15/A12 et gros plans FlightGear au neutre, au début du mouvement et à pleine ouverture. Contrôler les occupants, puis fermer les séances. / Repeat E15/A12 overlays and FlightGear close-ups at neutral, early motion and full opening. Check occupants, then close sessions.
+- [x] Synchroniser recettes, tests et documentation FR/EN ; publier alpha.19 seulement après contrôles et vérification du paquet. / Synchronize recipes, tests and FR/EN documentation; publish alpha.19 only after checks and package verification.
 
 VIS-79A est intégré par la proposition nº 14, révision `dc658d1`. Quota vérifié : 71 % hebdomadaires restants.
 VIS-79A is merged through pull request 14, revision `dc658d1`. Checked quota: 71% weekly remaining.
@@ -1303,3 +1303,14 @@ VIS-79B.1 alpha.19 correction: frame, seal and screws gradually moved forward by
 
 La silhouette du sommet et du montant avant reste ouverte. Les contacts coplanaires et le mouvement entre les positions ne sont pas certifiés.
 Crown and front-frame silhouette remain open. Coplanar contacts and motion between sampled positions are not certified.
+
+Alpha.19 publiée : https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.19 ; révision deb2ffd. Quatre contrôles GitHub et empreintes des quatre fichiers publiés vérifiés. Quota : 68 % hebdomadaires restants.
+Alpha.19 published at revision deb2ffd. Four GitHub checks and hashes of all four uploaded assets verified. Quota: 68% weekly remaining.
+
+### VIS-79B.2 — Revoir le montant avant et le bombé / Review front rim and crown
+
+- [ ] Comparer E15, A12 et les photos de profil sans changer le calage pour masquer un écart. Distinguer verre, cadre et raccord fixe. / Compare E15, A12 and side photographs without changing alignment to hide a difference. Distinguish glazing, frame and fixed junction.
+- [ ] Relever la pente du bord avant et la petite bosse près de la jonction d’aile. Noter les différences entre dessins et photos, sans attribuer de cote constructeur aux mesures graphiques. / Measure front-edge slope and the small crown near the wing junction. Record drawing/photo differences without treating graphic measurements as manufacturer dimensions.
+- [ ] Corriger les écarts confirmés en gardant la continuité avec le nez, le cadre, le joint, les fixations et le vitrage central. Préserver le dégagement de l’aile acquis en alpha.19. / Correct confirmed differences while retaining continuity with nose, frame, seal, fasteners and central glazing. Preserve wing clearance achieved in alpha.19.
+- [ ] Répéter superpositions dessus/profil, contrôle géométrique et vues natives fermées, entrouvertes et ouvertes ; vérifier les occupants et fermer FlightGear. / Repeat top/side overlays, geometry checks and native closed, partly open and open views; check occupants and close FlightGear.
+- [ ] Documenter FR/EN, reconstruire les recettes, exécuter les tests concernés et publier une préversion SemVer seulement après vérification du paquet. / Document in FR/EN, rebuild recipes, run relevant tests and publish a SemVer prerelease only after package verification.
