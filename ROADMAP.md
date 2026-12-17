@@ -1178,3 +1178,23 @@ Point de reprise : ces nouvelles retouches ne sont pas réalisées dans alpha.14
 Resume point: these new corrections are not implemented in alpha.14. Weekly quota reached 50% remaining.
 La géométrie reste prioritaire ; la conversion complète des ateliers en DITA reste ouverte.
 Geometry remains the priority; full workshop conversion to DITA remains open.
+
+### VIS-77A — Relever les quatre zones avant retouche / Measure four areas before refinement
+
+- [x] Relire A1, A2 et A12 ; séparer cotes constructeur et repères graphiques. / Reread A1, A2 and A12; separate manufacturer dimensions and graphic anchors.
+- [x] Relever le nez, les cassures de bord arrière et l’empennage dans le repère A1 actuel ; consigner l’incertitude. / Measure nose, trailing-edge transitions and tail in the current A1 frame; record uncertainty.
+- [x] Vérifier si le placement longitudinal de l’aile explique plusieurs écarts ; éviter de déplacer chaque pièce indépendamment. / Check whether longitudinal wing placement explains multiple differences; avoid shifting each part independently.
+- [x] Publier un diagnostic bilingue reproductible avant la correction géométrique. / Publish a reproducible bilingual diagnosis before geometry correction.
+
+Reprise du 16 décembre 2026 : 85 % du quota hebdomadaire restants, seuil d’arrêt à 50 %.
+Resumed on 16 December 2026: 85% weekly quota remaining, stopping threshold at 50%.
+
+Diagnostic VIS-77A : [relevés FR](docs/construction/50-reperes-contours.md) / [EN measurements](docs/en/construction/50-reperes-contours.md). Géométrie inchangée ; correction à suivre. / Geometry unchanged; correction follows.
+
+### VIS-77B — Vérifier puis corriger l’empennage / Check then correct the tail
+
+- [ ] Examiner G18 à G25 et les repères A12 avant de choisir la nouvelle position. / Examine G18 to G25 and A12 landmarks before choosing the new position.
+- [ ] Distinguer la longueur incluant la poignée et celle mesurée depuis la coque ; garder les cotes A2 explicites. / Distinguish length including the handle from length measured from the hull; retain explicit A2 dimensions.
+- [ ] Corriger uniquement les écarts établis ; déplacer ensemble surface, charnière et texture si nécessaire. / Correct established differences only; move surface, hinge and texture together if required.
+- [ ] Comparer avant/après par superposition A1 et A12, puis dans FlightGear. Fermer la séance de test. / Compare before/after with A1 and A12 overlays, then in FlightGear. Close the test session.
+- [ ] Exécuter les contrôles, documenter FR/EN et publier une préversion SemVer si la géométrie change. / Run checks, document in FR/EN and publish a SemVer prerelease if geometry changes.
