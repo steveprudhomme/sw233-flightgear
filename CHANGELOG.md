@@ -1,5 +1,10 @@
 # Historique
 
+## Non publié / Unreleased
+
+- FR : Atelier 64 : dossier, passager et hauban comparés sur A12 ; dix captures natives, deux séances fermées. Modèle alpha.23 inchangé.
+- EN: Workshop 64: backrest, occupant and strut compared on A12; ten native captures, two sessions closed. Alpha.23 model unchanged.
+
 ## 0.1.0-alpha.23
 
 - FR : Ouvrir la porte arrière droite au sol ; séparer vitre mobile, raccord fixe, doublure et cadres.

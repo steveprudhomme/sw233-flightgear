@@ -147,3 +147,5 @@ Each task states its goal, actions, images and expected result.
 - [62 — Separate the door skin](62-peau-porte.md)
 
 - [63 — Open the rear door on the ground](63-ouverture-porte.md)
+
+- [64 — Locate the backrest and rear occupant](64-dossier-passager.md)

@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "81adfc426ab9f7c269ff62a33f46fdafc2a689a553335a7d33706a2de1583913"
+      "source_sha256": "dd06d6f86a1a91fb1923a7d6217a6bb8dbf463285bec158e930a49941c53c0b3"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -230,6 +230,11 @@
       "source": "docs/construction/63-ouverture-porte.md",
       "translation": "docs/en/construction/63-ouverture-porte.md",
       "source_sha256": "95fd49e9d0447434f58f0b5e5d0b24c76f5dd25f424f590d051d4fd1eae7ffa8"
+    },
+    {
+      "source": "docs/construction/64-dossier-passager.md",
+      "translation": "docs/en/construction/64-dossier-passager.md",
+      "source_sha256": "0646bf42a3e80fbfad050a53fe4d8b633bb5f452af9c037acc23e40aaa93dbc4"
     }
   ]
 }

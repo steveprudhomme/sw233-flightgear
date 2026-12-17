@@ -1,0 +1,53 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "cabin-270-25-crew-0.jpg",
+      "heading": 270,
+      "pitch": 25,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "b0487a9f7745115e7b8ce9ffd7795c7dd216a68117e5f160f360a39a2a39aacb"
+    },
+    {
+      "image": "cabin-270-25-crew-1.jpg",
+      "heading": 270,
+      "pitch": 25,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "d16700ca5d710f4e9d4851edac19c53a19eec1b5c04451e9dc9b3a518eda7ddc"
+    },
+    {
+      "image": "cabin-90-70-crew-0.jpg",
+      "heading": 90,
+      "pitch": 70,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "bc6feb98c1a79bcda7da886ab5de77f5e3c83a95ad02b0b7d1c672e8f8162bba"
+    },
+    {
+      "image": "cabin-90-70-crew-1.jpg",
+      "heading": 90,
+      "pitch": 70,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "sha256": "eaa458161b53157be16d775ec0a092055d38d9c6e6fb3427e908b0095181c0bd"
+    }
+  ]
+}

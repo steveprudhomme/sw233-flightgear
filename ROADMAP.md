@@ -1388,3 +1388,23 @@ E4 and E7 identify two hinges below the forward edge. Current side glazing reach
 
 VIS-49C.2/D, alpha.23 : [atelier 63 FR](docs/construction/63-ouverture-porte.md) / [EN workshop 63](docs/en/construction/63-ouverture-porte.md). Porte mobile avec commande indépendante au sol ; doublure, cadres et fixations séparés. 166 tests réussis, tutoriel reconstruit, 46 paires FR/EN, 167 poses sans traversée détectée et séparation latérale des occupants contrôlée. Quinze assertions natives et 46 captures FlightGear ; séances fermées. Publication en attente de CI. Axe, course, jeux et petites dimensions estimés ; clic physique et fidélité réelle du mécanisme restent ouverts.
 VIS-49C.2/D, alpha.23: moving door with independent ground control; separate liner, frames and fittings. 166 passing tests, rebuilt workbook, 46 FR/EN pairs, 167 poses without detected crossings and checked lateral occupant separation. Fifteen native assertions and 46 FlightGear captures; sessions closed. Publication awaits CI. Estimated axis, travel, gaps and small dimensions; physical clicks and real mechanism fidelity remain open.
+
+Alpha.23 publiée : [version GitHub](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.23), révision `bb9b101`. Quatre contrôles GitHub réussis, 66 fichiers du paquet vérifiés et quatre empreintes distantes identiques.
+Alpha.23 published at revision `bb9b101`. Four GitHub checks passed, 66 package files verified and four matching remote asset hashes.
+
+### VIS-79B.3 — Situer le passager et le dossier / Locate the occupant and backrest
+
+Reprendre la demande d’un passager sous l’aile et d’un dossier aligné avec le hauban. Garder les centres de gravité distincts des limites du siège.
+Resume the request for an occupant beneath the wing and a backrest aligned with the strut. Keep centres of gravity separate from seat boundaries.
+
+- [x] Relire A12, les planches de sièges et les photos annotées. Identifier les cotes, les points graphiques et les limites de perspective. / Reread A12, seat plates and annotated photos. Identify dimensions, graphic landmarks and perspective limits.
+- [x] Extraire les limites du dossier, des coussins, des occupants et des haubans du paquet publié. Comparer avec les stations de chargement, sans déplacer le modèle de vol sur une simple silhouette. / Extract backrest, cushions, occupant and strut bounds from the released package. Compare loading stations without moving the flight model from a silhouette alone.
+- [x] Produire une superposition de profil avec les mêmes repères A12. Ajouter un gros plan arrière, une vue de dessus et un contrôle des dégagements. / Produce a profile overlay with the same A12 anchors. Add a rear close-up, top view and clearance check.
+- [x] Décrire les écarts confirmés avant correction. Si nécessaire, planifier séparément la correction et préserver les dimensions attestées. / Describe confirmed discrepancies before correction. If needed, plan correction separately and preserve documented dimensions.
+- [x] Comparer dans FlightGear, fermer la séance et publier le diagnostic illustré FR/EN avec ses limites. Garder alpha.23 si le modèle reste inchangé. / Compare in FlightGear, close the session and publish the illustrated FR/EN diagnosis with limitations. Retain alpha.23 if the model is unchanged.
+
+VIS-79B.3 (plan initial nommé B.2, identifiant déjà utilisé) : [atelier 64 FR](docs/construction/64-dossier-passager.md) / [EN workshop 64](docs/en/construction/64-dossier-passager.md). Dossier dans la zone longitudinale du hauban ; corps et tête séparés du dossier. Superposition A12, dessus isolé et dix captures natives ; deux séances fermées. Aucun déplacement justifié par ces preuves ; alpha.23 conservée. Forme moulée, appuis et bras de chargement restent à contrôler.
+VIS-79B.3 (initial plan called B.2, an identifier already used): backrest within the longitudinal strut region; body and head separated from the backrest. A12 overlay, isolated top view and ten native captures; two sessions closed. No move justified by this evidence; alpha.23 retained. Moulded shape, support and loading arms remain open.
+
+Contrôles VIS-79B.3 : trois tests du calage, analyse du script et 47 paires de traduction réussis. Rapport avec empreintes du paquet publié.
+VIS-79B.3 checks: three alignment tests, script lint and 47 translation pairs passed. Report includes published-package hashes.
