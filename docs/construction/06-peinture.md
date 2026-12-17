@@ -76,7 +76,7 @@ Reprends les mêmes centres et rayons qu’à la fiche 2 : un cercle autour d’
 <!-- atelier-fichier: tools/panel.py -->
 ```python
     for y, z, r, title in [(-.22,.087,.083,"ALT  /  FT"), (.17,.14,.075,"AIR SPEED  /  MPH"),
-                            (.295,.022,.063,"VERTICAL SPEED")]:
+                            (.255,.022,.063,"VERTICAL SPEED")]:
         # All three instrument rims and their fasteners are separate 3D objects.
         label(y,z-r-.018,title,17)
 ```
@@ -314,7 +314,7 @@ Prépare un carré 512 × 512, centre (256,256). Cinquante divisions donnent 7,2
                   'emis .14 .14 .14 spec .025 .025 .025 shi 6 trans 0\n'+tag, 1)
     for name,texture,ymin,zmin,span_y,span_z in [
         ("tableau","panel.png",-.4,-.1,.8,.4),("ias-fond","ias.png",.095,.065,.15,.15),
-        ("vsi-fond","vsi.png",.232,-.041,.126,.126),
+        ("vsi-fond","vsi.png",.192,-.041,.126,.126),
         ("alt-fond","alt.png",-.303,.004,.166,.166),
         ("radio-face","radio.png",-.172,.158,.062,.062),
     ]:
@@ -1230,3 +1230,6 @@ Son placement sous l'altimètre est un choix de notre modèle, pas un emplacemen
 mesuré sur une nouvelle photographie de C-FYLP.
 
 ![Plaque dans le paquet final](https://github.com/steveprudhomme/sw233-flightgear/releases/download/visuals-39/release-cockpit.jpg)
+
+Lot78 : le variomètre et sa texture se déplacent ensemble de 40 mm vers le centre.
+English: the vertical-speed instrument and its texture move together 40 mm towards the centre.

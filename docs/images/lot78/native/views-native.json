@@ -1,0 +1,28 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis77/package16/Aircraft/SW233",
+  "scope": "perspective FlightGear views; not orthographic dimensional evidence",
+  "rows": [
+    {
+      "view": "closed",
+      "canopy_position": 0
+    },
+    {
+      "view": "intermediate",
+      "canopy_position": 0.5
+    },
+    {
+      "view": "open",
+      "canopy_position": 1
+    },
+    {
+      "view": "closed-again",
+      "canopy_position": 0
+    },
+    {
+      "view": "cockpit",
+      "canopy_position": 0
+    }
+  ],
+  "process_exit_code": 1
+}

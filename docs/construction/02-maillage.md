@@ -240,7 +240,7 @@ rod("poignee-frein", 7, (1.19, -0.34, -0.13), (1.43, -0.34, 0.01), 0.019)
 
 Schéma du maillage, sans textures ; dimensions de maquette.
 
-La planche est à x = 0,87 ; son bord mesure 2 × 0,39 = 0,78 m. C’est le gabarit de travail de la fiche 1. Pour chaque cadran, note (nom, y, z, rayon). Les fonctions suivantes tracent un trait à une distance donnée du centre et fabriquent les chiffres avec sept segments, comme une petite horloge numérique. Les chiffres sont fixes. Les aiguilles doivent pouvoir tourner sans emporter les chiffres.
+La planche est à x = 0,87 ; son bord mesure maintenant 2 × 0,34 = 0,68 m. Le lot78 adapte ce gabarit au nez aminci. Ces dimensions restent estimées. Pour chaque cadran, note (nom, y, z, rayon). Les fonctions suivantes tracent un trait à une distance donnée du centre et fabriquent les chiffres avec sept segments, comme une petite horloge numérique. Les chiffres sont fixes. Les aiguilles doivent pouvoir tourner sans emporter les chiffres.
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
@@ -249,11 +249,11 @@ px = 0.87
 poly(
     "tableau",
     5,
-    (px, -0.39, -0.08),
-    (px, 0.39, -0.08),
-    *[(px, 0.39 * cos(i * pi / 20), 0.015 + 0.26 * sin(i * pi / 20)) for i in range(21)],
+    (px, -0.34, -0.08),
+    (px, 0.34, -0.08),
+    *[(px, 0.34 * cos(i * pi / 20), 0.015 + 0.26 * sin(i * pi / 20)) for i in range(21)],
 )
-dials = [("alt", -0.22, 0.087, 0.083), ("ias", 0.17, 0.14, 0.075), ("vsi", 0.295, 0.022, 0.063)]
+dials = [("alt", -0.22, 0.087, 0.083), ("ias", 0.17, 0.14, 0.075), ("vsi", 0.255, 0.022, 0.063)]
 
 
 def point(y, z, r, a):
@@ -489,7 +489,7 @@ for i in (0, 1, 3):  # Lower-left position is occupied by the adjustment knob.
 
 ## Bague du variomètre — VIS-01j
 
-Plan préalable `a0da1e0`. La photo C-FYLP montre le variomètre en bas à droite du tableau. Elle sert à reconnaître la disposition, pas à mesurer une profondeur. Nous conservons le centre de notre maquette (y = 0,295 m ; z = 0,022 m) et le cadran de rayon 63 mm. Les dimensions ci-dessous sont des choix de représentation, sans cote constructeur revendiquée.
+Plan préalable `a0da1e0`. La photo C-FYLP montre le variomètre en bas à droite du tableau. Elle sert à reconnaître la disposition, pas à mesurer une profondeur. Nous conservons le centre de notre maquette (y = 0,255 m ; z = 0,022 m) et le cadran de rayon 63 mm. Les dimensions ci-dessous sont des choix de représentation, sans cote constructeur revendiquée.
 
 1. Dessine deux cercles de même centre : rayon intérieur 64 mm, extérieur 73 mm. Le premier laisse 1 mm de marge autour du cadran ; le second reprend l'encombrement de sa bordure peinte.
 2. Imagine une rondelle : son milieu reste vide pour voir les chiffres. Relie ses cercles par des bandes, sans créer de disque plein. Le côté part de 1 mm devant le tableau et rejoint une face à 8 mm. Le retour intérieur finit à 4 mm.
@@ -501,14 +501,14 @@ Plan préalable `a0da1e0`. La photo C-FYLP montre le variomètre en bas à droit
 ```python
 # Variometer hardware: model dimensions; estimated depth, no change to calibration.
 def cercle_vsi(x, r):
-    return [(x, .295+r*cos(i*pi/30), .022+r*sin(i*pi/30)) for i in range(60)]
+    return [(x, .255+r*cos(i*pi/30), .022+r*sin(i*pi/30)) for i in range(60)]
 
 bridge("vsi-bague", 3, cercle_vsi(px+.001, .073), cercle_vsi(px+.008, .073))
 bridge("vsi-bague", 2, cercle_vsi(px+.008, .073), cercle_vsi(px+.008, .064))
 bridge("vsi-bague", 3, cercle_vsi(px+.008, .064), cercle_vsi(px+.004, .064))
 for i in range(4):
     a = (i+.5)*pi/2
-    sy, sz = .295+.071*cos(a), .022+.071*sin(a)
+    sy, sz = .255+.071*cos(a), .022+.071*sin(a)
     back = [(px+.008, sy+.003*cos(j*pi/8), sz+.003*sin(j*pi/8)) for j in range(16)]
     front = [(px+.010, y, z) for _, y, z in back]
     bridge("vsi-vis", 2, back, front)
@@ -660,7 +660,7 @@ optique du vrai verre. La fiche 19 explique l’effet d’environnement.
 <!-- atelier-fichier: fabrique.py -->
 ```python
 mat.append(("verre-cadrans", (.82,.90,.94), .96))
-for nom,y,z,r in [("ias",.17,.14,.067),("alt",-.22,.087,.075),("vsi",.295,.022,.055)]:
+for nom,y,z,r in [("ias",.17,.14,.067),("alt",-.22,.087,.075),("vsi",.255,.022,.055)]:
     centre = (px+.019,y,z)
     for i in range(64):
         a,b = 2*pi*i/64,2*pi*(i+1)/64
@@ -986,3 +986,13 @@ Seule la pièce `compas-rose` change : elle passe de 334 faces à 72. Les 71 aut
 English update (remaining page translation pending): The four panels now use J1 dimensions and fit the current wing skin. See workshop 45 for dimensions, tests and limitations.
 
 VIS-77B — EN: The horizontal tail moves aft by 0.174 m. Its trailing edge is x = 8.0226 m; the hull tip is x = 0.174 m. Their distance is 7.8486 m. This convention excludes the handle; the manufacturer endpoint definition remains unconfirmed. Areas, span and height are unchanged. The hinge moves to x = 7.62462 m.
+
+## Lot78 — Panel clearance / Dégagement du tableau
+
+Le tableau passe à 0,68 m de largeur. Le variomètre se rapproche de 40 mm du centre.
+Son cadran, sa bague, ses vis, son verre, sa texture et son pivot suivent ensemble.
+Ses dimensions et son étalonnage restent inchangés. Ces positions sont des estimations de maquette.
+
+English: the panel width becomes 0.68 m. The vertical-speed instrument moves 40 mm towards the centre.
+Its dial, bezel, screws, glass, texture and pivot move together.
+Its size and calibration remain unchanged. These positions are model estimates.

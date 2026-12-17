@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "48cc43c3ab5fc07a375311e5a64e2bb6bdb429bcaeb089d646afe8891ba8325c"
+      "source_sha256": "26cb577264e4421acb42a751a963d496a60241e2c417e5b9c4e3de1748420a77"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -170,6 +170,11 @@
       "source": "docs/construction/51-position-empennage.md",
       "translation": "docs/en/construction/51-position-empennage.md",
       "source_sha256": "f97d0374b4aae79e4fa5cafbc6b3ff94f10ff431dfa16765794f948c85cb45d3"
+    },
+    {
+      "source": "docs/construction/52-largeur-nez.md",
+      "translation": "docs/en/construction/52-largeur-nez.md",
+      "source_sha256": "f71c6452bb85b0cbf6a8ba8b47a1a48b3f083f2628c4c282f05362ecdf2ee874"
     }
   ]
 }

@@ -1,5 +1,14 @@
 # Historique
 
+## 0.1.0-alpha.16
+
+- FR : Affiner progressivement le nez selon cinq sections A1 ; raccorder verre, cadres et axe de verrière.
+- EN: Gradually narrow the nose using five A1 sections; connect glass, frames and canopy axis.
+- FR : Adapter le tableau et déplacer ensemble le variomètre, sa texture et son pivot ; conserver son étalonnage.
+- EN: Adapt the panel and move the vertical-speed instrument, texture and pivot together; retain its calibration.
+- FR : Ajouter les superpositions, les captures FlightGear et l’atelier 52 bilingue ; largeurs graphiques, pas des cotes constructeur.
+- EN: Add overlays, FlightGear captures and bilingual workshop 52; graphic widths, not manufacturer dimensions.
+
 ## 0.1.0-alpha.15
 
 - FR : Reculer l’empennage horizontal de 0,174 m avec sa charnière et ses textures ; conserver surfaces et envergure A2.

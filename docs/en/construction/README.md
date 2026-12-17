@@ -124,3 +124,5 @@ Each task states its goal, actions, images and expected result.
 
 - [50 — Measure A1 landmarks](50-reperes-contours.md)
 - [51 — Reposition the horizontal tail](51-position-empennage.md)
+
+- [52 — Refine the nose and connect the canopy](52-largeur-nez.md)
