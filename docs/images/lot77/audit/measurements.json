@@ -1,0 +1,101 @@
+{
+  "model_version": "0.1.0-alpha.14",
+  "scan_sha256": "b5a043c3bde947e01ed1ee2985a645f4656c1c1aba1073264edabb926f85fd4a",
+  "mesh_sha256": "54f0be7abea5edcf92186d5bebbed17a6d19b8abf9648c237ab976f4bc29229a",
+  "picking_uncertainty_px": 4,
+  "single_pick_uncertainty_m": 0.03973072077992401,
+  "conservative_difference_uncertainty_m": 0.07946144155984802,
+  "landmarks": [
+    {
+      "name": "nose",
+      "model_xyz_m": [
+        0.174,
+        0.00566,
+        -0.01434
+      ],
+      "scan_xy_px": [
+        991,
+        1175
+      ],
+      "projected_xy_px": [
+        989.1358036127837,
+        1172.324257629561
+      ],
+      "target_x_m": 0.14750579303091477,
+      "aft_correction_m": -0.02649420696908522
+    },
+    {
+      "name": "tail-leading",
+      "model_xyz_m": [
+        6.97196,
+        0,
+        0.11
+      ],
+      "scan_xy_px": [
+        996,
+        470
+      ],
+      "projected_xy_px": [
+        991.6271717873501,
+        487.92516468529675
+      ],
+      "target_x_m": 7.1501974183860195,
+      "aft_correction_m": 0.17823741838601936
+    },
+    {
+      "name": "tail-trailing",
+      "model_xyz_m": [
+        7.8486,
+        0,
+        0.11
+      ],
+      "scan_xy_px": [
+        996,
+        379
+      ],
+      "projected_xy_px": [
+        992.0219327363491,
+        399.6678953733725
+      ],
+      "target_x_m": 8.054062274665881,
+      "aft_correction_m": 0.20546227466588096
+    },
+    {
+      "name": "wing-transition--1",
+      "model_xyz_m": [
+        3.50618,
+        -3.4417,
+        0.56487
+      ],
+      "scan_xy_px": [
+        641,
+        828
+      ],
+      "projected_xy_px": [
+        643.5673086820029,
+        835.298807318203
+      ],
+      "target_x_m": 3.578561936198237,
+      "aft_correction_m": 0.07238193619823674
+    },
+    {
+      "name": "wing-transition-1",
+      "model_xyz_m": [
+        3.50618,
+        3.4417,
+        0.56487
+      ],
+      "scan_xy_px": [
+        1345,
+        831
+      ],
+      "projected_xy_px": [
+        1336.565674695075,
+        838.3984805208172
+      ],
+      "target_x_m": 3.580040716604186,
+      "aft_correction_m": 0.07386071660418603
+    }
+  ],
+  "note": "Diagnostic only. No geometry changes. Scan distortion is not estimated."
+}

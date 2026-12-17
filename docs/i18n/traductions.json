@@ -160,6 +160,11 @@
       "source": "docs/construction/49-profondeur-bleue.md",
       "translation": "docs/en/construction/49-profondeur-bleue.md",
       "source_sha256": "c8e21a917627af936877f380f439d53e691d9e3ffc6af98df53842fa57fb6aa4"
+    },
+    {
+      "source": "docs/construction/50-reperes-contours.md",
+      "translation": "docs/en/construction/50-reperes-contours.md",
+      "source_sha256": "f727fbbce6dd844ac4f6e87b5749ae259f1e979ce9f10226d65304d2e98831ca"
     }
   ]
 }
