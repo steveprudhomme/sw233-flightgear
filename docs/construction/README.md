@@ -138,3 +138,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [63 — Ouvrir la porte arrière au sol](63-ouverture-porte.md)
 
 - [64 — Situer le dossier et le passager arrière](64-dossier-passager.md)
+
+- [65 — Identifier le panneau derrière la tête](65-protection-tete.md)

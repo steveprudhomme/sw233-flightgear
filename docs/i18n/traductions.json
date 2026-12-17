@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "dd06d6f86a1a91fb1923a7d6217a6bb8dbf463285bec158e930a49941c53c0b3"
+      "source_sha256": "c6d5f2654bc65d431aca1c817a82f35b7b1ab1d4d3bd16d0b62ca567e1d5bfe1"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -235,6 +235,11 @@
       "source": "docs/construction/64-dossier-passager.md",
       "translation": "docs/en/construction/64-dossier-passager.md",
       "source_sha256": "0646bf42a3e80fbfad050a53fe4d8b633bb5f452af9c037acc23e40aaa93dbc4"
+    },
+    {
+      "source": "docs/construction/65-protection-tete.md",
+      "translation": "docs/en/construction/65-protection-tete.md",
+      "source_sha256": "0ab1283501f1bb40945eaa1d88a162d38bab58af8342c35bec149f71d87f1511"
     }
   ]
 }
