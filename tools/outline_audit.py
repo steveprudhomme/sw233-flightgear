@@ -53,7 +53,8 @@ def audit(output):
                   scan_sha256=alignment['scan_sha256'], mesh_sha256=alignment['mesh_sha256'],
                   picking_uncertainty_px=4, single_pick_uncertainty_m=4/abs(factor),
                   conservative_difference_uncertainty_m=8/abs(factor), landmarks=rows,
-                  note='Projection tool does not alter the input mesh. Scan distortion is not estimated.')
+                  note=('Projection tool does not alter the input mesh. '
+                        'Scan distortion is not estimated.'))
     (output/'measurements.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
     for language in ('fr', 'en'):
         canvas = Image.open(output/'a1-top-overlay.png').convert('RGB')
