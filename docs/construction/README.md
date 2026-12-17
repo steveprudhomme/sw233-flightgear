@@ -121,3 +121,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [54 — Relever les ailerons avant leur découpe](54-releves-ailerons.md)
 
 - [55 — Construire les ailerons mobiles](55-ailerons-mobiles.md)
+
+[56 — Relevés de verrière et cinq positions](56-releves-verriere.md).

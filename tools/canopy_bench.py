@@ -3,8 +3,11 @@ import argparse
 import hashlib
 import json
 import time
+from io import BytesIO
 from pathlib import Path
 from urllib.request import urlopen
+
+from PIL import Image
 
 from tools.flightgear import execute
 from tools.glass_bench import CAMERA_KEYS, VIEW, Session
@@ -44,8 +47,13 @@ def capture(output, port):
                     execute(f'sw233_canopy.position={pct/100};sw233_canopy.target={pct/100};'
                             'sw233_canopy.refused=0;sw233_canopy.publish();', port)
                     time.sleep(.5)
-                    name = f'{label}-equipage-{crew}-{pct:03d}.png'
-                    data = urlopen(fg.base+'/screenshot?type=png', timeout=30).read()
+                    name = f'{label}-equipage-{crew}-{pct:03d}.jpg'
+                    data = urlopen(fg.base+'/screenshot?type=jpg', timeout=30).read()
+                    # FR : Une fenêtre minimisée peut produire une image vide de 1 pixel.
+                    # EN: A minimized window can produce an empty one-pixel image.
+                    with Image.open(BytesIO(data)) as frame:
+                        if frame.width < 1000 or frame.height < 600:
+                            raise ValueError('Capture vide / Empty capture: restore FlightGear')
                     (output/name).write_bytes(data)
                     report['frames'].append({
                         'image': name, 'position': fg.get('/sim/sw233/canopy/position'),
