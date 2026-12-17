@@ -53,7 +53,8 @@ def audit(output):
                   scan_sha256=alignment['scan_sha256'], mesh_sha256=alignment['mesh_sha256'],
                   picking_uncertainty_px=4, single_pick_uncertainty_m=4/abs(factor),
                   conservative_difference_uncertainty_m=8/abs(factor), landmarks=rows,
-                  note='Diagnostic only. No geometry changes. Scan distortion is not estimated.')
+                  note=('Projection tool does not alter the input mesh. '
+                        'Scan distortion is not estimated.'))
     (output/'measurements.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
     for language in ('fr', 'en'):
         canvas = Image.open(output/'a1-top-overlay.png').convert('RGB')
@@ -65,8 +66,8 @@ def audit(output):
             for p, color in ((a, 'red'), (b, 'green')):
                 pen.ellipse((p[0]-5, p[1]-5, p[0]+5, p[1]+5), outline=color, width=2)
             pen.text((b[0]+12, b[1]+12), row['name'], font=font(18), fill='black')
-        label = ('Rouge : modèle ; vert : repère du manuel. Géométrie inchangée.'
-                 if language == 'fr' else 'Red: model; green: manual landmark. Geometry unchanged.')
+        label = ('Rouge : modèle ; vert : repère du manuel. Projection du maillage.'
+                 if language == 'fr' else 'Red: model; green: manual landmark. Mesh projection.')
         pen.rectangle((0, canvas.height-35, canvas.width, canvas.height), fill='white')
         pen.text((12, canvas.height-30), label, font=font(20), fill='black')
         canvas.save(output/f'audit-{language}.png')

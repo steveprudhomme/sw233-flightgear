@@ -110,3 +110,6 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [48 — Ajouter le vrillage des ailes](48-vrillage.md)
 
 - [49 — Garder les gouvernes bleues](49-profondeur-bleue.md)
+
+- [50 — Mesurer les repères A1](50-reperes-contours.md)
+- [51 — Replacer l’empennage horizontal](51-position-empennage.md)

@@ -34,6 +34,16 @@ class HorizontalTailTests(unittest.TestCase):
             self.assertGreater(len(right), 20)
             self.assertEqual({p[2] for p in right}, {.11})
 
+    def test_span_and_hull_length_convention(self):
+        # FR : Convention VIS-77B : mesurer depuis la coque, hors poignée.
+        # EN: VIS-77B convention: measure from the hull, excluding the handle.
+        tail = [p for family in ('empennage', 'profondeur') for side in (-1, 1)
+                for _, face in self.objects[family+str(side)] for p in face]
+        nose = min(p[0] for _, face in self.objects['fuselage'] for p in face)
+        self.assertAlmostEqual(max(p[1] for p in tail)-min(p[1] for p in tail),
+                               93*.0254, places=5)
+        self.assertAlmostEqual(max(p[0] for p in tail)-nose, 309*.0254, places=5)
+
     def test_shared_edge_on_animation_axis(self):
         wrapper = ET.parse(ROOT/'src/SW233/Models/sw233-model.xml')
         for side in (-1, 1):

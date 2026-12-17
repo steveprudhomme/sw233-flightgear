@@ -2,7 +2,7 @@
 
 Pense à un modèle en carton. Un **sommet** est un coin ; une **face** est un morceau de carton tendu entre des coins. Au lieu de taper des milliers de lignes de sommets à la main, tu vas écrire une petite machine à les numéroter. Crée **fabrique.py** à la racine, au même niveau que *src*. À la fin, ce programme écrira **src/SW233/Models/sw233.ac**. Nomme les objets exactement comme ici : plus tard FlightGear cherchera « fil-de-laine », pas « ficelle ».
 
-**Ton repère :** imagine-toi assis dans le planeur. Dans la recette, x va du nez vers la queue, y vers ta droite, z vers le haut, en mètres. Sur un papier dessine le nez à x = 0 et la queue à x = 7,8486. Pose deux crayons à y = −7,7724 et +7,7724 : les extrémités doivent être à la même distance du milieu.
+**Ton repère :** imagine-toi assis dans le planeur. Dans la recette, x va du nez vers la queue, y vers ta droite, z vers le haut, en mètres. Depuis VIS-77B, la coque commence à x = 0,174 m et l’empennage finit à x = 8,0226 m. La poignée reste à x = 0. Pose deux crayons à y = −7,7724 et +7,7724 : les extrémités doivent être à la même distance du milieu.
 
 **Fichier à écrire :** `fabrique.py`. Colle les blocs de ce fichier dans l’ordre, sans retirer les espaces du début des lignes.
 
@@ -146,12 +146,12 @@ for side in (-1, 1):
     # EN: A2 provides span and areas; the rounded outline remains an approximation.
     def tail_outline(chord):
         radius = chord / 2
-        middle = 7.8486 - radius
+        middle = 8.0226 - radius
         cap_y = 1.1811 - radius
-        return [(7.8486-chord, 0, .11)] + [
+        return [(8.0226-chord, 0, .11)] + [
             (middle-radius*cos(pi*i/48), (cap_y+radius*sin(pi*i/48))*side, .11)
             for i in range(49)
-        ] + [(7.8486, 0, .11)]
+        ] + [(8.0226, 0, .11)]
     def plan_area(points):
         return abs(sum(a[0]*b[1]-b[0]*a[1]
                        for a,b in zip(points, points[1:]+points[:1]))) / 2
@@ -185,7 +185,7 @@ for side in (-1, 1):
     poly("profondeur" + s, 1, *coupe(p, True, hinge))
 ```
 
-Le contour horizontal arrondi est découpé à **x=7,45062 m** : partie avant fixe, partie arrière mobile. On place ce contour dans le plan z=0,11 m pour obtenir une charnière droite. Ces deux valeurs sont des choix de maquette, pas des cotes constructeur. La [fiche 10](10-profondeur.md) explique les intersections et les essais.
+Le contour horizontal arrondi est découpé à **x=7,62462 m** : partie avant fixe, partie arrière mobile. On place ce contour dans le plan z=0,11 m pour obtenir une charnière droite. Ces deux valeurs sont des choix de maquette, pas des cotes constructeur. La [fiche 10](10-profondeur.md) explique les intersections et les essais.
 
 ## F · Termine la queue, le train et les commandes
 
@@ -193,7 +193,7 @@ Le contour horizontal arrondi est découpé à **x=7,45062 m** : partie avant fi
 
 Schéma du maillage, sans textures ; dimensions de maquette.
 
-Le bord arrière de l’empennage horizontal fixe maintenant la longueur de référence à 7,8486 m. Deux cercles reliés dessinent une roue ; notre grande roue a un rayon visuel choisi de 0,245 m. Le dessin de visite situe roue, patin, roulette et haubans ; il ne donne pas ces rayons. Les deux sièges sont en tandem : ne les place pas côte à côte. Le levier orange reste à gauche (y négatif).
+Depuis VIS-77B, le bord arrière est à x = 8,0226 m. La distance depuis la coque à x = 0,174 m vaut 7,8486 m. Cette convention exclut la poignée ; la définition constructeur des extrémités reste à confirmer. Deux cercles reliés dessinent une roue ; notre grande roue a un rayon visuel choisi de 0,245 m. Le dessin de visite situe roue, patin, roulette et haubans ; il ne donne pas ces rayons. Les deux sièges sont en tandem : ne les place pas côte à côte. Le levier orange reste à gauche (y négatif).
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
@@ -984,3 +984,5 @@ Le sinus et le cosinus placent les coins sur le cercle, comme un compas de géom
 Seule la pièce `compas-rose` change : elle passe de 334 faces à 72. Les 71 autres objets du planeur sont conservés. Le nombre total d’objets reste 72. Continue avec la [fiche 6, section P](06-peinture.md#p--des-lettres-plus-nettes-pour-le-compas).
 
 English update (remaining page translation pending): The four panels now use J1 dimensions and fit the current wing skin. See workshop 45 for dimensions, tests and limitations.
+
+VIS-77B — EN: The horizontal tail moves aft by 0.174 m. Its trailing edge is x = 8.0226 m; the hull tip is x = 0.174 m. Their distance is 7.8486 m. This convention excludes the handle; the manufacturer endpoint definition remains unconfirmed. Areas, span and height are unchanged. The hinge moves to x = 7.62462 m.
