@@ -1197,4 +1197,17 @@ Diagnostic VIS-77A : [relevés FR](docs/construction/50-reperes-contours.md) / [
 - [x] Distinguer la longueur incluant la poignée et celle mesurée depuis la coque ; garder les cotes A2 explicites. / Distinguish length including the handle from length measured from the hull; retain explicit A2 dimensions.
 - [x] Corriger uniquement les écarts établis ; déplacer ensemble surface, charnière et texture si nécessaire. / Correct established differences only; move surface, hinge and texture together if required.
 - [x] Comparer avant/après par superposition A1 et A12, puis dans FlightGear. Fermer la séance de test. / Compare before/after with A1 and A12 overlays, then in FlightGear. Close the test session.
-- [ ] Exécuter les contrôles, documenter FR/EN et publier une préversion SemVer si la géométrie change. / Run checks, document in FR/EN and publish a SemVer prerelease if geometry changes.
+- [x] Exécuter les contrôles, documenter FR/EN et publier une préversion SemVer si la géométrie change. / Run checks, document in FR/EN and publish a SemVer prerelease if geometry changes.
+
+Publication VIS-77B : [alpha.15](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.15), révision / revision `85fe839`. 140 tests, quatre contrôles GitHub et archive vérifiés. / 140 tests, four GitHub checks and archive verified.
+
+### VIS-77C — Affiner le nez et son raccord de verrière / Refine nose and canopy junction
+
+- [ ] Comparer les largeurs A1 à cinq sections ; séparer les estimations graphiques des cotes C1/C2/C7. / Compare A1 widths at five sections; separate graphic estimates from C1/C2/C7 dimensions.
+- [ ] Réduire les excès de largeur établis sans déplacer la pointe, les roues ou les repères du profil A12. / Reduce established excess width without moving the tip, wheels or A12 profile landmarks.
+- [ ] Raccorder coque, vitrage, cadres et charnières ; contrôler l’espace intérieur et les instruments. / Join hull, glazing, frames and hinges; check interior clearance and instruments.
+- [ ] Superposer dessus et profil avant/après ; vérifier la verrière fermée, intermédiaire et ouverte dans FlightGear. / Overlay top and side before/after; check closed, intermediate and open canopy in FlightGear.
+- [ ] Fermer les séances, tester, documenter FR/EN et publier la prochaine préversion SemVer. / Close sessions, test, document in FR/EN and publish the next SemVer prerelease.
+
+Premiers relevés : près de x = 0,94 m, A1 donne environ 0,715 m de largeur contre 0,858 m pour le maillage. À x = 0,35 m, les contours sont proches. Incertitude graphique à conserver.
+Initial readings: near x = 0.94 m, A1 gives about 0.715 m width against 0.858 m for the mesh. At x = 0.35 m, outlines are close. Retain graphic uncertainty.
