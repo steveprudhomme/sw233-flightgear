@@ -41,6 +41,8 @@ def survey(scan, output, mesh=None, label=None):
     base = Image.new('RGB', (2000, 1800), 'white')
     base.paste(rotated, (0, 0))
     groups = ('vitrage-droit', 'contour-porte1')
+    if 'porte-peau' in objects:
+        groups += ('porte-peau',)
     for name in groups:
         if name not in objects:
             raise ValueError(f'Missing mesh group / Groupe absent: {name}')
@@ -79,7 +81,8 @@ def survey(scan, output, mesh=None, label=None):
                       'Exploded part illustration, not an orthographic dimensional drawing.',
                       'Two sill anchors only; other geometry is not fitted independently.',
                       'No opening angle or absolute door width inferred from E4.',
-                      'Current contour is decorative; fuselage is not cut out.'])
+                      ('Separate lower skin; door remains fixed.' if 'porte-peau' in objects else
+                       'Current contour is decorative; fuselage is not cut out.')])
     (output/'door-survey.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
     return report
 

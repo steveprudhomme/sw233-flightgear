@@ -143,3 +143,5 @@ Each task states its goal, actions, images and expected result.
 - [60 — Survey the rear door](60-releves-porte.md)
 
 - [61 — Correct the door outline](61-contour-porte.md)
+
+- [62 — Separate the door skin](62-peau-porte.md)

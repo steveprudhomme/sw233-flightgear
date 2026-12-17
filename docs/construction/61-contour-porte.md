@@ -59,7 +59,7 @@ Prérequis : Python et les dépendances de développement. Depuis la racine du d
 1. Vérifie la projection et la disposition de la porte.
 
 ```powershell
-python -m unittest tests.test_rear_door -v
+python -m unittest discover -s tests -p test_rear_door.py -v
 ```
 
 2. Reconstruis le tutoriel dans un dossier neuf.
@@ -68,7 +68,7 @@ python -m unittest tests.test_rear_door -v
 python -m tools.check_workbook build/door-outline-workbook
 ```
 
-Le premier contrôle doit réussir deux tests. Le second doit annoncer une reconstruction identique aux sources livrées.
+Depuis alpha.22, le premier contrôle doit réussir quatre tests. Le second doit annoncer une reconstruction identique aux sources livrées.
 
 ## Ce qui reste à réaliser
 
