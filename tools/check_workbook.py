@@ -61,7 +61,8 @@ def rebuild(destination):
             if (destination / name).read_text(encoding="utf-8") != src.read_text(encoding="utf-8"):
                 raise ValueError(f"Reconstruction différente / Reconstruction differs: {name}")
     for recipe in (
-        "tools/panel.py", "tools/crew.py", "tools/livery.py", "tools/airframe_geometry.py"
+        "tools/panel.py", "tools/crew.py", "tools/livery.py", "tools/airframe_geometry.py",
+        "tools/aileron_geometry.py"
     ):
         reconstructed = destination / recipe
         if not reconstructed.is_file():

@@ -1,0 +1,86 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis80/package18/Aircraft/SW233",
+  "scope": "Forced aileron angles with null FDM; perspective views, not aerodynamic evidence",
+  "rows": [
+    {
+      "capture": "upper--1",
+      "command_equivalent": -1,
+      "forced_angles_rad": [
+        -0.6632251157578453,
+        0.3141592653589793
+      ],
+      "effective_angles_rad": [
+        -0.663225,
+        0.314159
+      ],
+      "roll_deg": 0
+    },
+    {
+      "capture": "upper-0",
+      "command_equivalent": 0,
+      "forced_angles_rad": [
+        0.0,
+        0.0
+      ],
+      "effective_angles_rad": [
+        0,
+        0
+      ],
+      "roll_deg": 0
+    },
+    {
+      "capture": "upper-1",
+      "command_equivalent": 1,
+      "forced_angles_rad": [
+        0.3141592653589793,
+        -0.6632251157578453
+      ],
+      "effective_angles_rad": [
+        0.314159,
+        -0.663225
+      ],
+      "roll_deg": 0
+    },
+    {
+      "capture": "lower-lit--1",
+      "command_equivalent": -1,
+      "forced_angles_rad": [
+        -0.6632251157578453,
+        0.3141592653589793
+      ],
+      "effective_angles_rad": [
+        -0.663225,
+        0.314159
+      ],
+      "roll_deg": 180
+    },
+    {
+      "capture": "lower-lit-0",
+      "command_equivalent": 0,
+      "forced_angles_rad": [
+        0.0,
+        0.0
+      ],
+      "effective_angles_rad": [
+        0,
+        0
+      ],
+      "roll_deg": 180
+    },
+    {
+      "capture": "lower-lit-1",
+      "command_equivalent": 1,
+      "forced_angles_rad": [
+        0.3141592653589793,
+        -0.6632251157578453
+      ],
+      "effective_angles_rad": [
+        0.314159,
+        -0.663225
+      ],
+      "roll_deg": 180
+    }
+  ],
+  "process_exit_code": 1
+}

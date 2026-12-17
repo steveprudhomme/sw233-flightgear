@@ -1,5 +1,14 @@
 # Historique
 
+## 0.1.0-alpha.18
+
+- FR : Séparer quatre éléments d’aileron fermés ; animer leurs textures avec les courses A2 de 38° en haut et 18° en bas.
+- EN: Separate four closed aileron assemblies; animate their textures with A2 travel of 38° up and 18° down.
+- FR : Synchroniser la commande native et les angles JSBSim ; documenter l’augmentation de réponse au roulis.
+- EN: Synchronize native control and JSBSim angles; document increased roll response.
+- FR : Ajouter superpositions, rapports et atelier 55 bilingue ; jeux et profil restent des approximations non validées en vol.
+- EN: Add overlays, reports and bilingual workshop 55; clearances and section remain approximations without flight validation.
+
 ## 0.1.0-alpha.17
 
 - FR : Affiner les sections de peau d’aile pour dégager les quatre aérofreins fermés ; cotes et charnières conservées.

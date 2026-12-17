@@ -53,7 +53,7 @@ class WorkbookTests(unittest.TestCase):
 
     def test_ordered_reconstruction_and_recipe_comparison(self):
         recipes = ("tools/panel.py", "tools/crew.py", "tools/livery.py",
-                   "tools/airframe_geometry.py")
+                   "tools/airframe_geometry.py", "tools/aileron_geometry.py")
         (self.root / "tools").mkdir()
         content = self.block("fabrique.py") + self.block("dynamique.py")
         for recipe in recipes:

@@ -51,8 +51,22 @@ class FlightDynamicsTests(unittest.TestCase):
             fdm["fcs/speedbrake-cmd-norm"] = demand
             fdm.run_ic()
             self.assertLessEqual(abs(fdm["fcs/elevator-pos-rad"]), math.radians(23))
-            self.assertLessEqual(abs(fdm["fcs/left-aileron-pos-rad"]), 0.35)
+            for side in ('left', 'right'):
+                angle = fdm[f'fcs/{side}-aileron-pos-rad']
+                self.assertTrue(-math.radians(38) <= angle <= math.radians(18))
             self.assertTrue(0 <= fdm["fcs/speedbrake-pos-norm"] <= 1)
+
+    def test_aileron_travel_and_symmetric_effective_roll(self):
+        fdm = aircraft()
+        trim_glide(fdm)
+        for command, left, right in ((-1, -38, 18), (0, 0, 0), (1, 18, -38)):
+            fdm['fcs/aileron-cmd-norm'] = command
+            self.assertTrue(fdm.run_ic())
+            self.assertAlmostEqual(math.degrees(fdm['fcs/left-aileron-pos-rad']), left)
+            self.assertAlmostEqual(math.degrees(fdm['fcs/right-aileron-pos-rad']), right)
+            self.assertAlmostEqual(fdm['fcs/sw233-aileron-differential-rad'],
+                                   math.radians(28)*command)
+            self.assertAlmostEqual(fdm['aero/sw233/Cl'], .07*math.radians(28)*command)
 
     def test_stationary_ground_contact_remains_finite(self):
         fdm = aircraft()
