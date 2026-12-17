@@ -52,7 +52,8 @@ Do not apply them to another variant without checking its parts list.
 ## Distinguish the door and opposite window
 
 M-ASA version 2.0, dated December 2014, places rear access on the right and an opening window on the left.
-Its “Canopies” section is available in the [SGS 2-33 checkout guide](https://s3.amazonaws.com/ClubExpressClubFiles/218612/documents/M-ASA_SGS_2-33_Checkout_569843078.pdf).
+Its “Canopies” section is listed in the [source register](../../references/ouverture-verriere.md).
+The indexed text was reviewed on 17 December 2026. Direct download returns error 403; no new complete copy was verified.
 It describes another aircraft: it confirms the layout without supplying dimensions for our variant.
 
 The model currently has a lower outline on each side. The right door and left window must remain distinct.

@@ -52,7 +52,8 @@ Ne pas les appliquer à une autre variante sans vérifier sa nomenclature.
 ## Distinguer la porte et la fenêtre opposée
 
 Le document M-ASA, version 2.0 de décembre 2014, situe l’accès arrière à droite et une fenêtre ouvrante à gauche.
-Sa rubrique « Canopies » est consultable dans la [fiche de prise en main SGS 2-33](https://s3.amazonaws.com/ClubExpressClubFiles/218612/documents/M-ASA_SGS_2-33_Checkout_569843078.pdf).
+Sa rubrique « Canopies » est répertoriée dans le [registre des sources](../references/ouverture-verriere.md).
+Le texte indexé a été relu le 17 décembre 2026. Le téléchargement direct renvoie une erreur 403 ; aucune nouvelle copie complète n’a été vérifiée.
 Il s’agit d’un autre appareil : cette référence confirme la disposition, sans fournir les dimensions de notre variante.
 
 Le modèle porte aujourd’hui un contour inférieur sur chaque côté. Il faudra conserver la distinction entre porte droite et fenêtre gauche.
