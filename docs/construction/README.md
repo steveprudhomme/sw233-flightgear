@@ -136,3 +136,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [62 — Séparer la peau de porte](62-peau-porte.md)
 
 - [63 — Ouvrir la porte arrière au sol](63-ouverture-porte.md)
+
+- [64 — Situer le dossier et le passager arrière](64-dossier-passager.md)
