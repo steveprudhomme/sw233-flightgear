@@ -82,7 +82,8 @@ La recette complète et les choix du lot42 sont dans la [fiche24](24-formes-avan
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
-from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, WING_PROFILE, wing_mesh_sections, wing_point, brake_panel
+from tools.airframe_geometry import build_enclosure, build_tip_wheels, build_skid, wing_point, brake_panel
+from tools.aileron_geometry import build_wings
 
 coque = build_enclosure(poly, rod)
 build_tip_wheels(poly, rod)
@@ -126,19 +127,9 @@ L’[atelier 29](29-dimensions-et-fuselage.md) explique aussi la largeur corrig�
 
 <!-- atelier-fichier: fabrique.py -->
 ```python
+build_wings(poly)
 for side in (-1, 1):
     s = str(side)
-    rings = []
-    for y, le, ch, z in wing_mesh_sections():
-        rings.append(
-            [
-                wing_point((le + ch * f, y * side, z + ch * h))
-                for f, h in WING_PROFILE
-            ]
-        )
-    for a, b in zip(rings, rings[1:]):
-        bridge("aile" + s, 0, a, b)
-    poly("aile" + s, 0, *rings[-1])
     rod("hauban" + s, 1, (2.36, 0.36 * side, -0.43), wing_point((2.49, 3.65 * side, 0.795)), 0.038)
     poly("aerofrein" + s, 2, *brake_panel(side))
     poly("aerofrein-bas" + s, 2, *brake_panel(side, lower=True))
@@ -999,3 +990,6 @@ Its size and calibration remain unchanged. These positions are model estimates.
 
 Lot79 : des sections intermédiaires suivent le vrillage, avec un espacement maximal de 0,25 m. Les cotes J1 restent inchangées.
 English: intermediate sections follow the twist, with a maximum spacing of 0.25 m. J1 dimensions remain unchanged.
+
+VIS-78 — FR : Quatre éléments d’aileron suivent les courses A2 ; les jeux et la réponse modifiée sont expliqués dans l’[atelier 55](55-ailerons-mobiles.md).
+EN: Four aileron assemblies follow A2 travel; clearances and changed response are explained in [workshop 55](../en/construction/55-ailerons-mobiles.md).

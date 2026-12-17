@@ -28,6 +28,11 @@
     <object-name>fuselage</object-name>
     <object-name>aile-1</object-name>
     <object-name>aile1</object-name>
+    <object-name>aileron-inner-1</object-name>
+    <object-name>aileron-outer-1</object-name>
+    <object-name>aileron-inner1</object-name>
+    <object-name>aileron-outer1</object-name>
+
     <object-name>aerofrein-1</object-name>
     <object-name>aerofrein1</object-name>
     <object-name>aerofrein-bas-1</object-name>
@@ -379,5 +384,37 @@
     <hovered><binding><command>set-tooltip</command>
       <tooltip-id>sw233-canopy</tooltip-id><label>Verrière / Canopy</label>
     </binding></hovered>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-inner-1</object-name>
+    <property>fdm/jsbsim/fcs/left-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>2.851435667810</x-m><y-m>-7.518476837520</y-m><z-m>0.783731241134</z-m></center>
+    <axis><x>0.075934529013</x><y>0.995906590267</y><z>-0.049030712477</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-outer-1</object-name>
+    <property>fdm/jsbsim/fcs/left-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>2.851435667810</x-m><y-m>-7.518476837520</y-m><z-m>0.783731241134</z-m></center>
+    <axis><x>0.075934529013</x><y>0.995906590267</y><z>-0.049030712477</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-inner1</object-name>
+    <property>fdm/jsbsim/fcs/right-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>3.110948724028</x-m><y-m>4.114876837520</y-m><z-m>0.616164388361</z-m></center>
+    <axis><x>-0.075934529013</x><y>0.995906590267</y><z>0.049030712477</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-outer1</object-name>
+    <property>fdm/jsbsim/fcs/right-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>3.110948724028</x-m><y-m>4.114876837520</y-m><z-m>0.616164388361</z-m></center>
+    <axis><x>-0.075934529013</x><y>0.995906590267</y><z>0.049030712477</z></axis>
   </animation>
 </PropertyList>

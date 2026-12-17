@@ -42,7 +42,7 @@ class LiverySurfacesTests(unittest.TestCase):
 
     def test_all_requested_surfaces_and_layers_exist(self):
         self.assertEqual({s["source"] for s in self.surfaces}, set(SURFACES))
-        self.assertEqual(self.report["objects"], 58)
+        self.assertEqual(self.report["objects"], 82)
         text = (self.models / "livery.ac").read_text()
         names = [line[6:-1] for line in text.splitlines() if line.startswith('name "')]
         self.assertEqual(len(names), len(set(names)))
@@ -179,6 +179,8 @@ class LiverySurfacesTests(unittest.TestCase):
         self.assertEqual(len(rotations), len(MOVING))
         for name in MOVING:
             sides = ("left", "right") if name == "gouvernail-direction" else ("top", "bottom")
+            if name.startswith("aileron"):
+                sides = ("top", "bottom", "tip")
             original = next(
                 a
                 for a in source.findall("animation")

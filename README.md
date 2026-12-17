@@ -21,8 +21,9 @@ Il ne remplace pas l’instruction au vol réel.
 | **Présent** | Modèle extérieur, cockpit, instruments, deux occupants visibles et décoration jaune et bleue provisoire C-FYLP. |
 | **Présent** | Verrière avant ouvrante au sol, listes de vérification FR/EN et réglage des charges des occupants. |
 | **Présent** | Roue principale, patin et roues d’aile ; contrôles au sol documentés pour des conditions précises. |
-| **En cours** | Fidélité des formes et des dimensions, gouvernail distinct et vérifications visuelles selon le manuel de maintenance. |
-| **Prévu** | Comparaisons dessus, dessous et face ; suite de la documentation bilingue et conversion progressive du manuel. |
+| **Présent** | Gouvernail, profondeur, quatre aérofreins et quatre éléments d’aileron mobiles ; courses documentées. |
+| **En cours** | Fidélité des formes, des dimensions et du vol selon le manuel et les photos. |
+| **En cours** | Comparaisons dessus et face sur A1, vues natives du dessous ; suite des documents bilingues et du manuel. |
 
 La porte arrière reste fixe. La course de verrière et plusieurs dimensions de petits éléments restent estimées.
 La **livrée** désigne la décoration du planeur. SW233 est le nom du projet, pas celui du constructeur.
@@ -30,7 +31,7 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.14** : [gouvernes bleues et contrôles](docs/construction/49-profondeur-bleue.md).
+Le dernier candidat contrôlé est **0.1.0-alpha.18** : [ailerons mobiles et contrôles](docs/construction/55-ailerons-mobiles.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 

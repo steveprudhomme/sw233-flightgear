@@ -128,11 +128,27 @@ for name,inputs,lo,hi,out in [
     sub(n,'output',out)
 for name,inp,gain,out in [
     ('pitch-surface','fcs/sw233-pitch',0.4014257279586958,'fcs/elevator-pos-rad'),
-    ('roll-surface','fcs/aileron-cmd-norm',.35,'fcs/left-aileron-pos-rad'),
-    ('opposite-roll-surface','fcs/aileron-cmd-norm',-.35,'fcs/right-aileron-pos-rad'),
     ('yaw-surface','fcs/rudder-cmd-norm',.35,'fcs/rudder-pos-rad')]:
     n=sub(ch,'pure_gain',name=name);sub(n,'input',inp);sub(n,'gain',gain)
     clip=sub(n,'clipto');sub(clip,'min',-abs(gain));sub(clip,'max',abs(gain));sub(n,'output',out)
+# FR : A2, angles nominaux ; les tables saturent aux deux extrémités.
+# EN: A2 nominal angles; tables saturate at both endpoints.
+for side, pairs in (
+    ('left', [(-1, -0.6632251157578453), (0, 0), (1, 0.3141592653589793)]),
+    ('right', [(-1, 0.3141592653589793), (0, 0), (1, -0.6632251157578453)])):
+    node=sub(ch,'fcs_function',name=side+'-aileron-travel')
+    function=sub(node,'function')
+    table(function,'fcs/aileron-cmd-norm',pairs)
+    sub(node,'output','fcs/'+side+'-aileron-pos-rad')
+# FR : Moyenne antisymétrique pour garder la même autorité à gauche et à droite.
+# EN: Antisymmetric average retains equal left and right authority.
+node=sub(ch,'summer',name='aileron-difference')
+sub(node,'input','fcs/left-aileron-pos-rad')
+sub(node,'input','-fcs/right-aileron-pos-rad')
+sub(node,'output','fcs/sw233-aileron-difference-rad')
+node=sub(ch,'pure_gain',name='aileron-effective')
+sub(node,'input','fcs/sw233-aileron-difference-rad');sub(node,'gain',.5)
+sub(node,'output','fcs/sw233-aileron-differential-rad')
 ```
 
 La profondeur utilise maintenant **23 × pi / 180 = 0,4014257279586958 rad** à pleine commande, conformément au débattement nominal du manuel pour 1 040 lb (PDF 21/papier 41). Les coefficients par radian ne changent pas. Voir la [comparaison avant/après](10-profondeur.md).
@@ -159,9 +175,9 @@ expr(s,('product',[val(.024),('abs',[prop('fcs/elevator-pos-rad')])]))
 table(s,'aero/beta-rad',[(-1.57,1.23),(-.26,.05),(0,0),(.26,.05),(1.57,1.23)])
 equations={
     'CY':[term(-1,'aero/beta-rad')],
-    'Cl':[term(-.1,'aero/beta-rad'),term(-.4,'aero/bi2vel','velocities/p-aero-rad_sec'),term(.15,'aero/bi2vel','velocities/r-aero-rad_sec'),term(.07,'fcs/left-aileron-pos-rad'),term(.01,'fcs/rudder-pos-rad')],
+    'Cl':[term(-.1,'aero/beta-rad'),term(-.4,'aero/bi2vel','velocities/p-aero-rad_sec'),term(.15,'aero/bi2vel','velocities/r-aero-rad_sec'),term(.07,'fcs/sw233-aileron-differential-rad'),term(.01,'fcs/rudder-pos-rad')],
     'Cm':[term(-.4,'aero/alpha-rad'),term(-.6,'fcs/elevator-pos-rad'),term(-9,'aero/ci2vel','velocities/q-aero-rad_sec'),term(-12,'aero/ci2vel','aero/alphadot-rad_sec')],
-    'Cn':[term(.12,'aero/beta-rad'),term(-.15,'aero/bi2vel','velocities/r-aero-rad_sec'),term(-.03,'fcs/rudder-pos-rad'),term(-.02,'fcs/left-aileron-pos-rad')],
+    'Cn':[term(.12,'aero/beta-rad'),term(-.15,'aero/bi2vel','velocities/r-aero-rad_sec'),term(-.03,'fcs/rudder-pos-rad'),term(-.02,'fcs/sw233-aileron-differential-rad')],
 }
 for name,terms in equations.items():
     n=sub(aero,'function',name='aero/sw233/'+name);expr(n,terms[0] if len(terms)==1 else ('sum',terms))
@@ -184,3 +200,6 @@ with (root/'sw233.xml').open('a',encoding='utf-8') as f: f.write('\n')
 
 Mise à jour alpha.13 : les contacts des roues d’aile suivent les pneus déplacés par le vrillage.
 English update: alpha.13 wingtip ground contacts follow the tyres moved by wing twist.
+
+VIS-78 — FR : Quatre éléments d’aileron suivent les courses A2 ; les jeux et la réponse modifiée sont expliqués dans l’[atelier 55](55-ailerons-mobiles.md).
+EN: Four aileron assemblies follow A2 travel; clearances and changed response are explained in [workshop 55](../en/construction/55-ailerons-mobiles.md).

@@ -130,3 +130,5 @@ Each task states its goal, actions, images and expected result.
 - [53 — Clear the dive brakes](53-peau-aerofreins.md)
 
 - [54 — Measure the ailerons before splitting the wing](54-releves-ailerons.md)
+
+- [55 — Build the moving ailerons](55-ailerons-mobiles.md)

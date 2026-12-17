@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "2ddab43c45eaa07d02844c96359368a49825aad442c991adfb1574d22feb9c87"
+      "source_sha256": "7a930d100a15cec005d0052cc40ee5e814a64b44b1d7c4f738fbf29731849f0e"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "38ba9e6c01164bc0c6125dbb86bdc33892105654735c98233f453c03872fbdd8"
+      "source_sha256": "7c2b82526970ce417eddf67be31f1910eab4a87034f0681ad92717c30d4c9cff"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -185,6 +185,11 @@
       "source": "docs/construction/54-releves-ailerons.md",
       "translation": "docs/en/construction/54-releves-ailerons.md",
       "source_sha256": "2a0004712beebb2335e6cb20fa6b7d5ebb310f4e831668bfd8848cb22b8900d9"
+    },
+    {
+      "source": "docs/construction/55-ailerons-mobiles.md",
+      "translation": "docs/en/construction/55-ailerons-mobiles.md",
+      "source_sha256": "46b67c6066adcb0a3b70f19b725dd45bea5c6dd161ffda5a17a0da87a26bacbb"
     }
   ]
 }

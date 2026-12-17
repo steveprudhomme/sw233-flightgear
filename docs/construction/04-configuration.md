@@ -20,7 +20,7 @@ Commence par une seule racine PropertyList. Dans sim, la description est le titr
         <description>Schweizer SGS 2-33 — Cadets de l’aviation royale du Canada (prototype)</description>
         <author>Steve Prud'Homme et contributeurs SW233</author>
         <long-description>Prototype libre du Schweizer SGS 2-33 pour FlightGear. Licence GPL-3.0-only. Aerateur central et bagues anemometre, altimetre et variometre en relief 3D fixe. Radio COM1 generique : affichage actif, reglages 1 MHz et 25 kHz ; audio non valide. Calage altimetre lisible en inHg. Compas anime avec boitier arrondi, joint et vis en relief ; rose texturee et caracteres lisses. Tableau noir affine, vis et supports de cartes textures. Plaquettes et listes FR/EN par menu ou Ctrl+L ; initiales mnemotechniques rouges, cartes de droite degagees. Nez plein a capot bombe, flancs rehausses, raccord opaque prolonge sous aile ; cadres bleus, joints et fixations en relief. Vitrage central ajuste aux ailes, raccords bleus, faces internes grises et dossier arriere moule avec passage de sangle ; grille gauche de fonction non confirmee. Formes estimees ; verriere avant ouvrante au sol par menu ou poignee ; porte arriere fixe ; commandes et masses configurables ; modele de vol experimental. Projet aux couleurs des Cadets de l'aviation royale du Canada : livree jaune/bleu C-FYLP provisoire, non attestee actuelle. Deux personnages originaux bleu/vert, CEC St-Jean ; insignes generiques sans grade. Niveau de detail allege a distance. Grille UV par menu pour verifier ailes, empennages et spoilers. Reflets de ciel statique sous ALS, transparence de repli. Teste sous Windows avec FlightGear 2024.1.7 ; Linux non valide.</long-description>
-        <aircraft-version>0.1.0-alpha.17</aircraft-version>
+        <aircraft-version>0.1.0-alpha.18</aircraft-version>
         <minimum-fg-version>2024.1.7</minimum-fg-version>
         <flight-model>jsb</flight-model>
         <aero>sw233</aero>
@@ -164,6 +164,11 @@ Les deux aiguilles lisent **instrumentation/altimeter/indicated-altitude-ft**. L
     <object-name>fuselage</object-name>
     <object-name>aile-1</object-name>
     <object-name>aile1</object-name>
+    <object-name>aileron-inner-1</object-name>
+    <object-name>aileron-outer-1</object-name>
+    <object-name>aileron-inner1</object-name>
+    <object-name>aileron-outer1</object-name>
+
     <object-name>aerofrein-1</object-name>
     <object-name>aerofrein1</object-name>
     <object-name>aerofrein-bas-1</object-name>
@@ -635,6 +640,38 @@ Ajoute ce dernier bloc avant la fermeture finale. Le bouton utilise *knob* et *s
       <tooltip-id>sw233-canopy</tooltip-id><label>Verrière / Canopy</label>
     </binding></hovered>
   </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-inner-1</object-name>
+    <property>fdm/jsbsim/fcs/left-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>2.851435667810</x-m><y-m>-7.518476837520</y-m><z-m>0.783731241134</z-m></center>
+    <axis><x>0.075934529013</x><y>0.995906590267</y><z>-0.049030712477</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-outer-1</object-name>
+    <property>fdm/jsbsim/fcs/left-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>2.851435667810</x-m><y-m>-7.518476837520</y-m><z-m>0.783731241134</z-m></center>
+    <axis><x>0.075934529013</x><y>0.995906590267</y><z>-0.049030712477</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-inner1</object-name>
+    <property>fdm/jsbsim/fcs/right-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>3.110948724028</x-m><y-m>4.114876837520</y-m><z-m>0.616164388361</z-m></center>
+    <axis><x>-0.075934529013</x><y>0.995906590267</y><z>0.049030712477</z></axis>
+  </animation>
+  <animation>
+    <type>rotate</type>
+    <object-name>aileron-outer1</object-name>
+    <property>fdm/jsbsim/fcs/right-aileron-pos-rad</property>
+    <factor>57.29577951308232</factor>
+    <center><x-m>3.110948724028</x-m><y-m>4.114876837520</y-m><z-m>0.616164388361</z-m></center>
+    <axis><x>-0.075934529013</x><y>0.995906590267</y><z>0.049030712477</z></axis>
+  </animation>
 </PropertyList>
 ```
 
@@ -716,3 +753,6 @@ un scintillement à distance. Choisir une seule peau supprime cette concurrence 
 centres et facteurs de rotation que les pièces d'origine.
 
 English update (remaining page translation pending): A2 gives upper travel of 85 degrees and lower travel of 75 degrees. Lower panels use aft hinges; their moving skins share the source rotations.
+
+VIS-78 — FR : Quatre éléments d’aileron suivent les courses A2 ; les jeux et la réponse modifiée sont expliqués dans l’[atelier 55](55-ailerons-mobiles.md).
+EN: Four aileron assemblies follow A2 travel; clearances and changed response are explained in [workshop 55](../en/construction/55-ailerons-mobiles.md).

@@ -1232,11 +1232,11 @@ VIS-77D : [atelier 53 FR](docs/construction/53-peau-aerofreins.md) / [EN worksho
 
 - [x] Relire J1, A2 et les dessins d’assemblage d’ailerons ; relever stations 162 et 296 pouces, largeurs et surface totale. / Reread J1, A2 and aileron assembly drawings; record stations 162 and 296 inches, widths and total area.
 - [x] Vérifier la ligne de charnière avec les largeurs 12,45 et 7,15 pouces ; distinguer fraction de corde et angle. / Check the hinge line against 12.45-inch and 7.15-inch widths; distinguish chord fraction from angle.
-- [ ] Préciser le joint intérieur/extérieur montré par J48 et J2, puis découper les volumes mobiles avec faces de fermeture ; conserver le contour au neutre. / Locate the inboard/outboard joint shown by J48 and J2, then cut moving volumes with closing faces; retain the neutral outline.
-- [ ] Relier chaque aileron à sa charnière et faire suivre livrée, grille et comparaisons orthographiques. / Connect each aileron to its hinge and retain livery, grid and orthographic comparisons.
-- [ ] Appliquer les courses A2 de 38° vers le haut et 18° vers le bas ; garder les sorties de simulation et l’animation cohérentes. / Apply A2 travel of 38° up and 18° down; keep simulation outputs and animation consistent.
-- [ ] Vérifier dimensions, surfaces, symétrie au neutre, extrémités et sens du roulis ; comparer les réponses de simulation avant/après. / Check dimensions, areas, neutral symmetry, endpoints and roll direction; compare simulated responses before/after.
-- [ ] Comparer au manuel par superposition et dans FlightGear : neutre, commande gauche, commande droite, dessus et dessous ; fermer les séances. / Compare with the manual through overlays and FlightGear: neutral, left command, right command, upper and lower views; close sessions.
+- [x] Préciser le joint intérieur/extérieur montré par J48 et J2, puis découper les volumes mobiles avec faces de fermeture ; conserver le contour au neutre. / Locate the inboard/outboard joint shown by J48 and J2, then cut moving volumes with closing faces; retain the neutral outline.
+- [x] Relier chaque aileron à sa charnière et faire suivre livrée, grille et comparaisons orthographiques. / Connect each aileron to its hinge and retain livery, grid and orthographic comparisons.
+- [x] Appliquer les courses A2 de 38° vers le haut et 18° vers le bas ; garder les sorties de simulation et l’animation cohérentes. / Apply A2 travel of 38° up and 18° down; keep simulation outputs and animation consistent.
+- [x] Vérifier dimensions, surfaces, symétrie au neutre, extrémités et sens du roulis ; comparer les réponses de simulation avant/après. / Check dimensions, areas, neutral symmetry, endpoints and roll direction; compare simulated responses before/after.
+- [x] Comparer au manuel par superposition et dans FlightGear : neutre, commande gauche, commande droite, dessus et dessous ; fermer les séances. / Compare with the manual through overlays and FlightGear: neutral, left command, right command, upper and lower views; close sessions.
 - [ ] Documenter les choix et limites FR/EN, reconstruire le tutoriel, tester puis publier une préversion SemVer après contrôles GitHub. / Document choices and limits in FR/EN, rebuild the tutorial, test, then publish a SemVer prerelease after GitHub checks.
 
 État préalable : aucun aileron mobile dans le maillage ; sorties actuelles symétriques de ±0,35 rad, différentes des courses A2.
@@ -1244,3 +1244,17 @@ Initial state: no moving ailerons in the mesh; current symmetric outputs of ±0.
 Quota après alpha.17 : 78 % hebdomadaires restants. / Quota after alpha.17: 78% weekly remaining.
 
 VIS-78A : [relevés FR](docs/construction/54-releves-ailerons.md) / [EN survey](docs/en/construction/54-releves-ailerons.md). Sept réponses initiales JSBSim archivées ; aucune modification du modèle. / Seven initial JSBSim responses archived; no model change.
+
+### VIS-78B — Construire les éléments mobiles / Build moving assemblies
+
+- [x] Utiliser J48/J49 pour séparer les éléments intérieur et extérieur ; vérifier le joint sur J2. / Use J48/J49 to separate inboard and outboard assemblies; check the joint on J2.
+- [x] Placer les axes près du bord avant inférieur montré par J49 ; documenter les dégagements estimés. / Place axes near the lower leading edge shown by J49; document estimated clearances.
+- [x] Construire des volumes fermés et retirer la peau fixe correspondante, sans modifier le contour extérieur au neutre. / Build closed volumes and remove the corresponding fixed skin, without changing the neutral outer outline.
+- [x] Vérifier les quatre objets, leur symétrie et les courses A2 ; synchroniser commandes, textures et animation. / Check four objects, symmetry and A2 travel; synchronize controls, textures and animation.
+- [x] Mesurer les dégagements et comparer avant/après dans les mêmes vues, puis dans FlightGear. / Measure clearances and compare before/after in the same views, then in FlightGear.
+- [ ] Publier alpha.18 après documentation FR/EN, reconstruction du tutoriel, contrôles et fermeture de FlightGear. / Publish alpha.18 after FR/EN documentation, workbook rebuild, checks and FlightGear shutdown.
+
+La largeur des jeux n’est pas cotée dans les planches examinées. La position du joint sur J2 doit rester distincte d’une mesure de jeu.
+Gap widths are not dimensioned in the examined drawings. The J2 joint location must remain distinct from a gap measurement.
+
+VIS-78B : [atelier 55 FR](docs/construction/55-ailerons-mobiles.md) / [EN workshop 55](docs/en/construction/55-ailerons-mobiles.md). Les jeux, le profil et la réponse de vol restent des approximations ; charnières et tringles détaillées restent ouvertes. / Clearances, section and flight response remain approximations; detailed hinges and rods remain open.

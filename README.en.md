@@ -21,8 +21,9 @@ It does not replace real flight instruction.
 | **Available** | Exterior model, cockpit, instruments, two visible occupants and provisional yellow and blue C-FYLP decoration. |
 | **Available** | Front canopy opening on the ground, FR/EN checklists and occupant load settings. |
 | **Available** | Main wheel, skid and wing-tip wheels; documented ground checks for specific conditions. |
-| **In progress** | Shape and dimension fidelity, a separate rudder and visual checks against the maintenance manual. |
-| **Planned** | Top, bottom and front comparisons; further bilingual documentation and progressive manual conversion. |
+| **Available** | Moving rudder, elevator, four dive brakes and four aileron assemblies; documented travel. |
+| **In progress** | Shape, dimension and flight fidelity against the manual and photographs. |
+| **In progress** | A1 top and front comparisons, native underside views; further bilingual documentation and manual conversion. |
 
 The rear door remains fixed. Canopy travel and several small-part dimensions remain estimates.
 The **livery** is the glider’s decoration. SW233 is the project name, not the manufacturer’s designation.
@@ -30,7 +31,7 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-The latest checked candidate is **0.1.0-alpha.14**: [blue elevator surfaces and checks](docs/en/construction/49-profondeur-bleue.md).
+The latest checked candidate is **0.1.0-alpha.18**: [moving ailerons and checks](docs/en/construction/55-ailerons-mobiles.md).
 The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 

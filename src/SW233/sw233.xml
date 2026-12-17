@@ -218,24 +218,6 @@
                 </clipto>
                 <output>fcs/elevator-pos-rad</output>
             </pure_gain>
-            <pure_gain name="roll-surface">
-                <input>fcs/aileron-cmd-norm</input>
-                <gain>0.35</gain>
-                <clipto>
-                    <min>-0.35</min>
-                    <max>0.35</max>
-                </clipto>
-                <output>fcs/left-aileron-pos-rad</output>
-            </pure_gain>
-            <pure_gain name="opposite-roll-surface">
-                <input>fcs/aileron-cmd-norm</input>
-                <gain>-0.35</gain>
-                <clipto>
-                    <min>-0.35</min>
-                    <max>0.35</max>
-                </clipto>
-                <output>fcs/right-aileron-pos-rad</output>
-            </pure_gain>
             <pure_gain name="yaw-surface">
                 <input>fcs/rudder-cmd-norm</input>
                 <gain>0.35</gain>
@@ -244,6 +226,42 @@
                     <max>0.35</max>
                 </clipto>
                 <output>fcs/rudder-pos-rad</output>
+            </pure_gain>
+            <fcs_function name="left-aileron-travel">
+                <function>
+                    <table>
+                        <independentVar lookup="row">fcs/aileron-cmd-norm</independentVar>
+                        <tableData>
+-1 -0.6632251157578453
+0 0
+1 0.3141592653589793
+</tableData>
+                    </table>
+                </function>
+                <output>fcs/left-aileron-pos-rad</output>
+            </fcs_function>
+            <fcs_function name="right-aileron-travel">
+                <function>
+                    <table>
+                        <independentVar lookup="row">fcs/aileron-cmd-norm</independentVar>
+                        <tableData>
+-1 0.3141592653589793
+0 0
+1 -0.6632251157578453
+</tableData>
+                    </table>
+                </function>
+                <output>fcs/right-aileron-pos-rad</output>
+            </fcs_function>
+            <summer name="aileron-difference">
+                <input>fcs/left-aileron-pos-rad</input>
+                <input>-fcs/right-aileron-pos-rad</input>
+                <output>fcs/sw233-aileron-difference-rad</output>
+            </summer>
+            <pure_gain name="aileron-effective">
+                <input>fcs/sw233-aileron-difference-rad</input>
+                <gain>0.5</gain>
+                <output>fcs/sw233-aileron-differential-rad</output>
             </pure_gain>
         </channel>
     </flight_control>
@@ -334,7 +352,7 @@
                 </product>
                 <product>
                     <value>0.07</value>
-                    <property>fcs/left-aileron-pos-rad</property>
+                    <property>fcs/sw233-aileron-differential-rad</property>
                 </product>
                 <product>
                     <value>0.01</value>
@@ -381,7 +399,7 @@
                 </product>
                 <product>
                     <value>-0.02</value>
-                    <property>fcs/left-aileron-pos-rad</property>
+                    <property>fcs/sw233-aileron-differential-rad</property>
                 </product>
             </sum>
         </function>

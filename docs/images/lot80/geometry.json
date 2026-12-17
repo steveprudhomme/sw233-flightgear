@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0-alpha.18",
+  "mesh_sha256": "d117b71c3a89d8305c03a3b9681028784a382ffd6d3641bd488dab920e710177",
+  "scope": "Exported vertices sampled every degree from -38 to +18; local unrigged convex plan envelopes, not manufacturer measurements",
+  "rows": [
+    {
+      "object": "aileron-inner-1",
+      "local_convex_plan_envelope_m2": 0.4520266393879053,
+      "min_recess_plane_distance_m": 0.0016075158831735784,
+      "min_end_plane_distance_m": 0.0030099848418534414
+    },
+    {
+      "object": "aileron-outer-1",
+      "local_convex_plan_envelope_m2": 0.39136067495256377,
+      "min_recess_plane_distance_m": 0.001604167308132288,
+      "min_end_plane_distance_m": 0.003007790821800797
+    },
+    {
+      "object": "aileron-inner1",
+      "local_convex_plan_envelope_m2": 0.4520266393879053,
+      "min_recess_plane_distance_m": 0.0016075158831735336,
+      "min_end_plane_distance_m": 0.0030099848418535203
+    },
+    {
+      "object": "aileron-outer1",
+      "local_convex_plan_envelope_m2": 0.39136067495256377,
+      "min_recess_plane_distance_m": 0.0016041673081318988,
+      "min_end_plane_distance_m": 0.003007790821800249
+    }
+  ],
+  "total_area_m2": 1.6867746286809382
+}

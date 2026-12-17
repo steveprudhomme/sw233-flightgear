@@ -229,6 +229,11 @@ SURFACES = (
     "fuselage",
     "aile-1",
     "aile1",
+    "aileron-inner-1",
+    "aileron-outer-1",
+    "aileron-inner1",
+    "aileron-outer1",
+
     "aerofrein-1",
     "aerofrein1",
     "aerofrein-bas-1",
@@ -240,13 +245,14 @@ SURFACES = (
     "derive",
     "gouvernail-direction",
 )
-MOVING = ("aerofrein-1", "aerofrein1", "aerofrein-bas-1", "aerofrein-bas1",
+MOVING = ("aileron-inner-1", "aileron-outer-1", "aileron-inner1", "aileron-outer1",
+          "aerofrein-1", "aerofrein1", "aerofrein-bas-1", "aerofrein-bas1",
           "profondeur-1", "profondeur1", "gouvernail-direction")
 # Chart axes are expressed in AC3D coordinates (aft, up, left).
 CHARTS = {
     "wing-top": ((2, -1, -7.7724, 7.7724), (0, -1, -3.56, -1.99), (4096, 512)),
     "wing-bottom": ((2, 1, -7.7724, 7.7724), (0, -1, -3.56, -1.99), (4096, 512)),
-    "wing-tip": ((0, 1, 1.99, 3.56), (1, 1, 0.68034, 0.99472), (1024, 256)),
+    "wing-tip": ((0, 1, 1.99, 3.56), (1, 1, .40, 1.10), (1024, 256)),
     "tail-top": ((2, -1, -1.93, 1.93), (0, -1, -8.0226, -7.024), (2048, 512)),
     "tail-bottom": ((2, 1, -1.93, 1.93), (0, -1, -8.0226, -7.024), (2048, 512)),
     "fin-left": ((0, 1, 6.36, 7.72), (1, 1, 0.075, 1.64), (1024, 1024)),
@@ -287,8 +293,9 @@ def outward_wing(faces):
         n = normal(face)
         center = tuple(sum(p[i] for p in face) / len(face) for i in range(3))
         if len({p[2] for p in face}) == 1:
-            # The source wing has a tip cap; its outward direction is spanwise.
-            direction = (0.0, 0.0, center[2])
+            # FR : Les volumes fermés orientent leurs deux bouchons à la construction.
+            # EN: Closed volumes orient both end caps during construction.
+            direction = n
         else:
             inside = tuple(sum(centers[p[2]][i] for p in face) / len(face) for i in range(3))
             direction = tuple(center[i] - inside[i] for i in range(3))
@@ -561,5 +568,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("models", type=Path, help="Generated package Models directory")
     print(json.dumps(finish_livery(parser.parse_args().models), indent=2))
-
 ```
+
+VIS-78 — FR : Quatre éléments d’aileron suivent les courses A2 ; les jeux et la réponse modifiée sont expliqués dans l’[atelier 55](55-ailerons-mobiles.md).
+EN: Four aileron assemblies follow A2 travel; clearances and changed response are explained in [workshop 55](../en/construction/55-ailerons-mobiles.md).
