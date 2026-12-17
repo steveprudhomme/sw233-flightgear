@@ -1335,3 +1335,15 @@ This stage resumes the original request for a sloping door opening rearward. The
 
 VIS-49A : [atelier 60 FR](docs/construction/60-releves-porte.md) / [EN workshop 60](docs/en/construction/60-releves-porte.md). E1–E7 relus : porte entoilée jusque 379, métallique depuis 380, verrou révisé depuis 570. Superposition E4 archivée : contour actuel en U au lieu du triangle. Porte droite distincte de la fenêtre gauche. Charnières sous le montant avant ; sens et course à confirmer avant animation. Cotes de sections relevées, aucune dimension totale inventée. Modèle alpha.20 inchangé.
 VIS-49A: E1–E7 reviewed: fabric door through 379, metal from 380, revised latch from 570. E4 overlay archived: current U outline differs from the triangle. Right door distinct from left window. Hinges below forward edge; direction and travel require confirmation before animation. Section dimensions recorded; no total dimensions invented. Alpha.20 model unchanged.
+### VIS-49B.1 — Corriger le contour fermé / Correct the closed outline
+
+Plan fondé sur l’atelier 60. Le dessin E4 sert aux proportions ; les photos confirment le triangle. Les dimensions totales restent estimées.
+Plan based on workshop 60. E4 supplies proportions; photographs confirm the triangle. Overall dimensions remain estimates.
+
+- [ ] Retirer le faux contour inférieur gauche. Garder la fenêtre gauche et son cadre. / Remove the false lower left outline. Retain the left window and its frame.
+- [ ] Remplacer le U droit par un contour triangulaire. Raccorder le point arrière au seuil et la pointe basse au montant avant. / Replace the right U with a triangular outline. Join the rear point to the sill and the lower tip to the forward edge.
+- [ ] Calculer le contour sur les facettes réelles de la coque exportée, après leurs transformations. Éviter une ligne flottante ou enfouie. / Compute the outline on actual exported shell facets after their transforms. Avoid a floating or buried line.
+- [ ] Garder les vitrages et la coque fermés dans ce lot. Préparer la découpe mobile séparément ; ne pas annoncer une porte fonctionnelle. / Retain closed glazing and shell in this stage. Prepare moving-panel splitting separately; do not claim an operational door.
+- [ ] Comparer avant/après sur E4 et photos, puis vues FlightGear droite/gauche, avec et sans occupants. Fermer les séances. / Compare before/after on E4 and photographs, then right/left FlightGear views with and without occupants. Close sessions.
+- [ ] Synchroniser recette, tests ciblés et atelier FR/EN. Vérifier le paquet avant une publication SemVer alpha.21. / Synchronize recipe, targeted tests and FR/EN workshop. Verify the package before a SemVer alpha.21 release.
+
