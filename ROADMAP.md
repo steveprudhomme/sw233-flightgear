@@ -1408,3 +1408,13 @@ VIS-79B.3 (initial plan called B.2, an identifier already used): backrest within
 
 Contrôles VIS-79B.3 : trois tests du calage, analyse du script et 47 paires de traduction réussis. Rapport avec empreintes du paquet publié.
 VIS-79B.3 checks: three alignment tests, script lint and 47 translation pairs passed. Report includes published-package hashes.
+
+### VIS-79B.4 — Distinguer dossier et protection de tête / Separate backrest and head protector
+
+Les planches B22/B23 ajoutent la protection de tête 33326-1, son panneau 33326-7 et les habillages de racine. Ne pas confondre ces pièces avec le dossier B15.
+Plates B22/B23 add head protector assembly 33326-1, panel 33326-7 and wing-root liners. Keep these parts distinct from the B15 backrest.
+
+- [ ] Relever B22/B23 et le gros plan du cockpit vide ; identifier les pièces sans attribuer de dimension absente. / Read B22/B23 and the empty-cabin photograph; identify parts without assigning missing dimensions.
+- [ ] Capturer le panneau gris depuis le cockpit dans FlightGear ; vérifier demi-lune, moulage et raccord supérieur. Fermer la séance. / Capture the grey panel from inside FlightGear; inspect the half-moon opening, moulding and upper junction. Close the session.
+- [ ] Extraire une vue de face et des coupes du panneau exporté. Distinguer la forme visible et la profondeur non mesurée. / Extract a front view and sections of the exported panel. Separate visible shape from unmeasured depth.
+- [ ] Documenter FR/EN les écarts confirmés, puis planifier la correction justifiée. Conserver alpha.23 si ce lot reste un diagnostic. / Document confirmed differences in FR/EN, then plan the supported correction. Retain alpha.23 if this stage remains diagnostic.
