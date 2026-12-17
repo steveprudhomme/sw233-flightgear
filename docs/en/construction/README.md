@@ -139,3 +139,5 @@ Each task states its goal, actions, images and expected result.
 - [58 — Clear the moving frame](58-degagement-cadre.md)
 
 - [59 — Slope the front canopy rim](59-bord-avant-verriere.md)
+
+- [60 — Survey the rear door](60-releves-porte.md)
