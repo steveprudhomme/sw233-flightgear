@@ -149,3 +149,5 @@ Each task states its goal, actions, images and expected result.
 - [63 — Open the rear door on the ground](63-ouverture-porte.md)
 
 - [64 — Locate the backrest and rear occupant](64-dossier-passager.md)
+
+- [65 — Identify the panel behind the head](65-protection-tete.md)
