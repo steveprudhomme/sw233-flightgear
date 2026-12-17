@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "d01433f5267fcd3d2cffa713a7ac14837270e742c4616bc5404b094be5b143ee"
+      "source_sha256": "d45f413041d820e36cb22223ff5df363dc742e587b53471d9b7382e9130749dc"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -210,6 +210,11 @@
       "source": "docs/construction/59-bord-avant-verriere.md",
       "translation": "docs/en/construction/59-bord-avant-verriere.md",
       "source_sha256": "f7e769ce60d04b0737ccf357159a64943b0801eab7e8ce158a0b3a6075759810"
+    },
+    {
+      "source": "docs/construction/60-releves-porte.md",
+      "translation": "docs/en/construction/60-releves-porte.md",
+      "source_sha256": "7ac34da70781937137ac9d10b67d601028b7921fadc6e3d6b889fdaa3730136d"
     }
   ]
 }

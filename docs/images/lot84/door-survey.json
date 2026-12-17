@@ -1,0 +1,43 @@
+{
+  "mesh_sha256": "8e6b8a5bd9076ab3dc5e53791979f974a28bd417d1cd2ef041362580aaed5b71",
+  "scan_sha256": "ed42b7ff1397d7c4eee0f06210dd50b64d19132d877a6333680fe11315ba6536",
+  "source": "Maintenance manual PDF 138, printed E4, metal door, serial 380 up",
+  "model_sill_anchors": [
+    [
+      -2.49,
+      -0.20510039376957628
+    ],
+    [
+      -1.84,
+      -0.23213760528520133
+    ]
+  ],
+  "drawing_sill_anchors_px": [
+    [
+      230,
+      910
+    ],
+    [
+      850,
+      935
+    ]
+  ],
+  "scale_rotation": [
+    950.6015850431434,
+    78.00248634138445
+  ],
+  "offset": [
+    2580.9996060938033,
+    1299.1949504003794
+  ],
+  "groups": [
+    "vitrage-droit",
+    "contour-porte1"
+  ],
+  "limitations": [
+    "Exploded part illustration, not an orthographic dimensional drawing.",
+    "Two sill anchors only; other geometry is not fitted independently.",
+    "No opening angle or absolute door width inferred from E4.",
+    "Current contour is decorative; fuselage is not cut out."
+  ]
+}

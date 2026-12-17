@@ -128,3 +128,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [58 — Dégager le cadre mobile](58-degagement-cadre.md)
 
 - [59 — Incliner le bord avant de la verrière](59-bord-avant-verriere.md)
+
+- [60 — Relever la porte arrière](60-releves-porte.md)
