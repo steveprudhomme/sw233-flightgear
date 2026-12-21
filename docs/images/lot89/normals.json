@@ -1,0 +1,27 @@
+{
+  "mesh_sha256": "26c33c6fbd8f984c6050d6955b3279bc3b0a1f2b2277be17a2b2ab8477adfa35",
+  "axes": "x aft, y right, z up; pilot-facing panel normal should have negative x",
+  "groups": {
+    "dossier-arriere-moule": {
+      "triangles": 3400,
+      "degenerate": 2,
+      "toward_nose": 3336,
+      "toward_tail": 62,
+      "area_m2": 0.6711323118716157
+    },
+    "passage-sangle-demi-lune": {
+      "triangles": 31,
+      "degenerate": 0,
+      "toward_nose": 0,
+      "toward_tail": 31,
+      "area_m2": 0.006632484183525048
+    },
+    "sangle-dossier-arriere": {
+      "triangles": 6,
+      "degenerate": 0,
+      "toward_nose": 6,
+      "toward_tail": 0,
+      "area_m2": 0.015735853210612594
+    }
+  }
+}

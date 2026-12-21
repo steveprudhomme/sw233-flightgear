@@ -1427,6 +1427,9 @@ Requested stop: weekly quota at 50% remaining. Resume with lighting, normals and
 
 ### VIS-79B.5 — Contrôler les normales du panneau / Check panel normals
 
-- [ ] Mesurer l’orientation des faces du panneau gris exporté ; comparer le côté regardant le pilote au côté arrière. / Measure exported grey-panel face orientation; compare the pilot-facing and rear sides.
-- [ ] Séparer une erreur de normale d’un manque de lumière ; documenter le résultat FR/EN avant correction. / Separate a normal-direction error from missing light; document the result in FR/EN before correction.
-- [ ] Conserver la géométrie publiée tant que le diagnostic de rendu n’est pas achevé. / Retain published geometry until the rendering diagnosis is complete.
+- [x] Mesurer l’orientation des faces du panneau gris exporté ; comparer le côté regardant le pilote au côté arrière. / Measure exported grey-panel face orientation; compare the pilot-facing and rear sides.
+- [x] Séparer une erreur de normale d’un manque de lumière ; documenter le résultat FR/EN avant correction. / Separate a normal-direction error from missing light; document the result in FR/EN before correction.
+- [x] Conserver la géométrie publiée tant que le diagnostic de rendu n’est pas achevé. / Retain published geometry until the rendering diagnosis is complete.
+
+VIS-79B.5 : 62 triangles du panneau orientés vers la queue, 31 dans le fond de demi-lune, deux triangles dégénérés. Correction locale à réaliser, puis comparaison native sous éclairage identique. Le diagnostic ne prouve pas la cause complète de l’assombrissement.
+VIS-79B.5: 62 panel triangles face aft, plus 31 half-moon backing triangles and two degenerate triangles. Local correction remains, followed by native comparison under identical lighting. The diagnosis does not prove the full cause of darkening.

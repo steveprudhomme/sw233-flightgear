@@ -73,3 +73,22 @@ Check face normals, materials, the half-moon and cushion; keep depth estimates e
 Preserve the distinction between backrest, head protector and wing-root liners in the future correction.
 Geometry remains unchanged at **0.1.0-alpha.23**. This survey certifies neither dimensions nor a real protective function.
 Work is saved at the requested threshold of 50% weekly quota remaining.
+
+## Normal-direction check — VIS-79B.5
+
+A normal indicates the front side of a mesh face.
+In our axes, a panel face directed toward the pilot must point toward negative x.
+The [normal report](../../images/lot89/normals.json) retains the checked file hash.
+
+| Group | Toward nose | Toward tail | Degenerate triangles |
+|---|---:|---:|---:|
+| Grey panel | 3336 | 62 | 2 |
+| Half-moon backing | 0 | 31 | 0 |
+| Strap | 6 | 0 | 0 |
+
+A degenerate triangle has zero or almost zero area; it does not form a useful surface.
+Most of the main panel faces the pilot. Reversing the entire panel would therefore be incorrect.
+Faces added around the half-moon and its backing require a local orientation correction.
+This geometry survey does not prove that these faces explain all the darkening in FlightGear.
+The next stage must correct the affected faces, then compare rendering under the same lighting.
+This survey does not modify geometry.

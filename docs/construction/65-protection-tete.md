@@ -73,3 +73,22 @@ Vérifier les normales des faces, les matériaux, la demi-lune et le coussin ; c
 Préserver la séparation entre dossier, protection de tête et habillages de racine dans la future correction.
 La géométrie reste inchangée, en **0.1.0-alpha.23**. Ce relevé ne certifie ni les dimensions ni une fonction de protection réelle.
 Le travail est sauvegardé au seuil demandé de 50 % de quota hebdomadaire restant.
+
+## Contrôle des normales — VIS-79B.5
+
+Une normale indique le côté avant d’une face du maillage.
+Dans nos axes, une face du panneau tournée vers le pilote doit pointer vers les x négatifs.
+Le [rapport de normales](../images/lot89/normals.json) conserve l’empreinte du fichier contrôlé.
+
+| Groupe | Vers le nez | Vers la queue | Triangles dégénérés |
+|---|---:|---:|---:|
+| Panneau gris | 3336 | 62 | 2 |
+| Fond de demi-lune | 0 | 31 | 0 |
+| Sangle | 6 | 0 | 0 |
+
+Un triangle dégénéré a une aire nulle ou presque nulle ; il ne forme pas une surface utile.
+Le panneau principal regarde majoritairement le pilote. Une inversion générale serait donc incorrecte.
+Les faces ajoutées autour de la demi-lune et son fond demandent une correction locale d’orientation.
+Ce relevé géométrique ne prouve pas que ces faces expliquent tout l’assombrissement dans FlightGear.
+La prochaine étape doit corriger les faces concernées, puis comparer le rendu sous le même éclairage.
+Aucune géométrie n’est modifiée dans ce relevé.
