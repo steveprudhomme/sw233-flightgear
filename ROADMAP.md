@@ -309,26 +309,26 @@ Correction demandée sur la photo DET-03 : la partie mobile rejoint la racine d�
 Le cadre transversal ajouté au milieu du vitrage ne correspond pas à cette référence.
 Préversion prévue : `0.1.0-alpha.4`. Plan préalable à la modification.
 
-- [ ] **C46-01** Déplacer la séparation fixe/mobile au bord avant de l’aile, à la station 1,99 m du modèle ; conserver le vitrage entre les ailes fixe.
-- [ ] **C46-02** Supprimer les arceaux intermédiaires aux stations 1,55 et 2,13 m ; conserver uniquement les cadres périphériques utiles.
-- [ ] **C46-03** Ajuster l’axe latéral et les charnières à la longueur corrigée ; vérifier les états fermé, intermédiaire et ouvert dans FlightGear.
-- [ ] **C46-04** Tester la limite du vitrage et l’absence de cadre central ; synchroniser les recettes et documenter avec des captures comparables.
-- [ ] **C46-05** Publier le paquet SemVer et les preuves ; vérifier GitHub et garder les cotes réelles à confirmer.
+- [x] **C46-01** Déplacer la séparation fixe/mobile au bord avant de l’aile, à la station 1,99 m du modèle ; conserver le vitrage entre les ailes fixe.
+- [x] **C46-02** Supprimer les arceaux intermédiaires aux stations 1,55 et 2,13 m ; conserver uniquement les cadres périphériques utiles.
+- [x] **C46-03** Ajuster l’axe latéral et les charnières à la longueur corrigée ; vérifier les états fermé, intermédiaire et ouvert dans FlightGear.
+- [x] **C46-04** Tester la limite du vitrage et l’absence de cadre central ; synchroniser les recettes et documenter avec des captures comparables.
+- [x] **C46-05** Publier le paquet SemVer et les preuves ; vérifier GitHub et garder les cotes réelles à confirmer.
 
 La station et l’angle de 100 degrés restent des estimations. La photo justifie la découpe et l’absence d’arceau central, pas des mesures exactes.
 
 **Précision photographique — lot46 :** aligner la cloison arrière sur le hauban entouré par le mainteneur, en vue de profil. Le « tiers de l’aile » était un repère approximatif.
 
-- [ ] **C46-06** Archiver l’image annotée ; rapprocher la cloison, la fin du vitrage arrière et le début de la coque jaune du repère du hauban. Déplacer ensemble le siège arrière, le personnage et la sangle pour préserver leur dégagement. Conserver le dossier moulé. Contrôler les profils avec et sans personnage ; ne pas modifier les masses physiques.
+- [x] **C46-06** Archiver l’image annotée ; rapprocher la cloison, la fin du vitrage arrière et le début de la coque jaune du repère du hauban. Déplacer ensemble le siège arrière, le personnage et la sangle pour préserver leur dégagement. Conserver le dossier moulé. Contrôler les profils avec et sans personnage ; ne pas modifier les masses physiques.
 
-- [ ] **C46-07** Reproduire le montant arrière incliné et le léger bombé de la verrière avant sa descente vers l’aile, selon la seconde annotation. Conserver le contact des bords du vitrage central avec les ailes. Documenter l’inclinaison et le bombé comme estimations photographiques, puis comparer le profil fermé et ouvert.
+- [x] **C46-07** Reproduire le montant arrière incliné et le léger bombé de la verrière avant sa descente vers l’aile, selon la seconde annotation. Conserver le contact des bords du vitrage central avec les ailes. Documenter l’inclinaison et le bombé comme estimations photographiques, puis comparer le profil fermé et ouvert.
 
 **Complément C46-06 :** l’annotation verte confirme que le vitrage central fixe se termine vers le premier tiers de l’aile, près du hauban. La partie mobile se termine au montant incliné avant cette zone.
 
 ### Détails photographiques à réaliser après le lot46
 
 - [ ] **EXT-47a** Reproduire l’antenne radio blanche signalée sur la photo annotée : position, inclinaison, section et fixation à relever. Ne pas confondre cette pièce avec le tube de Pitot du nez.
-- [ ] **EXT-47b** Reproduire les deux petites roues d’aile, une à chaque extrémité, avec leurs supports. Comparer les vues des deux côtés ; dimensions et fixations à confirmer. Distinguer ces pièces de la roue principale et de la roulette arrière. La vue `roue-aile-support-annote.png` précise une petite roue noire portée par un support jaune incliné sous l’aile. Relever séparément le pneu, le moyeu, le support, son angle et sa fixation ; ne pas remplacer cet ensemble par un simple disque collé à l’aile. Les dimensions et les détails masqués restent à confirmer.
+- [x] **EXT-47b** Reproduire les deux petites roues d’aile, une à chaque extrémité, avec leurs supports. Comparer les vues des deux côtés ; dimensions et fixations à confirmer. Distinguer ces pièces de la roue principale et de la roulette arrière. La vue `roue-aile-support-annote.png` précise une petite roue noire portée par un support jaune incliné sous l’aile. Relever séparément le pneu, le moyeu, le support, son angle et sa fixation ; ne pas remplacer cet ensemble par un simple disque collé à l’aile. Les dimensions et les détails masqués restent à confirmer.
 - [ ] **EXT-47c** Illustrer chaque pièce dans le tutoriel et vérifier les deux côtés dans FlightGear avant publication.
 - [ ] **EXT-47d** Ajouter la petite poignée tubulaire à l’avant du nez, signalée par le mainteneur pour saisir l’appareil à la main. Relever sa position, sa longueur, son diamètre et sa fixation ; distinguer cette pièce du tube de Pitot.
 - [ ] **EXT-47e** Ajouter le dispositif d’accrochage du câble sous le nez, entouré sur la photo. Reproduire sa forme visible et son raccord avec l’anneau du câble. Confirmer le type de crochet et son usage en remorquage aérien ou au treuil avant de lui attribuer un fonctionnement ; relier toute animation future aux essais AUD-05/06.
@@ -346,9 +346,9 @@ Les deux annotations du mainteneur identifient l’antenne blanche et une roue d
 ### Correction prioritaire de silhouette — fuselage arrière
 
 - [ ] **VIS-48a** Relever le contour supérieur du fuselage en vue de profil, de la sortie de l’aile jusqu’au pied de la dérive, selon le trait rouge fourni. Choisir deux repères et une pente constante ; confirmer les cotes sur des vues complémentaires.
-- [ ] **VIS-48b** Remplacer la bosse et le creux actuels du raccord arrière par une ligne supérieure droite, inclinée vers la queue. Assurer la continuité avec la zone sous l’aile et le pied de la dérive. Préserver les sections transversales : une ligne droite en profil ne signifie pas un fuselage entièrement plat.
-- [ ] **VIS-48c** Contrôler le contour inférieur et les flancs sur les photos avant de modifier leurs formes. Vérifier aussi les bandes de livrée après la correction de géométrie.
-- [ ] **VIS-48d** Comparer avant/après dans FlightGear en profil et trois-quarts ; ajouter des contrôles de rectitude du contour, synchroniser les recettes et illustrer le tutoriel. Ne pas déclarer la silhouette validée sur les seuls tests techniques.
+- [x] **VIS-48b** Remplacer la bosse et le creux actuels du raccord arrière par une ligne supérieure droite, inclinée vers la queue. Assurer la continuité avec la zone sous l’aile et le pied de la dérive. Préserver les sections transversales : une ligne droite en profil ne signifie pas un fuselage entièrement plat.
+- [x] **VIS-48c** Contrôler le contour inférieur et les flancs sur les photos avant de modifier leurs formes. Vérifier aussi les bandes de livrée après la correction de géométrie.
+- [x] **VIS-48d** Comparer avant/après dans FlightGear en profil et trois-quarts ; ajouter des contrôles de rectitude du contour, synchroniser les recettes et illustrer le tutoriel. Ne pas déclarer la silhouette validée sur les seuls tests techniques.
 
 Référence locale conservée : `docs/references/originaux/details-lot-02/fuselage-arriere-rectiligne-annote.png`.
 Cette correction de forme est prioritaire sur les petits accessoires EXT-47. Le trait annoté porte sur le contour supérieur visible, pas sur les dimensions exactes ni toutes les sections du fuselage.
@@ -358,11 +358,11 @@ Cette correction de forme est prioritaire sur les petits accessoires EXT-47. Le 
 La porte arrière reste fixe dans le modèle actuel. Ce chantier est distinct de l’ouverture de la verrière avant.
 Le mainteneur précise une ouverture « à l’envers », interprétée ici comme une ouverture vers l’arrière, et un contour oblique.
 
-- [ ] **VIS-49a** Relever le contour oblique du panneau jaune et du vitrage arrière sur les deux photos annotées. Respecter la partie basse effilée et les raccords avec le seuil, l’aile et la cloison. Ne pas remplacer cette porte par un rectangle vertical.
+- [x] **VIS-49a** Relever le contour oblique du panneau jaune et du vitrage arrière sur les deux photos annotées. Respecter la partie basse effilée et les raccords avec le seuil, l’aile et la cloison. Ne pas remplacer cette porte par un rectangle vertical.
 - [ ] **VIS-49b** Identifier le côté de l’appareil, les charnières, leur axe, le verrou et la course. Confirmer le mouvement vers l’arrière sur une vue de la porte ouverte ; les deux photos seules ne montrent pas toute sa trajectoire.
 - [ ] **VIS-49c** Séparer les pièces mobiles et fixes après confirmation du mécanisme : panneau, vitrage, cadres, joints et fixations. Préserver la continuité de la bande bleue lorsque la porte est fermée.
-- [ ] **VIS-49d** Ajouter une commande d’ouverture et de fermeture au sol, distincte de la verrière avant. Vérifier les collisions avec l’aile, le hauban, le siège, le passager et la verrière ; vérifier les états intermédiaires et le verrouillage.
-- [ ] **VIS-49e** Documenter chaque pièce et le mouvement dans le tutoriel avec images et texte simple. Comparer dans FlightGear, ajouter les tests adaptés et actualiser les MD et les états de checklist concernés avant publication.
+- [x] **VIS-49d** Ajouter une commande d’ouverture et de fermeture au sol, distincte de la verrière avant. Vérifier les collisions avec l’aile, le hauban, le siège, le passager et la verrière ; vérifier les états intermédiaires et le verrouillage.
+- [x] **VIS-49e** Documenter chaque pièce et le mouvement dans le tutoriel avec images et texte simple. Comparer dans FlightGear, ajouter les tests adaptés et actualiser les MD et les états de checklist concernés avant publication.
 
 Références locales : `docs/references/originaux/details-lot-02/porte-arriere-bord-annote.png` et `porte-arriere-oblique-annote.png`.
 Les dimensions, l’axe exact et la course restent à confirmer. Réaliser ce chantier après stabilisation des raccords du cockpit et du fuselage.
@@ -385,7 +385,7 @@ Les deux cercles désignent des détails dans le même panneau ; ils ne prouvent
 Plan préalable du 17 novembre 2026. Travail sur la branche de revue du lot46 ; alpha.4 reste en préparation.
 
 - [x] **VIS-48a.1** Conserver un paquet avant modification et relever le sommet de chaque section du maillage entre la sortie d’aile et la queue.
-- [ ] **VIS-48a.2** Utiliser les repères existants du modèle : sortie d’aile à x = 3,56 m et extrémité de coque à x = 7,61 m. Relier leurs hauteurs actuelles par une droite ; indiquer que ces cotes sont estimées, et non mesurées sur la photo.
+- **VIS-48a.2 — Remplacé / Superseded :** Utiliser les repères existants du modèle : sortie d’aile à x = 3,56 m et extrémité de coque à x = 7,61 m. Relier leurs hauteurs actuelles par une droite ; indiquer que ces cotes sont estimées, et non mesurées sur la photo.
 - [x] **VIS-48b.1** Remplacer uniquement le contour supérieur arrière par cette pente constante ; conserver les raccords de bord, la symétrie et les sections transversales. Vérifier la jonction avec la dérive.
 - [x] **VIS-48c.1** Comparer le bas de coque et les flancs avec le paquet précédent ; vérifier l’absence de changement involontaire et les textures de livrée dans le paquet final.
 - [x] **VIS-48d.1** Ajouter un test sur les sommets exportés : rectitude, continuité au bord de fuite et extrémité arrière. Exécuter les tests de fermeture de coque, les tests de régression et la reconstruction du tutoriel.
@@ -410,7 +410,7 @@ Les sous-étapes techniques sont réalisées ; VIS-48a et l’acceptation visuel
 
 - [ ] **DIM-51a** Recaler Sta.0, le nez géométrique et les stations du train sans confondre repères de masse et surfaces.
 - [ ] **DIM-51b** Vérifier la hauteur totale de 2,8321 m avec une assiette documentée ; identifier les points extrêmes.
-- [ ] **DIM-51c** Rechercher les cotes de verrière et de structure dans les autres sections du manuel ; citer les pages utiles.
+- [x] **DIM-51c** Rechercher les cotes de verrière et de structure dans les autres sections du manuel ; citer les pages utiles.
 
 
 #### Exécution DIM-51 — repères, train et hauteur
@@ -452,7 +452,7 @@ Le raccord de repères reste interne au projet. Le datum constructeur et la haut
 DIM-52.5 clôt la mesure de ce lot ; DIM-52c reste ouvert pour les conditions constructeur.
 
 - [x] **DIM-53a** Réduire le résidu du pneu rigide (environ 2,73 cm sur le banc) avec une représentation de la compression et de la largeur.
-- [ ] **DIM-53b** Reprendre les appuis latéraux après la construction des roues de bout d’aile EXT-47 ; vérifier leur roulage.
+- [x] **DIM-53b** Reprendre les appuis latéraux après la construction des roues de bout d’aile EXT-47 ; vérifier leur roulage.
 
 #### Exécution DIM-53a — pneu principal au sol
 
@@ -872,8 +872,8 @@ VIS-57 delivered: FR/EN workshop36, A12 overlay, native 2024.1.7 capture, 120 pa
 Référence visuelle confirmée : A12 ; recouper les détails avec les photos et H20–H22 pour le patin.
 Confirmed visual reference: A12; cross-check details against photographs and H20–H22 for the skid.
 
-- [ ] **VIS-58.1** Relever les contours et les deux stations des pilotes ; conserver longueur, envergure et distances du train cotées. / Trace contours and both pilot stations; retain dimensioned length, span and wheel spacing.
-- [ ] **VIS-58.2** Reprendre le nez, le seuil et le raccord arrière ; conserver les raccords fermés. / Revise nose, sill and rear fairing; preserve closed joins.
+- [x] **VIS-58.1** Relever les contours et les deux stations des pilotes ; conserver longueur, envergure et distances du train cotées. / Trace contours and both pilot stations; retain dimensioned length, span and wheel spacing.
+- [x] **VIS-58.2** Reprendre le nez, le seuil et le raccord arrière ; conserver les raccords fermés. / Revise nose, sill and rear fairing; preserve closed joins.
 - [x] **VIS-58.3** Remplacer le patin droit par une semelle courbe avec appuis ; contrôler dimensions, position et contacts. / Replace the straight skid with a curved shoe and supports; check dimensions, position and contacts.
 - [ ] **VIS-58.4** Revoir la verrière, son ouverture et la dérive ; vérifier les occupants avec les repères CG et les photos. / Review canopy, opening and fin; check occupants against CG references and photographs.
 - [ ] **VIS-58.5** Comparer avant/après, vérifier dans FlightGear, fermer les séances, documenter FR/EN et publier chaque étape. / Compare before/after, verify in FlightGear, close sessions, document FR/EN and publish each stage.
@@ -1002,8 +1002,8 @@ Scope: flight-model coefficients and stops remain unchanged in this visual stage
 Demande du mainteneur : appliquer le même exercice aux vues de dessus, de dessous et de face.
 Maintainer request: apply the same comparison exercise to top, bottom and front views.
 
-- [ ] **VIS-66.1** Inventorier les dessins du manuel pour chaque vue ; relever page, échelle, cotes et pièces visibles. Signaler les vues absentes. / Inventory manual drawings for each view; record page, scale, dimensions and visible parts. Identify missing views.
-- [ ] **VIS-66.2** Définir les repères de calage indépendants et leur incertitude ; employer une échelle uniforme sans déformation du dessin. / Define independent alignment anchors and uncertainty; use uniform scale without deforming the drawing.
+- [x] **VIS-66.1** Inventorier les dessins du manuel pour chaque vue ; relever page, échelle, cotes et pièces visibles. Signaler les vues absentes. / Inventory manual drawings for each view; record page, scale, dimensions and visible parts. Identify missing views.
+- [x] **VIS-66.2** Définir les repères de calage indépendants et leur incertitude ; employer une échelle uniforme sans déformation du dessin. / Define independent alignment anchors and uncertainty; use uniform scale without deforming the drawing.
 - [ ] **VIS-66.3** Produire les superpositions dessus, dessous et face à partir des projections orthographiques du maillage. / Produce top, bottom and front overlays from orthographic mesh projections.
 - [ ] **VIS-66.4** Vérifier largeurs, ailes, empennages, haubans et train ; distinguer contour, épaisseur et éléments cachés. / Check widths, wings, tail, struts and gear; distinguish outline, thickness and hidden parts.
 - [ ] **VIS-66.5** Corriger par étapes, comparer dans FlightGear et documenter FR/EN avec images et limites ; versionner et commiter. / Correct in stages, compare in FlightGear and document FR/EN with images and limitations; version and commit.
@@ -1057,7 +1057,7 @@ VIS-66A complete: top usable as a shape reference; front corrected after identif
 - [x] Conserver les 93 pouces d’envergure A2 et ajuster les surfaces projetées aux 11,28 et 9,23 pieds carrés publiés. / Retain A2's 93-inch span and match projected areas to the published 11.28 and 9.23 square feet.
 - [x] Construire des bouts arrondis estimés et recalculer la charnière géométrique ; synchroniser son animation. / Build estimated rounded tips and recalculate the geometric hinge; synchronize its animation.
 - [x] Vérifier symétrie, surfaces, continuité et mouvement ; comparer A1 et FlightGear. / Check symmetry, areas, continuity and motion; compare A1 and FlightGear.
-- [x] Documenter FR/EN, publier alpha.10 et fermer FlightGear. / Document FR/EN, publish alpha.10 and close FlightGear.
+- [x] Documenter FR/EN, intégrer l’étape alpha.10 (distribuée dans alpha.12) et fermer FlightGear. / Document FR/EN, integrate alpha.10 (distributed in alpha.12) and close FlightGear.
 
 Les cotes de surface ne définissent pas un contour unique. L’arrondi, la hauteur et la position longitudinale restent estimés. Coefficients de vol inchangés. / Area dimensions do not define a unique outline. Curvature, height and longitudinal placement remain estimates. Flight coefficients unchanged.
 
@@ -1082,11 +1082,11 @@ Correction du mainteneur : A1 présente une aile tronquée. L’ancien diagnosti
 
 ### VIS-71 — Retouches de dessus et aérofreins / Top-view corrections and dive brakes
 
-- [ ] Ajouter les aérofreins et ailerons à la comparaison A1 ; distinguer pièce absente du modèle et pièce omise du dessin comparatif. / Add dive brakes and ailerons to A1 comparisons; distinguish absent model parts from omitted overlay groups.
-- [ ] Vérifier emplacement, surfaces et débattements des aérofreins avec le manuel, dessus et dessous, rentrés et sortis. / Check dive-brake placement, areas and travel against the manual, above and below, retracted and deployed.
-- [ ] Reprendre les contours d’ailes et les raccords du fuselage entourés ; conserver les cotes explicites et vérifier les autres vues. / Revise marked wing outlines and fuselage fairings; retain explicit dimensions and check other views.
-- [ ] Vérifier largeur de verrière et placement d’empennage sans déformer le scan ; distinguer calage et géométrie. / Check canopy width and tail placement without distorting the scan; distinguish alignment from geometry.
-- [ ] Documenter FR/EN les mesures, corrections et limites ; tester dans FlightGear, fermer la séance, versionner et publier. / Document FR/EN measurements, changes and limits; test in FlightGear, close the session, version and publish.
+- [x] Ajouter les aérofreins et ailerons à la comparaison A1 ; distinguer pièce absente du modèle et pièce omise du dessin comparatif. / Add dive brakes and ailerons to A1 comparisons; distinguish absent model parts from omitted overlay groups.
+- [x] Vérifier emplacement, surfaces et débattements des aérofreins avec le manuel, dessus et dessous, rentrés et sortis. / Check dive-brake placement, areas and travel against the manual, above and below, retracted and deployed.
+- [x] Reprendre les contours d’ailes et les raccords du fuselage entourés ; conserver les cotes explicites et vérifier les autres vues. / Revise marked wing outlines and fuselage fairings; retain explicit dimensions and check other views.
+- [x] Vérifier largeur de verrière et placement d’empennage sans déformer le scan ; distinguer calage et géométrie. / Check canopy width and tail placement without distorting the scan; distinguish alignment from geometry.
+- [x] Documenter FR/EN les mesures, corrections et limites ; tester dans FlightGear, fermer la séance, versionner et publier. / Document FR/EN measurements, changes and limits; test in FlightGear, close the session, version and publish.
 
 VIS-71 diagnostic : les deux panneaux supérieurs sont désormais visibles en violet dans la comparaison.
 Les panneaux inférieurs et les ailerons séparés sont absents du maillage alpha.10.
@@ -1104,7 +1104,7 @@ Geometry correction and its FlightGear tests remain open.
 - [x] Ajouter les deux panneaux inférieurs ; conserver leurs charnières arrière distinctes. / Add both lower panels; retain their separate aft hinges.
 - [x] Synchroniser peinture, grille et animations avec les courses A2 de 85° et 75°. / Synchronize paint, grid and animations with A2 travel of 85° and 75°.
 - [x] Vérifier dimensions, symétrie et axe ; observer positions fermées et ouvertes dans FlightGear. / Check dimensions, symmetry and hinge; inspect closed and open states in FlightGear.
-- [x] Publier alpha.11 avec tutoriel FR/EN, images et limites ; fermer la séance. / Publish alpha.11 with FR/EN tutorial, images and limits; close the session.
+- [x] Intégrer l’étape alpha.11 (distribuée dans alpha.12) avec tutoriel FR/EN, images et limites ; fermer la séance. / Integrate alpha.11 (distributed in alpha.12) with FR/EN tutorial, images and limits; close the session.
 
 La correction du vrillage et du profil général de l’aile suivra séparément. Les coefficients de vol ne changent pas dans ce lot.
 Wing twist and overall profile correction will follow separately. Flight coefficients do not change in this stage.
@@ -1269,7 +1269,7 @@ Ce lot reprend VIS-05c.3, C46-06/07 et VIS-58.4. La porte arrière reste un trav
 This stage resumes VIS-05c.3, C46-06/07 and VIS-58.4. The rear door remains separate work from the front canopy.
 
 - [x] **VIS-79A — Relevés / Survey.** Relire les planches de verrière, A1 et A12 ; retrouver les photographies et les annotations du mainteneur. Mesurer le bombé, le montant incliné, le raccord d’aile et la limite arrière. Distinguer les cotes écrites des estimations graphiques. / Reread canopy drawings, A1 and A12; locate photographs and maintainer annotations. Measure crown, sloping frame, wing junction and rear limit. Distinguish written dimensions from graphic estimates.
-- [ ] **VIS-79B — Diagnostic / Diagnosis.** Superposer dessus et profil sans déformer le scan. Relever la cloison, le siège, le passager et le hauban dans un même repère ; ne pas confondre le centre de gravité du pilote avec son dossier. Publier les écarts et les incertitudes avant correction. / Overlay top and side without distorting the scan. Locate the bulkhead, seat, occupant and strut in one frame; do not treat the pilot centre of gravity as a backrest position. Publish differences and uncertainty before correction.
+- [x] **VIS-79B — Diagnostic / Diagnosis.** Superposer dessus et profil sans déformer le scan. Relever la cloison, le siège, le passager et le hauban dans un même repère ; ne pas confondre le centre de gravité du pilote avec son dossier. Publier les écarts et les incertitudes avant correction. / Overlay top and side without distorting the scan. Locate the bulkhead, seat, occupant and strut in one frame; do not treat the pilot centre of gravity as a backrest position. Publish differences and uncertainty before correction.
 - [ ] **VIS-79C — Correction / Correction.** Corriger les écarts établis par le diagnostic. Faire suivre vitrage, cadres, joints et pièces voisines ; garder le vitrage central entre les ailes et la poignée de nez distincte. Préserver les pièces déjà cotées. / Correct differences established by the diagnosis. Keep glazing, frames, seals and adjacent parts aligned; retain central glazing between wings and the separate nose handle. Preserve dimensioned parts.
 - [ ] **VIS-79D — Ouverture / Opening.** Vérifier 0, 25, 50, 75 et 100 % dans FlightGear, vues extérieure et intérieure, avec et sans occupants. Rechercher les traversées du nez, du tableau, de l’aile et des occupants. Distinguer constat visuel et test géométrique. Vérifier refus en vol et commande répétée ; fermer les séances. / Check 0, 25, 50, 75 and 100% in FlightGear, inside and outside, with and without occupants. Check interference with nose, panel, wing and occupants. Distinguish visual findings from geometry tests. Check airborne refusal and repeated commands; close sessions.
 - [ ] **VIS-79E — Publication / Publication.** Mettre à jour recettes et documentation illustrée FR/EN. Exécuter les contrôles concernés, reconstruire le tutoriel, puis publier une nouvelle préversion SemVer si le modèle change. Garder ouverts les points non démontrés. / Update recipes and illustrated FR/EN documentation. Run relevant checks, rebuild the workbook, then publish a new SemVer prerelease if the model changes. Keep unproven items open.
@@ -1326,15 +1326,16 @@ Alpha.20 published at revision 9d37d11. Four GitHub checks passed; 64 package fi
 Ce lot reprend la demande initiale de porte oblique et d’ouverture vers l’arrière. La verrière avant reste distincte.
 This stage resumes the original request for a sloping door opening rearward. The front canopy remains separate.
 
-- [ ] Relire les planches de porte et de fenêtre du manuel. Relever références, applicabilité, charnières, verrou et éventuelles cotes. / Reread manual door and window plates. Record references, applicability, hinges, latch and any printed dimensions.
-- [ ] Comparer les photos annotées aux panneaux actuels en profil et trois-quarts. Identifier le côté, le contour inférieur effilé, le vitrage et la bande bleue. / Compare annotated photographs with current side and oblique panels. Identify side, tapered lower outline, glazing and blue stripe.
+- [x] Relire les planches de porte et de fenêtre du manuel. Relever références, applicabilité, charnières, verrou et éventuelles cotes. / Reread manual door and window plates. Record references, applicability, hinges, latch and any printed dimensions.
+- [x] Comparer les photos annotées aux panneaux actuels en profil et trois-quarts. Identifier le côté, le contour inférieur effilé, le vitrage et la bande bleue. / Compare annotated photographs with current side and oblique panels. Identify side, tapered lower outline, glazing and blue stripe.
 - [ ] Établir l’axe et le sens d’ouverture à partir des preuves. Chercher une référence complémentaire si le manuel ne suffit pas ; distinguer course documentée et course estimée. / Establish hinge axis and opening direction from evidence. Seek another reference if the manual is insufficient; distinguish documented and estimated travel.
 - [ ] Corriger le contour attesté, puis séparer et animer les pièces si le mécanisme est établi. Conserver la continuité de coque et de livrée en position fermée. / Correct the supported contour, then separate and animate parts if the mechanism is established. Retain closed shell and livery continuity.
-- [ ] Vérifier au sol, aux positions intermédiaires, avec et sans occupants. Contrôler aile, hauban, verrière et siège ; fermer FlightGear. / Check on the ground and at intermediate positions, with and without occupants. Check wing, strut, canopy and seat clearance; close FlightGear.
-- [ ] Mettre à jour tutoriel, références et contrôles FR/EN. Publier une préversion SemVer après vérification du paquet si la géométrie change. / Update FR/EN workbook, references and checks. Publish a SemVer prerelease after package verification if geometry changes.
+- [x] Vérifier au sol, aux positions intermédiaires, avec et sans occupants. Contrôler aile, hauban, verrière et siège ; fermer FlightGear. / Check on the ground and at intermediate positions, with and without occupants. Check wing, strut, canopy and seat clearance; close FlightGear.
+- [x] Mettre à jour tutoriel, références et contrôles FR/EN. Publier une préversion SemVer après vérification du paquet si la géométrie change. / Update FR/EN workbook, references and checks. Publish a SemVer prerelease after package verification if geometry changes.
 
 VIS-49A : [atelier 60 FR](docs/construction/60-releves-porte.md) / [EN workshop 60](docs/en/construction/60-releves-porte.md). E1–E7 relus : porte entoilée jusque 379, métallique depuis 380, verrou révisé depuis 570. Superposition E4 archivée : contour actuel en U au lieu du triangle. Porte droite distincte de la fenêtre gauche. Charnières sous le montant avant ; sens et course à confirmer avant animation. Cotes de sections relevées, aucune dimension totale inventée. Modèle alpha.20 inchangé.
 VIS-49A: E1–E7 reviewed: fabric door through 379, metal from 380, revised latch from 570. E4 overlay archived: current U outline differs from the triangle. Right door distinct from left window. Hinges below forward edge; direction and travel require confirmation before animation. Section dimensions recorded; no total dimensions invented. Alpha.20 model unchanged.
+
 ### VIS-49B.1 — Corriger le contour fermé / Correct the closed outline
 
 Plan fondé sur l’atelier 60. Le dessin E4 sert aux proportions ; les photos confirment le triangle. Les dimensions totales restent estimées.
@@ -1415,9 +1416,9 @@ Les planches B22/B23 ajoutent la protection de tête 33326-1, son panneau 33326-
 Plates B22/B23 add head protector assembly 33326-1, panel 33326-7 and wing-root liners. Keep these parts distinct from the B15 backrest.
 
 - [x] Relever B22/B23 et le gros plan du cockpit vide ; identifier les pièces sans attribuer de dimension absente. / Read B22/B23 and the empty-cabin photograph; identify parts without assigning missing dimensions.
-- [ ] Capturer le panneau gris depuis le cockpit dans FlightGear ; vérifier demi-lune, moulage et raccord supérieur. Fermer la séance. / Capture the grey panel from inside FlightGear; inspect the half-moon opening, moulding and upper junction. Close the session.
+- [x] Capturer le panneau gris depuis le cockpit dans FlightGear ; vérifier demi-lune, moulage et raccord supérieur. Fermer la séance. / Capture the grey panel from inside FlightGear; inspect the half-moon opening, moulding and upper junction. Close the session.
 - [x] Extraire une vue de face et des coupes du panneau exporté. Distinguer la forme visible et la profondeur non mesurée. / Extract a front view and sections of the exported panel. Separate visible shape from unmeasured depth.
-- [ ] Documenter FR/EN les écarts confirmés, puis planifier la correction justifiée. Conserver alpha.23 si ce lot reste un diagnostic. / Document confirmed differences in FR/EN, then plan the supported correction. Retain alpha.23 if this stage remains diagnostic.
+- [x] Documenter FR/EN les écarts confirmés, puis planifier la correction justifiée. Conserver alpha.23 si ce lot reste un diagnostic. / Document confirmed differences in FR/EN, then plan the supported correction. Retain alpha.23 if this stage remains diagnostic.
 
 VIS-79B.4 partiel : [atelier 65 FR](docs/construction/65-protection-tete.md) / [EN workshop 65](docs/en/construction/65-protection-tete.md). B22/B23 identifie la protection de tête distincte du dossier. Vues et coupe du maillage enregistrées. Cinq séances natives fermées ; limite de caméra identifiée, puis désactivée dans le test seulement. Quatre captures finales à 180° vérifiés. L’éclairage sombre empêche encore de valider le moulage. Alpha.23 inchangée.
 VIS-79B.4 partial: B22/B23 identifies the head protector separately from the backrest. Mesh views and section saved. Five native sessions closed; camera limit identified and disabled in the test only. Four final captures at verified 180°. Dark lighting still prevents moulding validation. Alpha.23 unchanged.
@@ -1444,3 +1445,43 @@ VIS-79B.5: 62 panel triangles face aft, plus 31 half-moon backing triangles and 
 
 VIS-79C.1 : 93 triangles réorientés, deux triangles nuls supprimés ; limites, surfaces et 120 autres groupes inchangés. Atelier 66 FR/EN illustré, reconstruction vérifiée, 166 tests existants et nouveau contrôle réussis. Quatre captures natives ; séance fermée. Panneau encore sombre : éclairage et fidélité du moulage restent ouverts. Publication alpha.24 après CI.
 VIS-79C.1: 93 triangles reoriented, two zero-area triangles removed; bounds, areas and 120 other groups unchanged. Illustrated FR/EN workshop 66, verified reconstruction, 166 existing tests and new check passed. Four native captures; session closed. Panel remains dark: lighting and moulding accuracy remain open. Publish alpha.24 after CI.
+
+### VIS-79C.2 — Éclairer et examiner le panneau gris / Light and inspect the grey panel
+
+- [x] Conserver alpha.24 comme témoin. Relire B22/B23 et la photo du cockpit vide ; distinguer cotes et estimations. / Retain alpha.24 as baseline. Review B22/B23 and the empty-cabin photo; separate dimensions and estimates.
+- [x] Examiner matériau, normales, effets et lumière dans FlightGear. Identifier la cause avant de modifier le rendu. / Inspect material, normals, effects and light in FlightGear. Identify the cause before changing rendering.
+- [x] Corriger localement le rendu du panneau ; préserver la réaction à la lumière et les autres pièces. / Correct panel rendering locally; preserve its light response and other parts.
+- [x] Comparer avant/après et vérifier tête, épaules, demi-lune et raccords. Documenter les limites de forme non cotées. / Compare before/after and inspect head, shoulders, half-moon and seams. Document undimensioned shape limits.
+- [x] Ajouter les contrôles utiles, synchroniser les recettes et reconstruire le tutoriel. Fermer les séances FlightGear. / Add useful checks, synchronize recipes and rebuild the workbook. Close FlightGear sessions.
+- [x] Documenter FR/EN avec images, versionner selon SemVer et publier sur GitHub après vérification. / Document in FR/EN with images, apply SemVer and publish to GitHub after verification.
+
+### Revue des états — lot91 / Status review — stage91
+
+Revue croisée du ROADMAP, du CHANGELOG, des ateliers 28–66 et des publications GitHub. Une case cochée indique le travail décrit, pas une validation générale de fidélité.
+Cross-review of ROADMAP, CHANGELOG, workshops 28–66 and GitHub releases. A checked box records the described work, not overall fidelity acceptance.
+
+- C46-01 à C46-07 : atelier 28, puis reprises 56–59 et diagnostic 64. Géométrie historique réalisée ; acceptation finale distincte. / Workshop 28, later work 56–59 and diagnosis 64. Historical geometry completed; final acceptance remains separate.
+- EXT-47b et DIM-53b : atelier 35 et rapports du lot56. Deux roues, appuis et roulage calculés ; seul l’appui droit dispose du gros plan natif. EXT-47c reste ouvert. / Workshop 35 and stage56 reports. Both wheels, contacts and computed rolling; only right contact has a native close-up. EXT-47c stays open.
+- VIS-48b/c/d : atelier 29 et contrôles du lot48. VIS-48a.2 est remplacé par le repère documenté x = 3,514 m ; l’ancienne valeur 3,56 m ne doit pas être appliquée. / Workshop 29 and stage48 checks. Documented x = 3.514 m supersedes VIS-48a.2; do not apply the old 3.56 m value.
+- DIM-51c : pages E12–E17 recherchées, atelier 30. Aucune cote extérieure exploitable retrouvée ; recherche terminée, dimension non certifiée. / Pages E12–E17 reviewed, workshop 30. No usable outer dimension found; search complete, dimension uncertified.
+- VIS-58.1/.2 et VIS-66.1/.2 : ateliers 36–40 et 42. Le dessous constructeur manque ; VIS-66.3 reste ouvert pour cette comparaison. / Workshops 36–40 and 42. Manufacturer underside drawing missing; VIS-66.3 remains open for that comparison.
+- VIS-71 : travaux repris dans les ateliers 44–55, jusqu’à alpha.18. Incidence absolue et profil restent des limites distinctes. / Work continued in workshops 44–55 through alpha.18. Absolute incidence and section remain separate limitations.
+- VIS-49a/d/e et quatre lignes VIS-49A/B : ateliers 60–63, alpha.21–23. Le mécanisme réel et la course restent à confirmer ; VIS-49b/c ne sont pas cochés. / Workshops 60–63, alpha.21–23. Real mechanism and travel still need confirmation; VIS-49b/c remain unchecked.
+- VIS-79B et B.4 : ateliers 64–67. Diagnostic et inspection réalisés ; profondeur du moulage et acceptation finale restent ouverts. / Workshops 64–67. Diagnosis and inspection completed; moulding depth and final acceptance remain open.
+
+Alpha.24 est publiée, révision `94b1c1d` ; quatre contrôles GitHub réussis, 66 fichiers du paquet et quatre empreintes distantes vérifiés.
+Alpha.24 is published at revision `94b1c1d`; four GitHub checks passed, 66 package files and four remote hashes verified.
+
+Les cases de traduction intégrale, essais avec débutants, identification des équipements, dimensions non confirmées et validation réelle restent ouvertes.
+Full translation, beginner trials, equipment identification, unconfirmed dimensions and real-world validation remain open.
+
+### VIS-79C.3 — Affiner la forme après contrôle / Refine shape after inspection
+
+- [ ] Comparer le creux de tête, actuellement aplati, à l’arrondi visible de DET-06. Relever des repères et leur incertitude avant correction. / Compare the currently flattened head recess with DET-06's rounded shape. Trace landmarks and uncertainty before correction.
+- [ ] Vérifier largeur des épaules, contour du panneau et raccord supérieur sur des vues comparables ; conserver la profondeur comme estimation faute de cote. / Check shoulder width, panel outline and upper junction in comparable views; retain depth as an estimate without dimensions.
+
+VIS-79C.2 : matériau local sans émission, maillage inchangé, neuf captures jour/nuit et trois séances fermées. Atelier 67 FR/EN, superposition, contrôle du moulage et reconstruction. Le creux de tête et les proportions demandent encore VIS-79C.3 ; aucune dimension réelle n’est certifiée. Version de ce lot : 0.1.0-alpha.25.
+VIS-79C.2: local non-emissive material, unchanged mesh, nine day/night captures and three closed sessions. FR/EN workshop 67, overlay, moulding inspection and reconstruction. Head recess and proportions still require VIS-79C.3; no real dimensions are certified. Stage version: 0.1.0-alpha.25.
+
+Contrôle de publication lot91 : le premier envoi inclut la fusion historique `94b1c1d`, sans mention DCO. Ses contrôles d’envoi échouent sur cette mention ; les commits du lot91 sont signés. Historique publié conservé, prochaines fusions avec mention explicite. Ce défaut de traçabilité reste enregistré ; il n’est pas un échec de géométrie.
+Stage91 publication check: the initial push includes historical merge `94b1c1d` without a DCO trailer. Push checks fail on that trailer; stage91 commits are signed. Published history is preserved; future merges use an explicit trailer. This traceability defect remains recorded; it is not a geometry failure.

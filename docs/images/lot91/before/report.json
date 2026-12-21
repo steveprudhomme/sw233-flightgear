@@ -1,0 +1,93 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "cabin-yaw-0.jpg",
+      "yaw": 0,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "ddb17e61ae955a79e8a6b1aff8b5b003735d1f55111185142d5236dcb5196e55"
+    },
+    {
+      "image": "cabin-yaw-90.jpg",
+      "yaw": 90,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "c365887e8e20dae28a598b5e4801b61e70d56bfebe251f340bfa146db5ab6ac6"
+    },
+    {
+      "image": "cabin-yaw-180.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "b8ddf77b17219b22bd74a1eea5a0959a1d5348127124b8fab3458fb62a55901a"
+    },
+    {
+      "image": "cabin-yaw-270.jpg",
+      "yaw": 270,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "51b57d98d5ce10788ee8bf2dc7842f8d3b4ac412d3102f766342f2111a814f49"
+    }
+  ]
+}

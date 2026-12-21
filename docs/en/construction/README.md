@@ -153,3 +153,5 @@ Each task states its goal, actions, images and expected result.
 - [65 — Identify the panel behind the head](65-protection-tete.md)
 
 - [66 — Correct half-moon faces](66-faces-demi-lune.md)
+
+- [67 — Inspect the grey panel under different lighting](67-eclairage-panneau.md)
