@@ -1424,3 +1424,9 @@ VIS-79B.4 partial: B22/B23 identifies the head protector separately from the bac
 
 Arrêt demandé : quota hebdomadaire à 50 % restants. Reprendre par l’éclairage, les normales et les détails du panneau gris ; ne pas cocher la validation du moulage.
 Requested stop: weekly quota at 50% remaining. Resume with lighting, normals and grey-panel details; do not mark moulding acceptance complete.
+
+### VIS-79B.5 — Contrôler les normales du panneau / Check panel normals
+
+- [ ] Mesurer l’orientation des faces du panneau gris exporté ; comparer le côté regardant le pilote au côté arrière. / Measure exported grey-panel face orientation; compare the pilot-facing and rear sides.
+- [ ] Séparer une erreur de normale d’un manque de lumière ; documenter le résultat FR/EN avant correction. / Separate a normal-direction error from missing light; document the result in FR/EN before correction.
+- [ ] Conserver la géométrie publiée tant que le diagnostic de rendu n’est pas achevé. / Retain published geometry until the rendering diagnosis is complete.
