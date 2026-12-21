@@ -1,0 +1,93 @@
+{
+  "changed": [
+    "dossier-arriere-moule",
+    "passage-sangle-demi-lune"
+  ],
+  "unchanged_groups": 120,
+  "parts": {
+    "dossier-arriere-moule": {
+      "before": {
+        "triangles": 3400,
+        "aft": 62,
+        "degenerate": 2,
+        "bounds": [
+          [
+            2.42,
+            2.48554
+          ],
+          [
+            -0.33,
+            0.33
+          ],
+          [
+            -0.19,
+            0.81953
+          ]
+        ],
+        "area_m2": 0.6711323118716157
+      },
+      "after": {
+        "triangles": 3398,
+        "aft": 0,
+        "degenerate": 0,
+        "bounds": [
+          [
+            2.42,
+            2.48554
+          ],
+          [
+            -0.33,
+            0.33
+          ],
+          [
+            -0.19,
+            0.81953
+          ]
+        ],
+        "area_m2": 0.6711323118716157
+      }
+    },
+    "passage-sangle-demi-lune": {
+      "before": {
+        "triangles": 31,
+        "aft": 31,
+        "degenerate": 0,
+        "bounds": [
+          [
+            2.46908,
+            2.47211
+          ],
+          [
+            -0.065,
+            0.065
+          ],
+          [
+            0.2,
+            0.265
+          ]
+        ],
+        "area_m2": 0.006632484183525048
+      },
+      "after": {
+        "triangles": 31,
+        "aft": 0,
+        "degenerate": 0,
+        "bounds": [
+          [
+            2.46908,
+            2.47211
+          ],
+          [
+            -0.065,
+            0.065
+          ],
+          [
+            0.2,
+            0.265
+          ]
+        ],
+        "area_m2": 0.006632484183525048
+      }
+    }
+  }
+}

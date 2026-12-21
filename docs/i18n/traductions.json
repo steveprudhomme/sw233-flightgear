@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "c6d5f2654bc65d431aca1c817a82f35b7b1ab1d4d3bd16d0b62ca567e1d5bfe1"
+      "source_sha256": "9ef0f347a2287a16f26af490bba3b68d79ae5a1e8b1bb783e6a1fc8455499ef9"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -240,6 +240,11 @@
       "source": "docs/construction/65-protection-tete.md",
       "translation": "docs/en/construction/65-protection-tete.md",
       "source_sha256": "c5948187fd3388d838e22693ea604f6fa5b5542f1fb78dd305a41eda8ab719fa"
+    },
+    {
+      "source": "docs/construction/66-faces-demi-lune.md",
+      "translation": "docs/en/construction/66-faces-demi-lune.md",
+      "source_sha256": "595d54e8cb4561181786b0579098086e9617904ad8cc84938b3cd1ac8cf204ba"
     }
   ]
 }

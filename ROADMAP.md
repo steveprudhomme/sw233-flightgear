@@ -1436,8 +1436,11 @@ VIS-79B.5: 62 panel triangles face aft, plus 31 half-moon backing triangles and 
 
 ### VIS-79C.1 — Corriger la demi-lune / Correct the half-moon
 
-- [ ] Conserver le témoin alpha.23 ; mesurer orientation, aire et limites des trois groupes concernés. / Retain the alpha.23 baseline; measure orientation, area and bounds of the three affected groups.
-- [ ] Inverser uniquement les faces de raccord et le fond ; trianguler explicitement sans triangles nuls. / Reverse only junction faces and backing; triangulate explicitly without zero-area triangles.
-- [ ] Ajouter un contrôle de non-régression ; reconstruire le tutoriel et vérifier les autres groupes inchangés. / Add a regression check; rebuild the workbook and verify unchanged other groups.
-- [ ] Comparer avant/après dans FlightGear avec caméra et lumière identiques ; fermer les séances. / Compare before/after in FlightGear with identical camera and lighting; close sessions.
-- [ ] Documenter FR/EN avec images ; versionner alpha.24, vérifier le paquet et mettre GitHub à jour. / Document FR/EN with images; version alpha.24, verify the package and update GitHub.
+- [x] Conserver le témoin alpha.23 ; mesurer orientation, aire et limites des trois groupes concernés. / Retain the alpha.23 baseline; measure orientation, area and bounds of the three affected groups.
+- [x] Inverser uniquement les faces de raccord et le fond ; trianguler explicitement sans triangles nuls. / Reverse only junction faces and backing; triangulate explicitly without zero-area triangles.
+- [x] Ajouter un contrôle de non-régression ; reconstruire le tutoriel et vérifier les autres groupes inchangés. / Add a regression check; rebuild the workbook and verify unchanged other groups.
+- [x] Comparer avant/après dans FlightGear avec caméra et lumière identiques ; fermer les séances. / Compare before/after in FlightGear with identical camera and lighting; close sessions.
+- [x] Documenter FR/EN avec images ; versionner alpha.24, vérifier le paquet et mettre GitHub à jour. / Document FR/EN with images; version alpha.24, verify the package and update GitHub.
+
+VIS-79C.1 : 93 triangles réorientés, deux triangles nuls supprimés ; limites, surfaces et 120 autres groupes inchangés. Atelier 66 FR/EN illustré, reconstruction vérifiée, 166 tests existants et nouveau contrôle réussis. Quatre captures natives ; séance fermée. Panneau encore sombre : éclairage et fidélité du moulage restent ouverts. Publication alpha.24 après CI.
+VIS-79C.1: 93 triangles reoriented, two zero-area triangles removed; bounds, areas and 120 other groups unchanged. Illustrated FR/EN workshop 66, verified reconstruction, 166 existing tests and new check passed. Four native captures; session closed. Panel remains dark: lighting and moulding accuracy remain open. Publish alpha.24 after CI.

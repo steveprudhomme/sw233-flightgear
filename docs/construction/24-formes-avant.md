@@ -421,11 +421,18 @@ def build_root_details(poly, rod):
     arc = [(0.065 * cos(i * pi / 32), 0.20 + 0.065 * sin(i * pi / 32))
            for i in range(33)]
     for (a, b), (c, d) in zip(arc, arc[1:]):
-        poly('dossier-arriere-moule', 15,
-             point(a, 0.265), point(c, 0.265), point(c, d), point(a, b))
+        # FR : Triangles vers le pilote ; omettre les sommets confondus au sommet.
+        # EN: Triangles face the pilot; omit coincident vertices at the crown.
+        corners = [point(a, 0.265), point(a, b), point(c, d), point(c, 0.265)]
+        for i in (1, 2):
+            tri = (corners[0], corners[i], corners[i + 1])
+            area_yz = ((tri[1][1]-tri[0][1])*(tri[2][2]-tri[0][2])
+                       - (tri[1][2]-tri[0][2])*(tri[2][1]-tri[0][1]))
+            if abs(area_yz) > 1e-12:
+                poly('dossier-arriere-moule', 15, *tri)
     # Dark recess, not a claimed reproduction of the hidden belt anchor.
     poly('passage-sangle-demi-lune', 3,
-         *[(rear_back_x(y, z) + 0.008, y, z) for y, z in arc])
+         *[(rear_back_x(y, z) + 0.008, y, z) for y, z in reversed(arc)])
     strap = [(2.46, 0.215), (2.43, 0.16), (2.38, 0.06), (2.33, -0.10)]
     for (x, z), (nx, nz) in zip(strap, strap[1:]):
         poly('sangle-dossier-arriere', 8,

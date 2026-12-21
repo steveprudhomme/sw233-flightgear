@@ -151,3 +151,5 @@ Each task states its goal, actions, images and expected result.
 - [64 — Locate the backrest and rear occupant](64-dossier-passager.md)
 
 - [65 — Identify the panel behind the head](65-protection-tete.md)
+
+- [66 — Correct half-moon faces](66-faces-demi-lune.md)
