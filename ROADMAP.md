@@ -1433,3 +1433,11 @@ Requested stop: weekly quota at 50% remaining. Resume with lighting, normals and
 
 VIS-79B.5 : 62 triangles du panneau orientés vers la queue, 31 dans le fond de demi-lune, deux triangles dégénérés. Correction locale à réaliser, puis comparaison native sous éclairage identique. Le diagnostic ne prouve pas la cause complète de l’assombrissement.
 VIS-79B.5: 62 panel triangles face aft, plus 31 half-moon backing triangles and two degenerate triangles. Local correction remains, followed by native comparison under identical lighting. The diagnosis does not prove the full cause of darkening.
+
+### VIS-79C.1 — Corriger la demi-lune / Correct the half-moon
+
+- [ ] Conserver le témoin alpha.23 ; mesurer orientation, aire et limites des trois groupes concernés. / Retain the alpha.23 baseline; measure orientation, area and bounds of the three affected groups.
+- [ ] Inverser uniquement les faces de raccord et le fond ; trianguler explicitement sans triangles nuls. / Reverse only junction faces and backing; triangulate explicitly without zero-area triangles.
+- [ ] Ajouter un contrôle de non-régression ; reconstruire le tutoriel et vérifier les autres groupes inchangés. / Add a regression check; rebuild the workbook and verify unchanged other groups.
+- [ ] Comparer avant/après dans FlightGear avec caméra et lumière identiques ; fermer les séances. / Compare before/after in FlightGear with identical camera and lighting; close sessions.
+- [ ] Documenter FR/EN avec images ; versionner alpha.24, vérifier le paquet et mettre GitHub à jour. / Document FR/EN with images; version alpha.24, verify the package and update GitHub.
