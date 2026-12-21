@@ -1,0 +1,89 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "cabin-180-0-crew-0.jpg",
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "55cf244de56c8eb89a2087899891f33606118c87e1c1e09d2b49216ff7f915e9"
+    },
+    {
+      "image": "cabin-180-0-crew-1.jpg",
+      "heading": 180,
+      "pitch": 0,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "89f1bc33ccec0b182ae26184d2386bbf8b99178d650406d4cff966a21144a4ef"
+    },
+    {
+      "image": "cabin-180--15-crew-0.jpg",
+      "heading": 180,
+      "pitch": -15,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85
+      },
+      "sha256": "40de1029b673260f37bf91e9ce654ed0001fe7353ae4d61358e20783fa5e3881"
+    },
+    {
+      "image": "cabin-180--15-crew-1.jpg",
+      "heading": 180,
+      "pitch": -15,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85
+      },
+      "sha256": "802a0d4f6458a438657771dc304267d3cfd90d6bcecef0adadf7b11f8c05be81"
+    }
+  ]
+}

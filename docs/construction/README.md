@@ -140,3 +140,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [64 — Situer le dossier et le passager arrière](64-dossier-passager.md)
 
 - [65 — Identifier le panneau derrière la tête](65-protection-tete.md)
+
+- [66 — Corriger les faces de la demi-lune](66-faces-demi-lune.md)

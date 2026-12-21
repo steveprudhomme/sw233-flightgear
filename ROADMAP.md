@@ -1424,3 +1424,23 @@ VIS-79B.4 partial: B22/B23 identifies the head protector separately from the bac
 
 Arrêt demandé : quota hebdomadaire à 50 % restants. Reprendre par l’éclairage, les normales et les détails du panneau gris ; ne pas cocher la validation du moulage.
 Requested stop: weekly quota at 50% remaining. Resume with lighting, normals and grey-panel details; do not mark moulding acceptance complete.
+
+### VIS-79B.5 — Contrôler les normales du panneau / Check panel normals
+
+- [x] Mesurer l’orientation des faces du panneau gris exporté ; comparer le côté regardant le pilote au côté arrière. / Measure exported grey-panel face orientation; compare the pilot-facing and rear sides.
+- [x] Séparer une erreur de normale d’un manque de lumière ; documenter le résultat FR/EN avant correction. / Separate a normal-direction error from missing light; document the result in FR/EN before correction.
+- [x] Conserver la géométrie publiée tant que le diagnostic de rendu n’est pas achevé. / Retain published geometry until the rendering diagnosis is complete.
+
+VIS-79B.5 : 62 triangles du panneau orientés vers la queue, 31 dans le fond de demi-lune, deux triangles dégénérés. Correction locale à réaliser, puis comparaison native sous éclairage identique. Le diagnostic ne prouve pas la cause complète de l’assombrissement.
+VIS-79B.5: 62 panel triangles face aft, plus 31 half-moon backing triangles and two degenerate triangles. Local correction remains, followed by native comparison under identical lighting. The diagnosis does not prove the full cause of darkening.
+
+### VIS-79C.1 — Corriger la demi-lune / Correct the half-moon
+
+- [x] Conserver le témoin alpha.23 ; mesurer orientation, aire et limites des trois groupes concernés. / Retain the alpha.23 baseline; measure orientation, area and bounds of the three affected groups.
+- [x] Inverser uniquement les faces de raccord et le fond ; trianguler explicitement sans triangles nuls. / Reverse only junction faces and backing; triangulate explicitly without zero-area triangles.
+- [x] Ajouter un contrôle de non-régression ; reconstruire le tutoriel et vérifier les autres groupes inchangés. / Add a regression check; rebuild the workbook and verify unchanged other groups.
+- [x] Comparer avant/après dans FlightGear avec caméra et lumière identiques ; fermer les séances. / Compare before/after in FlightGear with identical camera and lighting; close sessions.
+- [x] Documenter FR/EN avec images ; versionner alpha.24, vérifier le paquet et mettre GitHub à jour. / Document FR/EN with images; version alpha.24, verify the package and update GitHub.
+
+VIS-79C.1 : 93 triangles réorientés, deux triangles nuls supprimés ; limites, surfaces et 120 autres groupes inchangés. Atelier 66 FR/EN illustré, reconstruction vérifiée, 166 tests existants et nouveau contrôle réussis. Quatre captures natives ; séance fermée. Panneau encore sombre : éclairage et fidélité du moulage restent ouverts. Publication alpha.24 après CI.
+VIS-79C.1: 93 triangles reoriented, two zero-area triangles removed; bounds, areas and 120 other groups unchanged. Illustrated FR/EN workshop 66, verified reconstruction, 166 existing tests and new check passed. Four native captures; session closed. Panel remains dark: lighting and moulding accuracy remain open. Publish alpha.24 after CI.
