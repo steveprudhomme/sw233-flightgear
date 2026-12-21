@@ -1444,3 +1444,12 @@ VIS-79B.5: 62 panel triangles face aft, plus 31 half-moon backing triangles and 
 
 VIS-79C.1 : 93 triangles réorientés, deux triangles nuls supprimés ; limites, surfaces et 120 autres groupes inchangés. Atelier 66 FR/EN illustré, reconstruction vérifiée, 166 tests existants et nouveau contrôle réussis. Quatre captures natives ; séance fermée. Panneau encore sombre : éclairage et fidélité du moulage restent ouverts. Publication alpha.24 après CI.
 VIS-79C.1: 93 triangles reoriented, two zero-area triangles removed; bounds, areas and 120 other groups unchanged. Illustrated FR/EN workshop 66, verified reconstruction, 166 existing tests and new check passed. Four native captures; session closed. Panel remains dark: lighting and moulding accuracy remain open. Publish alpha.24 after CI.
+
+### VIS-79C.2 — Éclairer et examiner le panneau gris / Light and inspect the grey panel
+
+- [ ] Conserver alpha.24 comme témoin. Relire B22/B23 et la photo du cockpit vide ; distinguer cotes et estimations. / Retain alpha.24 as baseline. Review B22/B23 and the empty-cabin photo; separate dimensions and estimates.
+- [ ] Examiner matériau, normales, effets et lumière dans FlightGear. Identifier la cause avant de modifier le rendu. / Inspect material, normals, effects and light in FlightGear. Identify the cause before changing rendering.
+- [ ] Corriger localement le rendu du panneau ; préserver la réaction à la lumière et les autres pièces. / Correct panel rendering locally; preserve its light response and other parts.
+- [ ] Comparer avant/après et vérifier tête, épaules, demi-lune et raccords. Documenter les limites de forme non cotées. / Compare before/after and inspect head, shoulders, half-moon and seams. Document undimensioned shape limits.
+- [ ] Ajouter les contrôles utiles, synchroniser les recettes et reconstruire le tutoriel. Fermer les séances FlightGear. / Add useful checks, synchronize recipes and rebuild the workbook. Close FlightGear sessions.
+- [ ] Documenter FR/EN avec images, versionner selon SemVer et publier sur GitHub après vérification. / Document in FR/EN with images, apply SemVer and publish to GitHub after verification.
