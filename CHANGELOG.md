@@ -2,10 +2,28 @@
 
 ## Non publié / Unreleased
 
-- FR : Atelier 64 : dossier, passager et hauban comparés sur A12 ; dix captures natives, deux séances fermées. Modèle alpha.23 inchangé.
-- EN: Workshop 64: backrest, occupant and strut compared on A12; ten native captures, two sessions closed. Alpha.23 model unchanged.
+Aucun changement supplémentaire à la préversion décrite ci-dessous. / No additional changes beyond the prerelease described below.
+
+Les étapes alpha.4 à alpha.11 ne possèdent pas de publication GitHub indépendante. Leur contenu est intégré à alpha.12.
+Stages alpha.4 through alpha.11 have no separate GitHub release. Their content is included in alpha.12.
+
+
+## 0.1.0-alpha.25
+
+- FR : Éclaircir le matériau du panneau gris sans émission lumineuse ; conserver le maillage et la réponse au soleil et à la nuit.
+- EN: Lighten the grey panel material without light emission; retain the mesh and its sunlight and night response.
+- FR : Atelier 67 FR/EN : neuf captures natives, superposition et contrôle du moulage. Creux de tête aplati et profondeur estimée restent à revoir.
+- EN: FR/EN workshop 67: nine native captures, overlay and moulding inspection. Flattened head recess and estimated depth still need review.
+- FR : Réconcilier les cases du ROADMAP avec les preuves ; corriger les états de publication dans cet historique.
+- EN: Reconcile ROADMAP checkboxes with evidence; correct publication states in this history.
 
 ## 0.1.0-alpha.24
+
+- FR : Atelier 64 : dossier, passager et hauban comparés sur A12 ; dix captures natives, deux séances fermées. Modèle alpha.23 inchangé.
+- EN: Workshop 64: backrest, occupant and strut compared on A12; ten native captures, two sessions closed. Alpha.23 model unchanged.
+- FR : Atelier 65 : identifier protection de tête et habillages dans B22/B23 ; consigner le diagnostic des normales.
+- EN: Workshop 65: identify head protector and liners in B22/B23; record the face-normal diagnosis.
+
 
 - FR : Réorienter 93 triangles autour de la demi-lune ; supprimer deux triangles nuls, sans changer les dimensions.
 - EN: Reorient 93 triangles around the half-moon; remove two zero-area triangles without changing dimensions.
@@ -107,14 +125,14 @@
 - EN: Absolute incidence, dihedral and NACA section remain open; no flight validation claimed.
 
 
-## En préparation — 0.1.0-alpha.12 — VIS-72
+## 0.1.0-alpha.12 — VIS-72
 
 - Contour d’aile J1 : stations, cordes et recul corrigés ; segment extérieur droit.
 - J1 wing outline: corrected stations, chords and setback; straight outer segment.
 - Axes d’aérofreins raccordés ; roues vérifiées ; angles généraux et profil restent ouverts.
 - Dive-brake axes refitted; wheels checked; overall angles and section remain open.
 
-## En préparation — 0.1.0-alpha.11 — VIS-71B
+## Étape intégrée / Integrated stage — 0.1.0-alpha.11 — VIS-71B
 
 - Quatre aérofreins aux dimensions J1 ; charnières et courses A2, peinture et grille synchronisées.
 - Four dive brakes with J1 dimensions; A2 hinges and travel, synchronized paint and grid.
@@ -123,7 +141,7 @@
 - Profil général des ailes et découpes détaillées encore ouverts ; atelier 45 FR/EN.
 - Overall wing profile and detailed cutouts remain open; FR/EN workshop 45.
 
-## En préparation — 0.1.0-alpha.10 — VIS-69
+## Étape intégrée / Integrated stage — 0.1.0-alpha.10 — VIS-69
 
 - Empennage horizontal arrondi : envergure et surfaces projetées A2 respectées ; charnière visuelle synchronisée.
 - Rounded horizontal tail: A2 span and projected areas matched; visual hinge synchronized.
@@ -132,7 +150,7 @@
 - FDM inchangé ; atelier 43 FR/EN et preuve du mouvement imposé de profondeur.
 - FDM unchanged; FR/EN workshop 43 and evidence of forced elevator movement.
 
-## En préparation — 0.1.0-alpha.9 — VIS-65
+## Étape intégrée / Integrated stage — 0.1.0-alpha.9 — VIS-65
 
 - Gouvernail bleu distinct, animé avec sa partie supérieure ; dérive fixe et contour neutre conservés.
 - Separate animated blue rudder with its upper horn; fixed fin and neutral outline retained.
@@ -141,21 +159,21 @@
 - Atelier 41 FR/EN illustré ; axe estimé, validation de vol et acceptation visuelle ouvertes.
 - Illustrated FR/EN workshop 41; estimated hinge, flight validation and visual acceptance remain open.
 
-## En préparation — 0.1.0-alpha.8 — VIS-63
+## Étape intégrée / Integrated stage — 0.1.0-alpha.8 — VIS-63
 
 - Six retouches annotées du capot, du vitrage central et du ventre ; train et patin conservés.
 - Six annotated adjustments to nose cover, central glazing and belly; gear and skid retained.
 - Atelier40 FR/EN, comparaison A12 et essai natif ; acceptation visuelle toujours ouverte.
 - FR/EN workshop40, A12 comparison and native test; visual acceptance remains open.
 
-## En préparation — 0.1.0-alpha.7 — VIS-62
+## Étape intégrée / Integrated stage — 0.1.0-alpha.7 — VIS-62
 
 - Coque fermée derrière une poignée de nez distincte ; courbe du vitrage et du capot reprise ensemble.
 - Closed shell behind a separate nose handle; glazing and nose-cover curves revised together.
 - Atelier39 FR/EN illustré et 14 contrôles natifs réussis ; dimensions estimées et acceptation visuelle encore ouverte.
 - Illustrated FR/EN workshop39 and 14 native checks passed; estimated dimensions and visual acceptance remain open.
 
-## En préparation — 0.1.0-alpha.6 — VIS-58 suite
+## Étape intégrée / Integrated stage — 0.1.0-alpha.6 — VIS-58 suite
 
 - Raccord arrière continu, ailes tournées et contour de dérive rapproché du dessin A12.
 - Continuous rear fairing, rotated wings and fin outline revised toward the A12 drawing.
@@ -164,7 +182,7 @@
 - Atelier38 bilingue illustré ; 122 tests locaux, 14 contrôles natifs et roulage sur rampe vérifiés.
 - Illustrated bilingual workshop38; 122 local tests, 14 native checks and ramp rolling verified.
 
-## En préparation — 0.1.0-alpha.5 — VIS-58
+## Étape intégrée / Integrated stage — 0.1.0-alpha.5 — VIS-58
 
 - Nez et seuil rapprochés du profil A12 ; patin courbe, quatre appuis et six contacts au sol.
 - Nose and sill revised toward A12; curved skid, four supports and six ground contacts.
@@ -173,7 +191,7 @@
 - DOC-59 : README français et anglais restructurés ; historique détaillé renvoyé aux ateliers.
 - DOC-59: French and English README restructured; detailed history linked to workshops.
 
-## En préparation — 0.1.0-alpha.4 — lots46,48,51,52,53,54,55,56 et57
+## Étape intégrée / Integrated stage — 0.1.0-alpha.4 — lots46,48,51,52,53,54,55,56 et57
 
 - VIS-57 : superposition A12 reproductible, atelier36 FR/EN et repères longitudinaux des pilotes.
 - VIS-57: reproducible A12 overlay, FR/EN workshop36 and pilot longitudinal references.
@@ -422,7 +440,7 @@
 - Aucune validation de fidélité en vol réel, de vrille ou de remorquage.
 - Poste avant avec trois cadrans idéalisés ; premier affichage vérifié dans FlightGear 2024.1.4.
 
-Aucune version stable ni release binaire n'a encore été publiée.
+État historique du prototype : aucune publication à cette étape. Les préversions actuelles figurent en tête du document. / Historical prototype state: no release at that stage. Current prereleases are listed above.
 
 VIS-01f : validation finale native à quatre indications, rejet des images vides, cockpit complet, aperçu et description actualisés.
 

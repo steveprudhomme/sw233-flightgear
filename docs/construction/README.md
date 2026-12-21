@@ -142,3 +142,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [65 — Identifier le panneau derrière la tête](65-protection-tete.md)
 
 - [66 — Corriger les faces de la demi-lune](66-faces-demi-lune.md)
+
+- [67 — Examiner le panneau gris sous plusieurs lumières](67-eclairage-panneau.md)

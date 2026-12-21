@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "9ef0f347a2287a16f26af490bba3b68d79ae5a1e8b1bb783e6a1fc8455499ef9"
+      "source_sha256": "344ed8e1ae5459c37aebf6085e37696994c25be47a0cfe4938d5ff3c0b471463"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -245,6 +245,11 @@
       "source": "docs/construction/66-faces-demi-lune.md",
       "translation": "docs/en/construction/66-faces-demi-lune.md",
       "source_sha256": "595d54e8cb4561181786b0579098086e9617904ad8cc84938b3cd1ac8cf204ba"
+    },
+    {
+      "source": "docs/construction/67-eclairage-panneau.md",
+      "translation": "docs/en/construction/67-eclairage-panneau.md",
+      "source_sha256": "7407bafe60080e86cebe481330a561a2f1d8ec1f78a8b2a98f7760057ef873ba"
     }
   ]
 }
