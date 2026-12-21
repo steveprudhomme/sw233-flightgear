@@ -1482,3 +1482,6 @@ Full translation, beginner trials, equipment identification, unconfirmed dimensi
 
 VIS-79C.2 : matériau local sans émission, maillage inchangé, neuf captures jour/nuit et trois séances fermées. Atelier 67 FR/EN, superposition, contrôle du moulage et reconstruction. Le creux de tête et les proportions demandent encore VIS-79C.3 ; aucune dimension réelle n’est certifiée. Version de ce lot : 0.1.0-alpha.25.
 VIS-79C.2: local non-emissive material, unchanged mesh, nine day/night captures and three closed sessions. FR/EN workshop 67, overlay, moulding inspection and reconstruction. Head recess and proportions still require VIS-79C.3; no real dimensions are certified. Stage version: 0.1.0-alpha.25.
+
+Contrôle de publication lot91 : le premier envoi inclut la fusion historique `94b1c1d`, sans mention DCO. Ses contrôles d’envoi échouent sur cette mention ; les commits du lot91 sont signés. Historique publié conservé, prochaines fusions avec mention explicite. Ce défaut de traçabilité reste enregistré ; il n’est pas un échec de géométrie.
+Stage91 publication check: the initial push includes historical merge `94b1c1d` without a DCO trailer. Push checks fail on that trailer; stage91 commits are signed. Published history is preserved; future merges use an explicit trailer. This traceability defect remains recorded; it is not a geometry failure.
