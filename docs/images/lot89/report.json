@@ -1,0 +1,89 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "cabin-180-0-crew-0.jpg",
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0.005482,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 220,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "31a80e6db9d984f075bec8a40d3ba95da068b028b907eea75526401cbebf9765"
+    },
+    {
+      "image": "cabin-180-0-crew-1.jpg",
+      "heading": 180,
+      "pitch": 0,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 1.432188e-14,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 220,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "0deff0a1b751af2004dffbdabc65ebfbd2c56ccd40c7ae2ca68f5a043aa3d155"
+    },
+    {
+      "image": "cabin-180--15-crew-0.jpg",
+      "heading": 180,
+      "pitch": -15,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 220,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85
+      },
+      "sha256": "11d780f58652596937e41bdb03d04b7e17d5a7e58d9f3a6d8b5045cecc09bf96"
+    },
+    {
+      "image": "cabin-180--15-crew-1.jpg",
+      "heading": 180,
+      "pitch": -15,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 220,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85
+      },
+      "sha256": "9ecdcdb716714e986e4eef38eff7d3dcd781bbe9263740c0ab789e6572dc7a2b"
+    }
+  ]
+}
