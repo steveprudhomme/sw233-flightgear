@@ -1477,11 +1477,21 @@ Full translation, beginner trials, equipment identification, unconfirmed dimensi
 
 ### VIS-79C.3 — Affiner la forme après contrôle / Refine shape after inspection
 
-- [ ] Comparer le creux de tête, actuellement aplati, à l’arrondi visible de DET-06. Relever des repères et leur incertitude avant correction. / Compare the currently flattened head recess with DET-06's rounded shape. Trace landmarks and uncertainty before correction.
-- [ ] Vérifier largeur des épaules, contour du panneau et raccord supérieur sur des vues comparables ; conserver la profondeur comme estimation faute de cote. / Check shoulder width, panel outline and upper junction in comparable views; retain depth as an estimate without dimensions.
+- [x] Comparer le creux de tête, actuellement aplati, à l’arrondi visible de DET-06. Relever des repères et leur incertitude avant correction. / Compare the currently flattened head recess with DET-06's rounded shape. Trace landmarks and uncertainty before correction.
+- [x] Vérifier largeur des épaules, contour du panneau et raccord supérieur sur des vues comparables ; conserver la profondeur comme estimation faute de cote. / Check shoulder width, panel outline and upper junction in comparable views; retain depth as an estimate without dimensions.
+
+- [x] Archiver alpha.25 et relever DET-06 avec B22/B23. Séparer silhouette visible, perspective et profondeur non cotée. / Archive alpha.25 and trace DET-06 with B22/B23. Separate visible outline, perspective and undimensioned depth.
+- [x] Arrondir le creux de tête et sa transition vers les épaules ; préserver le bord, le passage de sangle, les fixations et les dégagements. / Round the head recess and shoulder transition; preserve edges, strap passage, fasteners and clearances.
+- [x] Mesurer symétrie, normales, triangles nuls, limites et pièces inchangées. Comparer les coupes avant/après. / Measure symmetry, normals, zero-area triangles, bounds and unchanged parts. Compare before/after sections.
+- [x] Comparer dans FlightGear, caméra et lumière reprises, avec et sans occupants. Fermer les séances. / Compare in FlightGear with repeated camera and lighting, with and without occupants. Close sessions.
+- [x] Synchroniser la recette, reconstruire le tutoriel et documenter FR/EN avec images et limites. / Synchronize the recipe, rebuild the workbook and document in FR/EN with images and limitations.
+- [x] Versionner alpha.26, contrôler le paquet, mettre GitHub à jour et conserver l’acceptation visuelle explicite ouverte. / Version alpha.26, verify the package, update GitHub and retain explicit visual acceptance as open.
 
 VIS-79C.2 : matériau local sans émission, maillage inchangé, neuf captures jour/nuit et trois séances fermées. Atelier 67 FR/EN, superposition, contrôle du moulage et reconstruction. Le creux de tête et les proportions demandent encore VIS-79C.3 ; aucune dimension réelle n’est certifiée. Version de ce lot : 0.1.0-alpha.25.
 VIS-79C.2: local non-emissive material, unchanged mesh, nine day/night captures and three closed sessions. FR/EN workshop 67, overlay, moulding inspection and reconstruction. Head recess and proportions still require VIS-79C.3; no real dimensions are certified. Stage version: 0.1.0-alpha.25.
 
 Contrôle de publication lot91 : le premier envoi inclut la fusion historique `94b1c1d`, sans mention DCO. Ses contrôles d’envoi échouent sur cette mention ; les commits du lot91 sont signés. Historique publié conservé, prochaines fusions avec mention explicite. Ce défaut de traçabilité reste enregistré ; il n’est pas un échec de géométrie.
 Stage91 publication check: the initial push includes historical merge `94b1c1d` without a DCO trailer. Push checks fail on that trailer; stage91 commits are signed. Published history is preserved; future merges use an explicit trailer. This traceability defect remains recorded; it is not a geometry failure.
+
+VIS-79C.3 : arrondi et transition corrigés, déplacement maximal de 18,37 mm ; 121 autres groupes inchangés. Bords et passage de sangle conservés ; corps et tête séparés du panneau. Atelier 68 FR/EN, coupes, superposition et six captures natives ; séance fermée. Recette reconstruite, version alpha.26. Profondeur estimée et acceptation visuelle finale restent ouvertes.
+VIS-79C.3: curvature and transition corrected, maximum displacement 18.37 mm; 121 other groups unchanged. Edges and strap passage retained; body and head separated from panel. FR/EN workshop 68, sections, overlay and six native captures; session closed. Workbook rebuilt, version alpha.26. Estimated depth and final visual acceptance remain open.

@@ -380,9 +380,17 @@ def root_fit(x, ring, rim, sill):
 
 
 def rear_back_x(y, z):
-    # Recesses for the torso, shoulders and head; estimated from DET-02/06.
-    return (2.42 + 0.045 * exp(-(y / 0.22) ** 4 - ((z - 0.10) / 0.30) ** 4)
-            + 0.065 * exp(-(y / 0.13) ** 4 - ((z - 0.57) / 0.18) ** 4))
+    # FR : DET-06 montre un creux arrondi ; les profondeurs restent estimées.
+    # EN: DET-06 shows a rounded recess; depths remain estimates.
+    torso = 0.045 * exp(-(y / 0.22) ** 4 - ((z - 0.10) / 0.30) ** 4)
+    old_head = 0.065 * exp(-(y / 0.13) ** 4 - ((z - 0.57) / 0.18) ** 4)
+    rounded_head = 0.065 * exp(-(y / 0.13) ** 2 - ((z - 0.57) / 0.18) ** 2)
+    # FR : Raccorder sans déplacer les bords, les vis ni le passage de sangle.
+    # EN: Blend without moving edges, screws or the strap passage.
+    blend = max(0.0, min(1.0, (0.27-abs(y))/0.06,
+                         (z-0.30)/0.08, (0.79-z)/0.05))
+    blend = blend * blend * (3-2*blend)
+    return 2.42 + torso + old_head + blend * (rounded_head-old_head)
 
 
 def build_root_details(poly, rod):

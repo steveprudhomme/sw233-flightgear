@@ -1,0 +1,137 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "cabin-yaw-0-crew-0.jpg",
+      "yaw": 0,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "4811f303a0bba8d7ca5011233e5d0d46ef6a924f31da45da53bc4d99e2f5ff2c"
+    },
+    {
+      "image": "cabin-yaw-0-crew-1.jpg",
+      "yaw": 0,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "5d205b276412459a24f17f35be6e347c38512cb873a36f3cd81a001cc78705f4"
+    },
+    {
+      "image": "cabin-yaw-180-crew-0.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "5d4f4dd3c8cefb393680e9f5598351e5d80132ae0dbee6aae1691cc37e5fb641"
+    },
+    {
+      "image": "cabin-yaw-180-crew-1.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "ce9f330b93ff8d25ca223098c760b504b0cb87a92459f80b3beb7bcb35da5cab"
+    },
+    {
+      "image": "cabin-yaw-270-crew-0.jpg",
+      "yaw": 270,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "2691c75d997394226e735b06b0fdebaebd9f8f5d17e30dc5a6274ef495d8e6ef"
+    },
+    {
+      "image": "cabin-yaw-270-crew-1.jpg",
+      "yaw": 270,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "04b41e8812a034b7476287fb9c38882aaf39c9d1e756b7ec4434ff3fb6528c97"
+    }
+  ]
+}

@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "344ed8e1ae5459c37aebf6085e37696994c25be47a0cfe4938d5ff3c0b471463"
+      "source_sha256": "e55aeda1a8bb51be4388499a25b72c3f396f6fd4850a5bdceb77204409d48de1"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -250,6 +250,11 @@
       "source": "docs/construction/67-eclairage-panneau.md",
       "translation": "docs/en/construction/67-eclairage-panneau.md",
       "source_sha256": "7407bafe60080e86cebe481330a561a2f1d8ec1f78a8b2a98f7760057ef873ba"
+    },
+    {
+      "source": "docs/construction/68-moulage-panneau.md",
+      "translation": "docs/en/construction/68-moulage-panneau.md",
+      "source_sha256": "4a7f7589a31fedd20c6ffd9f0707e6409eab9e6158f920b1b9c14c4d13755dc0"
     }
   ]
 }

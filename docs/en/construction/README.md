@@ -155,3 +155,5 @@ Each task states its goal, actions, images and expected result.
 - [66 — Correct half-moon faces](66-faces-demi-lune.md)
 
 - [67 — Inspect the grey panel under different lighting](67-eclairage-panneau.md)
+
+- [68 — Round the moulding behind the head](68-moulage-panneau.md)

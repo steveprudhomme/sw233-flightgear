@@ -35,3 +35,20 @@ class HeadProtectorNormalsTests(unittest.TestCase):
             self.assertEqual(float(material.findtext('emission/'+channel)), 0)
             self.assertGreater(float(material.findtext('diffuse/'+channel)), 0)
             self.assertLess(float(material.findtext('diffuse/'+channel)), 1)
+
+    def test_exported_head_recess_is_curved_and_symmetric(self):
+        # FR : Une coupe près du sommet doit quitter le plateau ancien.
+        # EN: A section near the crown must leave the former flat plateau.
+        root = Path(__file__).resolve().parents[1]
+        _, objects = read_mesh(root/'src/SW233/Models/sw233.ac')
+        points = np.unique(np.array([p for _, face in objects['dossier-arriere-moule']
+                                     for p in face]), axis=0)
+        centre = points[abs(points[:, 1]) < 1e-6]
+        centre = centre[np.argsort(centre[:, 2])]
+        middle, upper = np.interp([0.57, 0.65], centre[:, 2], centre[:, 0])
+        self.assertGreater(middle-upper, 0.008)
+        # FR : Tolérance de 11 micromètres pour l’arrondi AC3D à cinq décimales.
+        # EN: Allow 11 micrometres for AC3D rounding to five decimal places.
+        for point in points:
+            mirrored = point * [1, -1, 1]
+            self.assertTrue(np.any(np.all(abs(points-mirrored) <= 1.1e-5, axis=1)))
