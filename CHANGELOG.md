@@ -8,6 +8,13 @@ Les étapes alpha.4 à alpha.11 ne possèdent pas de publication GitHub indépen
 Stages alpha.4 through alpha.11 have no separate GitHub release. Their content is included in alpha.12.
 
 
+## 0.1.0-alpha.26
+
+- FR : Arrondir le creux de tête et sa transition vers les épaules ; préserver les bords, la demi-lune et 121 autres groupes.
+- EN: Round the head recess and shoulder transition; preserve edges, half-moon and 121 other groups.
+- FR : Atelier 68 FR/EN, coupes et superposition ; six captures FlightGear. Dimensions du moulage estimées et acceptation finale encore ouverte.
+- EN: FR/EN workshop 68, sections and overlay; six FlightGear captures. Estimated moulding dimensions and final acceptance remain open.
+
 ## 0.1.0-alpha.25
 
 - FR : Éclaircir le matériau du panneau gris sans émission lumineuse ; conserver le maillage et la réponse au soleil et à la nuit.

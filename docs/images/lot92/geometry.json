@@ -1,0 +1,62 @@
+{
+  "changed_groups": [
+    "dossier-arriere-moule"
+  ],
+  "unchanged_groups": 121,
+  "max_vertex_displacement_m": 0.018369999999999997,
+  "before_bounds": [
+    [
+      2.42,
+      2.48554
+    ],
+    [
+      -0.33,
+      0.33
+    ],
+    [
+      -0.19,
+      0.81953
+    ]
+  ],
+  "after_bounds": [
+    [
+      2.42,
+      2.48511
+    ],
+    [
+      -0.33,
+      0.33
+    ],
+    [
+      -0.19,
+      0.81953
+    ]
+  ],
+  "crew_x_gaps_m": {
+    "rear-body-fine": 0.02499999999999991,
+    "rear-head-fine": 0.07200000000000006
+  },
+  "before_sha256": "9eae7430e7079618a3f7e30962d72d1486fc91c2b14f6e5d941a38993623c78d",
+  "after_sha256": "1720f5f85eeb586cb58101eefbadc4f03b13e88717852b1d870495424bbf171e",
+  "edge_vertices_unchanged": true,
+  "before_centre_section": [
+    [
+      0.57,
+      2.4851093060836504
+    ],
+    [
+      0.65,
+      2.4824483562945368
+    ]
+  ],
+  "after_centre_section": [
+    [
+      0.57,
+      2.4850196958174906
+    ],
+    [
+      0.65,
+      2.473316194774347
+    ]
+  ]
+}

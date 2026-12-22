@@ -1,0 +1,32 @@
+{
+  "reference": "DET-06",
+  "filename": "853711557_1134930308890338_2861385139319618858_n.jpg",
+  "image_size_px": [
+    1440,
+    1440
+  ],
+  "head_landmarks_px": {
+    "top": [
+      1010,
+      55
+    ],
+    "left": [
+      900,
+      165
+    ],
+    "right": [
+      1140,
+      165
+    ],
+    "bottom": [
+      1025,
+      305
+    ]
+  },
+  "reading_uncertainty_px": 25,
+  "limitations": [
+    "Visible shading boundary, not a measured part edge.",
+    "Oblique photograph: no metric scale or depth inferred.",
+    "Shoulder transition below the rounded head; its depth is not specified by B22/B23."
+  ]
+}
