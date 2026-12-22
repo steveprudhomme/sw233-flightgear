@@ -1480,6 +1480,13 @@ Full translation, beginner trials, equipment identification, unconfirmed dimensi
 - [ ] Comparer le creux de tête, actuellement aplati, à l’arrondi visible de DET-06. Relever des repères et leur incertitude avant correction. / Compare the currently flattened head recess with DET-06's rounded shape. Trace landmarks and uncertainty before correction.
 - [ ] Vérifier largeur des épaules, contour du panneau et raccord supérieur sur des vues comparables ; conserver la profondeur comme estimation faute de cote. / Check shoulder width, panel outline and upper junction in comparable views; retain depth as an estimate without dimensions.
 
+- [ ] Archiver alpha.25 et relever DET-06 avec B22/B23. Séparer silhouette visible, perspective et profondeur non cotée. / Archive alpha.25 and trace DET-06 with B22/B23. Separate visible outline, perspective and undimensioned depth.
+- [ ] Arrondir le creux de tête et sa transition vers les épaules ; préserver le bord, le passage de sangle, les fixations et les dégagements. / Round the head recess and shoulder transition; preserve edges, strap passage, fasteners and clearances.
+- [ ] Mesurer symétrie, normales, triangles nuls, limites et pièces inchangées. Comparer les coupes avant/après. / Measure symmetry, normals, zero-area triangles, bounds and unchanged parts. Compare before/after sections.
+- [ ] Comparer dans FlightGear, caméra et lumière reprises, avec et sans occupants. Fermer les séances. / Compare in FlightGear with repeated camera and lighting, with and without occupants. Close sessions.
+- [ ] Synchroniser la recette, reconstruire le tutoriel et documenter FR/EN avec images et limites. / Synchronize the recipe, rebuild the workbook and document in FR/EN with images and limitations.
+- [ ] Versionner alpha.26, contrôler le paquet, mettre GitHub à jour et conserver l’acceptation visuelle explicite ouverte. / Version alpha.26, verify the package, update GitHub and retain explicit visual acceptance as open.
+
 VIS-79C.2 : matériau local sans émission, maillage inchangé, neuf captures jour/nuit et trois séances fermées. Atelier 67 FR/EN, superposition, contrôle du moulage et reconstruction. Le creux de tête et les proportions demandent encore VIS-79C.3 ; aucune dimension réelle n’est certifiée. Version de ce lot : 0.1.0-alpha.25.
 VIS-79C.2: local non-emissive material, unchanged mesh, nine day/night captures and three closed sessions. FR/EN workshop 67, overlay, moulding inspection and reconstruction. Head recess and proportions still require VIS-79C.3; no real dimensions are certified. Stage version: 0.1.0-alpha.25.
 
