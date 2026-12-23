@@ -158,4 +158,6 @@ Each task states its goal, actions, images and expected result.
 
 - [68 — Round the moulding behind the head](68-moulage-panneau.md)
 
+- [69 — Check opening after the moulding change](69-ouverture-alpha26.md)
+
 - [70 — Reframe the cockpit](70-cadrage-cockpit.md)

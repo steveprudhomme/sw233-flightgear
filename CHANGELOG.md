@@ -2,6 +2,9 @@
 
 ## Non publié / Unreleased
 
+- VIS-79E.1 : reconstruction vérifiée et accès bilingues aux ateliers 69–70 complétés.
+- VIS-79E.1: verified workbook rebuild and completed bilingual access to workshops 69–70.
+
 - VIS-79D.3 : dix vues finales sans menu ; 14 assertions réussies, séance fermée.
 - VIS-79D.3: ten final views without menus; 14 assertions passed, session closed.
 
@@ -13,6 +16,9 @@
 
 
 ## Non publié / Unreleased
+
+- VIS-79E.1 : reconstruction vérifiée et accès bilingues aux ateliers 69–70 complétés.
+- VIS-79E.1: verified workbook rebuild and completed bilingual access to workshops 69–70.
 
 - VIS-79D.3 : dix vues finales sans menu ; 14 assertions réussies, séance fermée.
 - VIS-79D.3: ten final views without menus; 14 assertions passed, session closed.

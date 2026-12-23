@@ -41,3 +41,10 @@ All 14 native assertions pass again. The FlightGear session is closed.
 ![Canopy halfway open, with the panel visible without menus.](../../images/lot95/nez-1-050.jpg)
 
 [Final report](../../images/lot95/report.json). The check covers observed poses only, without continuous-motion certification.
+
+## Verify publication
+
+VIS-79E.1: the workbook was rebuilt in a new directory, with no difference from repository sources.
+Source checks and all 53 translation pairs pass. Both indexes link to workshops 69 and 70.
+No aircraft file changes; the published version remains alpha.26.
+Visual acceptance of the moulding and its real depth remain open under VIS-79C.
