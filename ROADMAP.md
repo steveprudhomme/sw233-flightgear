@@ -1500,7 +1500,7 @@ VIS-79C.3: curvature and transition corrected, maximum displacement 18.37 mm; 12
 
 - [x] Capturer cinq positions, trois vues, avec et sans occupants. / Capture five positions, three views, with and without occupants.
 - [x] Exécuter les 14 assertions natives et fermer la séance. / Run 14 native assertions and close the session.
-- [ ] Examiner les images et publier le bilan FR/EN. Ne pas certifier les collisions continues. / Inspect images and publish FR/EN findings. Do not certify continuous collisions.
+- [x] Examiner les images et publier le bilan FR/EN. Ne pas certifier les collisions continues. / Inspect images and publish FR/EN findings. Do not certify continuous collisions.
 
 VIS-79D.1 : 30 captures, 14 assertions natives réussies, deux séances fermées. Cadrage cockpit insuffisant : revue des contacts ouverte. [Bilan FR](docs/construction/69-ouverture-alpha26.md) / [EN](docs/en/construction/69-ouverture-alpha26.md).
 VIS-79D.1: 30 captures, 14 native assertions passed, two sessions closed. Cockpit framing insufficient: contact review remains open. Alpha.26 unchanged.
@@ -1517,6 +1517,8 @@ VIS-79D.2: 60 images, 14 assertions per session, 137 poses without wing contact.
 
 ### VIS-79D.3 — Finaliser les preuves / Finalize evidence
 
-- [ ] Refaire les vues avant sans menu aux cinq positions, avec et sans occupants. / Retake forward views without menus at five positions, with and without occupants.
-- [ ] Vérifier les images, fermer FlightGear et compléter le bilan FR/EN. / Inspect images, close FlightGear and complete FR/EN findings.
-- [ ] Vérifier les contrôles GitHub et intégrer la demande de fusion. / Verify GitHub checks and merge the pull request.
+- [x] Refaire les vues avant sans menu aux cinq positions, avec et sans occupants. / Retake forward views without menus at five positions, with and without occupants.
+- [x] Vérifier les images, fermer FlightGear et compléter le bilan FR/EN. / Inspect images, close FlightGear and complete FR/EN findings.
+- [x] Vérifier les contrôles GitHub et intégrer la demande de fusion. / Verify GitHub checks and merge the pull request.
+
+VIS-79D.3 : dix vues sans menu, 14 assertions réussies, séance fermée. / Ten views without menus, 14 assertions passed, session closed.

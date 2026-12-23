@@ -2,6 +2,9 @@
 
 ## Non publié / Unreleased
 
+- VIS-79D.3 : dix vues finales sans menu ; 14 assertions réussies, séance fermée.
+- VIS-79D.3: ten final views without menus; 14 assertions passed, session closed.
+
 - VIS-79D.2 : cadrage repris, 60 captures et contrôle géométrique des ailes ; modèle alpha.26 inchangé.
 - VIS-79D.2: revised framing, 60 captures and geometric wing check; alpha.26 model unchanged.
 
@@ -10,6 +13,9 @@
 
 
 ## Non publié / Unreleased
+
+- VIS-79D.3 : dix vues finales sans menu ; 14 assertions réussies, séance fermée.
+- VIS-79D.3: ten final views without menus; 14 assertions passed, session closed.
 
 - VIS-79D.2 : cadrage repris, 60 captures et contrôle géométrique des ailes ; modèle alpha.26 inchangé.
 - VIS-79D.2: revised framing, 60 captures and geometric wing check; alpha.26 model unchanged.

@@ -31,3 +31,13 @@ Les zones masquées et le mouvement continu ne sont pas certifiés. Un menu appa
 Les dimensions réelles et la course mécanique restent à confirmer dans le manuel et les références photographiques.
 
 [Caméras et positions enregistrées](../images/lot94/report.json) · [Contrôle des ailes](../images/lot94/contacts.json)
+
+## Dernier contrôle sans menu
+
+Dix captures supplémentaires montrent le nez et le tableau sans menu, aux cinq positions, avec et sans occupants.
+Le cadre se dégage du nez ; aucune traversée visible du tableau n’est relevée dans ces poses.
+Les 14 assertions natives réussissent encore. La séance FlightGear est fermée.
+
+![Verrière à mi-course, tableau visible sans menu.](../images/lot95/nez-1-050.jpg)
+
+[Rapport final](../images/lot95/report.json). Le contrôle reste limité aux poses observées, sans certification du mouvement continu.

@@ -31,3 +31,13 @@ Hidden areas and continuous motion are not certified. A menu appears in some for
 Real dimensions and mechanical travel still require confirmation against the manual and photographs.
 
 [Recorded cameras and positions](../../images/lot94/report.json) · [Wing check](../../images/lot94/contacts.json)
+
+## Final check without menus
+
+Ten additional images show the nose and panel without menus, at five positions, with and without occupants.
+The frame clears the nose; no visible panel penetration was found in these poses.
+All 14 native assertions pass again. The FlightGear session is closed.
+
+![Canopy halfway open, with the panel visible without menus.](../../images/lot95/nez-1-050.jpg)
+
+[Final report](../../images/lot95/report.json). The check covers observed poses only, without continuous-motion certification.
