@@ -2,11 +2,17 @@
 
 ## Non publié / Unreleased
 
+- VIS-79D.2 : cadrage repris, 60 captures et contrôle géométrique des ailes ; modèle alpha.26 inchangé.
+- VIS-79D.2: revised framing, 60 captures and geometric wing check; alpha.26 model unchanged.
+
 - VIS-79D.1 : contrôle alpha.26, 30 captures et 14 assertions natives ; cadrage cockpit à reprendre. Modèle inchangé.
 - VIS-79D.1: alpha.26 check, 30 captures and 14 native assertions; cockpit framing needs another pass. Model unchanged.
 
 
 ## Non publié / Unreleased
+
+- VIS-79D.2 : cadrage repris, 60 captures et contrôle géométrique des ailes ; modèle alpha.26 inchangé.
+- VIS-79D.2: revised framing, 60 captures and geometric wing check; alpha.26 model unchanged.
 
 Aucun changement supplémentaire à la préversion décrite ci-dessous. / No additional changes beyond the prerelease described below.
 

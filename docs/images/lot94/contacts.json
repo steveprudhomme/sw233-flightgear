@@ -1,0 +1,695 @@
+{
+  "mesh_sha256": "b7aeaadae5a88240b90a1a879fab6e589eca53e9731487cab165a54d3745163d",
+  "animation_sha256": "c7d1c35b5b6044d9f0d7fd68897d500c0a2b6f987241192d001837b60b3e410c",
+  "tolerance_m": 2e-05,
+  "method": "three-axis vertex classification",
+  "faces_checked": true,
+  "limitation": "Discrete poses; coplanar faces and continuous sweep not certified.",
+  "rows": [
+    {
+      "percent": 0.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 0.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 0.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 0.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 1.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 1.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 1.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 1.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 2.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 2.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 2.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 2.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 3.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 3.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 3.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 3.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 4.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 4.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 4.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 4.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 5.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 5.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 5.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 5.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 6.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 6.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 6.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 6.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 7.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 7.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 7.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 7.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 8.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 8.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 8.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 8.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 9.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 9.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 9.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 9.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 10.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 10.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 10.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 10.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 11.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 11.25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 11.5,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 11.75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 12.0,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 13,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 14,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 15,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 16,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 17,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 18,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 19,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 20,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 21,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 22,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 23,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 24,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 25,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 26,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 27,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 28,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 29,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 30,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 31,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 32,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 33,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 34,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 35,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 36,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 37,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 38,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 39,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 40,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 41,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 42,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 43,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 44,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 45,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 46,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 47,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 48,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 49,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 50,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 51,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 52,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 53,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 54,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 55,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 56,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 57,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 58,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 59,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 60,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 61,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 62,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 63,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 64,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 65,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 66,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 67,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 68,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 69,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 70,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 71,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 72,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 73,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 74,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 75,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 76,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 77,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 78,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 79,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 80,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 81,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 82,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 83,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 84,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 85,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 86,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 87,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 88,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 89,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 90,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 91,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 92,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 93,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 94,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 95,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 96,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 97,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 98,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 99,
+      "hits": [],
+      "proper_face_crossings": []
+    },
+    {
+      "percent": 100,
+      "hits": [],
+      "proper_face_crossings": []
+    }
+  ]
+}
