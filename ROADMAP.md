@@ -1514,3 +1514,9 @@ VIS-79D.1: 30 captures, 14 native assertions passed, two sessions closed. Cockpi
 
 VIS-79D.2 : 60 captures, 14 assertions par séance, 137 poses sans contact avec les ailes. Deux séances fermées. Contrôle visuel aux cinq poses terminé ; zones masquées et mouvement continu non certifiés. [FR](docs/construction/70-cadrage-cockpit.md) / [EN](docs/en/construction/70-cadrage-cockpit.md).
 VIS-79D.2: 60 images, 14 assertions per session, 137 poses without wing contact. Two sessions closed. Five-pose visual check complete; hidden areas and continuous motion not certified.
+
+### VIS-79D.3 — Finaliser les preuves / Finalize evidence
+
+- [ ] Refaire les vues avant sans menu aux cinq positions, avec et sans occupants. / Retake forward views without menus at five positions, with and without occupants.
+- [ ] Vérifier les images, fermer FlightGear et compléter le bilan FR/EN. / Inspect images, close FlightGear and complete FR/EN findings.
+- [ ] Vérifier les contrôles GitHub et intégrer la demande de fusion. / Verify GitHub checks and merge the pull request.
