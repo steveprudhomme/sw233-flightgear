@@ -1522,3 +1522,9 @@ VIS-79D.2: 60 images, 14 assertions per session, 137 poses without wing contact.
 - [x] Vérifier les contrôles GitHub et intégrer la demande de fusion. / Verify GitHub checks and merge the pull request.
 
 VIS-79D.3 : dix vues sans menu, 14 assertions réussies, séance fermée. / Ten views without menus, 14 assertions passed, session closed.
+
+### VIS-79E.1 — Vérifier la publication / Verify publication
+
+- [ ] Reconstruire le tutoriel dans un dossier neuf et vérifier les sources et traductions. / Rebuild the workbook in a new directory and check sources and translations.
+- [ ] Relier les ateliers 69–70 aux deux sommaires et publier un bilan des preuves et limites. / Link workshops 69–70 from both indexes and publish evidence and limitations.
+- [ ] Mettre à jour GitHub après les contrôles ; conserver alpha.26 si le modèle reste identique. / Update GitHub after checks; retain alpha.26 if the model stays identical.
