@@ -1495,3 +1495,9 @@ Stage91 publication check: the initial push includes historical merge `94b1c1d` 
 
 VIS-79C.3 : arrondi et transition corrigés, déplacement maximal de 18,37 mm ; 121 autres groupes inchangés. Bords et passage de sangle conservés ; corps et tête séparés du panneau. Atelier 68 FR/EN, coupes, superposition et six captures natives ; séance fermée. Recette reconstruite, version alpha.26. Profondeur estimée et acceptation visuelle finale restent ouvertes.
 VIS-79C.3: curvature and transition corrected, maximum displacement 18.37 mm; 121 other groups unchanged. Edges and strap passage retained; body and head separated from panel. FR/EN workshop 68, sections, overlay and six native captures; session closed. Workbook rebuilt, version alpha.26. Estimated depth and final visual acceptance remain open.
+
+### VIS-79D.1 — Recontrôler alpha.26 / Recheck alpha.26
+
+- [ ] Capturer cinq positions, trois vues, avec et sans occupants. / Capture five positions, three views, with and without occupants.
+- [ ] Exécuter les 14 assertions natives et fermer la séance. / Run 14 native assertions and close the session.
+- [ ] Examiner les images et publier le bilan FR/EN. Ne pas certifier les collisions continues. / Inspect images and publish FR/EN findings. Do not certify continuous collisions.
