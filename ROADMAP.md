@@ -1271,7 +1271,7 @@ This stage resumes VIS-05c.3, C46-06/07 and VIS-58.4. The rear door remains sepa
 - [x] **VIS-79A — Relevés / Survey.** Relire les planches de verrière, A1 et A12 ; retrouver les photographies et les annotations du mainteneur. Mesurer le bombé, le montant incliné, le raccord d’aile et la limite arrière. Distinguer les cotes écrites des estimations graphiques. / Reread canopy drawings, A1 and A12; locate photographs and maintainer annotations. Measure crown, sloping frame, wing junction and rear limit. Distinguish written dimensions from graphic estimates.
 - [x] **VIS-79B — Diagnostic / Diagnosis.** Superposer dessus et profil sans déformer le scan. Relever la cloison, le siège, le passager et le hauban dans un même repère ; ne pas confondre le centre de gravité du pilote avec son dossier. Publier les écarts et les incertitudes avant correction. / Overlay top and side without distorting the scan. Locate the bulkhead, seat, occupant and strut in one frame; do not treat the pilot centre of gravity as a backrest position. Publish differences and uncertainty before correction.
 - [ ] **VIS-79C — Correction / Correction.** Corriger les écarts établis par le diagnostic. Faire suivre vitrage, cadres, joints et pièces voisines ; garder le vitrage central entre les ailes et la poignée de nez distincte. Préserver les pièces déjà cotées. / Correct differences established by the diagnosis. Keep glazing, frames, seals and adjacent parts aligned; retain central glazing between wings and the separate nose handle. Preserve dimensioned parts.
-- [ ] **VIS-79D — Ouverture / Opening.** Vérifier 0, 25, 50, 75 et 100 % dans FlightGear, vues extérieure et intérieure, avec et sans occupants. Rechercher les traversées du nez, du tableau, de l’aile et des occupants. Distinguer constat visuel et test géométrique. Vérifier refus en vol et commande répétée ; fermer les séances. / Check 0, 25, 50, 75 and 100% in FlightGear, inside and outside, with and without occupants. Check interference with nose, panel, wing and occupants. Distinguish visual findings from geometry tests. Check airborne refusal and repeated commands; close sessions.
+- [x] **VIS-79D — Ouverture / Opening.** Vérifier 0, 25, 50, 75 et 100 % dans FlightGear, vues extérieure et intérieure, avec et sans occupants. Rechercher les traversées du nez, du tableau, de l’aile et des occupants. Distinguer constat visuel et test géométrique. Vérifier refus en vol et commande répétée ; fermer les séances. / Check 0, 25, 50, 75 and 100% in FlightGear, inside and outside, with and without occupants. Check interference with nose, panel, wing and occupants. Distinguish visual findings from geometry tests. Check airborne refusal and repeated commands; close sessions.
 - [ ] **VIS-79E — Publication / Publication.** Mettre à jour recettes et documentation illustrée FR/EN. Exécuter les contrôles concernés, reconstruire le tutoriel, puis publier une nouvelle préversion SemVer si le modèle change. Garder ouverts les points non démontrés. / Update recipes and illustrated FR/EN documentation. Run relevant checks, rebuild the workbook, then publish a new SemVer prerelease if the model changes. Keep unproven items open.
 
 Quota après alpha.18 : 73 % hebdomadaires restants ; poursuite vers le seuil demandé de 50 %.
@@ -1495,3 +1495,30 @@ Stage91 publication check: the initial push includes historical merge `94b1c1d` 
 
 VIS-79C.3 : arrondi et transition corrigés, déplacement maximal de 18,37 mm ; 121 autres groupes inchangés. Bords et passage de sangle conservés ; corps et tête séparés du panneau. Atelier 68 FR/EN, coupes, superposition et six captures natives ; séance fermée. Recette reconstruite, version alpha.26. Profondeur estimée et acceptation visuelle finale restent ouvertes.
 VIS-79C.3: curvature and transition corrected, maximum displacement 18.37 mm; 121 other groups unchanged. Edges and strap passage retained; body and head separated from panel. FR/EN workshop 68, sections, overlay and six native captures; session closed. Workbook rebuilt, version alpha.26. Estimated depth and final visual acceptance remain open.
+
+### VIS-79D.1 — Recontrôler alpha.26 / Recheck alpha.26
+
+- [x] Capturer cinq positions, trois vues, avec et sans occupants. / Capture five positions, three views, with and without occupants.
+- [x] Exécuter les 14 assertions natives et fermer la séance. / Run 14 native assertions and close the session.
+- [x] Examiner les images et publier le bilan FR/EN. Ne pas certifier les collisions continues. / Inspect images and publish FR/EN findings. Do not certify continuous collisions.
+
+VIS-79D.1 : 30 captures, 14 assertions natives réussies, deux séances fermées. Cadrage cockpit insuffisant : revue des contacts ouverte. [Bilan FR](docs/construction/69-ouverture-alpha26.md) / [EN](docs/en/construction/69-ouverture-alpha26.md).
+VIS-79D.1: 30 captures, 14 native assertions passed, two sessions closed. Cockpit framing insufficient: contact review remains open. Alpha.26 unchanged.
+
+### VIS-79D.2 — Cadrer les contacts / Frame contact areas
+
+- [x] Reprendre les vues cockpit vers la charnière, le nez et les occupants ; enregistrer les caméras réellement utilisées. / Reframe cockpit views towards hinge, nose and occupants; record actual cameras.
+- [x] Capturer 0/25/50/75/100 %, avec et sans occupants ; rejeter les images vides. / Capture 0/25/50/75/100%, with and without occupants; reject empty images.
+- [x] Examiner les contacts visibles et distinguer les zones masquées ; rejouer les assertions natives et fermer FlightGear. / Inspect visible contacts and distinguish hidden areas; rerun native assertions and close FlightGear.
+- [x] Publier les preuves FR/EN ; clore uniquement la portée effectivement vérifiée. / Publish FR/EN evidence; close only the verified scope.
+
+VIS-79D.2 : 60 captures, 14 assertions par séance, 137 poses sans contact avec les ailes. Deux séances fermées. Contrôle visuel aux cinq poses terminé ; zones masquées et mouvement continu non certifiés. [FR](docs/construction/70-cadrage-cockpit.md) / [EN](docs/en/construction/70-cadrage-cockpit.md).
+VIS-79D.2: 60 images, 14 assertions per session, 137 poses without wing contact. Two sessions closed. Five-pose visual check complete; hidden areas and continuous motion not certified.
+
+### VIS-79D.3 — Finaliser les preuves / Finalize evidence
+
+- [x] Refaire les vues avant sans menu aux cinq positions, avec et sans occupants. / Retake forward views without menus at five positions, with and without occupants.
+- [x] Vérifier les images, fermer FlightGear et compléter le bilan FR/EN. / Inspect images, close FlightGear and complete FR/EN findings.
+- [x] Vérifier les contrôles GitHub et intégrer la demande de fusion. / Verify GitHub checks and merge the pull request.
+
+VIS-79D.3 : dix vues sans menu, 14 assertions réussies, séance fermée. / Ten views without menus, 14 assertions passed, session closed.

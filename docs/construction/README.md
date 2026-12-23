@@ -146,3 +146,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [67 — Examiner le panneau gris sous plusieurs lumières](67-eclairage-panneau.md)
 
 - [68 — Arrondir le moulage derrière la tête](68-moulage-panneau.md)
+
+- [70 — Reprendre le cadrage cockpit](70-cadrage-cockpit.md)

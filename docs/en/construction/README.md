@@ -157,3 +157,5 @@ Each task states its goal, actions, images and expected result.
 - [67 — Inspect the grey panel under different lighting](67-eclairage-panneau.md)
 
 - [68 — Round the moulding behind the head](68-moulage-panneau.md)
+
+- [70 — Reframe the cockpit](70-cadrage-cockpit.md)

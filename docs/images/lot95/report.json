@@ -1,0 +1,105 @@
+{
+  "assertions": 14,
+  "frames": [
+    {
+      "image": "nez-0-000.jpg",
+      "crew": 0,
+      "position": 0,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-0-025.jpg",
+      "crew": 0,
+      "position": 0.25,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-0-050.jpg",
+      "crew": 0,
+      "position": 0.5,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-0-075.jpg",
+      "crew": 0,
+      "position": 0.75,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-0-100.jpg",
+      "crew": 0,
+      "position": 1,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-1-000.jpg",
+      "crew": 1,
+      "position": 0,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-1-025.jpg",
+      "crew": 1,
+      "position": 0.25,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-1-050.jpg",
+      "crew": 1,
+      "position": 0.5,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-1-075.jpg",
+      "crew": 1,
+      "position": 0.75,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    },
+    {
+      "image": "nez-1-100.jpg",
+      "crew": 1,
+      "position": 1,
+      "camera": {
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -20,
+        "/sim/current-view/field-of-view": 110
+      }
+    }
+  ]
+}

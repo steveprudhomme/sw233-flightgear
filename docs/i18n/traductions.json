@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "e55aeda1a8bb51be4388499a25b72c3f396f6fd4850a5bdceb77204409d48de1"
+      "source_sha256": "0eed5169d16c52ee91ca7dd40e2c110bd280b1bee33c4d0b201c1a444c9b5e8a"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -255,6 +255,16 @@
       "source": "docs/construction/68-moulage-panneau.md",
       "translation": "docs/en/construction/68-moulage-panneau.md",
       "source_sha256": "4a7f7589a31fedd20c6ffd9f0707e6409eab9e6158f920b1b9c14c4d13755dc0"
+    },
+    {
+      "source": "docs/construction/69-ouverture-alpha26.md",
+      "translation": "docs/en/construction/69-ouverture-alpha26.md",
+      "source_sha256": "44a5acd6a43cef645c09064ef34fece8209eda700d578392bd84c3e71d9812c7"
+    },
+    {
+      "source": "docs/construction/70-cadrage-cockpit.md",
+      "translation": "docs/en/construction/70-cadrage-cockpit.md",
+      "source_sha256": "aa812b943ebbfb2a425579a1957821e1a47036b2f6ac947eea44cad3b3363b1c"
     }
   ]
 }
