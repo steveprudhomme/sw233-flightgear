@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "6a4da443c26295dba6e470854b3a1309a7549d218ed024b08e3326d0420f2ff6"
+      "source_sha256": "0eed5169d16c52ee91ca7dd40e2c110bd280b1bee33c4d0b201c1a444c9b5e8a"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -259,12 +259,12 @@
     {
       "source": "docs/construction/69-ouverture-alpha26.md",
       "translation": "docs/en/construction/69-ouverture-alpha26.md",
-      "source_sha256": "21f01a1402f472d4da669a954f4c290e428944a9f131529c339f787cefa3f39e"
+      "source_sha256": "44a5acd6a43cef645c09064ef34fece8209eda700d578392bd84c3e71d9812c7"
     },
     {
       "source": "docs/construction/70-cadrage-cockpit.md",
       "translation": "docs/en/construction/70-cadrage-cockpit.md",
-      "source_sha256": "de4fea2421f847efa99749e01f913c95eca5d283e042850ba1d08ec29a46fb37"
+      "source_sha256": "1bbae0f1176e542736f7ce636cd1ece1729ffd831991415c58fcf5fc8ba81fe5"
     }
   ]
 }
