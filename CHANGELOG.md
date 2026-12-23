@@ -2,6 +2,12 @@
 
 ## Non publié / Unreleased
 
+- VIS-79D.1 : contrôle alpha.26, 30 captures et 14 assertions natives ; cadrage cockpit à reprendre. Modèle inchangé.
+- VIS-79D.1: alpha.26 check, 30 captures and 14 native assertions; cockpit framing needs another pass. Model unchanged.
+
+
+## Non publié / Unreleased
+
 Aucun changement supplémentaire à la préversion décrite ci-dessous. / No additional changes beyond the prerelease described below.
 
 Les étapes alpha.4 à alpha.11 ne possèdent pas de publication GitHub indépendante. Leur contenu est intégré à alpha.12.

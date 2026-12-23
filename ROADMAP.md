@@ -1498,6 +1498,9 @@ VIS-79C.3: curvature and transition corrected, maximum displacement 18.37 mm; 12
 
 ### VIS-79D.1 — Recontrôler alpha.26 / Recheck alpha.26
 
-- [ ] Capturer cinq positions, trois vues, avec et sans occupants. / Capture five positions, three views, with and without occupants.
-- [ ] Exécuter les 14 assertions natives et fermer la séance. / Run 14 native assertions and close the session.
+- [x] Capturer cinq positions, trois vues, avec et sans occupants. / Capture five positions, three views, with and without occupants.
+- [x] Exécuter les 14 assertions natives et fermer la séance. / Run 14 native assertions and close the session.
 - [ ] Examiner les images et publier le bilan FR/EN. Ne pas certifier les collisions continues. / Inspect images and publish FR/EN findings. Do not certify continuous collisions.
+
+VIS-79D.1 : 30 captures, 14 assertions natives réussies, deux séances fermées. Cadrage cockpit insuffisant : revue des contacts ouverte. [Bilan FR](docs/construction/69-ouverture-alpha26.md) / [EN](docs/en/construction/69-ouverture-alpha26.md).
+VIS-79D.1: 30 captures, 14 native assertions passed, two sessions closed. Cockpit framing insufficient: contact review remains open. Alpha.26 unchanged.
