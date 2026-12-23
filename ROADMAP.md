@@ -1504,3 +1504,10 @@ VIS-79C.3: curvature and transition corrected, maximum displacement 18.37 mm; 12
 
 VIS-79D.1 : 30 captures, 14 assertions natives réussies, deux séances fermées. Cadrage cockpit insuffisant : revue des contacts ouverte. [Bilan FR](docs/construction/69-ouverture-alpha26.md) / [EN](docs/en/construction/69-ouverture-alpha26.md).
 VIS-79D.1: 30 captures, 14 native assertions passed, two sessions closed. Cockpit framing insufficient: contact review remains open. Alpha.26 unchanged.
+
+### VIS-79D.2 — Cadrer les contacts / Frame contact areas
+
+- [ ] Reprendre les vues cockpit vers la charnière, le nez et les occupants ; enregistrer les caméras réellement utilisées. / Reframe cockpit views towards hinge, nose and occupants; record actual cameras.
+- [ ] Capturer 0/25/50/75/100 %, avec et sans occupants ; rejeter les images vides. / Capture 0/25/50/75/100%, with and without occupants; reject empty images.
+- [ ] Examiner les contacts visibles et distinguer les zones masquées ; rejouer les assertions natives et fermer FlightGear. / Inspect visible contacts and distinguish hidden areas; rerun native assertions and close FlightGear.
+- [ ] Publier les preuves FR/EN ; clore uniquement la portée effectivement vérifiée. / Publish FR/EN evidence; close only the verified scope.
