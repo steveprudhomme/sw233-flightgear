@@ -1272,7 +1272,7 @@ This stage resumes VIS-05c.3, C46-06/07 and VIS-58.4. The rear door remains sepa
 - [x] **VIS-79B — Diagnostic / Diagnosis.** Superposer dessus et profil sans déformer le scan. Relever la cloison, le siège, le passager et le hauban dans un même repère ; ne pas confondre le centre de gravité du pilote avec son dossier. Publier les écarts et les incertitudes avant correction. / Overlay top and side without distorting the scan. Locate the bulkhead, seat, occupant and strut in one frame; do not treat the pilot centre of gravity as a backrest position. Publish differences and uncertainty before correction.
 - [ ] **VIS-79C — Correction / Correction.** Corriger les écarts établis par le diagnostic. Faire suivre vitrage, cadres, joints et pièces voisines ; garder le vitrage central entre les ailes et la poignée de nez distincte. Préserver les pièces déjà cotées. / Correct differences established by the diagnosis. Keep glazing, frames, seals and adjacent parts aligned; retain central glazing between wings and the separate nose handle. Preserve dimensioned parts.
 - [x] **VIS-79D — Ouverture / Opening.** Vérifier 0, 25, 50, 75 et 100 % dans FlightGear, vues extérieure et intérieure, avec et sans occupants. Rechercher les traversées du nez, du tableau, de l’aile et des occupants. Distinguer constat visuel et test géométrique. Vérifier refus en vol et commande répétée ; fermer les séances. / Check 0, 25, 50, 75 and 100% in FlightGear, inside and outside, with and without occupants. Check interference with nose, panel, wing and occupants. Distinguish visual findings from geometry tests. Check airborne refusal and repeated commands; close sessions.
-- [ ] **VIS-79E — Publication / Publication.** Mettre à jour recettes et documentation illustrée FR/EN. Exécuter les contrôles concernés, reconstruire le tutoriel, puis publier une nouvelle préversion SemVer si le modèle change. Garder ouverts les points non démontrés. / Update recipes and illustrated FR/EN documentation. Run relevant checks, rebuild the workbook, then publish a new SemVer prerelease if the model changes. Keep unproven items open.
+- [x] **VIS-79E — Publication / Publication.** Mettre à jour recettes et documentation illustrée FR/EN. Exécuter les contrôles concernés, reconstruire le tutoriel, puis publier une nouvelle préversion SemVer si le modèle change. Garder ouverts les points non démontrés. / Update recipes and illustrated FR/EN documentation. Run relevant checks, rebuild the workbook, then publish a new SemVer prerelease if the model changes. Keep unproven items open.
 
 Quota après alpha.18 : 73 % hebdomadaires restants ; poursuite vers le seuil demandé de 50 %.
 Quota after alpha.18: 73% weekly remaining; continue towards the requested 50% threshold.
@@ -1522,3 +1522,12 @@ VIS-79D.2: 60 images, 14 assertions per session, 137 poses without wing contact.
 - [x] Vérifier les contrôles GitHub et intégrer la demande de fusion. / Verify GitHub checks and merge the pull request.
 
 VIS-79D.3 : dix vues sans menu, 14 assertions réussies, séance fermée. / Ten views without menus, 14 assertions passed, session closed.
+
+### VIS-79E.1 — Vérifier la publication / Verify publication
+
+- [x] Reconstruire le tutoriel dans un dossier neuf et vérifier les sources et traductions. / Rebuild the workbook in a new directory and check sources and translations.
+- [x] Relier les ateliers 69–70 aux deux sommaires et publier un bilan des preuves et limites. / Link workshops 69–70 from both indexes and publish evidence and limitations.
+- [x] Mettre à jour GitHub après les contrôles ; conserver alpha.26 si le modèle reste identique. / Update GitHub after checks; retain alpha.26 if the model stays identical.
+
+VIS-79E.1 : reconstruction sans écart, sources et 53 paires FR/EN vérifiées. Alpha.26 conservée ; VIS-79C reste ouvert pour acceptation visuelle et cotes inconnues.
+VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs checked. Alpha.26 retained; VIS-79C stays open for visual acceptance and unknown dimensions.

@@ -147,4 +147,6 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 
 - [68 — Arrondir le moulage derrière la tête](68-moulage-panneau.md)
 
+- [69 — Contrôler l’ouverture après le moulage](69-ouverture-alpha26.md)
+
 - [70 — Reprendre le cadrage cockpit](70-cadrage-cockpit.md)

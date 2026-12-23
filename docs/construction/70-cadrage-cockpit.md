@@ -41,3 +41,10 @@ Les 14 assertions natives réussissent encore. La séance FlightGear est fermée
 ![Verrière à mi-course, tableau visible sans menu.](../images/lot95/nez-1-050.jpg)
 
 [Rapport final](../images/lot95/report.json). Le contrôle reste limité aux poses observées, sans certification du mouvement continu.
+
+## Vérifier la publication
+
+VIS-79E.1 : le tutoriel a été reconstruit dans un dossier neuf, sans écart avec les sources du dépôt.
+Les contrôles des sources et des 53 paires de traduction réussissent. Les sommaires donnent accès aux ateliers 69 et 70.
+Aucun fichier de l’appareil ne change ; la version publiée reste alpha.26.
+L’acceptation visuelle du moulage et sa profondeur réelle restent ouvertes dans VIS-79C.

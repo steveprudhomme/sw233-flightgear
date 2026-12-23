@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "0eed5169d16c52ee91ca7dd40e2c110bd280b1bee33c4d0b201c1a444c9b5e8a"
+      "source_sha256": "5437936a866f838cb394a1a79e1360b15507b17cae71205361df3d4e2c8e9f26"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -264,7 +264,7 @@
     {
       "source": "docs/construction/70-cadrage-cockpit.md",
       "translation": "docs/en/construction/70-cadrage-cockpit.md",
-      "source_sha256": "aa812b943ebbfb2a425579a1957821e1a47036b2f6ac947eea44cad3b3363b1c"
+      "source_sha256": "eeb980f99163e66c69ddba4f96c37ae84565da7e6c188e9b513364953ae3a101"
     }
   ]
 }
