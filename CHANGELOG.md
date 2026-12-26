@@ -2,6 +2,9 @@
 
 ## Non publié / Unreleased
 
+- VIS-79C.4 : manuel et photo confrontés à deux nouvelles captures ; écarts consignés, clôture non justifiée.
+- VIS-79C.4: manual and photo compared with two new captures; differences recorded, closure unsupported.
+
 - VIS-79E.1 : reconstruction vérifiée et accès bilingues aux ateliers 69–70 complétés.
 - VIS-79E.1: verified workbook rebuild and completed bilingual access to workshops 69–70.
 
@@ -16,6 +19,9 @@
 
 
 ## Non publié / Unreleased
+
+- VIS-79C.4 : manuel et photo confrontés à deux nouvelles captures ; écarts consignés, clôture non justifiée.
+- VIS-79C.4: manual and photo compared with two new captures; differences recorded, closure unsupported.
 
 - VIS-79E.1 : reconstruction vérifiée et accès bilingues aux ateliers 69–70 complétés.
 - VIS-79E.1: verified workbook rebuild and completed bilingual access to workshops 69–70.

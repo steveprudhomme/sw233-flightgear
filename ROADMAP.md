@@ -1534,6 +1534,8 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 
 ### VIS-79C.4 — Confronter les preuves du moulage / Compare moulding evidence
 
-- [ ] Relire B22/B23 et DET-06 ; distinguer pièce, rembourrage, garniture et dimensions inconnues. / Reread B22/B23 and DET-06; distinguish part, padding, trim and unknown dimensions.
-- [ ] Reprendre une vue native vide et occupée ; fermer FlightGear puis comparer les formes visibles. / Retake empty and occupied native views; close FlightGear and compare visible shapes.
-- [ ] Documenter FR/EN les concordances et écarts ; ne clôturer que les éléments prouvés. / Document FR/EN matches and differences; close only supported items.
+- [x] Relire B22/B23 et DET-06 ; distinguer pièce, rembourrage, garniture et dimensions inconnues. / Reread B22/B23 and DET-06; distinguish part, padding, trim and unknown dimensions.
+- [x] Reprendre une vue native vide et occupée ; fermer FlightGear puis comparer les formes visibles. / Retake empty and occupied native views; close FlightGear and compare visible shapes.
+- [x] Documenter FR/EN les concordances et écarts ; ne clôturer que les éléments prouvés. / Document FR/EN matches and differences; close only supported items.
+
+- [ ] VIS-79C.5 : identifier le volume rectangulaire en vue vide et séparer effet de lumière et relief géométrique avant correction. / Identify the rectangular volume in the empty view and separate lighting from geometric relief before correction.

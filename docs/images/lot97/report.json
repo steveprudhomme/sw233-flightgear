@@ -1,0 +1,49 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "cabin-yaw-180-crew-0.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "e75b8d9fa23d29c8cbf1cd82b26f01961d14923095432aec29f0517f866a385b"
+    },
+    {
+      "image": "cabin-yaw-180-crew-1.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": 0,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "1ed7a97d455e42c5c6a2c1a594c4f6e224b7bde882c9f08c263e240d3b637cbb"
+    }
+  ]
+}
