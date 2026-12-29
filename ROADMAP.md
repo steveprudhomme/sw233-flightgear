@@ -1554,3 +1554,9 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [x] Vérifier le maillage inchangé et consigner le résultat FR/EN. / Verify the unchanged mesh and record FR/EN findings.
 
 - [ ] VIS-79C.6 : reconstruire les coussins bleus avec épaisseur et coins arrondis ; contrôler les occupants et la recette complète. / Rebuild blue cushions with thickness and rounded corners; check occupants and the complete recipe.
+
+### VIS-79C.6 — Construire les coussins / Build cushions
+
+- [ ] Remplacer les deux faces planes par des volumes bleus fermés à coins arrondis ; conserver les repères de placement. / Replace two flat faces with closed blue volumes and rounded corners; retain placement references.
+- [ ] Signaler épaisseur et rayons estimés ; vérifier normales, reconstruction et occupants dans FlightGear. / Label estimated thickness and radii; check normals, reconstruction and occupants in FlightGear.
+- [ ] Documenter FR/EN et publier une nouvelle préversion seulement après validation du candidat. / Document FR/EN and publish a new prerelease only after candidate validation.
