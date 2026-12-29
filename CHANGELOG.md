@@ -1,5 +1,12 @@
 # Historique
 
+## Complément VIS-81.3 / VIS-81.3 documentation update
+
+- FR : Ajouter un essai reproductible du câble natif au sol et l’atelier 75 FR/EN illustré. Les deux commandes coupent la traction calculée.
+- EN: Add a reproducible native ground cable test and illustrated FR/EN workshop 75. Both controls remove calculated tension.
+- FR : Appareil inchangé en alpha.32 ; performances de vol, touche physique et alignement exact du câble non validés.
+- EN: Aircraft unchanged at alpha.32; flight performance, physical key and exact cable alignment remain unvalidated.
+
 ## 0.1.0-alpha.32
 
 - FR : Largage natif commun aux deux poignées, menu FR/EN et touche o. Course visuelle estimée de 25 mm.

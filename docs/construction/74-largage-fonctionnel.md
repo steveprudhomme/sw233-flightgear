@@ -178,3 +178,5 @@ Il ne détecte aucun croisement franc avec les sièges ou les occupants aux deux
 Ce contrôle échantillonné ne prouve pas l'absence de tangence ou d'inclusion entre les positions.
 
 [Paquet vérifié](../images/lot113/package-verification.json) · [Fichiers GitHub](../images/lot113/github-assets.json)
+
+Suite : [vérifier le câble natif au sol](75-cable-natif.md).

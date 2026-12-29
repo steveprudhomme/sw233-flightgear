@@ -284,7 +284,12 @@
     {
       "source": "docs/construction/74-largage-fonctionnel.md",
       "translation": "docs/en/construction/74-largage-fonctionnel.md",
-      "source_sha256": "03a85aa39b5e0d29aa6e2502e7262a46f88b3f2a9d61581b509dc855e19d41d6"
+      "source_sha256": "4cebe605429fb8eb6121ada816fb912014c3e71a111c2e71414cb5f249399476"
+    },
+    {
+      "source": "docs/construction/75-cable-natif.md",
+      "translation": "docs/en/construction/75-cable-natif.md",
+      "source_sha256": "851210130e2ae4a2751b02e503f206461a43b605a900b30e9e92614c1995596a"
     }
   ]
 }
