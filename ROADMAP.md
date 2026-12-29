@@ -1694,8 +1694,10 @@ Publication alpha.32 : PR #37 fusionnée (`f053c83`), 176 tests et quatre contr�
 - [x] Accrocher un câble natif au sol dans une séance isolée ; vérifier son état et son affichage. / Attach a native cable on the ground in an isolated session; check its state and display.
 - [x] Tester le largage arrière puis avant avec une traction calculée par FlightGear, sans injecter la force. / Test rear then front release with force calculated by FlightGear, without injecting force.
 - [x] Vérifier la séparation et la force après largage ; corriger seulement un défaut reproduit. / Check separation and force after release; fix only a reproduced defect.
-- [ ] Publier les images, résultats et limites FR/EN ; fermer FlightGear et mettre à jour GitHub. / Publish FR/EN images, results and limits; close FlightGear and update GitHub.
+- [x] Publier les images, résultats et limites FR/EN ; fermer FlightGear et mettre à jour GitHub. / Publish FR/EN images, results and limits; close FlightGear and update GitHub.
 
 Ce lot vérifie l'intégration du câble au sol, pas les performances d'un vol remorqué ou d'un treuillage complet. / This stage checks ground cable integration, not complete aerotow or winch-launch performance.
 
 [Bilan VIS-81.3 FR](docs/construction/75-cable-natif.md) / [EN](docs/en/construction/75-cable-natif.md). Plan : `a5306f8`. Essai natif réussi ; séance fermée. / Native test passed; session closed.
+
+Publication : PR #38 fusionnée (`2fbfaf3`), quatre contrôles GitHub réussis. 58 paires de traductions et reconstruction du tutoriel vérifiées. Alpha.32 inchangée. / Published: PR #38 merged (`2fbfaf3`), four GitHub checks passed. 58 translation pairs and workbook reconstruction checked. Alpha.32 unchanged.
