@@ -132,3 +132,16 @@ The check covers one static pose, excluding coplanar contacts and full containme
 
 [Crossing report](../../images/lot100/contacts.json). Compare inherited placement and added thickness before moving parts.
 Alpha.27 remains an unpublished candidate.
+
+### Corrected placement behind the back
+
+The old seat reference crossed the body. Cushions now sit behind its rear bound.
+An exported-mesh test confirms 5 mm separation for both occupants at both detail levels.
+The rear cushion stays ahead of the panel bound. Thickness is reduced to an estimated 20 mm to fit this space.
+This clearance does not measure real comfort. Manufacturer dimensions remain unknown.
+
+![Empty view after placement correction, with the olive strap visible.](../../images/lot101/cabin-yaw-180-crew-0.jpg)
+![Occupied view after placement correction.](../../images/lot101/cabin-yaw-180-crew-1.jpg)
+
+[Clearance report](../../images/lot101/gaps.json). Workbook reconstruction and the new test pass. FlightGear is closed.
+Full alpha.27 candidate validation remains before release.

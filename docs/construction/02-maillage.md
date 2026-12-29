@@ -212,8 +212,8 @@ for name, x, z, r in [("roue", 1.99 + (88.75 - 66.34) * 0.0254, -0.60, 0.245),
     poly(name, 3, *a)
     poly(name, 3, *b)
 build_skid(poly)
-# FR : Dimensions conservées ; coins de 25 mm et épaisseur de 40 mm estimés.
-# EN: Bounds retained; estimated 25 mm corners and 40 mm thickness.
+# FR : Dimensions conservées ; coins de 25 mm et épaisseur de 20 mm estimés.
+# EN: Bounds retained; estimated 25 mm corners and 20 mm thickness.
 for x in (1.52, 2.24):
     outline = []
     for cy, cz, start in ((.245, .105, 0), (-.245, .105, 90),
@@ -221,8 +221,10 @@ for x in (1.52, 2.24):
         for step in range(7):
             angle = radians(start + step * 15)
             y, z = cy + .025*cos(angle), cz + .025*sin(angle)
-            outline.append((x + .13*(z+.22)/.35, y, z))
-    rear = [(px+.04, y, z) for px, y, z in outline]
+            # FR : Le repère x est au milieu du corps, pas derrière le dos.
+            # EN: Reference x is inside the body, not behind the back.
+            outline.append((x + .160, y, z))
+    rear = [(px+.020, y, z) for px, y, z in outline]
     poly("sieges", 8, *reversed(outline))
     poly("sieges", 8, *rear)
     for i, point in enumerate(outline):

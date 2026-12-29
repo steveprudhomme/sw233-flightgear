@@ -132,3 +132,16 @@ Le contrôle porte sur une pose fixe, sans contacts coplanaires ni inclusion com
 
 [Rapport des traversées](../images/lot100/contacts.json). Comparer le placement hérité et l’épaisseur ajoutée avant de déplacer les pièces.
 Alpha.27 reste un candidat non publié.
+
+### Placement corrigé derrière le dos
+
+Le repère des anciens sièges traversait le corps. Les coussins sont maintenant placés derrière sa limite arrière.
+Un test du maillage exporté confirme 5 mm de séparation pour les deux occupants, dans les deux niveaux de détail.
+Le coussin arrière reste devant la limite du panneau. L’épaisseur est réduite à 20 mm, estimation compatible avec cet espace.
+Ce dégagement ne mesure pas le confort réel. Les cotes constructeur restent inconnues.
+
+![Vue vide après correction du placement, avec sangle olive visible.](../images/lot101/cabin-yaw-180-crew-0.jpg)
+![Vue occupée après correction du placement.](../images/lot101/cabin-yaw-180-crew-1.jpg)
+
+[Rapport des dégagements](../images/lot101/gaps.json). La reconstruction et le nouveau test passent. FlightGear est fermé.
+La validation complète du candidat alpha.27 reste à terminer avant publication.

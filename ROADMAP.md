@@ -1565,6 +1565,6 @@ VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occu
 
 ### VIS-79C.7 — Dégager les coussins / Clear cushion contacts
 
-- [ ] Comparer les limites des occupants, du panneau et des coussins ; distinguer repères d’occupant et surface d’appui. / Compare occupant, panel and cushion bounds; distinguish occupant references from support surfaces.
-- [ ] Placer les volumes derrière le dos et devant le panneau, puis vérifier les deux niveaux de détail. / Place volumes behind the back and ahead of the panel, then check both detail levels.
-- [ ] Refaire les vues natives et la reconstruction ; documenter les dimensions estimées FR/EN. / Repeat native views and workbook rebuild; document estimated dimensions in FR/EN.
+- [x] Comparer les limites des occupants, du panneau et des coussins ; distinguer repères d’occupant et surface d’appui. / Compare occupant, panel and cushion bounds; distinguish occupant references from support surfaces.
+- [x] Placer les volumes derrière le dos et devant le panneau, puis vérifier les deux niveaux de détail. / Place volumes behind the back and ahead of the panel, then check both detail levels.
+- [x] Refaire les vues natives et la reconstruction ; documenter les dimensions estimées FR/EN. / Repeat native views and workbook rebuild; document estimated dimensions in FR/EN.
