@@ -450,4 +450,36 @@
     <specular><red>0.05</red><green>0.05</green><blue>0.05</blue></specular>
     <shininess>8</shininess>
   </animation>
+  <!-- FR : Course estimée vers le pilote ; guide et support fixes. -->
+  <!-- EN: Estimated travel towards pilot; guide and bracket stay fixed. -->
+  <animation>
+    <type>translate</type><object-name>boule-largage</object-name><object-name>tige-largage</object-name>
+    <property>/sim/sw233/release/front-position</property><factor>0.025</factor>
+    <axis><x>1</x><y>0</y><z>0</z></axis>
+  </animation>
+  <animation>
+    <type>pick</type><object-name>boule-largage</object-name>
+    <action><button>0</button><repeatable>false</repeatable><binding>
+      <command>nasal</command><script>sw233_release.request("front");</script>
+    </binding></action>
+    <hovered><binding><command>set-tooltip</command>
+      <tooltip-id>sw233-release-front</tooltip-id><label>Larguer / Release (o)</label>
+    </binding></hovered>
+  </animation>
+  <!-- FR : Course estimée vers le pilote ; guide et support fixes. -->
+  <!-- EN: Estimated travel towards pilot; guide and bracket stay fixed. -->
+  <animation>
+    <type>translate</type><object-name>boule-largage-arriere</object-name><object-name>tube-largage-arriere</object-name>
+    <property>/sim/sw233/release/rear-position</property><factor>0.025</factor>
+    <axis><x>1</x><y>0</y><z>0</z></axis>
+  </animation>
+  <animation>
+    <type>pick</type><object-name>boule-largage-arriere</object-name>
+    <action><button>0</button><repeatable>false</repeatable><binding>
+      <command>nasal</command><script>sw233_release.request("rear");</script>
+    </binding></action>
+    <hovered><binding><command>set-tooltip</command>
+      <tooltip-id>sw233-release-rear</tooltip-id><label>Larguer / Release (o)</label>
+    </binding></hovered>
+  </animation>
 </PropertyList>

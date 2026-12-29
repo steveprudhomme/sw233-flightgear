@@ -27,7 +27,7 @@
         </item>
         <item>
             <name>R - Mécanisme de largage</name>
-            <value>Répétition verbale ; câble non simulé</value>
+            <value>Essayer les deux poignées ; vérifier les crochets ouverts</value>
         </item>
         <item>
             <name>S - Sangles et harnais</name>
@@ -50,7 +50,7 @@
         </item>
         <item>
             <name>A - Assiette et position derrière le remorqueur</name>
-            <value>Assiette et position revues ; remorquage non simulé</value>
+            <value>Assiette et position revues ; remorquage expérimental</value>
         </item>
         <item>
             <name>T - Circulation aérienne</name>

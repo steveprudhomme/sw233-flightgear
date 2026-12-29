@@ -1,5 +1,14 @@
 # Historique
 
+## 0.1.0-alpha.32
+
+- FR : Largage natif commun aux deux poignées, menu FR/EN et touche o. Course visuelle estimée de 25 mm.
+- EN: Shared native release for both handles, FR/EN menu and o key. Estimated 25 mm visual travel.
+- FR : Deux forces JSBSim indépendantes ; absence du module signalée. Crochet optionnel CG et performances de traction non validés.
+- EN: Two independent JSBSim forces; missing module reported. Optional CG hook and towing performance remain unvalidated.
+- FR : Tutoriel 74 illustré, listes de vérification actualisées ; essais natifs et numériques décrits sans annoncer un vol remorqué.
+- EN: Illustrated tutorial 74 and updated checklists; native and numerical tests described without claiming a tow flight.
+
 ## 0.1.0-alpha.31
 
 - FR : Ajouter une commande de largage arrière statique en haut à gauche du dossier avant, selon le manuel de vol 4.16. Dimensions estimées.

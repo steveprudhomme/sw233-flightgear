@@ -46,6 +46,7 @@ class PackageTests(unittest.TestCase):
             "radio-bouton-gauche", "radio-bouton-droit", "plaquettes-fr", "plaquettes-en",
             "fuselage", "pare-brise", "poignee-verriere", "roue", "gouvernail-direction",
             "porte-peau", "poignee-porte", "dossier-arriere-moule",
+            "boule-largage", "boule-largage-arriere",
             "aerofrein-bas-1", "aerofrein-bas1",
             "aileron-inner-1", "aileron-outer-1", "aileron-inner1", "aileron-outer1",
         })

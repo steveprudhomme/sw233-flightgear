@@ -279,7 +279,12 @@
     {
       "source": "docs/construction/73-commandes-largage.md",
       "translation": "docs/en/construction/73-commandes-largage.md",
-      "source_sha256": "e8874c2334337bda2f2f2251062276441e2b31f922182956bab1e22cb85409fc"
+      "source_sha256": "4274f0162fc5af39e0fed757d97699900ca5b5c9d334a8eca6d2762836204359"
+    },
+    {
+      "source": "docs/construction/74-largage-fonctionnel.md",
+      "translation": "docs/en/construction/74-largage-fonctionnel.md",
+      "source_sha256": "59171995517ba4362c56d5d06332ab387cd7b16a2a963c70db9610fe42c13e95"
     }
   ]
 }

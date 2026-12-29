@@ -1,0 +1,11 @@
+<PropertyList>
+  <name>sw233-release</name><layout>vbox</layout>
+  <text><label>Largage / Release</label></text>
+  <canvas><name>release-status</name><pref-width>700</pref-width><pref-height>55</pref-height>
+    <nasal><load>sw233_release.render_status(canvas.get(cmdarg()));</load></nasal></canvas>
+  <button><legend>Larguer : poste 2 / Release: rear seat (o)</legend>
+    <binding><command>nasal</command><script>sw233_release.request("rear");</script></binding></button>
+  <button><legend>Larguer depuis l'avant / Release from front</legend>
+    <binding><command>nasal</command><script>sw233_release.request("front");</script></binding></button>
+  <button><legend>Retour / Back</legend><binding><command>dialog-close</command></binding></button>
+</PropertyList>
