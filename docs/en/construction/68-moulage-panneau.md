@@ -145,3 +145,28 @@ This clearance does not measure real comfort. Manufacturer dimensions remain unk
 
 [Clearance report](../../images/lot101/gaps.json). Workbook reconstruction and the new test pass. FlightGear is closed.
 Full alpha.27 candidate validation remains before release.
+
+
+### Final alpha.27 check — Moulding transition
+
+The upper recess now has a bounded elliptical transition. Maximum depth remains an estimate: 65.10 mm in the mesh.
+Manual pages B22/B23 identify the parts but do not specify this depth. DET-06 is the visual reference.
+Maximum movement is 23.26 mm from the previous candidate. The outline and the other 121 groups are unchanged.
+The half-moon, fasteners and strap passage retain their position.
+
+![Corrected panel in FlightGear without occupants: rounded upper recess above the half-moon.](../../images/lot103/cabin-yaw-180-crew-0.jpg)
+
+![50% before-and-after overlay: fixed outline and changed upper relief.](../../images/lot103/overlay-en.jpg)
+
+The overlay uses the same camera. Clouds differ; this is not a photometric measurement.
+DET-06 still has stronger contrast. This comparison checks the general shape without certifying exact dimensional reproduction.
+
+![Occupied view after correction: the rear occupant hides part of the moulding.](../../images/lot103/cabin-yaw-180-crew-1.jpg)
+
+The check finds no proper crossings with the rear body or head at either detail level.
+It excludes coplanar contacts and complete containment. Cushion clearances remain 5 mm.
+Cushions are closed and their faces point outwards. Their 25 mm radius and 20 mm thickness remain estimates.
+
+[Geometry check](../../images/lot103/geometry.json) · [Cameras and captures](../../images/lot103/report.json).
+The FlightGear session is closed. The complete workbook rebuild has no differences.
+This stage completes the identified corrections. Maintainer visual acceptance and unknown dimensions remain open.

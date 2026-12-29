@@ -1538,14 +1538,14 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [x] Reprendre une vue native vide et occupée ; fermer FlightGear puis comparer les formes visibles. / Retake empty and occupied native views; close FlightGear and compare visible shapes.
 - [x] Documenter FR/EN les concordances et écarts ; ne clôturer que les éléments prouvés. / Document FR/EN matches and differences; close only supported items.
 
-- [ ] VIS-79C.5 : identifier le volume rectangulaire en vue vide et séparer effet de lumière et relief géométrique avant correction. / Identify the rectangular volume in the empty view and separate lighting from geometric relief before correction.
+- [x] VIS-79C.5 : identifier le volume rectangulaire en vue vide et séparer effet de lumière et relief géométrique avant correction. / Identify the rectangular volume in the empty view and separate lighting from geometric relief before correction.
 
 ### VIS-79C.5a — Identifier le volume en vue vide / Identify the empty-view volume
 
 - [x] Extraire les faces des sièges et leur matériau ; retrouver la recette qui les produit. / Extract seat faces and material; locate their generating recipe.
 - [x] Consigner les dimensions exportées et la limite du diagnostic avant de modifier le modèle. / Record exported dimensions and diagnostic limits before changing the model.
 
-- [ ] VIS-79C.5b : masquer uniquement `sieges` dans un paquet temporaire et comparer la vue vide avant de reconstruire les coussins. / Hide only `sieges` in a temporary package and compare the empty view before rebuilding cushions.
+- [x] VIS-79C.5b : masquer uniquement `sieges` dans un paquet temporaire et comparer la vue vide avant de reconstruire les coussins. / Hide only `sieges` in a temporary package and compare the empty view before rebuilding cushions.
 
 #### VIS-79C.5b — Essai isolé / Isolated test
 
@@ -1553,12 +1553,12 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [x] Comparer visible/masqué sans occupants avec caméra fixe ; conserver les captures et fermer FlightGear. / Compare visible/hidden without occupants at a fixed camera; retain images and close FlightGear.
 - [x] Vérifier le maillage inchangé et consigner le résultat FR/EN. / Verify the unchanged mesh and record FR/EN findings.
 
-- [ ] VIS-79C.6 : reconstruire les coussins bleus avec épaisseur et coins arrondis ; contrôler les occupants et la recette complète. / Rebuild blue cushions with thickness and rounded corners; check occupants and the complete recipe.
+- [x] VIS-79C.6 : reconstruire les coussins bleus avec épaisseur et coins arrondis ; contrôler les occupants et la recette complète. / Rebuild blue cushions with thickness and rounded corners; check occupants and the complete recipe.
 
 ### VIS-79C.6 — Construire les coussins / Build cushions
 
-- [ ] Remplacer les deux faces planes par des volumes bleus fermés à coins arrondis ; conserver les repères de placement. / Replace two flat faces with closed blue volumes and rounded corners; retain placement references.
-- [ ] Signaler épaisseur et rayons estimés ; vérifier normales, reconstruction et occupants dans FlightGear. / Label estimated thickness and radii; check normals, reconstruction and occupants in FlightGear.
+- [x] Remplacer les deux faces planes par des volumes bleus fermés à coins arrondis ; conserver les repères de placement. / Replace two flat faces with closed blue volumes and rounded corners; retain placement references.
+- [x] Signaler épaisseur et rayons estimés ; vérifier normales, reconstruction et occupants dans FlightGear. / Label estimated thickness and radii; check normals, reconstruction and occupants in FlightGear.
 - [ ] Documenter FR/EN et publier une nouvelle préversion seulement après validation du candidat. / Document FR/EN and publish a new prerelease only after candidate validation.
 
 VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occupant détaillé. Corriger les contacts avant publication. / Material confirmed; 226 crossing triangle pairs per detailed occupant. Correct contacts before release.
@@ -1571,12 +1571,15 @@ VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occu
 
 ### VIS-79C.8 — Valider le candidat / Validate the candidate
 
-- [ ] Vérifier les volumes fermés, les normales et les dégagements des coussins ; exécuter les contrôles du dépôt. / Check closed volumes, normals and cushion clearances; run repository checks.
-- [ ] Comparer les captures natives au manuel et à DET-06 ; consigner les écarts restants sans inventer de cotes. / Compare native captures with the manual and DET-06; record remaining differences without invented dimensions.
+- [x] Vérifier les volumes fermés, les normales et les dégagements des coussins ; exécuter les contrôles du dépôt. / Check closed volumes, normals and cushion clearances; run repository checks.
+- [x] Comparer les captures natives au manuel et à DET-06 ; consigner les écarts restants sans inventer de cotes. / Compare native captures with the manual and DET-06; record remaining differences without invented dimensions.
 - [ ] Réconcilier le ROADMAP et le CHANGELOG, documenter FR/EN, puis publier alpha.27 après les contrôles GitHub. / Reconcile ROADMAP and CHANGELOG, document in FR/EN, then publish alpha.27 after GitHub checks.
 
 ### VIS-79C.9 — Délimiter le creux supérieur / Define the upper recess
 
-- [ ] Remplacer la transition diffuse par un raccord elliptique fini, sans augmenter la profondeur estimée ni déplacer le contour. / Replace the diffuse transition with a finite elliptical blend without increasing estimated depth or moving the outline.
-- [ ] Synchroniser la recette ; contrôler normales, symétrie, bords et occupants. / Synchronize the recipe; check normals, symmetry, edges and occupants.
-- [ ] Comparer avant/après dans FlightGear, conserver les preuves FR/EN et fermer la séance. / Compare before/after in FlightGear, retain FR/EN evidence and close the session.
+- [x] Remplacer la transition diffuse par un raccord elliptique fini, sans augmenter la profondeur estimée ni déplacer le contour. / Replace the diffuse transition with a finite elliptical blend without increasing estimated depth or moving the outline.
+- [x] Synchroniser la recette ; contrôler normales, symétrie, bords et occupants. / Synchronize the recipe; check normals, symmetry, edges and occupants.
+- [x] Comparer avant/après dans FlightGear, conserver les preuves FR/EN et fermer la séance. / Compare before/after in FlightGear, retain FR/EN evidence and close the session.
+
+VIS-79C.9 : transition elliptique corrigée, contour conservé, 121 autres groupes inchangés. Aucune traversée franche du corps ou de la tête arrière. Deux vues natives, séance fermée. Profondeur estimée et acceptation visuelle restent ouvertes.
+VIS-79C.9: corrected elliptical transition, retained outline, 121 other groups unchanged. No proper crossings with the rear body or head. Two native views, session closed. Estimated depth and visual acceptance remain open.

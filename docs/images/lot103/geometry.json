@@ -1,0 +1,28 @@
+{
+  "method": "Exported meshes; proper triangle crossings in static pose, excluding coplanar contact and containment.",
+  "changed_groups": [
+    "dossier-arriere-moule"
+  ],
+  "unchanged_groups": 121,
+  "boundary_unchanged": true,
+  "max_displacement_m": 0.023264810336643616,
+  "depth_m": 0.06510000000000016,
+  "crew": [
+    {
+      "part": "rear-body-fine",
+      "proper_crossings": 0
+    },
+    {
+      "part": "rear-head-fine",
+      "proper_crossings": 0
+    },
+    {
+      "part": "rear-body-coarse",
+      "proper_crossings": 0
+    },
+    {
+      "part": "rear-head-coarse",
+      "proper_crossings": 0
+    }
+  ]
+}
