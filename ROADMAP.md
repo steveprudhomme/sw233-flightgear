@@ -1594,14 +1594,14 @@ Alpha.27 release: PR #30 merged after four successful checks. Package built from
 - [x] Relire B22/B23 et les photos DET-02/06 ; séparer les cotes constructeur des estimations. / Reread B22/B23 and DET-02/06 photographs; separate manufacturer dimensions from estimates.
 - [x] Reprendre les vues vide et occupée du paquet alpha.27 dans FlightGear ; vérifier les contacts et fermer la séance. / Retake empty and occupied views of the alpha.27 package in FlightGear; check contacts and close the session.
 - [x] Fournir une comparaison illustrée FR/EN et une conclusion par élément ; corriger uniquement les écarts établis. / Provide an illustrated FR/EN comparison and a conclusion for each item; correct only established differences.
-- [ ] Réconcilier les cases du plan et le CHANGELOG ; publier les preuves sur GitHub. Garder les mesures inconnues et l’acceptation du mainteneur explicites. / Reconcile plan checkboxes and CHANGELOG; publish evidence on GitHub. Keep unknown measurements and maintainer acceptance explicit.
+- [x] Réconcilier les cases du plan et le CHANGELOG ; publier les preuves sur GitHub. Garder les mesures inconnues et l’acceptation du mainteneur explicites. / Reconcile plan checkboxes and CHANGELOG; publish evidence on GitHub. Keep unknown measurements and maintainer acceptance explicit.
 
 #### VIS-79C.11 — Resserrer le haut du panneau / Narrow the upper panel
 
 - [x] Réduire progressivement les côtés au-dessus du passage de sangle, selon B22 et DET-06. Largeur estimée, sans cote constructeur. / Gradually narrow the sides above the strap opening, using B22 and DET-06. Estimated width, not a manufacturer dimension.
 - [x] Replacer les fixations supérieures sur la surface ; conserver le creux central et l’ouverture. / Place upper fasteners on the surface; retain the central recess and opening.
 - [x] Vérifier les normales, la symétrie, les contacts et les vues natives avant/après ; synchroniser la recette FR/EN. / Check normals, symmetry, contacts and native before/after views; synchronize the recipe and FR/EN explanation.
-- [ ] Publier alpha.28 après les contrôles ; les harnais VIS-80 restent dans leur branche séparée. / Publish alpha.28 after checks; VIS-80 harness changes remain on their separate branch.
+- [x] Publier alpha.28 après les contrôles ; les harnais VIS-80 restent dans leur branche séparée. / Publish alpha.28 after checks; VIS-80 harness changes remain on their separate branch.
 
 ### VIS-79C.12 — Limites restantes / Remaining limits
 
@@ -1609,3 +1609,5 @@ Alpha.27 release: PR #30 merged after four successful checks. Package built from
 - [ ] Confirmer largeur et profondeur par un relevé coté fiable avant toute déclaration dimensionnelle. / Confirm width and depth with reliable measurements before any dimensional claim.
 
 VIS-79C : corrections des écarts établis terminées ; acceptation et cotes inconnues suivies séparément ci-dessus. / Established geometry differences corrected; acceptance and unknown dimensions tracked separately above.
+
+Publication alpha.28 : PR #31 fusionnée après quatre contrôles GitHub réussis. Paquet issu de `dda6533`, identique au candidat natif hors aperçu ajouté et fins de ligne XML/Nasal. Archive et quatre empreintes publiées vérifiées. 171 tests et 54 paires FR/EN réussis ; deux séances FlightGear fermées. VIS-79C.12 reste ouvert. / Alpha.28 publication: PR #31 merged after four successful GitHub checks. Package built from `dda6533`, matching the native candidate except added preview and XML/Nasal line endings. Archive and four published digests verified. 171 tests and 54 FR/EN pairs passed; both FlightGear sessions closed. VIS-79C.12 remains open.
