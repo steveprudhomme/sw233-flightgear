@@ -1,0 +1,31 @@
+{
+  "method": "Static proper triangle crossings; excludes coplanarity and complete containment.",
+  "changed_groups": [
+    "dossier-arriere-moule",
+    "vis-dossier-arriere"
+  ],
+  "unchanged_groups": 120,
+  "central_band_unchanged": true,
+  "strap_opening_unchanged": true,
+  "estimated_upper_width_m": 0.54,
+  "lower_width_m": 0.66,
+  "max_movement_m": 0.06075999012508147,
+  "crew": [
+    {
+      "part": "rear-body-fine",
+      "proper_crossings": 0
+    },
+    {
+      "part": "rear-head-fine",
+      "proper_crossings": 0
+    },
+    {
+      "part": "rear-body-coarse",
+      "proper_crossings": 0
+    },
+    {
+      "part": "rear-head-coarse",
+      "proper_crossings": 0
+    }
+  ]
+}
