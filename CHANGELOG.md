@@ -2,6 +2,9 @@
 
 ## Non publié / Unreleased
 
+- Candidat alpha.27 : coussins bleus fermés, coins arrondis et matériau séparé des sangles. Validation finale en cours.
+- Alpha.27 candidate: closed blue cushions, rounded corners and material separate from straps. Final validation pending.
+
 - VIS-79C.5b : attribution native des rectangles aux anciennes faces des sièges ; paquet publié inchangé.
 - VIS-79C.5b: native attribution of rectangles to legacy seat faces; released package unchanged.
 
@@ -22,6 +25,9 @@
 
 
 ## Non publié / Unreleased
+
+- Candidat alpha.27 : coussins bleus fermés, coins arrondis et matériau séparé des sangles. Validation finale en cours.
+- Alpha.27 candidate: closed blue cushions, rounded corners and material separate from straps. Final validation pending.
 
 - VIS-79C.5b : attribution native des rectangles aux anciennes faces des sièges ; paquet publié inchangé.
 - VIS-79C.5b: native attribution of rectangles to legacy seat faces; released package unchanged.

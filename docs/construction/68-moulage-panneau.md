@@ -111,3 +111,13 @@ Le panneau moulé ne change pas. La cause est donc confirmée : les anciennes fa
 
 [Rapport de l’essai isolé](../images/lot98/report.json). La séance est fermée. Le paquet publié reste inchangé.
 La prochaine correction doit construire les coussins bleus, pas simplement supprimer les sièges.
+
+### Candidat alpha.27 — Coussins en volume
+
+La recette remplace les faces planes par deux volumes fermés, avec coins de 25 mm et épaisseur de 40 mm estimés.
+Les repères de placement sont conservés. Aucun de ces rayons n’est une cote du manuel.
+
+![Premier candidat bleu, avant séparation du matériau de sangle.](../images/lot99/cabin-yaw-180-crew-0.jpg)
+
+Ce premier essai a révélé que le matériau était partagé avec la sangle. La recette utilise maintenant un matériau réservé aux coussins.
+La séance est fermée. Le rendu final du matériau séparé et les contacts restent à vérifier avant publication.

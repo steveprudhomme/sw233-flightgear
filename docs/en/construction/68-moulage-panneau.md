@@ -111,3 +111,13 @@ The moulded panel does not change. The cause is confirmed: the old flat seat fac
 
 [Isolated test report](../../images/lot98/report.json). The session is closed. The released package remains unchanged.
 The next correction must build blue cushions, not merely remove the seats.
+
+### Alpha.27 candidate — Solid cushions
+
+The recipe replaces flat faces with two closed volumes, using estimated 25 mm corners and 40 mm thickness.
+Placement references are retained. None of these radii is a manual dimension.
+
+![First blue candidate, before separating the strap material.](../../images/lot99/cabin-yaw-180-crew-0.jpg)
+
+This first test revealed a shared strap material. The recipe now uses a cushion-only material.
+The session is closed. Final separate-material rendering and contacts still need verification before release.
