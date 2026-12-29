@@ -1,0 +1,14 @@
+{
+  "revision": "f053c83f3553e1078941cf76404f388bfcf90b70",
+  "version": "0.1.0-alpha.32",
+  "manifest_files": 68,
+  "archive_crc": "passed",
+  "archive_hashes": "passed",
+  "assets": {
+    "sw233-0.1.0-alpha.32.zip": "d4b143ee066686064622a7b41747482de93a087c931878957d8398e9dcb039e5",
+    "manual-fr.pdf": "7e72033369539c2a3d7fab2029f69766d1713a402658b35e3b55d4633489376d",
+    "manual-en.pdf": "785699cb63f7d0cc1995e0bce3041ba91ce2a062fa1899e32827d9fe600d6296"
+  },
+  "native_tested_aircraft_files": 62,
+  "native_comparison": "identical except text line endings"
+}

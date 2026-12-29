@@ -1678,10 +1678,12 @@ Publication alpha.31 : PR #36 fusionnée, 174 tests et quatre contrôles GitHub 
 - [x] Relier cette action aux crochets natifs de FlightGear ; vérifier les forces JSBSim et les limites de compatibilité. / Connect this action to native FlightGear hitches; check JSBSim forces and compatibility limits.
 - [x] Ajouter un retour visible et un état FR/EN ; distinguer la course estimée des mesures du manuel. / Add visible feedback and FR/EN status; distinguish estimated travel from manual dimensions.
 - [x] Vérifier les deux postes, les actions répétées, l'absence de câble et la réinitialisation de l’affichage dans FlightGear. / Check both seats, repeated actions, no cable and display reset in FlightGear.
-- [ ] Documenter les preuves avec images FR/EN, fermer FlightGear, publier une version SemVer et vérifier GitHub. / Document evidence with FR/EN images, close FlightGear, publish a SemVer version and verify GitHub.
+- [x] Documenter les preuves avec images FR/EN, fermer FlightGear, publier une version SemVer et vérifier GitHub. / Document evidence with FR/EN images, close FlightGear, publish a SemVer version and verify GitHub.
 
 Périmètre : commande de largage fonctionnelle. Les performances de remorquage et de treuillage restent expérimentales et demandent une recette distincte. / Scope: functional release control. Aerotow and winch performance remain experimental and require separate acceptance tests.
 
 - [ ] Confirmer la touche o avec un clavier physique ; l’automatisation envoie la touche nulle 0. / Confirm the o key with a physical keyboard; automation sends null key 0.
 
 [Bilan VIS-81.2 FR](docs/construction/74-largage-fonctionnel.md) / [EN](docs/en/construction/74-largage-fonctionnel.md). Plan commité : `1b1c637`.
+
+Publication alpha.32 : PR #37 fusionnée (`f053c83`), 176 tests et quatre contrôles GitHub réussis. Les 62 fichiers de l’appareil correspondent au paquet essayé dans FlightGear, hors fins de ligne. Quatre fichiers publiés vérifiés. / Alpha.32 published: PR #37 merged (`f053c83`), 176 tests and four GitHub checks passed. All 62 aircraft files match the package tested in FlightGear, apart from line endings. Four published assets verified.

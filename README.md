@@ -31,8 +31,8 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-La préversion contrôlée **0.1.0-alpha.31** corrige les [harnais portés](docs/construction/72-harnais-portes.md), après le [contour du panneau gris](docs/construction/71-contour-panneau.md).
-Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
+La préversion contrôlée **0.1.0-alpha.32** active le [largage aux deux postes](docs/construction/74-largage-fonctionnel.md).
+Les clics et le menu sont vérifiés. Le clavier physique et le vol remorqué complet restent à valider.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
 Le projet avance par lots de corrections, avec des contrôles et des comptes rendus. Aucune cadence fixe de publication n’est annoncée.

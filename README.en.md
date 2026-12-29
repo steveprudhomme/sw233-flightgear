@@ -31,8 +31,8 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-Checked prerelease **0.1.0-alpha.31** corrects [worn harnesses](docs/en/construction/72-harnais-portes.md), following the [grey panel outline](docs/en/construction/71-contour-panneau.md).
-The documented automated and visual checks passed; visual acceptance and flight validation remain open.
+Checked prerelease **0.1.0-alpha.32** enables [release from either seat](docs/en/construction/74-largage-fonctionnel.md).
+Clicks and the menu are checked. The physical keyboard and a complete aerotow flight still need validation.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
 The project advances through correction batches, checks and reports. No fixed release schedule is announced.

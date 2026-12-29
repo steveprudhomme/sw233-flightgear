@@ -1,0 +1,26 @@
+[
+  {
+    "name": "manual-en.pdf",
+    "digest": "sha256:785699cb63f7d0cc1995e0bce3041ba91ce2a062fa1899e32827d9fe600d6296",
+    "size": 154245,
+    "verified": true
+  },
+  {
+    "name": "manual-fr.pdf",
+    "digest": "sha256:7e72033369539c2a3d7fab2029f69766d1713a402658b35e3b55d4633489376d",
+    "size": 154898,
+    "verified": true
+  },
+  {
+    "name": "SHA256SUMS.txt",
+    "digest": "sha256:c38f92eaa12ea0f1e454ad8cb1e0d1a766e8e8d550ca2ed08e568e074867d879",
+    "size": 254,
+    "verified": true
+  },
+  {
+    "name": "sw233-0.1.0-alpha.32.zip",
+    "digest": "sha256:d4b143ee066686064622a7b41747482de93a087c931878957d8398e9dcb039e5",
+    "size": 3678522,
+    "verified": true
+  }
+]

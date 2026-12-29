@@ -1,0 +1,62 @@
+[
+  {
+    "part": "boule-largage",
+    "travel_m": 0,
+    "proper_crossings": []
+  },
+  {
+    "part": "boule-largage",
+    "travel_m": 0.0125,
+    "proper_crossings": []
+  },
+  {
+    "part": "boule-largage",
+    "travel_m": 0.025,
+    "proper_crossings": []
+  },
+  {
+    "part": "tige-largage",
+    "travel_m": 0,
+    "proper_crossings": []
+  },
+  {
+    "part": "tige-largage",
+    "travel_m": 0.0125,
+    "proper_crossings": []
+  },
+  {
+    "part": "tige-largage",
+    "travel_m": 0.025,
+    "proper_crossings": []
+  },
+  {
+    "part": "boule-largage-arriere",
+    "travel_m": 0,
+    "proper_crossings": []
+  },
+  {
+    "part": "boule-largage-arriere",
+    "travel_m": 0.0125,
+    "proper_crossings": []
+  },
+  {
+    "part": "boule-largage-arriere",
+    "travel_m": 0.025,
+    "proper_crossings": []
+  },
+  {
+    "part": "tube-largage-arriere",
+    "travel_m": 0,
+    "proper_crossings": []
+  },
+  {
+    "part": "tube-largage-arriere",
+    "travel_m": 0.0125,
+    "proper_crossings": []
+  },
+  {
+    "part": "tube-largage-arriere",
+    "travel_m": 0.025,
+    "proper_crossings": []
+  }
+]

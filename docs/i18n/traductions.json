@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "9569c21be43d28855306fe027ae271eff83ede4b74d288a401c8e27a76b55729"
+      "source_sha256": "52e47852dfefddb8d67829e1df3ae4c6cb8d174105e1a057fcce1fc0aae0fa37"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -284,7 +284,7 @@
     {
       "source": "docs/construction/74-largage-fonctionnel.md",
       "translation": "docs/en/construction/74-largage-fonctionnel.md",
-      "source_sha256": "59171995517ba4362c56d5d06332ab387cd7b16a2a963c70db9610fe42c13e95"
+      "source_sha256": "03a85aa39b5e0d29aa6e2502e7262a46f88b3f2a9d61581b509dc855e19d41d6"
     }
   ]
 }

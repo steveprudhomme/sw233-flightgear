@@ -163,3 +163,18 @@ reset();
   <button><legend>Retour / Back</legend><binding><command>dialog-close</command></binding></button>
 </PropertyList>
 ```
+
+## Verified publication
+
+[Alpha.32](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.32) corresponds to revision `f053c83`.
+All 176 local tests and four GitHub checks passed.
+The complete tutorial rebuild and 57 translation pairs were checked.
+All 62 aircraft files match the package tested in FlightGear, apart from line endings.
+The archive and four published asset digests were verified. All FlightGear sessions are closed.
+Attached PDFs are unchanged from the previous version; this page contains the new workshop.
+
+The [motion check](../../images/lot113/motion.json) evaluates positions 0, 12.5 and 25 mm.
+It detects no proper crossing with seats or occupants at either detail level.
+This sampled check does not prove the absence of tangency or containment between positions.
+
+[Verified package](../../images/lot113/package-verification.json) · [GitHub assets](../../images/lot113/github-assets.json)

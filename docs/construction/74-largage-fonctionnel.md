@@ -163,3 +163,18 @@ reset();
   <button><legend>Retour / Back</legend><binding><command>dialog-close</command></binding></button>
 </PropertyList>
 ```
+
+## Publication vérifiée
+
+[Alpha.32](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.32) correspond à la révision `f053c83`.
+Les 176 tests locaux et les quatre contrôles GitHub ont réussi.
+Le tutoriel est reconstruit intégralement ; 57 paires de traductions sont contrôlées.
+Les 62 fichiers de l'appareil correspondent au paquet essayé dans FlightGear, hors fins de ligne.
+L'archive et les quatre empreintes publiées sont vérifiées. Toutes les séances FlightGear sont fermées.
+Les PDF joints restent ceux de la version précédente ; cette page contient le nouvel atelier.
+
+Le [contrôle de mouvement](../images/lot113/motion.json) évalue les positions 0, 12,5 et 25 mm.
+Il ne détecte aucun croisement franc avec les sièges ou les occupants aux deux niveaux de détail.
+Ce contrôle échantillonné ne prouve pas l'absence de tangence ou d'inclusion entre les positions.
+
+[Paquet vérifié](../images/lot113/package-verification.json) · [Fichiers GitHub](../images/lot113/github-assets.json)
