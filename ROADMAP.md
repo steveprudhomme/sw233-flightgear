@@ -1633,9 +1633,9 @@ Publication alpha.29 : PR #32 fusionnée après quatre contrôles GitHub réussi
 
 ### VIS-80.3 — Donner un volume aux sangles portées / Give worn straps volume
 
-- [ ] Relire K1–K3 et DET-02 ; conserver l’épaisseur comme estimation, sans cote constructeur. / Reread K1–K3 and DET-02; keep thickness as an estimate, not a manufacturer dimension.
-- [ ] Fermer chaque sangle d’épaule et ventrale, avec raccords partagés et chants ; préserver la face proche du vêtement. / Close each shoulder and lap strap with shared joints and side walls; retain the clothing-side face.
-- [ ] Vérifier fermeture, normales, faces non nulles et contacts aux deux niveaux de détail ; synchroniser la recette. / Check closure, normals, nonzero faces and clearances at both detail levels; synchronize the recipe.
+- [x] Relire K1–K3 et DET-02 ; conserver l’épaisseur comme estimation, sans cote constructeur. / Reread K1–K3 and DET-02; keep thickness as an estimate, not a manufacturer dimension.
+- [x] Fermer chaque sangle d’épaule et ventrale, avec raccords partagés et chants ; préserver la face proche du vêtement. / Close each shoulder and lap strap with shared joints and side walls; retain the clothing-side face.
+- [x] Vérifier fermeture, normales, faces non nulles et contacts aux deux niveaux de détail ; synchroniser la recette. / Check closure, normals, nonzero faces and clearances at both detail levels; synchronize the recipe.
 - [ ] Comparer les vues natives avant/après, fermer FlightGear, documenter FR/EN avec images et publier alpha.30 après les contrôles. / Compare native before/after views, close FlightGear, document FR/EN with images and publish alpha.30 after checks.
 
 Les retours cachés et le harnais au repos restent dans VIS-80.2. / Hidden returns and resting harnesses remain in VIS-80.2.

@@ -1,0 +1,33 @@
+{
+  "lods": [
+    {
+      "lod": "fine",
+      "non_strap_parts_unchanged": 266,
+      "inner_face_vertices_unchanged": true,
+      "thickness_x_m": [
+        0.0009999999999998899,
+        0.0009999999999998899
+      ],
+      "triangles_before": 53624,
+      "triangles_after": 54640
+    },
+    {
+      "lod": "coarse",
+      "non_strap_parts_unchanged": 56,
+      "inner_face_vertices_unchanged": true,
+      "thickness_x_m": [
+        0.0009999999999998899,
+        0.0009999999999998899
+      ],
+      "triangles_before": 5388,
+      "triangles_after": 5828
+    }
+  ],
+  "shoulder_sampled_gap_m": {
+    "False": 0.0013337395234631622,
+    "True": 0.007036796599789952
+  },
+  "proper_crossings": 0,
+  "inside_centroids": 0,
+  "limitations": "Static torso/pelvis checks and shoulder samples, not exhaustive contact validation. Thickness is an X-axis offset estimate, not constant surface-normal thickness."
+}

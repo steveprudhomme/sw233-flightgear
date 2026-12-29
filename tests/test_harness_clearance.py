@@ -57,3 +57,34 @@ class HarnessClearanceTests(unittest.TestCase):
             for name, margin in values.items():
                 with self.subTest(low_detail=low, part=name):
                     self.assertGreater(margin, 0.0001)
+    def test_exported_webbing_is_closed_outward_and_nondegenerate(self):
+        # FR : Contrôler les fichiers réellement exportés, après arrondi AC3D.
+        # EN: Check actual exported files after AC3D rounding.
+        from collections import Counter
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+
+        from tools.parts_atlas import read_mesh
+
+        for low in (False, True):
+            with TemporaryDirectory() as folder:
+                path = Path(folder) / 'webbing.ac'
+                build_crew_mesh(low).save(path)
+                _, objects = read_mesh(path)
+                straps = {name: faces for name, faces in objects.items()
+                          if 'shoulder-harness' in name or name.endswith('lap-harness')}
+                self.assertEqual(len(straps), 8)
+                for name, faces in straps.items():
+                    with self.subTest(low_detail=low, part=name):
+                        directed = Counter()
+                        volume = 0.0
+                        for _, face in faces:
+                            a, b, c = np.array(face)
+                            self.assertGreater(np.linalg.norm(np.cross(b-a, c-a)), 1e-12)
+                            volume += np.dot(a, np.cross(b, c)) / 6
+                            for u, v in zip(face, face[1:]+face[:1]):
+                                directed[(tuple(u), tuple(v))] += 1
+                        for (u, v), count in directed.items():
+                            self.assertEqual(count, 1)
+                            self.assertEqual(directed[(v, u)], 1)
+                        self.assertGreater(volume, 0)

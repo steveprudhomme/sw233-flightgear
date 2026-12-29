@@ -449,6 +449,50 @@ class CrewMesh:
             category,
         )
 
+    def webbing(self, name, material, panels, thickness=0.001):
+        """FR : Fermer une bande continue ; épaisseur longitudinale estimée.
+        EN: Close a continuous strip; estimated longitudinal thickness.
+        """
+        if thickness <= 0:
+            raise ValueError("Webbing thickness must be positive")
+        inner, faces, lookup = [], [], {}
+        # FR : Partager les sommets des raccords, sans cloison interne.
+        # EN: Share joint vertices without internal walls.
+        for panel in panels:
+            ids = []
+            for point in panel:
+                key = tuple(round(value, 12) for value in point)
+                if key not in lookup:
+                    lookup[key] = len(inner)
+                    inner.append(key)
+                ids.append(lookup[key])
+            for triangle in ((ids[0], ids[1], ids[2]), (ids[0], ids[2], ids[3])):
+                a, b, c = (inner[i] for i in triangle)
+                normal_x = (b[1]-a[1])*(c[2]-a[2]) - (b[2]-a[2])*(c[1]-a[1])
+                if abs(normal_x) < 1e-12:
+                    raise ValueError("Degenerate webbing panel")
+                faces.append(triangle if normal_x < 0 else tuple(reversed(triangle)))
+        count = len(inner)
+        outer = [(x-thickness, y, z) for x, y, z in inner]
+        # FR : L’épaisseur s’ajoute vers l’extérieur, loin des vêtements.
+        # EN: Add thickness outwards, away from clothing.
+        shell = faces + [tuple(i+count for i in reversed(f)) for f in faces]
+        edges = {}
+        for face in faces:
+            for a, b in zip(face, face[1:]+face[:1]):
+                key = tuple(sorted((a, b)))
+                edges.setdefault(key, []).append((a, b))
+        for uses in edges.values():
+            if len(uses) == 1:
+                a, b = uses[0]
+                shell.extend(((b, a, a+count), (b, a+count, b+count)))
+            elif len(uses) != 2 or uses[0] != tuple(reversed(uses[1])):
+                raise ValueError("Non-manifold webbing joint")
+        ys, zs = [p[1] for p in inner], [p[2] for p in inner]
+        uv = [((y-min(ys))/(max(ys)-min(ys)), (z-min(zs))/(max(zs)-min(zs)))
+              for _, y, z in inner]
+        self.add(name, material, outer+inner, shell, uv+uv)
+
     def save(self, path):
         lines = [
             "AC3Db",
@@ -524,6 +568,10 @@ def _person(mesh, prefix, seat, cloth, head_z):
         mesh.patch(
             prefix + "-" + label, mat, [(seat + x, y, z) for x, y, z in points], cat, flip_u=flip_u
         )
+
+    def webbing(label, panels):
+        mesh.webbing(prefix + "-" + label, "strap",
+                     [[(seat+x, y, z) for x, y, z in panel] for panel in panels])
 
     mesh.loft(
         prefix + "-torso",
@@ -699,7 +747,8 @@ def _person(mesh, prefix, seat, cloth, head_z):
         # FR : Petites faces pour suivre le torse ; les grands triangles le traversaient.
         # EN: Small faces follow the chest; the former large triangles crossed it.
         strap_path = ((0.040, -0.068), (0.142, 0.182), (0.116, 0.272))
-        for index, (a, b) in enumerate(zip(strap_path, strap_path[1:])):
+        panels = []
+        for a, b in zip(strap_path, strap_path[1:]):
             count = 8 if mesh.low_detail else 20
             for row in range(count):
                 corners = []
@@ -708,16 +757,16 @@ def _person(mesh, prefix, seat, cloth, head_z):
                     y = sign * (a[0] + (b[0]-a[0])*t + edge*0.015)
                     z = a[1] + (b[1]-a[1])*t
                     corners.append((_chest_front(y, z) - 0.006, y, z))
-                patch(s + f"-shoulder-harness-{index}-{row}", "strap", corners)
-        patch(
+                panels.append(corners)
+        webbing(s + "-shoulder-harness-solid", panels)
+        webbing(
             s + "-lap-harness",
-            "strap",
-            [
+            [[
                 (-0.108, sign * 0.012, -0.126),
                 (-0.079, sign * 0.142, -0.150),
                 (-0.085, sign * 0.144, -0.115),
                 (-0.112, sign * 0.012, -0.090),
-            ],
+            ]],
         )
         # FR : Cadre ajouré, placé sur le trajet de sangle ; dimensions estimées.
         # EN: Open frame placed on the strap path; dimensions are estimates.
@@ -946,5 +995,4 @@ if __name__ == "__main__":
     if args.parts_atlas:
         export_atlas_source(args.parts_atlas)
     print(json.dumps(finish_crew(args.models), indent=2))
-
 ```

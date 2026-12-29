@@ -4,6 +4,15 @@
 
 Aucun autre changement. / No additional changes.
 
+## 0.1.0-alpha.30
+
+- FR : Fermer les sangles d’épaule et ventrales ; ajouter des chants et une épaisseur longitudinale estimée de 1 mm.
+- EN: Close shoulder and lap straps; add side walls and an estimated 1 mm longitudinal thickness.
+- FR : Conserver les faces proches des vêtements et les autres pièces. Vérifier les fichiers exportés aux deux niveaux de détail.
+- EN: Retain clothing-side faces and other parts. Check exported files at both detail levels.
+- FR : Compléter l’atelier 72 FR/EN avec vues natives et limites ; ancrages cachés et harnais au repos restent ouverts.
+- EN: Extend FR/EN workshop 72 with native views and limitations; hidden anchors and resting harnesses remain open.
+
 ## 0.1.0-alpha.29
 
 - FR : Faire suivre les sangles et les poches à la courbe du torse. Rendre les cadres métalliques et les sangles olive visibles.
