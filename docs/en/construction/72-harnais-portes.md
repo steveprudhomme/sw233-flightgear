@@ -105,3 +105,5 @@ Sampled clearances remain 1.33 mm and 7.04 mm. The earlier check limitations sti
 
 The complete workbook rebuild has no differences. The FlightGear session is closed.
 Hidden returns, exact anchors and resting harnesses remain open in VIS-80.2.
+
+Alpha.30 validation: 173 tests and four GitHub checks passed; archive and published digests verified.

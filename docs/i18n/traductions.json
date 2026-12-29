@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "1da115942dec728425cc6dec2e7b9ae929bfa24ac02aba2402a0916a8c9a6288"
+      "source_sha256": "20af5efdb317e195a5ef6724dedbdba210c466c74aec77330a1039e000a83b27"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -274,7 +274,7 @@
     {
       "source": "docs/construction/72-harnais-portes.md",
       "translation": "docs/en/construction/72-harnais-portes.md",
-      "source_sha256": "3620b2d6756f69bdf94ed59ef71113f2944d742aa2a9712e227babf2d768fb8f"
+      "source_sha256": "1f8aa7e0f3f6173720ba2f463e9878e7aae5995a30f29956f2cb9360d3179c3b"
     }
   ]
 }

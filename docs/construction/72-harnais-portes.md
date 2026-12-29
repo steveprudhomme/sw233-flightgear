@@ -105,3 +105,5 @@ Les dégagements échantillonnés restent de 1,33 mm et 7,04 mm. Les limites du 
 
 La recette complète est reconstruite sans écart. La séance FlightGear est fermée.
 Les retours cachés, les ancrages exacts et les harnais au repos restent ouverts dans VIS-80.2.
+
+Validation alpha.30 : 173 tests et quatre contrôles GitHub réussis ; archive et empreintes publiées vérifiées.
