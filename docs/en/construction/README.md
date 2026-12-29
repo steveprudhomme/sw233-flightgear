@@ -161,3 +161,5 @@ Each task states its goal, actions, images and expected result.
 - [69 — Check opening after the moulding change](69-ouverture-alpha26.md)
 
 - [70 — Reframe the cockpit](70-cadrage-cockpit.md)
+
+- [71 — Check the grey panel outline](71-contour-panneau.md)

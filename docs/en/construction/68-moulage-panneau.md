@@ -1,5 +1,7 @@
 # 68 — Round the moulding behind the head
 
+Follow-up: corrected outline and validation limits in [workshop 71](71-contour-panneau.md).
+
 **Current state — alpha.27:** corrections and 171 tests verified. See the [final check](#final-alpha27-check--moulding-transition). Earlier trials below explain the changes; their defects do not all describe the current version.
 
 [Français](../../construction/68-moulage-panneau.md) · [Contents](README.md)

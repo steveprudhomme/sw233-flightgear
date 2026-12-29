@@ -1270,7 +1270,7 @@ This stage resumes VIS-05c.3, C46-06/07 and VIS-58.4. The rear door remains sepa
 
 - [x] **VIS-79A — Relevés / Survey.** Relire les planches de verrière, A1 et A12 ; retrouver les photographies et les annotations du mainteneur. Mesurer le bombé, le montant incliné, le raccord d’aile et la limite arrière. Distinguer les cotes écrites des estimations graphiques. / Reread canopy drawings, A1 and A12; locate photographs and maintainer annotations. Measure crown, sloping frame, wing junction and rear limit. Distinguish written dimensions from graphic estimates.
 - [x] **VIS-79B — Diagnostic / Diagnosis.** Superposer dessus et profil sans déformer le scan. Relever la cloison, le siège, le passager et le hauban dans un même repère ; ne pas confondre le centre de gravité du pilote avec son dossier. Publier les écarts et les incertitudes avant correction. / Overlay top and side without distorting the scan. Locate the bulkhead, seat, occupant and strut in one frame; do not treat the pilot centre of gravity as a backrest position. Publish differences and uncertainty before correction.
-- [ ] **VIS-79C — Correction / Correction.** Corriger les écarts établis par le diagnostic. Faire suivre vitrage, cadres, joints et pièces voisines ; garder le vitrage central entre les ailes et la poignée de nez distincte. Préserver les pièces déjà cotées. / Correct differences established by the diagnosis. Keep glazing, frames, seals and adjacent parts aligned; retain central glazing between wings and the separate nose handle. Preserve dimensioned parts.
+- [x] **VIS-79C — Correction / Correction.** Corriger les écarts établis par le diagnostic. Faire suivre vitrage, cadres, joints et pièces voisines ; garder le vitrage central entre les ailes et la poignée de nez distincte. Préserver les pièces déjà cotées. / Correct differences established by the diagnosis. Keep glazing, frames, seals and adjacent parts aligned; retain central glazing between wings and the separate nose handle. Preserve dimensioned parts.
 - [x] **VIS-79D — Ouverture / Opening.** Vérifier 0, 25, 50, 75 et 100 % dans FlightGear, vues extérieure et intérieure, avec et sans occupants. Rechercher les traversées du nez, du tableau, de l’aile et des occupants. Distinguer constat visuel et test géométrique. Vérifier refus en vol et commande répétée ; fermer les séances. / Check 0, 25, 50, 75 and 100% in FlightGear, inside and outside, with and without occupants. Check interference with nose, panel, wing and occupants. Distinguish visual findings from geometry tests. Check airborne refusal and repeated commands; close sessions.
 - [x] **VIS-79E — Publication / Publication.** Mettre à jour recettes et documentation illustrée FR/EN. Exécuter les contrôles concernés, reconstruire le tutoriel, puis publier une nouvelle préversion SemVer si le modèle change. Garder ouverts les points non démontrés. / Update recipes and illustrated FR/EN documentation. Run relevant checks, rebuild the workbook, then publish a new SemVer prerelease if the model changes. Keep unproven items open.
 
@@ -1588,6 +1588,29 @@ Validation alpha.27 : 171 tests réussis, reconstruction sans écart, sources et
 
 Publication alpha.27 : PR #30 fusionnée après quatre contrôles réussis. Paquet construit depuis `1b1da0b`, archive et quatre empreintes GitHub vérifiées. Comparaison au candidat natif identique, hors aperçu ajouté et fins de ligne XML/Nasal. VIS-79C reste ouvert pour acceptation visuelle et dimensions non cotées.
 Alpha.27 release: PR #30 merged after four successful checks. Package built from `1b1da0b`, archive and four GitHub digests verified. Native candidate matches except added preview and XML/Nasal line endings. VIS-79C remains open for visual acceptance and undimensioned details.
+
+### VIS-79C.10 — Revue finale du moulage / Final moulding review
+
+- [x] Relire B22/B23 et les photos DET-02/06 ; séparer les cotes constructeur des estimations. / Reread B22/B23 and DET-02/06 photographs; separate manufacturer dimensions from estimates.
+- [x] Reprendre les vues vide et occupée du paquet alpha.27 dans FlightGear ; vérifier les contacts et fermer la séance. / Retake empty and occupied views of the alpha.27 package in FlightGear; check contacts and close the session.
+- [x] Fournir une comparaison illustrée FR/EN et une conclusion par élément ; corriger uniquement les écarts établis. / Provide an illustrated FR/EN comparison and a conclusion for each item; correct only established differences.
+- [x] Réconcilier les cases du plan et le CHANGELOG ; publier les preuves sur GitHub. Garder les mesures inconnues et l’acceptation du mainteneur explicites. / Reconcile plan checkboxes and CHANGELOG; publish evidence on GitHub. Keep unknown measurements and maintainer acceptance explicit.
+
+#### VIS-79C.11 — Resserrer le haut du panneau / Narrow the upper panel
+
+- [x] Réduire progressivement les côtés au-dessus du passage de sangle, selon B22 et DET-06. Largeur estimée, sans cote constructeur. / Gradually narrow the sides above the strap opening, using B22 and DET-06. Estimated width, not a manufacturer dimension.
+- [x] Replacer les fixations supérieures sur la surface ; conserver le creux central et l’ouverture. / Place upper fasteners on the surface; retain the central recess and opening.
+- [x] Vérifier les normales, la symétrie, les contacts et les vues natives avant/après ; synchroniser la recette FR/EN. / Check normals, symmetry, contacts and native before/after views; synchronize the recipe and FR/EN explanation.
+- [x] Publier alpha.28 après les contrôles ; les harnais VIS-80 restent dans leur branche séparée. / Publish alpha.28 after checks; VIS-80 harness changes remain on their separate branch.
+
+### VIS-79C.12 — Limites restantes / Remaining limits
+
+- [ ] Obtenir l’acceptation visuelle du mainteneur sur les vues de l’atelier 71. / Obtain maintainer visual acceptance of workshop 71 views.
+- [ ] Confirmer largeur et profondeur par un relevé coté fiable avant toute déclaration dimensionnelle. / Confirm width and depth with reliable measurements before any dimensional claim.
+
+VIS-79C : corrections des écarts établis terminées ; acceptation et cotes inconnues suivies séparément ci-dessus. / Established geometry differences corrected; acceptance and unknown dimensions tracked separately above.
+
+Publication alpha.28 : PR #31 fusionnée après quatre contrôles GitHub réussis. Paquet issu de `dda6533`, identique au candidat natif hors aperçu ajouté et fins de ligne XML/Nasal. Archive et quatre empreintes publiées vérifiées. 171 tests et 54 paires FR/EN réussis ; deux séances FlightGear fermées. VIS-79C.12 reste ouvert. / Alpha.28 publication: PR #31 merged after four successful GitHub checks. Package built from `dda6533`, matching the native candidate except added preview and XML/Nasal line endings. Archive and four published digests verified. 171 tests and 54 FR/EN pairs passed; both FlightGear sessions closed. VIS-79C.12 remains open.
 
 ### VIS-80 — Rendre les harnais portés visibles / Make worn harnesses visible
 
