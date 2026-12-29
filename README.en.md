@@ -31,7 +31,7 @@ The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-Checked prerelease **0.1.0-alpha.30** corrects [worn harnesses](docs/en/construction/72-harnais-portes.md), following the [grey panel outline](docs/en/construction/71-contour-panneau.md).
+Checked prerelease **0.1.0-alpha.31** corrects [worn harnesses](docs/en/construction/72-harnais-portes.md), following the [grey panel outline](docs/en/construction/71-contour-panneau.md).
 The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 

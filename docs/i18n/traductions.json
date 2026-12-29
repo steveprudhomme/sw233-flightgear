@@ -24,7 +24,7 @@
     {
       "source": "README.md",
       "translation": "README.en.md",
-      "source_sha256": "20af5efdb317e195a5ef6724dedbdba210c466c74aec77330a1039e000a83b27"
+      "source_sha256": "9569c21be43d28855306fe027ae271eff83ede4b74d288a401c8e27a76b55729"
     },
     {
       "source": "docs/guide-redaction.md",
@@ -279,7 +279,7 @@
     {
       "source": "docs/construction/73-commandes-largage.md",
       "translation": "docs/en/construction/73-commandes-largage.md",
-      "source_sha256": "c2861e26f397040b58e68bc9caa1f98695235fda2ffd0e635c860c2c449e711f"
+      "source_sha256": "e8874c2334337bda2f2f2251062276441e2b31f922182956bab1e22cb85409fc"
     }
   ]
 }
