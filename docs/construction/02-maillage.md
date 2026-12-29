@@ -212,15 +212,24 @@ for name, x, z, r in [("roue", 1.99 + (88.75 - 66.34) * 0.0254, -0.60, 0.245),
     poly(name, 3, *a)
     poly(name, 3, *b)
 build_skid(poly)
+# FR : Dimensions conservées ; coins de 25 mm et épaisseur de 20 mm estimés.
+# EN: Bounds retained; estimated 25 mm corners and 20 mm thickness.
 for x in (1.52, 2.24):
-    poly(
-        "sieges",
-        8,
-        (x, -0.27, -0.22),
-        (x, 0.27, -0.22),
-        (x + 0.13, 0.27, 0.13),
-        (x + 0.13, -0.27, 0.13),
-    )
+    outline = []
+    for cy, cz, start in ((.245, .105, 0), (-.245, .105, 90),
+                           (-.245, -.195, 180), (.245, -.195, 270)):
+        for step in range(7):
+            angle = radians(start + step * 15)
+            y, z = cy + .025*cos(angle), cz + .025*sin(angle)
+            # FR : Le repère x est au milieu du corps, pas derrière le dos.
+            # EN: Reference x is inside the body, not behind the back.
+            outline.append((x + .160, y, z))
+    rear = [(px+.020, y, z) for px, y, z in outline]
+    poly("sieges", 8, *reversed(outline))
+    poly("sieges", 8, *rear)
+    for i, point in enumerate(outline):
+        j = (i+1) % len(outline)
+        poly("sieges", 8, point, outline[j], rear[j], rear[i])
 rod("manche", 2, (1.48, 0, -0.33), (1.36, 0, 0.055), 0.022)
 rod("poignee-frein", 7, (1.19, -0.34, -0.13), (1.43, -0.34, 0.01), 0.019)
 ```
@@ -668,6 +677,11 @@ Le fichier commence par `AC3Db`, la palette, puis `OBJECT world` : la boîte qui
 ```python
 mat.append(("cadres-bleus", (.094, .235, .447), 0))
 mat.append(("habillage-gris", (.45, .48, .50), 0))
+# FR : Matériau propre aux coussins ; préserver les sangles olive.
+# EN: Cushion-only material; preserve olive straps.
+cushion_material = len(mat)
+mat.append(("coussins-bleus", (.12, .25, .43), 0))
+parts["sieges"] = [(cushion_material, vertices) for _, vertices in parts["sieges"]]
 out = ["AC3Db"]
 for n, c, t in mat:
     glow = {"ivoire": ".5 .48 .4", "orange": ".4 .12 .04", "laine": ".7 .04 .02"}.get(n, "0 0 0")

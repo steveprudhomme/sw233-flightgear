@@ -384,11 +384,14 @@ def rear_back_x(y, z):
     # EN: DET-06 shows a rounded recess; depths remain estimates.
     torso = 0.045 * exp(-(y / 0.22) ** 4 - ((z - 0.10) / 0.30) ** 4)
     old_head = 0.065 * exp(-(y / 0.13) ** 4 - ((z - 0.57) / 0.18) ** 4)
-    rounded_head = 0.065 * exp(-(y / 0.13) ** 2 - ((z - 0.57) / 0.18) ** 2)
+    # FR : Raccord fini : un creux elliptique, sans traînée diffuse au-delà du bord.
+    # EN: Finite blend: an elliptical recess without a diffuse tail beyond its rim.
+    radius = ((y / 0.16) ** 2 + ((z - 0.57) / 0.20) ** 2) ** 0.5
+    rounded_head = 0.065 * (1 + cos(pi * radius)) / 2 if radius < 1 else 0.0
     # FR : Raccorder sans déplacer les bords, les vis ni le passage de sangle.
     # EN: Blend without moving edges, screws or the strap passage.
-    blend = max(0.0, min(1.0, (0.27-abs(y))/0.06,
-                         (z-0.30)/0.08, (0.79-z)/0.05))
+    blend = max(0.0, min(1.0, (0.33-abs(y))/0.06,
+                         (z-0.30)/0.06, (0.82-z)/0.03))
     blend = blend * blend * (3-2*blend)
     return 2.42 + torso + old_head + blend * (rounded_head-old_head)
 

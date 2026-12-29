@@ -2,41 +2,23 @@
 
 ## Non publié / Unreleased
 
-- VIS-79C.4 : manuel et photo confrontés à deux nouvelles captures ; écarts consignés, clôture non justifiée.
-- VIS-79C.4: manual and photo compared with two new captures; differences recorded, closure unsupported.
+Aucun autre changement. / No additional changes.
 
-- VIS-79E.1 : reconstruction vérifiée et accès bilingues aux ateliers 69–70 complétés.
-- VIS-79E.1: verified workbook rebuild and completed bilingual access to workshops 69–70.
+## 0.1.0-alpha.27
 
-- VIS-79D.3 : dix vues finales sans menu ; 14 assertions réussies, séance fermée.
-- VIS-79D.3: ten final views without menus; 14 assertions passed, session closed.
+- FR : Remplacer les faces des sièges par des coussins bleus fermés, à coins arrondis. Conserver les sangles olive.
+- EN: Replace flat seat faces with closed blue cushions and rounded corners. Retain olive straps.
+- FR : Placer les coussins derrière les occupants, avec 5 mm de dégagement dans les deux niveaux de détail.
+- EN: Place cushions behind occupants, with 5 mm clearance at both detail levels.
+- FR : Délimiter le creux supérieur du panneau gris ; conserver le contour, les fixations et la demi-lune.
+- EN: Define the upper grey-panel recess; retain the outline, fasteners and half-moon.
+- FR : Compléter l’atelier 68 avec vues FlightGear, superposition et limites. Dimensions du moulage et des coussins estimées ; acceptation visuelle ouverte.
+- EN: Complete workshop 68 with FlightGear views, overlay and limitations. Moulding and cushion dimensions are estimates; visual acceptance remains open.
+- FR : Reprendre le cadrage VIS-79D et les accès FR/EN aux ateliers 69–70. Réconcilier les cases du plan avec les preuves.
+- EN: Complete VIS-79D framing and FR/EN links to workshops 69–70. Reconcile plan checkboxes with evidence.
 
-- VIS-79D.2 : cadrage repris, 60 captures et contrôle géométrique des ailes ; modèle alpha.26 inchangé.
-- VIS-79D.2: revised framing, 60 captures and geometric wing check; alpha.26 model unchanged.
-
-- VIS-79D.1 : contrôle alpha.26, 30 captures et 14 assertions natives ; cadrage cockpit à reprendre. Modèle inchangé.
-- VIS-79D.1: alpha.26 check, 30 captures and 14 native assertions; cockpit framing needs another pass. Model unchanged.
-
-
-## Non publié / Unreleased
-
-- VIS-79C.4 : manuel et photo confrontés à deux nouvelles captures ; écarts consignés, clôture non justifiée.
-- VIS-79C.4: manual and photo compared with two new captures; differences recorded, closure unsupported.
-
-- VIS-79E.1 : reconstruction vérifiée et accès bilingues aux ateliers 69–70 complétés.
-- VIS-79E.1: verified workbook rebuild and completed bilingual access to workshops 69–70.
-
-- VIS-79D.3 : dix vues finales sans menu ; 14 assertions réussies, séance fermée.
-- VIS-79D.3: ten final views without menus; 14 assertions passed, session closed.
-
-- VIS-79D.2 : cadrage repris, 60 captures et contrôle géométrique des ailes ; modèle alpha.26 inchangé.
-- VIS-79D.2: revised framing, 60 captures and geometric wing check; alpha.26 model unchanged.
-
-Aucun changement supplémentaire à la préversion décrite ci-dessous. / No additional changes beyond the prerelease described below.
-
-Les étapes alpha.4 à alpha.11 ne possèdent pas de publication GitHub indépendante. Leur contenu est intégré à alpha.12.
-Stages alpha.4 through alpha.11 have no separate GitHub release. Their content is included in alpha.12.
-
+Les étapes alpha.4 à alpha.11 sont intégrées à alpha.12, sans publication indépendante.
+Stages alpha.4 through alpha.11 are included in alpha.12 without separate releases.
 
 ## 0.1.0-alpha.26
 

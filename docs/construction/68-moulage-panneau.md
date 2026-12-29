@@ -1,5 +1,7 @@
 # 68 — Arrondir le moulage derrière la tête
 
+**État actuel — alpha.27 :** corrections et 171 tests vérifiés. Voir le [contrôle final](#contrôle-final-alpha27--transition-du-moulage). Les essais précédents ci-dessous expliquent les corrections ; leurs défauts ne décrivent pas tous la version actuelle.
+
 [English](../en/construction/68-moulage-panneau.md) · [Sommaire](README.md)
 
 **Public :** personnes qui vérifient le cockpit. **But :** comparer le creux de tête avant et après correction.
@@ -91,3 +93,82 @@ Ces différences empêchent de clôturer VIS-79C. Aucun déplacement supplément
 
 Les trois tests du panneau réussissent. La séance FlightGear est fermée. Alpha.26 reste inchangée.
 [Rapport de capture](../images/lot97/report.json). La comparaison établit des écarts visuels, sans certifier les dimensions réelles.
+
+### Origine possible des rectangles
+
+Le groupe `sieges` contient deux quadrilatères plans de matériau 8, vert-gris.
+La recette se trouve dans le chapitre 02, section F. Chaque face mesure 540 mm en largeur.
+Sa hauteur projetée est de 350 mm et son décalage longitudinal de 130 mm. Elle n’a aucune épaisseur.
+Ces valeurs décrivent le maillage, pas des cotes constructeur.
+Les faces peuvent expliquer les rectangles visibles. Un essai natif avec ce groupe masqué reste nécessaire pour confirmer cette attribution.
+
+### Attribution confirmée dans FlightGear
+
+Dans un paquet temporaire, seul le groupe `sieges` a reçu un interrupteur de visibilité. Le maillage reste identique.
+Les deux vues utilisent la même caméra, sans occupants. Les rectangles disparaissent lorsque ce groupe est masqué.
+Le panneau moulé ne change pas. La cause est donc confirmée : les anciennes faces planes des sièges.
+
+![Anciennes faces visibles devant le panneau.](../images/lot98/seats-visible.jpg)
+![Même vue avec seulement les anciennes faces masquées.](../images/lot98/seats-hidden.jpg)
+
+[Rapport de l’essai isolé](../images/lot98/report.json). La séance est fermée. Le paquet publié reste inchangé.
+La prochaine correction doit construire les coussins bleus, pas simplement supprimer les sièges.
+
+### Candidat alpha.27 — Coussins en volume
+
+La recette remplace les faces planes par deux volumes fermés, avec coins de 25 mm et épaisseur de 40 mm estimés.
+Les repères de placement sont conservés. Aucun de ces rayons n’est une cote du manuel.
+
+![Premier candidat bleu, avant séparation du matériau de sangle.](../images/lot99/cabin-yaw-180-crew-0.jpg)
+
+Ce premier essai a révélé que le matériau était partagé avec la sangle. La recette utilise maintenant un matériau réservé aux coussins.
+La séance est fermée. Le rendu final du matériau séparé et les contacts restent à vérifier avant publication.
+
+### Validation du candidat : contacts à corriger
+
+Le nouvel essai confirme les coussins bleus et la sangle olive. La séance FlightGear est fermée.
+Le contrôle des triangles trouve 226 paires en traversée pour chaque occupant détaillé. Ce nombre ne représente pas 226 défauts distincts.
+Le contrôle porte sur une pose fixe, sans contacts coplanaires ni inclusion complète. Il suffit néanmoins à rejeter le candidat actuel.
+
+![Coussins bleus et sangle olive après séparation des matériaux.](../images/lot100/cabin-yaw-180-crew-0.jpg)
+
+[Rapport des traversées](../images/lot100/contacts.json). Comparer le placement hérité et l’épaisseur ajoutée avant de déplacer les pièces.
+Alpha.27 reste un candidat non publié.
+
+### Placement corrigé derrière le dos
+
+Le repère des anciens sièges traversait le corps. Les coussins sont maintenant placés derrière sa limite arrière.
+Un test du maillage exporté confirme 5 mm de séparation pour les deux occupants, dans les deux niveaux de détail.
+Le coussin arrière reste devant la limite du panneau. L’épaisseur est réduite à 20 mm, estimation compatible avec cet espace.
+Ce dégagement ne mesure pas le confort réel. Les cotes constructeur restent inconnues.
+
+![Vue vide après correction du placement, avec sangle olive visible.](../images/lot101/cabin-yaw-180-crew-0.jpg)
+![Vue occupée après correction du placement.](../images/lot101/cabin-yaw-180-crew-1.jpg)
+
+[Rapport des dégagements](../images/lot101/gaps.json). La reconstruction et le nouveau test passent. FlightGear est fermé.
+La validation complète du candidat alpha.27 reste à terminer avant publication.
+
+
+### Contrôle final alpha.27 — Transition du moulage
+
+Le creux supérieur possède maintenant une transition elliptique délimitée. Sa profondeur maximale reste estimée : 65,10 mm dans le maillage.
+Le manuel B22/B23 identifie les pièces, mais ne donne pas cette profondeur. DET-06 sert de référence visuelle.
+Le déplacement maximal est de 23,26 mm par rapport au candidat précédent. Le contour et les 121 autres groupes sont inchangés.
+La demi-lune, les fixations et le passage de sangle gardent leur position.
+
+![Panneau corrigé dans FlightGear, sans occupants : creux supérieur arrondi au-dessus de la demi-lune.](../images/lot103/cabin-yaw-180-crew-0.jpg)
+
+![Superposition à 50 % avant et après : contour fixe, changement du relief supérieur.](../images/lot103/overlay-fr.jpg)
+
+La superposition reprend la même caméra. Les nuages diffèrent ; elle ne constitue pas une mesure photométrique.
+La photo DET-06 reste plus contrastée. La comparaison vérifie la forme générale, sans certifier une reproduction dimensionnelle exacte.
+
+![Vue occupée après correction : le passager arrière masque une partie du moulage.](../images/lot103/cabin-yaw-180-crew-1.jpg)
+
+Le contrôle ne trouve aucune traversée franche avec le corps ou la tête arrière, dans les deux niveaux de détail.
+Il exclut les contacts coplanaires et les inclusions complètes. Les dégagements des coussins restent de 5 mm.
+Les coussins sont fermés et leurs faces pointent vers l’extérieur. Leur rayon de 25 mm et leur épaisseur de 20 mm restent estimés.
+
+[Contrôle géométrique](../images/lot103/geometry.json) · [Caméras et captures](../images/lot103/report.json).
+La séance FlightGear est fermée. La recette complète est reconstruite sans écart.
+Cette étape termine les corrections identifiées. L’acceptation visuelle du mainteneur et les cotes inconnues restent ouvertes.

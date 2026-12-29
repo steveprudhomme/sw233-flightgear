@@ -1,5 +1,7 @@
 # 68 — Round the moulding behind the head
 
+**Current state — alpha.27:** corrections and 171 tests verified. See the [final check](#final-alpha27-check--moulding-transition). Earlier trials below explain the changes; their defects do not all describe the current version.
+
 [Français](../../construction/68-moulage-panneau.md) · [Contents](README.md)
 
 **Audience:** people who inspect the cockpit. **Goal:** compare the head recess before and after correction.
@@ -91,3 +93,82 @@ These differences prevent closing VIS-79C. No manual dimension supports an addit
 
 All three panel tests pass. The FlightGear session is closed. Alpha.26 remains unchanged.
 [Capture report](../../images/lot97/report.json). The comparison identifies visual differences without certifying real dimensions.
+
+### Possible origin of the rectangles
+
+The `sieges` group contains two flat quadrilaterals using green-grey material 8.
+The recipe is in chapter 02, section F. Each face is 540 mm wide.
+Its projected height is 350 mm and its longitudinal offset is 130 mm. It has no thickness.
+These values describe the mesh, not manufacturer dimensions.
+These faces may explain the visible rectangles. A native test with this group hidden is still needed to confirm attribution.
+
+### Attribution confirmed in FlightGear
+
+In a temporary package, only the `sieges` group received a visibility switch. The mesh remains identical.
+Both views use the same camera without occupants. The rectangles disappear when this group is hidden.
+The moulded panel does not change. The cause is confirmed: the old flat seat faces.
+
+![Old faces visible in front of the panel.](../../images/lot98/seats-visible.jpg)
+![Same view with only the old faces hidden.](../../images/lot98/seats-hidden.jpg)
+
+[Isolated test report](../../images/lot98/report.json). The session is closed. The released package remains unchanged.
+The next correction must build blue cushions, not merely remove the seats.
+
+### Alpha.27 candidate — Solid cushions
+
+The recipe replaces flat faces with two closed volumes, using estimated 25 mm corners and 40 mm thickness.
+Placement references are retained. None of these radii is a manual dimension.
+
+![First blue candidate, before separating the strap material.](../../images/lot99/cabin-yaw-180-crew-0.jpg)
+
+This first test revealed a shared strap material. The recipe now uses a cushion-only material.
+The session is closed. Final separate-material rendering and contacts still need verification before release.
+
+### Candidate validation: contacts need correction
+
+The new test confirms blue cushions and an olive strap. The FlightGear session is closed.
+The triangle check finds 226 crossing pairs for each detailed occupant. This count does not mean 226 separate defects.
+The check covers one static pose, excluding coplanar contacts and full containment. It still rejects the current candidate.
+
+![Blue cushions and olive strap after material separation.](../../images/lot100/cabin-yaw-180-crew-0.jpg)
+
+[Crossing report](../../images/lot100/contacts.json). Compare inherited placement and added thickness before moving parts.
+Alpha.27 remains an unpublished candidate.
+
+### Corrected placement behind the back
+
+The old seat reference crossed the body. Cushions now sit behind its rear bound.
+An exported-mesh test confirms 5 mm separation for both occupants at both detail levels.
+The rear cushion stays ahead of the panel bound. Thickness is reduced to an estimated 20 mm to fit this space.
+This clearance does not measure real comfort. Manufacturer dimensions remain unknown.
+
+![Empty view after placement correction, with the olive strap visible.](../../images/lot101/cabin-yaw-180-crew-0.jpg)
+![Occupied view after placement correction.](../../images/lot101/cabin-yaw-180-crew-1.jpg)
+
+[Clearance report](../../images/lot101/gaps.json). Workbook reconstruction and the new test pass. FlightGear is closed.
+Full alpha.27 candidate validation remains before release.
+
+
+### Final alpha.27 check — Moulding transition
+
+The upper recess now has a bounded elliptical transition. Maximum depth remains an estimate: 65.10 mm in the mesh.
+Manual pages B22/B23 identify the parts but do not specify this depth. DET-06 is the visual reference.
+Maximum movement is 23.26 mm from the previous candidate. The outline and the other 121 groups are unchanged.
+The half-moon, fasteners and strap passage retain their position.
+
+![Corrected panel in FlightGear without occupants: rounded upper recess above the half-moon.](../../images/lot103/cabin-yaw-180-crew-0.jpg)
+
+![50% before-and-after overlay: fixed outline and changed upper relief.](../../images/lot103/overlay-en.jpg)
+
+The overlay uses the same camera. Clouds differ; this is not a photometric measurement.
+DET-06 still has stronger contrast. This comparison checks the general shape without certifying exact dimensional reproduction.
+
+![Occupied view after correction: the rear occupant hides part of the moulding.](../../images/lot103/cabin-yaw-180-crew-1.jpg)
+
+The check finds no proper crossings with the rear body or head at either detail level.
+It excludes coplanar contacts and complete containment. Cushion clearances remain 5 mm.
+Cushions are closed and their faces point outwards. Their 25 mm radius and 20 mm thickness remain estimates.
+
+[Geometry check](../../images/lot103/geometry.json) · [Cameras and captures](../../images/lot103/report.json).
+The FlightGear session is closed. The complete workbook rebuild has no differences.
+This stage completes the identified corrections. Maintainer visual acceptance and unknown dimensions remain open.

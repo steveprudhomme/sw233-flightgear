@@ -1,0 +1,21 @@
+{
+  "method": "Longitudinal bounding separation: complete body vs cushion front plane",
+  "rows": [
+    {
+      "part": "front-body-fine",
+      "gap_m": 0.004999999999999893
+    },
+    {
+      "part": "front-body-coarse",
+      "gap_m": 0.004999999999999893
+    },
+    {
+      "part": "rear-body-fine",
+      "gap_m": 0.0050000000000003375
+    },
+    {
+      "part": "rear-body-coarse",
+      "gap_m": 0.0050000000000003375
+    }
+  ]
+}
