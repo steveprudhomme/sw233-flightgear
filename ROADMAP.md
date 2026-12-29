@@ -1574,3 +1574,9 @@ VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occu
 - [ ] Vérifier les volumes fermés, les normales et les dégagements des coussins ; exécuter les contrôles du dépôt. / Check closed volumes, normals and cushion clearances; run repository checks.
 - [ ] Comparer les captures natives au manuel et à DET-06 ; consigner les écarts restants sans inventer de cotes. / Compare native captures with the manual and DET-06; record remaining differences without invented dimensions.
 - [ ] Réconcilier le ROADMAP et le CHANGELOG, documenter FR/EN, puis publier alpha.27 après les contrôles GitHub. / Reconcile ROADMAP and CHANGELOG, document in FR/EN, then publish alpha.27 after GitHub checks.
+
+### VIS-79C.9 — Délimiter le creux supérieur / Define the upper recess
+
+- [ ] Remplacer la transition diffuse par un raccord elliptique fini, sans augmenter la profondeur estimée ni déplacer le contour. / Replace the diffuse transition with a finite elliptical blend without increasing estimated depth or moving the outline.
+- [ ] Synchroniser la recette ; contrôler normales, symétrie, bords et occupants. / Synchronize the recipe; check normals, symmetry, edges and occupants.
+- [ ] Comparer avant/après dans FlightGear, conserver les preuves FR/EN et fermer la séance. / Compare before/after in FlightGear, retain FR/EN evidence and close the session.
