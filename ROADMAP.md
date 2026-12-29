@@ -1546,3 +1546,9 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [x] Consigner les dimensions exportées et la limite du diagnostic avant de modifier le modèle. / Record exported dimensions and diagnostic limits before changing the model.
 
 - [ ] VIS-79C.5b : masquer uniquement `sieges` dans un paquet temporaire et comparer la vue vide avant de reconstruire les coussins. / Hide only `sieges` in a temporary package and compare the empty view before rebuilding cushions.
+
+#### VIS-79C.5b — Essai isolé / Isolated test
+
+- [ ] Copier alpha.26 dans un paquet temporaire ; ajouter un sélecteur au seul groupe `sieges`. / Copy alpha.26 into a temporary package; add a selector only to `sieges`.
+- [ ] Comparer visible/masqué sans occupants avec caméra fixe ; conserver les captures et fermer FlightGear. / Compare visible/hidden without occupants at a fixed camera; retain images and close FlightGear.
+- [ ] Vérifier le maillage inchangé et consigner le résultat FR/EN. / Verify the unchanged mesh and record FR/EN findings.
