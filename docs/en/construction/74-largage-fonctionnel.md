@@ -178,3 +178,5 @@ It detects no proper crossing with seats or occupants at either detail level.
 This sampled check does not prove the absence of tangency or containment between positions.
 
 [Verified package](../../images/lot113/package-verification.json) · [GitHub assets](../../images/lot113/github-assets.json)
+
+Next: [check the native cable on the ground](75-cable-natif.md).
