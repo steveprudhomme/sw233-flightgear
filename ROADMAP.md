@@ -1588,3 +1588,11 @@ Validation alpha.27 : 171 tests réussis, reconstruction sans écart, sources et
 
 Publication alpha.27 : PR #30 fusionnée après quatre contrôles réussis. Paquet construit depuis `1b1da0b`, archive et quatre empreintes GitHub vérifiées. Comparaison au candidat natif identique, hors aperçu ajouté et fins de ligne XML/Nasal. VIS-79C reste ouvert pour acceptation visuelle et dimensions non cotées.
 Alpha.27 release: PR #30 merged after four successful checks. Package built from `1b1da0b`, archive and four GitHub digests verified. Native candidate matches except added preview and XML/Nasal line endings. VIS-79C remains open for visual acceptance and undimensioned details.
+
+### VIS-80 — Rendre les harnais portés visibles / Make worn harnesses visible
+
+- [ ] Relire les photos DET-01/02/06 et les mentions du manuel ; distinguer dimensions connues et estimations. / Reread DET-01/02/06 photographs and manual references; distinguish known dimensions from estimates.
+- [ ] Mesurer les traversées des sangles avec les vêtements dans les deux niveaux de détail ; identifier la cause. / Measure strap crossings with clothing at both detail levels; identify the cause.
+- [ ] Corriger le cheminement visible, la largeur et les réglages sans inventer les ancrages cachés. Synchroniser la recette. / Correct visible routing, width and adjusters without inventing hidden anchors. Synchronize the recipe.
+- [ ] Vérifier les contacts et les vues natives avant/arrière ; conserver les images, fermer FlightGear et documenter FR/EN. / Check contacts and native front/rear views; retain images, close FlightGear and document in FR/EN.
+- [ ] Publier la prochaine préversion après les contrôles ; garder le harnais au repos et les ancrages non documentés ouverts. / Publish the next prerelease after checks; keep resting harnesses and undocumented anchors open.
