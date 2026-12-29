@@ -1559,7 +1559,7 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 
 - [x] Remplacer les deux faces planes par des volumes bleus fermés à coins arrondis ; conserver les repères de placement. / Replace two flat faces with closed blue volumes and rounded corners; retain placement references.
 - [x] Signaler épaisseur et rayons estimés ; vérifier normales, reconstruction et occupants dans FlightGear. / Label estimated thickness and radii; check normals, reconstruction and occupants in FlightGear.
-- [ ] Documenter FR/EN et publier une nouvelle préversion seulement après validation du candidat. / Document FR/EN and publish a new prerelease only after candidate validation.
+- [x] Documenter FR/EN et publier une nouvelle préversion seulement après validation du candidat. / Document FR/EN and publish a new prerelease only after candidate validation.
 
 Essai initial VIS-79C.6, résolu par VIS-79C.7 : matériau confirmé ; 226 paires de triangles en traversée par occupant détaillé. Corriger les contacts avant publication. / Initial VIS-79C.6 trial, resolved by VIS-79C.7: material confirmed; 226 crossing triangle pairs per detailed occupant. Correct contacts before release.
 
@@ -1573,7 +1573,7 @@ Essai initial VIS-79C.6, résolu par VIS-79C.7 : matériau confirmé ; 226 paire
 
 - [x] Vérifier les volumes fermés, les normales et les dégagements des coussins ; exécuter les contrôles du dépôt. / Check closed volumes, normals and cushion clearances; run repository checks.
 - [x] Comparer les captures natives au manuel et à DET-06 ; consigner les écarts restants sans inventer de cotes. / Compare native captures with the manual and DET-06; record remaining differences without invented dimensions.
-- [ ] Réconcilier le ROADMAP et le CHANGELOG, documenter FR/EN, puis publier alpha.27 après les contrôles GitHub. / Reconcile ROADMAP and CHANGELOG, document in FR/EN, then publish alpha.27 after GitHub checks.
+- [x] Réconcilier le ROADMAP et le CHANGELOG, documenter FR/EN, puis publier alpha.27 après les contrôles GitHub. / Reconcile ROADMAP and CHANGELOG, document in FR/EN, then publish alpha.27 after GitHub checks.
 
 ### VIS-79C.9 — Délimiter le creux supérieur / Define the upper recess
 
@@ -1585,3 +1585,6 @@ VIS-79C.9 : transition elliptique corrigée, contour conservé, 121 autres group
 VIS-79C.9: corrected elliptical transition, retained outline, 121 other groups unchanged. No proper crossings with the rear body or head. Two native views, session closed. Estimated depth and visual acceptance remain open.
 
 Validation alpha.27 : 171 tests réussis, reconstruction sans écart, sources et 53 paires FR/EN vérifiées. / Alpha.27 validation: 171 tests passed, workbook rebuilt without differences, sources and 53 FR/EN pairs checked.
+
+Publication alpha.27 : PR #30 fusionnée après quatre contrôles réussis. Paquet construit depuis `1b1da0b`, archive et quatre empreintes GitHub vérifiées. Comparaison au candidat natif identique, hors aperçu ajouté et fins de ligne XML/Nasal. VIS-79C reste ouvert pour acceptation visuelle et dimensions non cotées.
+Alpha.27 release: PR #30 merged after four successful checks. Package built from `1b1da0b`, archive and four GitHub digests verified. Native candidate matches except added preview and XML/Nasal line endings. VIS-79C remains open for visual acceptance and undimensioned details.
