@@ -1588,3 +1588,10 @@ Validation alpha.27 : 171 tests réussis, reconstruction sans écart, sources et
 
 Publication alpha.27 : PR #30 fusionnée après quatre contrôles réussis. Paquet construit depuis `1b1da0b`, archive et quatre empreintes GitHub vérifiées. Comparaison au candidat natif identique, hors aperçu ajouté et fins de ligne XML/Nasal. VIS-79C reste ouvert pour acceptation visuelle et dimensions non cotées.
 Alpha.27 release: PR #30 merged after four successful checks. Package built from `1b1da0b`, archive and four GitHub digests verified. Native candidate matches except added preview and XML/Nasal line endings. VIS-79C remains open for visual acceptance and undimensioned details.
+
+### VIS-79C.10 — Revue finale du moulage / Final moulding review
+
+- [ ] Relire B22/B23 et les photos DET-02/06 ; séparer les cotes constructeur des estimations. / Reread B22/B23 and DET-02/06 photographs; separate manufacturer dimensions from estimates.
+- [ ] Reprendre les vues vide et occupée du paquet alpha.27 dans FlightGear ; vérifier les contacts et fermer la séance. / Retake empty and occupied views of the alpha.27 package in FlightGear; check contacts and close the session.
+- [ ] Fournir une comparaison illustrée FR/EN et une conclusion par élément ; corriger uniquement les écarts établis. / Provide an illustrated FR/EN comparison and a conclusion for each item; correct only established differences.
+- [ ] Réconcilier les cases du plan et le CHANGELOG ; publier les preuves sur GitHub. Garder les mesures inconnues et l’acceptation du mainteneur explicites. / Reconcile plan checkboxes and CHANGELOG; publish evidence on GitHub. Keep unknown measurements and maintainer acceptance explicit.
