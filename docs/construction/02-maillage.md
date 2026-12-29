@@ -409,6 +409,43 @@ loft("boule-largage", red, [
     (.92, .033, -.032, .033), (.94, .033, -.032, .033),
     (.954, .023, -.032, .023), (.961, .008, -.032, .008),
 ])
+
+# FR : Manuel de vol 4.16 : en haut à gauche du dossier avant.
+# EN: Flight manual 4.16: top left of front seat back.
+# FR : Stations, diamètre de 66 mm et support sont estimés, sans cote constructeur.
+# EN: Stations, 66 mm diameter and support are estimates, not manufacturer dimensions.
+def rear_release_solid(name, material, rings):
+    faces = [list(reversed(rings[0])), rings[-1]]
+    for a, b in zip(rings, rings[1:]):
+        for i in range(len(a)):
+            j = (i + 1) % len(a)
+            faces.append([a[i], a[j], b[j], b[i]])
+    center = np.mean([v for ring in rings for v in ring], axis=0)
+    for face in faces:
+        normal = np.cross(np.array(face[1])-face[0], np.array(face[2])-face[0])
+        if np.dot(normal, np.mean(face, axis=0)-center) < 0:
+            face = list(reversed(face))
+        poly(name, material, *face)
+
+
+def rear_release_ring(x, radius):
+    return [(x, -.305 + radius*cos(i*pi/12), .150 + radius*sin(i*pi/12))
+            for i in range(24)]
+
+
+rear_release_solid("boule-largage-arriere", red,
+    [rear_release_ring(1.775 + .033*sin(radians(a)), .033*cos(radians(a)))
+     for a in range(-80, 81, 10)])
+rear_release_solid("tube-largage-arriere", 3,
+    [rear_release_ring(x, .007) for x in (1.680, 1.748)])
+rear_release_solid("guide-largage-arriere", 2,
+    [rear_release_ring(x, .012) for x in (1.696, 1.708)])
+# FR : Patte simplifiée vers le bord du dossier ; fixation exacte non relevée.
+# EN: Simplified tab to the backrest edge; exact attachment has not been surveyed.
+rear_release_solid("support-largage-arriere", 2,
+    [[(x,y,z) for y,z in ((-.311,.095),(-.255,.095),(-.255,.145),(-.311,.145))]
+     for x in (1.7001,1.7081)])
+
 ```
 
 ## I bis bis · Construis un aérateur fixe en relief

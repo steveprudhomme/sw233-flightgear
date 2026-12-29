@@ -67,3 +67,28 @@ Cette recherche confirme le montage arrière, mais ne permet pas d’identifier 
 L’identification documentaire avance ; la construction arrière, sa course et son interaction restent ouvertes.
 La version reste **0.1.0-alpha.30**, sans modification géométrique.
 Les pages originales du manuel et les photos restent locales ; elles ne sont pas redistribuées avec ce bilan.
+
+## Construire la poignée arrière — alpha.31
+
+Le moulage a été accepté visuellement par le mainteneur. Le plan de construction a été commité sous `2550850`.
+La nouvelle commande comporte quatre volumes : bouton, tube, guide et support.
+Son centre est placé à x = 1,775 m, y = −0,305 m et z = 0,150 m dans le repère de construction.
+L’axe x va vers la queue, y vers la droite et z vers le haut.
+Le diamètre estimé de 66 mm reprend celui du bouton avant : D45 donne la même référence R-16 aux deux postes.
+Cette identité de référence justifie une taille commune, mais ne confirme pas la valeur de 66 mm.
+Le tube a un diamètre estimé de 14 mm. Le guide simplifié mesure 24 mm de diamètre extérieur.
+Le support reste simplifié ; sa visserie, le câble caché et la course ne sont pas reproduits.
+Les pièces restent statiques. Aucune action de remorquage n’est ajoutée.
+
+![Poignée arrière bordeaux en haut à gauche du dossier avant, dans FlightGear.](../images/lot112/release-rear.jpg)
+
+La vue est prise depuis le poste arrière vide, en regardant vers le nez.
+Les quatre volumes sont fermés et leurs faces ne sont pas nulles.
+Le contrôle ne détecte aucune traversée franche avec les coussins ou les occupants aux deux niveaux de détail.
+Il exclut les tangences et ne prouve pas l’absence de toute inclusion cachée. Les assemblages entre les quatre nouvelles pièces sont intentionnels.
+Les autres groupes de la cellule sont inchangés. FlightGear est fermé après la capture.
+
+[Relevé géométrique](../images/lot112/geometry.json) · [Caméra native](../images/lot112/report.json)
+
+La recette complète se trouve dans [le maillage](02-maillage.md).
+Les mesures réelles, la vérification sur un gros plan identifiable et l’interaction restent à compléter.

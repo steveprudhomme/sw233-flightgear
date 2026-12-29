@@ -68,3 +68,28 @@ Documentary identification has advanced; rear construction, travel and interacti
 Version **0.1.0-alpha.30** is retained, with no geometry change.
 Original manual pages and photographs stay local; they are not redistributed with this report.
 
+
+## Build the rear handle — alpha.31
+
+The maintainer visually accepted the moulding. The construction plan was committed as `2550850`.
+The new control contains four volumes: knob, tube, guide and support.
+Its centre is at x = 1.775 m, y = −0.305 m and z = 0.150 m in construction coordinates.
+The x axis points aft, y right and z up.
+The estimated 66 mm diameter matches the front knob: D45 gives the same R-16 reference for both controls.
+That shared reference supports a common size but does not confirm the 66 mm value.
+The tube has an estimated 14 mm diameter. The simplified guide has a 24 mm outside diameter.
+The support remains simplified; its fasteners, hidden cable and travel are not reproduced.
+The parts remain static. No towing action is added.
+
+![Burgundy rear handle at the top left of the front seat back in FlightGear.](../../images/lot112/release-rear.jpg)
+
+The view faces the nose from the empty rear cockpit.
+All four volumes are closed and have nonzero faces.
+The check detects no proper crossings with cushions or occupants at either detail level.
+It excludes tangencies and does not prove the absence of all hidden containment. Joins between the four new parts are intentional.
+Other airframe groups are unchanged. FlightGear is closed after capture.
+
+[Geometry survey](../../images/lot112/geometry.json) · [Native camera](../../images/lot112/report.json)
+
+The full recipe is in [the French mesh lesson](../../construction/02-maillage.md).
+Actual measurements, comparison with an identifiable close-up and interaction remain to be completed.

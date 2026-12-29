@@ -1,0 +1,27 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "release-rear.jpg",
+      "yaw": 180,
+      "heading": 0,
+      "pitch": -10,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.3,
+        "z-offset-m": 2.2,
+        "heading-offset-deg": 0,
+        "pitch-offset-deg": -10,
+        "field-of-view": 85
+      },
+      "sha256": "4199b87a3df857034a376859f12d098c7f1c0732f9bb20e82cf31f44e41fdc42"
+    }
+  ]
+}
