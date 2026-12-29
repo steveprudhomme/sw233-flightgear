@@ -1708,10 +1708,12 @@ Publication : PR #38 fusionnée (`2fbfaf3`), quatre contrôles GitHub réussis. 
 - [x] Comparer le crochet visible, le point de force JSBSim et l’origine du câble natif dans leurs repères respectifs. / Compare the visible hitch, JSBSim force point and native cable origin in their coordinate frames.
 - [ ] Corriger tout décalage reproduit ; conserver le petit tube de manutention comme pièce distincte. / Correct any reproduced offset; retain the handling tube as a separate part.
 - [x] Vérifier l’accrochage et le largage dans FlightGear avec vues rapprochées et relevés avant/après ; fermer la séance. / Check attachment and release in FlightGear with close views and before/after measurements; close the session.
-- [ ] Documenter FR/EN avec images, tester les recettes et publier les changements sur GitHub avec SemVer si nécessaire. / Document FR/EN with images, test recipes and publish changes to GitHub with SemVer when needed.
+- [x] Documenter FR/EN avec images, tester les recettes et publier les changements sur GitHub avec SemVer si nécessaire. / Document FR/EN with images, test recipes and publish changes to GitHub with SemVer when needed.
 
 Périmètre : alignement du crochet principal ; le crochet CG optionnel et les performances de lancement restent hors validation. / Scope: main hitch alignment; optional CG hitch and launch performance remain unvalidated.
 
 Diagnostic : vide vertical de 211 mm sous la coque, crochet extérieur absent. Conversion native correcte pour le treuil. Correction géométrique non réalisée : D44–D48 ne cotent pas le raccord ; identifier la variante et construire le crochet avant de recaler le câble. EXT-47e reste ouvert. / Diagnosis: 211 mm vertical gap below the shell, external hook absent. Native winch conversion correct. Geometry correction not performed: D44–D48 do not dimension the attachment; identify the variant and build the hook before relocating the cable. EXT-47e remains open.
 
 [Bilan FR](docs/construction/76-alignement-cable.md) / [EN](docs/en/construction/76-alignement-cable.md). Plan : `bc90dd7`. Alpha.32 inchangée. / Alpha.32 unchanged.
+
+Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre contrôles GitHub réussis. 59 paires FR/EN vérifiées ; FlightGear fermé. La case de correction reste volontairement ouverte. / Diagnostic published: PR #39 merged (`79bba37`), 178 tests and four GitHub checks passed. 59 FR/EN pairs checked; FlightGear closed. The correction checkbox intentionally remains open.
