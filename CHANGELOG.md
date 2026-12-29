@@ -2,6 +2,9 @@
 
 ## Non publié / Unreleased
 
+- FR : Identifier les deux commandes de largage dans D44–D48 ; ajouter le relevé du modèle et l’atelier 73 FR/EN illustré. Commande arrière encore à construire.
+- EN: Identify both release controls in D44–D48; add the model survey and illustrated FR/EN workshop 73. Rear control remains to be built.
+
 - FR : Recontrôler VIS-79C sur alpha.30 avec B22/B23, DET-06 et deux vues FlightGear. Compléter l’atelier 71 ; acceptation et cotes inconnues restent ouvertes.
 - EN: Recheck VIS-79C on alpha.30 using B22/B23, DET-06 and two FlightGear views. Extend workshop 71; acceptance and unknown dimensions remain open.
 

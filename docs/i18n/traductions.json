@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "c0b389e3b1cb7b1345b177af5bdf3ae9ddcdc7d39afe122c3989740289aaceb6"
+      "source_sha256": "6cc521a1507c26e56337db6e928ec5546907ba8786d19c58010382f086f4b2de"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -275,6 +275,11 @@
       "source": "docs/construction/72-harnais-portes.md",
       "translation": "docs/en/construction/72-harnais-portes.md",
       "source_sha256": "1f8aa7e0f3f6173720ba2f463e9878e7aae5995a30f29956f2cb9360d3179c3b"
+    },
+    {
+      "source": "docs/construction/73-commandes-largage.md",
+      "translation": "docs/en/construction/73-commandes-largage.md",
+      "source_sha256": "52e6d9d533f23fd5d01dcc235a9cf51e192408c4331c683a236546b7328f0d82"
     }
   ]
 }
