@@ -91,3 +91,11 @@ These differences prevent closing VIS-79C. No manual dimension supports an addit
 
 All three panel tests pass. The FlightGear session is closed. Alpha.26 remains unchanged.
 [Capture report](../../images/lot97/report.json). The comparison identifies visual differences without certifying real dimensions.
+
+### Possible origin of the rectangles
+
+The `sieges` group contains two flat quadrilaterals using green-grey material 8.
+The recipe is in chapter 02, section F. Each face is 540 mm wide.
+Its projected height is 350 mm and its longitudinal offset is 130 mm. It has no thickness.
+These values describe the mesh, not manufacturer dimensions.
+These faces may explain the visible rectangles. A native test with this group hidden is still needed to confirm attribution.

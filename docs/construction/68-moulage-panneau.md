@@ -91,3 +91,11 @@ Ces différences empêchent de clôturer VIS-79C. Aucun déplacement supplément
 
 Les trois tests du panneau réussissent. La séance FlightGear est fermée. Alpha.26 reste inchangée.
 [Rapport de capture](../images/lot97/report.json). La comparaison établit des écarts visuels, sans certifier les dimensions réelles.
+
+### Origine possible des rectangles
+
+Le groupe `sieges` contient deux quadrilatères plans de matériau 8, vert-gris.
+La recette se trouve dans le chapitre 02, section F. Chaque face mesure 540 mm en largeur.
+Sa hauteur projetée est de 350 mm et son décalage longitudinal de 130 mm. Elle n’a aucune épaisseur.
+Ces valeurs décrivent le maillage, pas des cotes constructeur.
+Les faces peuvent expliquer les rectangles visibles. Un essai natif avec ce groupe masqué reste nécessaire pour confirmer cette attribution.

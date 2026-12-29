@@ -1542,5 +1542,7 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 
 ### VIS-79C.5a — Identifier le volume en vue vide / Identify the empty-view volume
 
-- [ ] Extraire les faces des sièges et leur matériau ; retrouver la recette qui les produit. / Extract seat faces and material; locate their generating recipe.
-- [ ] Consigner les dimensions exportées et la limite du diagnostic avant de modifier le modèle. / Record exported dimensions and diagnostic limits before changing the model.
+- [x] Extraire les faces des sièges et leur matériau ; retrouver la recette qui les produit. / Extract seat faces and material; locate their generating recipe.
+- [x] Consigner les dimensions exportées et la limite du diagnostic avant de modifier le modèle. / Record exported dimensions and diagnostic limits before changing the model.
+
+- [ ] VIS-79C.5b : masquer uniquement `sieges` dans un paquet temporaire et comparer la vue vide avant de reconstruire les coussins. / Hide only `sieges` in a temporary package and compare the empty view before rebuilding cushions.
