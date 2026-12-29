@@ -1605,7 +1605,7 @@ Alpha.27 release: PR #30 merged after four successful checks. Package built from
 
 ### VIS-79C.12 — Limites restantes / Remaining limits
 
-- [ ] Obtenir l’acceptation visuelle du mainteneur sur les vues de l’atelier 71. / Obtain maintainer visual acceptance of workshop 71 views.
+- [x] Obtenir l’acceptation visuelle du mainteneur sur les vues de l’atelier 71. / Obtain maintainer visual acceptance of workshop 71 views.
 - [ ] Confirmer largeur et profondeur par un relevé coté fiable avant toute déclaration dimensionnelle. / Confirm width and depth with reliable measurements before any dimensional claim.
 
 VIS-79C : corrections des écarts établis terminées ; acceptation et cotes inconnues suivies séparément ci-dessus. / Established geometry differences corrected; acceptance and unknown dimensions tracked separately above.
@@ -1667,3 +1667,5 @@ VIS-81 : D44–D48 identifiés, deux boutons R-16 confirmés. Montage arrière a
 - [ ] Comparer dans FlightGear, fermer la séance, documenter FR/EN et publier alpha.31 après les contrôles ; interaction de remorquage séparée. / Compare in FlightGear, close the session, document FR/EN and publish alpha.31 after checks; towing interaction stays separate.
 
 Le manuel de vol établit maintenant le côté gauche et le dossier avant. Les cotes exactes et la course restent inconnues. / The flight manual now establishes the left side and front backrest. Exact dimensions and travel remain unknown.
+
+Validation du mainteneur reçue : moulage VIS-79C accepté visuellement. Les cotes inconnues restent ouvertes. Exécuter maintenant VIS-81.1 selon le plan ci-dessus. / Maintainer validation received: VIS-79C moulding visually accepted. Unknown dimensions remain open. Execute VIS-81.1 using the plan above.
