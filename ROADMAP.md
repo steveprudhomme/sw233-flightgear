@@ -1562,3 +1562,9 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [ ] Documenter FR/EN et publier une nouvelle préversion seulement après validation du candidat. / Document FR/EN and publish a new prerelease only after candidate validation.
 
 VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occupant détaillé. Corriger les contacts avant publication. / Material confirmed; 226 crossing triangle pairs per detailed occupant. Correct contacts before release.
+
+### VIS-79C.7 — Dégager les coussins / Clear cushion contacts
+
+- [ ] Comparer les limites des occupants, du panneau et des coussins ; distinguer repères d’occupant et surface d’appui. / Compare occupant, panel and cushion bounds; distinguish occupant references from support surfaces.
+- [ ] Placer les volumes derrière le dos et devant le panneau, puis vérifier les deux niveaux de détail. / Place volumes behind the back and ahead of the panel, then check both detail levels.
+- [ ] Refaire les vues natives et la reconstruction ; documenter les dimensions estimées FR/EN. / Repeat native views and workbook rebuild; document estimated dimensions in FR/EN.
