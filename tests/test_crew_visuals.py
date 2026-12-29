@@ -229,10 +229,13 @@ class CrewVisualTests(unittest.TestCase):
             for z in (0.179, 0.1915, 0.204):
                 inner = []
                 for strap in straps:
-                    corners = strap[2]
-                    for a, b in zip(corners, corners[1:] + corners[:1]):
-                        if min(a[2], b[2]) <= z <= max(a[2], b[2]) and a[2] != b[2]:
-                            inner.append(a[1] + (b[1] - a[1]) * (z - a[2]) / (b[2] - a[2]))
+                    # FR : Couper les vraies arêtes, pas l’ordre du tableau de sommets.
+                    # EN: Intersect actual edges, not vertex-array order.
+                    for face in strap[3]:
+                        for i, j in zip(face, face[1:] + face[:1]):
+                            a, b = strap[2][i], strap[2][j]
+                            if min(a[2], b[2]) <= z <= max(a[2], b[2]) and a[2] != b[2]:
+                                inner.append(a[1] + (b[1] - a[1]) * (z - a[2]) / (b[2] - a[2]))
                 self.assertTrue(inner)
                 self.assertGreater(min(inner) - max(p[1] for p in points), 0.01)
 

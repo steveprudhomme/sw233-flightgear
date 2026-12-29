@@ -1,5 +1,7 @@
 # 72 — Make worn harnesses visible
 
+**Current state:** alpha.30 adds the thickness described at the end of this page. The first section presents the alpha.29 correction.
+
 [Français](../../construction/72-harnais-portes.md) · [Contents](README.md)
 
 **Audience:** cockpit reviewers. **Goal:** see straps and adjusters on both occupants.
@@ -71,3 +73,35 @@ This stage corrects visibility; it does not certify a complete reproduction of t
 
 Clearances are calculated on parts before detail-level grouping, not from real measurements.
 Validation: 172 tests passed, identical workbook reconstruction and 55 FR/EN pairs checked.
+
+
+## Alpha.30 — Add strap thickness
+
+Shoulder and lap straps are now closed volumes.
+Each strap has two faces and side walls, which are the small surfaces along its edges.
+Joints share vertices. No internal wall is added between segments.
+
+Added thickness is 1 mm along the model’s longitudinal axis. It is not constant perpendicular to the curved surface.
+This is a model estimate, not a dimension from manual K1–K3 or the photographs.
+The clothing-side face stays in place. The added volume extends outwards.
+
+![Solid front straps with retained open adjusters.](../../images/lot109/harness-front.jpg)
+
+Compare with the [alpha.29 view](../../images/lot108/after-harness-front.jpg), taken with the same camera.
+Thickness is barely visible at this distance; the capture does not measure it.
+
+![Solid rear straps with retained routing and clothing.](../../images/lot109/harness-rear.jpg)
+
+The exported-file test confirms eight closed straps at each detail level.
+Each edge belongs to two opposing faces. Triangles have nonzero area and volumes point outwards.
+Clothing-side points are retained within construction rounding.
+The other 266 detailed parts and 56 simplified parts are unchanged.
+
+Total crew triangles increase from 53,624 to 54,640 at high detail, and from 5,388 to 5,828 at low detail.
+No frame-rate improvement is claimed. Static checks detect no crossings with the torso or pelvis.
+Sampled clearances remain 1.33 mm and 7.04 mm. The earlier check limitations still apply.
+
+[Alpha.30 geometry report](../../images/lot109/geometry.json) · [Alpha.30 cameras](../../images/lot109/report.json)
+
+The complete workbook rebuild has no differences. The FlightGear session is closed.
+Hidden returns, exact anchors and resting harnesses remain open in VIS-80.2.
