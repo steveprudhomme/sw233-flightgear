@@ -25,6 +25,16 @@ Hook variants depend on the serial number. Confirm the represented aircraft numb
 These pages do not dimension the knob diameter, travel or exact rear support position.
 The small side view does not establish which cockpit side carries the mounting.
 
+## Where the rear control belongs
+
+The supplied flight manual adds this information: section **4.16**, printed page 22, PDF page 12.
+The original page was checked: its extracted text incorrectly identified section 4.15.
+It locates the front control at the centre bottom of the instrument panel.
+It locates the rear control **at the top left of the front seat back**, viewed by a person facing the nose.
+This reference establishes the side and backrest. It gives no exact station or diameter.
+The source file is `FAA_Approved_Flight_Manual_SGS_233__DA1493E06B1D6.pdf`, revised 15 February 2022.
+Its digest is stored in the [inventory](../../references/inventaire.md).
+
 ## What alpha.30 contains
 
 ![Front FlightGear view: a burgundy knob below the compass, in front of the instrument panel.](../../images/lot111/release-front.jpg)
@@ -46,8 +56,8 @@ Both captures come from FlightGear; the session is closed.
 
 ## Build the next stage from identified references
 
-1. Find an identifiable close-up of the rear control and its support.
-2. Compare its location with items 16 to 18 on D44.
+1. Place the control at the top left of the front seat back, following the flight manual.
+2. Build its support using items 16 to 18 on D44; then check an identifiable close-up.
 3. Separate confirmed dimensions from estimates.
 4. Build the knob, tube and guide as separate parts.
 5. Check access and clearances from the rear cockpit in FlightGear.

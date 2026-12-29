@@ -46,5 +46,13 @@
   },
   "native_session_closed": true,
   "rear_release_geometry": "not present as a distinct identified group",
-  "dimension_limits": "Knob diameter, rear mounting station, side and travel are not dimensioned on reviewed pages."
+  "dimension_limits": "Knob diameter, exact rear mounting station and travel are not dimensioned on reviewed pages. Flight manual establishes top left of front seat back.",
+  "flight_manual": {
+    "pdf_page": 12,
+    "printed_page": 22,
+    "section": "4.16",
+    "rear_location": "top left of front seat back",
+    "front_location": "centre bottom of instrument panel",
+    "original_page_visually_checked": true
+  }
 }

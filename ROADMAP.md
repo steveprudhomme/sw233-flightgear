@@ -1657,3 +1657,13 @@ Publication alpha.30 : PR #33 fusionnée après quatre contrôles GitHub réussi
 - [x] Ajouter les preuves FR/EN à l’atelier 71 et au CHANGELOG ; publier sur GitHub sans cocher les mesures inconnues. / Add FR/EN evidence to workshop 71 and CHANGELOG; publish on GitHub without marking unknown dimensions complete.
 
 VIS-81 : D44–D48 identifiés, deux boutons R-16 confirmés. Montage arrière absent du modèle ; emplacement exact et course restent ouverts. [Bilan FR](docs/construction/73-commandes-largage.md) / [EN](docs/en/construction/73-commandes-largage.md). Deux vues natives, séance fermée. / D44–D48 identified, two R-16 knobs confirmed. Rear installation absent from the model; exact location and travel remain open. Two native views, session closed.
+
+
+### VIS-81.1 — Construire la commande arrière identifiée / Build the identified rear control
+
+- [ ] Placer une poignée distincte en haut à gauche du dossier avant, selon le manuel de vol 4.16 (PDF 12, papier 22). / Place a separate handle at the top left of the front seat back, following flight manual 4.16 (PDF 12, printed 22).
+- [ ] Représenter bouton, tube et guide selon D44/D45 ; déclarer diamètre, station précise et saillie comme estimations. / Represent knob, tube and fairlead using D44/D45; label diameter, exact station and projection as estimates.
+- [ ] Vérifier les volumes, les contacts avec dossier et occupants aux deux niveaux de détail, et synchroniser la recette. / Check volumes and clearances against backrest and occupants at both detail levels, and synchronize the recipe.
+- [ ] Comparer dans FlightGear, fermer la séance, documenter FR/EN et publier alpha.31 après les contrôles ; interaction de remorquage séparée. / Compare in FlightGear, close the session, document FR/EN and publish alpha.31 after checks; towing interaction stays separate.
+
+Le manuel de vol établit maintenant le côté gauche et le dossier avant. Les cotes exactes et la course restent inconnues. / The flight manual now establishes the left side and front backrest. Exact dimensions and travel remain unknown.

@@ -25,6 +25,16 @@ Les variantes de crochet dépendent du numéro de série. Le numéro de l’appa
 Ces pages ne cotent pas le diamètre du bouton, sa course ou la position exacte du support arrière.
 La petite vue de côté ne suffit pas à déterminer le côté de montage dans le cockpit.
 
+## Où placer la commande arrière
+
+Le manuel de vol fourni complète cette information : section **4.16**, page imprimée 22, page PDF 12.
+La page originale a été vérifiée : son texte extrait indiquait à tort 4.15.
+Elle situe la commande avant au centre, en bas du tableau.
+Elle situe la commande arrière **en haut à gauche du dossier avant**, du point de vue d’une personne regardant vers le nez.
+Cette référence détermine le côté et le dossier concernés. Elle ne fournit ni station exacte ni diamètre.
+Le fichier source est `FAA_Approved_Flight_Manual_SGS_233__DA1493E06B1D6.pdf`, révision du 15 février 2022.
+Son empreinte est conservée dans l’[inventaire](../references/inventaire.md).
+
 ## Ce qui existe dans alpha.30
 
 ![Vue avant dans FlightGear : une boule bordeaux sous le compas, devant le tableau.](../images/lot111/release-front.jpg)
@@ -46,8 +56,8 @@ Les deux captures proviennent de FlightGear ; la séance est fermée.
 
 ## Construire la suite avec les bonnes références
 
-1. Rechercher un gros plan identifiable de la commande arrière et de son support.
-2. Recouper son emplacement avec les repères 16 à 18 de D44.
+1. Placer la commande en haut à gauche du dossier avant, selon le manuel de vol.
+2. Construire son support selon les repères 16 à 18 de D44 ; vérifier ensuite avec un gros plan identifiable.
 3. Séparer les dimensions confirmées des dimensions estimées.
 4. Construire le bouton, son tube et son guide comme pièces distinctes.
 5. Vérifier leur accès et leurs contacts depuis le poste arrière dans FlightGear.
