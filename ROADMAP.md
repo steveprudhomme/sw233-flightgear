@@ -1595,3 +1595,10 @@ Alpha.27 release: PR #30 merged after four successful checks. Package built from
 - [ ] Reprendre les vues vide et occupée du paquet alpha.27 dans FlightGear ; vérifier les contacts et fermer la séance. / Retake empty and occupied views of the alpha.27 package in FlightGear; check contacts and close the session.
 - [ ] Fournir une comparaison illustrée FR/EN et une conclusion par élément ; corriger uniquement les écarts établis. / Provide an illustrated FR/EN comparison and a conclusion for each item; correct only established differences.
 - [ ] Réconcilier les cases du plan et le CHANGELOG ; publier les preuves sur GitHub. Garder les mesures inconnues et l’acceptation du mainteneur explicites. / Reconcile plan checkboxes and CHANGELOG; publish evidence on GitHub. Keep unknown measurements and maintainer acceptance explicit.
+
+#### VIS-79C.11 — Resserrer le haut du panneau / Narrow the upper panel
+
+- [ ] Réduire progressivement les côtés au-dessus du passage de sangle, selon B22 et DET-06. Largeur estimée, sans cote constructeur. / Gradually narrow the sides above the strap opening, using B22 and DET-06. Estimated width, not a manufacturer dimension.
+- [ ] Replacer les fixations supérieures sur la surface ; conserver le creux central et l’ouverture. / Place upper fasteners on the surface; retain the central recess and opening.
+- [ ] Vérifier les normales, la symétrie, les contacts et les vues natives avant/après ; synchroniser la recette FR/EN. / Check normals, symmetry, contacts and native before/after views; synchronize the recipe and FR/EN explanation.
+- [ ] Publier alpha.28 après les contrôles ; les harnais VIS-80 restent dans leur branche séparée. / Publish alpha.28 after checks; VIS-80 harness changes remain on their separate branch.
