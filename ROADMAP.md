@@ -1561,7 +1561,7 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [x] Signaler épaisseur et rayons estimés ; vérifier normales, reconstruction et occupants dans FlightGear. / Label estimated thickness and radii; check normals, reconstruction and occupants in FlightGear.
 - [ ] Documenter FR/EN et publier une nouvelle préversion seulement après validation du candidat. / Document FR/EN and publish a new prerelease only after candidate validation.
 
-VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occupant détaillé. Corriger les contacts avant publication. / Material confirmed; 226 crossing triangle pairs per detailed occupant. Correct contacts before release.
+Essai initial VIS-79C.6, résolu par VIS-79C.7 : matériau confirmé ; 226 paires de triangles en traversée par occupant détaillé. Corriger les contacts avant publication. / Initial VIS-79C.6 trial, resolved by VIS-79C.7: material confirmed; 226 crossing triangle pairs per detailed occupant. Correct contacts before release.
 
 ### VIS-79C.7 — Dégager les coussins / Clear cushion contacts
 
@@ -1583,3 +1583,5 @@ VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occu
 
 VIS-79C.9 : transition elliptique corrigée, contour conservé, 121 autres groupes inchangés. Aucune traversée franche du corps ou de la tête arrière. Deux vues natives, séance fermée. Profondeur estimée et acceptation visuelle restent ouvertes.
 VIS-79C.9: corrected elliptical transition, retained outline, 121 other groups unchanged. No proper crossings with the rear body or head. Two native views, session closed. Estimated depth and visual acceptance remain open.
+
+Validation alpha.27 : 171 tests réussis, reconstruction sans écart, sources et 53 paires FR/EN vérifiées. / Alpha.27 validation: 171 tests passed, workbook rebuilt without differences, sources and 53 FR/EN pairs checked.

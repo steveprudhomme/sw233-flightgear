@@ -1,5 +1,7 @@
 # 68 — Arrondir le moulage derrière la tête
 
+**État actuel — alpha.27 :** corrections et 171 tests vérifiés. Voir le [contrôle final](#contrôle-final-alpha27--transition-du-moulage). Les essais précédents ci-dessous expliquent les corrections ; leurs défauts ne décrivent pas tous la version actuelle.
+
 [English](../en/construction/68-moulage-panneau.md) · [Sommaire](README.md)
 
 **Public :** personnes qui vérifient le cockpit. **But :** comparer le creux de tête avant et après correction.
