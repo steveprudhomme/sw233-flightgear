@@ -81,3 +81,5 @@ Cet essai automatique appelle le contrôleur commun. Il ne valide pas une pressi
 Il ne valide ni un vol remorqué, ni un treuillage complet, ni leurs performances.
 Aucun défaut fonctionnel n’a été reproduit dans ce périmètre. Le modèle et sa version alpha.32 restent inchangés.
 Ce guide complète les pages Markdown ; les PDF déjà publiés ne contiennent pas cet atelier.
+
+Suite : [contrôler le raccord sous le nez](76-alignement-cable.md).

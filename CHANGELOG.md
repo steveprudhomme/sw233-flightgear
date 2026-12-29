@@ -1,5 +1,12 @@
 # Historique
 
+## Vérification VIS-81.4 / VIS-81.4 verification
+
+- FR : Mesurer un vide vertical de 211 mm entre le point du câble et la coque ; confirmer le défaut dans FlightGear et relire D44–D48.
+- EN: Measure a 211 mm vertical gap between cable point and shell; confirm the defect in FlightGear and review D44–D48.
+- FR : Ajouter relevé reproductible, gros plans et atelier 76 bilingue. Crochet extérieur absent ; correction dimensionnelle ouverte, alpha.32 inchangée.
+- EN: Add a reproducible survey, close views and bilingual workshop 76. External hook absent; dimensional correction remains open, alpha.32 unchanged.
+
 ## Complément VIS-81.3 / VIS-81.3 documentation update
 
 - FR : Ajouter un essai reproductible du câble natif au sol et l’atelier 75 FR/EN illustré. Les deux commandes coupent la traction calculée.

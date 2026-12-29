@@ -37,7 +37,7 @@ def require(condition, message):
         raise RuntimeError(message)
 
 
-def run(executable, fg_root, aircraft, scenery, output, port=18334):
+def run(executable, fg_root, aircraft, scenery, output, port=18334, nose_view=False):
     """FR : Accrocher, tendre et larguer sans écrire dans les entrées de force.
     EN: Attach, tension and release without writing to force inputs.
     """
@@ -102,6 +102,15 @@ def run(executable, fg_root, aircraft, scenery, output, port=18334):
                                'pitch-offset-deg': 20, 'goal-heading-offset-deg': 145,
                                'goal-pitch-offset-deg': 20, 'field-of-view': 40}.items():
                 fg.put(VIEW + key, value)
+            if nose_view:
+                # FR : Vue latérale du nez, axes caméra droite/haut/arrière.
+                # EN: Nose side view, camera axes right/up/aft.
+                fg.put('/sim/view[0]/config/limits/enabled', False)
+                for key, value in {'view-number': 0, 'x-offset-m': -3,
+                                   'y-offset-m': -.2, 'z-offset-m': .4,
+                                   'heading-offset-deg': 270, 'pitch-offset-deg': 0,
+                                   'field-of-view': 32}.items():
+                    fg.put(VIEW + key, value)
             report['initial'] = read()
             require(report['initial']['wow'], 'Sol requis / Ground contact required')
             require(report['initial']['open'] and not report['initial']['rope'],
@@ -112,6 +121,18 @@ def run(executable, fg_root, aircraft, scenery, output, port=18334):
                 command('towing.setWinchPositionAuto();')
                 time.sleep(.3)
                 case['attached'] = read()
+                if nose_view:
+                    # FR : Les deux repères doivent désigner le même point physique.
+                    # EN: Both frames must identify the same physical point.
+                    case['hitch_coordinates'] = {
+                        device: {
+                            'force_structural_m': [fg.get(
+                                f'/fdm/jsbsim/external_reactions/sw233-{device}/'
+                                f'location-{axis}-in') * .0254 for axis in 'xyz'],
+                            'rope_local_m': [fg.get(
+                                f'/sim/hitches/{device}/local-pos-{axis}') for axis in 'xyz'],
+                        } for device in ('aerotow', 'winch')
+                    }
                 require(not case['attached']['open'] and case['attached']['rope'],
                         'Accrochage manquant / Attachment missing')
                 capture(seat + '-attached')
@@ -160,6 +181,9 @@ if __name__ == '__main__':
     for flag in ('fgfs', 'fg-root', 'aircraft', 'scenery', 'output'):
         parser.add_argument('--' + flag, type=Path, required=True)
     parser.add_argument('--port', type=int, default=18334)
+    parser.add_argument('--nose-view', action='store_true',
+                        help='Vue du nez et repères / Nose view and coordinate frames')
     args = parser.parse_args()
-    run(args.fgfs, args.fg_root, args.aircraft, args.scenery, args.output, args.port)
+    run(args.fgfs, args.fg_root, args.aircraft, args.scenery, args.output,
+        args.port, args.nose_view)
     print('Câble vérifié, séance fermée / Cable checked, session closed')

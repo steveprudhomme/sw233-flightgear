@@ -1,0 +1,29 @@
+{
+  "mesh_sha256": "70675553174f98158012747a9fa0f3a8e9f1a863a3375002151198449c139794",
+  "fdm_sha256": "2aa5f41d53eff1eda2534eec8a766947a283d51e5ccd41762cc43ca200f657b0",
+  "frame": "metres: x aft, y right, z up; VRP zero",
+  "forces": [
+    {
+      "name": "sw233-aerotow",
+      "point_m": [
+        0.27,
+        0.0,
+        -0.42
+      ],
+      "shell_lower_z_m": -0.208958689,
+      "vertical_gap_m": 0.21104131099999998
+    },
+    {
+      "name": "sw233-winch",
+      "point_m": [
+        0.27,
+        0.0,
+        -0.42
+      ],
+      "shell_lower_z_m": -0.208958689,
+      "vertical_gap_m": 0.21104131099999998
+    }
+  ],
+  "scope_fr": "Mesures du modèle uniquement, pas des cotes constructeur.",
+  "scope_en": "Model measurements only, not manufacturer dimensions."
+}
