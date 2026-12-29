@@ -71,3 +71,23 @@ python -m tools.check_workbook build/workbook-moulding
 The mesh test checks curvature, symmetry, face orientation and absence of zero-area triangles.
 The complete recipe is in [forward shapes](../../construction/24-formes-avant.md).
 This stage uses version **0.1.0-alpha.26**. Reconstruction and all 169 tests pass.
+
+## VIS-79C.4 — Manual review and new comparison
+
+B22/B23 (PDF pages 45–46) distinguishes protector 33326-7, padding 33326-11 and grommet 33326-15.
+The 14-inch entry concerns the grommet. It specifies neither moulding depth nor opening diameter.
+The manual drawing is a parts view, without a usable scale for this relief.
+
+DET-06 shows a rounded upper relief, a shoulder transition and four visible fasteners.
+The black half-moon lies below the relief. The oblique photograph provides no depth measurement.
+
+![Empty panel in FlightGear: diffuse relief and a large rectangular foreground volume.](../../images/lot97/cabin-yaw-180-crew-0.jpg)
+
+![Panel with occupants: the head hides part of the relief.](../../images/lot97/cabin-yaw-180-crew-1.jpg)
+
+The model relief is less sharply defined than DET-06. Different lighting prevents a dimensional conclusion.
+The empty view also shows a rectangular volume in front of the panel. Identify its source before correction.
+These differences prevent closing VIS-79C. No manual dimension supports an additional displacement.
+
+All three panel tests pass. The FlightGear session is closed. Alpha.26 remains unchanged.
+[Capture report](../../images/lot97/report.json). The comparison identifies visual differences without certifying real dimensions.

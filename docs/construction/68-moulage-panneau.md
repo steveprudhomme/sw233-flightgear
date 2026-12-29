@@ -71,3 +71,23 @@ python -m tools.check_workbook build/workbook-moulding
 Le test du maillage contrôle l’arrondi, la symétrie, l’orientation des faces et l’absence de triangles nuls.
 La recette complète se trouve dans [les formes avant](24-formes-avant.md).
 La version de ce lot est **0.1.0-alpha.26**. La reconstruction et les 169 tests passent.
+
+## VIS-79C.4 — Relecture du manuel et nouvelle comparaison
+
+B22/B23 (pages PDF 45–46) distingue la protection 33326-7, le rembourrage 33326-11 et la garniture 33326-15.
+La mention 14 pouces concerne la garniture. Elle ne cote ni la profondeur du moulage ni le diamètre de l’ouverture.
+Le dessin du manuel est une vue de pièces, sans échelle utilisable pour ce relief.
+
+DET-06 montre un relief supérieur arrondi, une transition vers les épaules et quatre fixations visibles.
+La demi-lune noire est située sous le relief. La photo oblique ne fournit pas une mesure de profondeur.
+
+![Panneau vide dans FlightGear : relief diffus et grand volume rectangulaire au premier plan.](../images/lot97/cabin-yaw-180-crew-0.jpg)
+
+![Panneau avec occupants : la tête cache une partie du relief.](../images/lot97/cabin-yaw-180-crew-1.jpg)
+
+Le relief du modèle est moins nettement délimité que celui de DET-06. Les éclairages différents empêchent une conclusion dimensionnelle.
+La vue vide montre aussi un volume rectangulaire devant le panneau. Son origine doit être identifiée avant correction.
+Ces différences empêchent de clôturer VIS-79C. Aucun déplacement supplémentaire n’est justifié par une cote du manuel.
+
+Les trois tests du panneau réussissent. La séance FlightGear est fermée. Alpha.26 reste inchangée.
+[Rapport de capture](../images/lot97/report.json). La comparaison établit des écarts visuels, sans certifier les dimensions réelles.
