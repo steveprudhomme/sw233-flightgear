@@ -1,0 +1,50 @@
+{
+  "version": "0.1.0-alpha.30",
+  "coordinates": "construction: x aft, y right, z up; metres",
+  "parts": {
+    "tige-largage": {
+      "bounds_m": [
+        [
+          0.872,
+          0.921
+        ],
+        [
+          -0.009,
+          0.009
+        ],
+        [
+          -0.041,
+          -0.023
+        ]
+      ],
+      "faces": 8
+    },
+    "boule-largage": {
+      "bounds_m": [
+        [
+          0.9,
+          0.961
+        ],
+        [
+          -0.033,
+          0.033
+        ],
+        [
+          -0.065,
+          0.001
+        ]
+      ],
+      "faces": 62
+    }
+  },
+  "manual_pages": {
+    "D44": 127,
+    "D45": 128,
+    "D46": 129,
+    "D47": 130,
+    "D48": 131
+  },
+  "native_session_closed": true,
+  "rear_release_geometry": "not present as a distinct identified group",
+  "dimension_limits": "Knob diameter, rear mounting station, side and travel are not dimensioned on reviewed pages."
+}

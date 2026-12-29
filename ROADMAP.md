@@ -1644,8 +1644,8 @@ Publication alpha.30 : PR #33 fusionnée après quatre contrôles GitHub réussi
 
 ### VIS-81 — Identifier la commande de largage arrière / Identify the rear release control
 
-- [ ] Retrouver le dessin et la nomenclature du largage dans le manuel ; distinguer commandes avant/arrière et crochets. / Locate the release drawing and parts list in the manual; distinguish front/rear controls and hooks.
-- [ ] Relever les pièces et positions du modèle ; comparer aux photos sans attribuer de fonction à l’objet rouge/blanc masqué. / Survey model parts and positions; compare photographs without assigning a function to the obscured red/white object.
+- [x] Retrouver le dessin et la nomenclature du largage dans le manuel ; distinguer commandes avant/arrière et crochets. / Locate the release drawing and parts list in the manual; distinguish front/rear controls and hooks.
+- [x] Relever les pièces et positions du modèle ; comparer aux photos sans attribuer de fonction à l’objet rouge/blanc masqué. / Survey model parts and positions; compare photographs without assigning a function to the obscured red/white object.
 - [ ] Documenter les cotes disponibles, les repères et les inconnues FR/EN avec images ; corriger seulement les écarts établis. / Document available dimensions, references and unknowns in FR/EN with images; correct only established differences.
 - [ ] Vérifier dans FlightGear les détails concernés et fermer la séance ; publier les preuves et toute correction validée sur GitHub. / Check relevant details in FlightGear and close the session; publish evidence and any validated correction on GitHub.
 
@@ -1655,3 +1655,5 @@ Publication alpha.30 : PR #33 fusionnée après quatre contrôles GitHub réussi
 - [x] Comparer le panneau alpha.30 à alpha.28 et vérifier les contrôles géométriques existants. / Compare the alpha.30 panel with alpha.28 and run existing geometry checks.
 - [x] Reprendre les vues natives vide et occupée ; examiner le moulage et fermer FlightGear. / Capture empty and occupied native views; inspect the moulding and close FlightGear.
 - [x] Ajouter les preuves FR/EN à l’atelier 71 et au CHANGELOG ; publier sur GitHub sans cocher les mesures inconnues. / Add FR/EN evidence to workshop 71 and CHANGELOG; publish on GitHub without marking unknown dimensions complete.
+
+VIS-81 : D44–D48 identifiés, deux boutons R-16 confirmés. Montage arrière absent du modèle ; emplacement exact et course restent ouverts. [Bilan FR](docs/construction/73-commandes-largage.md) / [EN](docs/en/construction/73-commandes-largage.md). Deux vues natives, séance fermée. / D44–D48 identified, two R-16 knobs confirmed. Rear installation absent from the model; exact location and travel remain open. Two native views, session closed.

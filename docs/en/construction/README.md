@@ -165,3 +165,5 @@ Each task states its goal, actions, images and expected result.
 - [71 — Check the grey panel outline](71-contour-panneau.md)
 
 - [72 — Make worn harnesses visible](72-harnais-portes.md)
+
+- [73 — Identify both release controls](73-commandes-largage.md)

@@ -1,0 +1,49 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "release-front.jpg",
+      "yaw": 180,
+      "heading": 0,
+      "pitch": -25,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.2,
+        "z-offset-m": 1.3,
+        "heading-offset-deg": 0,
+        "pitch-offset-deg": -25,
+        "field-of-view": 70
+      },
+      "sha256": "d79061f38dc2a55e5c0bc89c0559fb5aa9e219a2b3b72f66d3daf7ab09523847"
+    },
+    {
+      "image": "release-rear.jpg",
+      "yaw": 180,
+      "heading": 0,
+      "pitch": -25,
+      "crew": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.2,
+        "z-offset-m": 2.2,
+        "heading-offset-deg": 0,
+        "pitch-offset-deg": -25,
+        "field-of-view": 85
+      },
+      "sha256": "dcb821ed53598f39814221a16f88f4db1eabe13ac74bce56183d8746743d7143"
+    }
+  ]
+}

@@ -154,3 +154,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [71 — Vérifier le contour du panneau gris](71-contour-panneau.md)
 
 - [72 — Rendre les harnais portés visibles](72-harnais-portes.md)
+
+- [73 — Identifier les deux commandes de largage](73-commandes-largage.md)
