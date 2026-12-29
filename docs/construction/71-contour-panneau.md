@@ -69,3 +69,30 @@ Les harnais portés restent dans VIS-80, sans modification dans ce lot.
 La recette se trouve dans [les formes avant](24-formes-avant.md).
 
 Validation du lot : 171 tests réussis, sources et 54 paires FR/EN vérifiées.
+
+## Recontrôle sur alpha.30 — VIS-79C.13
+
+Le plan de ce recontrôle a été commité sous `10ab67c`, avant les essais.
+Le fichier de la cellule est identique entre les révisions publiées alpha.28 et alpha.30.
+Les harnais portés ont changé séparément. Les corrections du panneau sont donc conservées.
+
+![Panneau vide dans alpha.30 : creux arrondi, côtés resserrés, quatre fixations et passage de sangle.](../images/lot110/cabin-yaw-180-crew-0.jpg)
+
+La photo DET-06 montre un creux arrondi avec des transitions vers les épaules.
+La vue native conserve ces éléments. Son éclairage donne un contraste différent ; ce contraste ne mesure pas la profondeur.
+B22 confirme le contour resserré et les quatre fixations. B23 donne les pièces, sans cote de largeur ni de profondeur.
+Les 540 mm en haut, 660 mm en bas et 65,10 mm de creux restent des estimations.
+Le dessin éclaté du manuel et la photo oblique ne permettent pas une superposition métrique fiable de ce relief.
+
+![Vue occupée dans alpha.30 : le passager arrière masque une partie du moulage ; le corps avant occupe le premier plan.](../images/lot110/cabin-yaw-180-crew-1.jpg)
+
+Cette caméra vise le panneau depuis l’avant. Elle masque la tête du pilote avant, selon le réglage de la vue cockpit.
+La vue vide sert à juger la forme. La vue occupée sert à examiner les parties encore visibles autour du passager.
+Aucun nouvel écart mesurable du panneau n’est établi par ce recontrôle. La géométrie reste inchangée.
+Les trois contrôles du panneau et les deux contrôles des coussins réussissent.
+La séance FlightGear est fermée. Il s’agit de vues statiques, pas d’un essai en vol.
+
+[Réglages des deux vues](../images/lot110/report.json) · [Comparaison des révisions](../images/lot110/verification.json)
+
+Le travail vérifiable de VIS-79C est terminé. VIS-79C.12 reste ouvert pour votre acceptation visuelle et les mesures manquantes.
+Ce complément documentaire conserve la version **0.1.0-alpha.30** ; aucun paquet publié n’est remplacé.

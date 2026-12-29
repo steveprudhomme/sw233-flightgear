@@ -2,7 +2,8 @@
 
 ## Non publié / Unreleased
 
-Aucun autre changement. / No additional changes.
+- FR : Recontrôler VIS-79C sur alpha.30 avec B22/B23, DET-06 et deux vues FlightGear. Compléter l’atelier 71 ; acceptation et cotes inconnues restent ouvertes.
+- EN: Recheck VIS-79C on alpha.30 using B22/B23, DET-06 and two FlightGear views. Extend workshop 71; acceptance and unknown dimensions remain open.
 
 ## 0.1.0-alpha.30
 

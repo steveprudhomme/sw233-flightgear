@@ -69,3 +69,30 @@ Worn harnesses remain in VIS-80, unchanged in this stage.
 The recipe is in [the forward shapes chapter](../../construction/24-formes-avant.md).
 
 Stage validation: 171 tests passed; sources and 54 FR/EN pairs checked.
+
+## Alpha.30 recheck — VIS-79C.13
+
+The recheck plan was committed as `10ab67c`, before testing.
+The airframe file is identical between the published alpha.28 and alpha.30 revisions.
+Worn harnesses changed separately. The panel corrections are therefore retained.
+
+![Empty alpha.30 panel: rounded recess, narrowed sides, four fasteners and strap opening.](../../images/lot110/cabin-yaw-180-crew-0.jpg)
+
+Photograph DET-06 shows a rounded recess with transitions towards the shoulders.
+The native view retains these features. Lighting produces different contrast; contrast does not measure depth.
+B22 confirms the narrowed outline and four fasteners. B23 lists parts, without width or depth dimensions.
+The 540 mm top width, 660 mm bottom width and 65.10 mm recess remain estimates.
+The exploded manual drawing and oblique photograph do not support a reliable metric overlay of this relief.
+
+![Occupied alpha.30 view: the rear passenger hides part of the moulding; the front body occupies the foreground.](../../images/lot110/cabin-yaw-180-crew-1.jpg)
+
+This camera faces the panel from the front. It hides the front pilot head, following the cockpit view setting.
+Use the empty view to assess shape. Use the occupied view to examine visible areas around the passenger.
+This recheck establishes no new measurable panel discrepancy. Geometry remains unchanged.
+The three panel checks and two cushion checks pass.
+The FlightGear session is closed. These are static views, not a flight test.
+
+[Settings for both views](../../images/lot110/report.json) · [Revision comparison](../../images/lot110/verification.json)
+
+Verifiable VIS-79C work is complete. VIS-79C.12 remains open for your visual acceptance and missing measurements.
+This documentation update retains version **0.1.0-alpha.30**; no published package is replaced.
