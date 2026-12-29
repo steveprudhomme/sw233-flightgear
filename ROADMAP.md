@@ -1560,3 +1560,5 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [ ] Remplacer les deux faces planes par des volumes bleus fermés à coins arrondis ; conserver les repères de placement. / Replace two flat faces with closed blue volumes and rounded corners; retain placement references.
 - [ ] Signaler épaisseur et rayons estimés ; vérifier normales, reconstruction et occupants dans FlightGear. / Label estimated thickness and radii; check normals, reconstruction and occupants in FlightGear.
 - [ ] Documenter FR/EN et publier une nouvelle préversion seulement après validation du candidat. / Document FR/EN and publish a new prerelease only after candidate validation.
+
+VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occupant détaillé. Corriger les contacts avant publication. / Material confirmed; 226 crossing triangle pairs per detailed occupant. Correct contacts before release.

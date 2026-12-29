@@ -121,3 +121,14 @@ Les repères de placement sont conservés. Aucun de ces rayons n’est une cote 
 
 Ce premier essai a révélé que le matériau était partagé avec la sangle. La recette utilise maintenant un matériau réservé aux coussins.
 La séance est fermée. Le rendu final du matériau séparé et les contacts restent à vérifier avant publication.
+
+### Validation du candidat : contacts à corriger
+
+Le nouvel essai confirme les coussins bleus et la sangle olive. La séance FlightGear est fermée.
+Le contrôle des triangles trouve 226 paires en traversée pour chaque occupant détaillé. Ce nombre ne représente pas 226 défauts distincts.
+Le contrôle porte sur une pose fixe, sans contacts coplanaires ni inclusion complète. Il suffit néanmoins à rejeter le candidat actuel.
+
+![Coussins bleus et sangle olive après séparation des matériaux.](../images/lot100/cabin-yaw-180-crew-0.jpg)
+
+[Rapport des traversées](../images/lot100/contacts.json). Comparer le placement hérité et l’épaisseur ajoutée avant de déplacer les pièces.
+Alpha.27 reste un candidat non publié.

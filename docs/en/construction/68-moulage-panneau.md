@@ -121,3 +121,14 @@ Placement references are retained. None of these radii is a manual dimension.
 
 This first test revealed a shared strap material. The recipe now uses a cushion-only material.
 The session is closed. Final separate-material rendering and contacts still need verification before release.
+
+### Candidate validation: contacts need correction
+
+The new test confirms blue cushions and an olive strap. The FlightGear session is closed.
+The triangle check finds 226 crossing pairs for each detailed occupant. This count does not mean 226 separate defects.
+The check covers one static pose, excluding coplanar contacts and full containment. It still rejects the current candidate.
+
+![Blue cushions and olive strap after material separation.](../../images/lot100/cabin-yaw-180-crew-0.jpg)
+
+[Crossing report](../../images/lot100/contacts.json). Compare inherited placement and added thickness before moving parts.
+Alpha.27 remains an unpublished candidate.
