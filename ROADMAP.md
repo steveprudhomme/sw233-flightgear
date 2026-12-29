@@ -1651,7 +1651,7 @@ Publication alpha.30 : PR #33 fusionnée après quatre contrôles GitHub réussi
 
 ### VIS-79C.13 — Recontrôle du modèle courant / Recheck the current model
 
-- [ ] Relire B22/B23 et DET-06 ; relever les limites des cotes. / Review B22/B23 and DET-06; record dimensional limits.
-- [ ] Comparer le panneau alpha.30 à alpha.28 et vérifier les contrôles géométriques existants. / Compare the alpha.30 panel with alpha.28 and run existing geometry checks.
-- [ ] Reprendre les vues natives vide et occupée ; examiner le moulage et fermer FlightGear. / Capture empty and occupied native views; inspect the moulding and close FlightGear.
-- [ ] Ajouter les preuves FR/EN à l’atelier 71 et au CHANGELOG ; publier sur GitHub sans cocher les mesures inconnues. / Add FR/EN evidence to workshop 71 and CHANGELOG; publish on GitHub without marking unknown dimensions complete.
+- [x] Relire B22/B23 et DET-06 ; relever les limites des cotes. / Review B22/B23 and DET-06; record dimensional limits.
+- [x] Comparer le panneau alpha.30 à alpha.28 et vérifier les contrôles géométriques existants. / Compare the alpha.30 panel with alpha.28 and run existing geometry checks.
+- [x] Reprendre les vues natives vide et occupée ; examiner le moulage et fermer FlightGear. / Capture empty and occupied native views; inspect the moulding and close FlightGear.
+- [x] Ajouter les preuves FR/EN à l’atelier 71 et au CHANGELOG ; publier sur GitHub sans cocher les mesures inconnues. / Add FR/EN evidence to workshop 71 and CHANGELOG; publish on GitHub without marking unknown dimensions complete.

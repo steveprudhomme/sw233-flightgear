@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0-alpha.30",
+  "compared_revisions": [
+    "dda6533",
+    "74dac8a"
+  ],
+  "airframe_identical": true,
+  "airframe_git_sha256": "80bbd18dcf600e8799781ef4df0bae9a6c96fb0d89ee28ed4732ab240ff57386",
+  "reference_pages": [
+    "B22 / PDF 45",
+    "B23 / PDF 46"
+  ],
+  "photo": "DET-06",
+  "native_session_closed": true,
+  "limits": [
+    "Width and recess depth are estimates",
+    "Static views do not certify hidden contacts",
+    "Maintainer visual acceptance remains open"
+  ]
+}
