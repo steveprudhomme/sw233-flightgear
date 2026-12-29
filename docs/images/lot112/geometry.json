@@ -1,0 +1,74 @@
+[
+  {
+    "name": "boule-largage-arriere",
+    "bounds": [
+      [
+        1.7425,
+        1.8075
+      ],
+      [
+        -0.338,
+        -0.272
+      ],
+      [
+        0.117,
+        0.183
+      ]
+    ],
+    "crossings": []
+  },
+  {
+    "name": "tube-largage-arriere",
+    "bounds": [
+      [
+        1.68,
+        1.748
+      ],
+      [
+        -0.312,
+        -0.298
+      ],
+      [
+        0.143,
+        0.157
+      ]
+    ],
+    "crossings": []
+  },
+  {
+    "name": "guide-largage-arriere",
+    "bounds": [
+      [
+        1.696,
+        1.708
+      ],
+      [
+        -0.317,
+        -0.293
+      ],
+      [
+        0.138,
+        0.162
+      ]
+    ],
+    "crossings": []
+  },
+  {
+    "name": "support-largage-arriere",
+    "bounds": [
+      [
+        1.7001,
+        1.7081
+      ],
+      [
+        -0.311,
+        -0.255
+      ],
+      [
+        0.095,
+        0.145
+      ]
+    ],
+    "crossings": []
+  }
+]

@@ -1605,7 +1605,7 @@ Alpha.27 release: PR #30 merged after four successful checks. Package built from
 
 ### VIS-79C.12 — Limites restantes / Remaining limits
 
-- [ ] Obtenir l’acceptation visuelle du mainteneur sur les vues de l’atelier 71. / Obtain maintainer visual acceptance of workshop 71 views.
+- [x] Obtenir l’acceptation visuelle du mainteneur sur les vues de l’atelier 71. / Obtain maintainer visual acceptance of workshop 71 views.
 - [ ] Confirmer largeur et profondeur par un relevé coté fiable avant toute déclaration dimensionnelle. / Confirm width and depth with reliable measurements before any dimensional claim.
 
 VIS-79C : corrections des écarts établis terminées ; acceptation et cotes inconnues suivies séparément ci-dessus. / Established geometry differences corrected; acceptance and unknown dimensions tracked separately above.
@@ -1661,9 +1661,11 @@ VIS-81 : D44–D48 identifiés, deux boutons R-16 confirmés. Montage arrière a
 
 ### VIS-81.1 — Construire la commande arrière identifiée / Build the identified rear control
 
-- [ ] Placer une poignée distincte en haut à gauche du dossier avant, selon le manuel de vol 4.16 (PDF 12, papier 22). / Place a separate handle at the top left of the front seat back, following flight manual 4.16 (PDF 12, printed 22).
-- [ ] Représenter bouton, tube et guide selon D44/D45 ; déclarer diamètre, station précise et saillie comme estimations. / Represent knob, tube and fairlead using D44/D45; label diameter, exact station and projection as estimates.
-- [ ] Vérifier les volumes, les contacts avec dossier et occupants aux deux niveaux de détail, et synchroniser la recette. / Check volumes and clearances against backrest and occupants at both detail levels, and synchronize the recipe.
+- [x] Placer une poignée distincte en haut à gauche du dossier avant, selon le manuel de vol 4.16 (PDF 12, papier 22). / Place a separate handle at the top left of the front seat back, following flight manual 4.16 (PDF 12, printed 22).
+- [x] Représenter bouton, tube et guide selon D44/D45 ; déclarer diamètre, station précise et saillie comme estimations. / Represent knob, tube and fairlead using D44/D45; label diameter, exact station and projection as estimates.
+- [x] Vérifier les volumes, les contacts avec dossier et occupants aux deux niveaux de détail, et synchroniser la recette. / Check volumes and clearances against backrest and occupants at both detail levels, and synchronize the recipe.
 - [ ] Comparer dans FlightGear, fermer la séance, documenter FR/EN et publier alpha.31 après les contrôles ; interaction de remorquage séparée. / Compare in FlightGear, close the session, document FR/EN and publish alpha.31 after checks; towing interaction stays separate.
 
 Le manuel de vol établit maintenant le côté gauche et le dossier avant. Les cotes exactes et la course restent inconnues. / The flight manual now establishes the left side and front backrest. Exact dimensions and travel remain unknown.
+
+Validation du mainteneur reçue : moulage VIS-79C accepté visuellement. Les cotes inconnues restent ouvertes. Exécuter maintenant VIS-81.1 selon le plan ci-dessus. / Maintainer validation received: VIS-79C moulding visually accepted. Unknown dimensions remain open. Execute VIS-81.1 using the plan above.

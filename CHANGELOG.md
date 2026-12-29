@@ -1,6 +1,13 @@
 # Historique
 
-## Non publié / Unreleased
+## 0.1.0-alpha.31
+
+- FR : Ajouter une commande de largage arrière statique en haut à gauche du dossier avant, selon le manuel de vol 4.16. Dimensions estimées.
+- EN: Add a static rear release control at the top left of the front seat back, following flight manual 4.16. Estimated dimensions.
+- FR : Enregistrer l’acceptation visuelle du moulage VIS-79C ; conserver les cotes inconnues et l’interaction de largage ouvertes.
+- EN: Record visual acceptance of VIS-79C moulding; keep unknown dimensions and release interaction open.
+
+## Compléments documentaires précédents / Earlier documentation updates
 
 - FR : Identifier les deux commandes de largage dans D44–D48 ; ajouter le relevé du modèle et l’atelier 73 FR/EN illustré. Commande arrière encore à construire.
 - EN: Identify both release controls in D44–D48; add the model survey and illustrated FR/EN workshop 73. Rear control remains to be built.

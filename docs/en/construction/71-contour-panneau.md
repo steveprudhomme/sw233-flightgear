@@ -96,3 +96,5 @@ The FlightGear session is closed. These are static views, not a flight test.
 
 Verifiable VIS-79C work is complete. VIS-79C.12 remains open for your visual acceptance and missing measurements.
 This documentation update retains version **0.1.0-alpha.30**; no published package is replaced.
+
+The maintainer has since visually accepted the moulding. Only dimensional confirmation remains open in VIS-79C.12.

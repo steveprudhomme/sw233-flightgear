@@ -96,3 +96,5 @@ La séance FlightGear est fermée. Il s’agit de vues statiques, pas d’un ess
 
 Le travail vérifiable de VIS-79C est terminé. VIS-79C.12 reste ouvert pour votre acceptation visuelle et les mesures manquantes.
 Ce complément documentaire conserve la version **0.1.0-alpha.30** ; aucun paquet publié n’est remplacé.
+
+Le mainteneur a depuis validé visuellement le moulage. Seule la confirmation des cotes reste ouverte dans VIS-79C.12.
