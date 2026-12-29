@@ -1671,3 +1671,17 @@ Le manuel de vol établit maintenant le côté gauche et le dossier avant. Les c
 Validation du mainteneur reçue : moulage VIS-79C accepté visuellement. Les cotes inconnues restent ouvertes. Exécuter maintenant VIS-81.1 selon le plan ci-dessus. / Maintainer validation received: VIS-79C moulding visually accepted. Unknown dimensions remain open. Execute VIS-81.1 using the plan above.
 
 Publication alpha.31 : PR #36 fusionnée, 174 tests et quatre contrôles GitHub réussis. Archive et quatre empreintes vérifiées. Vue finale prise depuis le paquet publié, séance fermée. Géométrie du candidat identique ; indices de matériaux du tableau finalisés dans le paquet. Interaction, mesures réelles et détails cachés restent ouverts. / Alpha.31 published: PR #36 merged, 174 tests and four GitHub checks passed. Archive and four asset digests verified. Final view captured from the published package, session closed. Candidate geometry matches; panel material indices finalized in the package. Interaction, actual measurements and hidden details remain open.
+
+### VIS-81.2 — Activer le largage commun / Enable the shared release
+
+- [x] Définir une action commune aux poignées avant et arrière, au menu et au clavier. / Define one action for both handles, menu and keyboard.
+- [x] Relier cette action aux crochets natifs de FlightGear ; vérifier les forces JSBSim et les limites de compatibilité. / Connect this action to native FlightGear hitches; check JSBSim forces and compatibility limits.
+- [x] Ajouter un retour visible et un état FR/EN ; distinguer la course estimée des mesures du manuel. / Add visible feedback and FR/EN status; distinguish estimated travel from manual dimensions.
+- [x] Vérifier les deux postes, les actions répétées, l'absence de câble et la réinitialisation de l’affichage dans FlightGear. / Check both seats, repeated actions, no cable and display reset in FlightGear.
+- [ ] Documenter les preuves avec images FR/EN, fermer FlightGear, publier une version SemVer et vérifier GitHub. / Document evidence with FR/EN images, close FlightGear, publish a SemVer version and verify GitHub.
+
+Périmètre : commande de largage fonctionnelle. Les performances de remorquage et de treuillage restent expérimentales et demandent une recette distincte. / Scope: functional release control. Aerotow and winch performance remain experimental and require separate acceptance tests.
+
+- [ ] Confirmer la touche o avec un clavier physique ; l’automatisation envoie la touche nulle 0. / Confirm the o key with a physical keyboard; automation sends null key 0.
+
+[Bilan VIS-81.2 FR](docs/construction/74-largage-fonctionnel.md) / [EN](docs/en/construction/74-largage-fonctionnel.md). Plan commité : `1b1c637`.

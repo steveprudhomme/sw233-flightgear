@@ -109,6 +109,20 @@ for name,kind,xyz,k,c,rolling in [
     if kind=='BOGEY':
         sub(n,'max_steer',0,unit='DEG'); sub(n,'brake_group','NONE'); sub(n,'retractable',0)
 sub(fdm,'propulsion')
+# FR : Deux forces indépendantes évitent qu'un crochet annule l'autre.
+# EN: Two independent forces prevent one hitch from cancelling the other.
+# FR : Point commun sous le nez estimé ; aucun crochet CG optionnel modélisé.
+# EN: Estimated shared point below the nose; optional CG hook not modelled.
+external = sub(fdm, 'external_reactions')
+for name in ('sw233-aerotow', 'sw233-winch'):
+    force = sub(external, 'force', name=name, frame='BODY', unit='LBS')
+    point = sub(force, 'location', unit='IN')
+    for axis, value in zip('xyz', (0.27, 0, -0.42)):
+        sub(point, axis, value / 0.0254)
+    direction = sub(force, 'direction')
+    for axis in 'xyz':
+        sub(direction, axis, 0)
+
 ```
 
 ## D · Branche les commandes

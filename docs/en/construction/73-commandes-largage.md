@@ -95,3 +95,5 @@ The full recipe is in [the French mesh lesson](../../construction/02-maillage.md
 Actual measurements, comparison with an identifiable close-up and interaction remain to be completed.
 
 Published: [alpha.31](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.31), revision `1ffdaa5`. 174 tests, four GitHub checks and four published asset digests verified. The image above comes from the published package; session closed. Geometry matches the candidate, with panel materials finalized during packaging.
+
+Next: [functional release at both seats](74-largage-fonctionnel.md), alpha.32.

@@ -190,6 +190,32 @@
         </contact>
     </ground_reactions>
     <propulsion />
+    <external_reactions>
+        <force name="sw233-aerotow" frame="BODY" unit="LBS">
+            <location unit="IN">
+                <x>10.62992125984252</x>
+                <y>0.0</y>
+                <z>-16.53543307086614</z>
+            </location>
+            <direction>
+                <x>0</x>
+                <y>0</y>
+                <z>0</z>
+            </direction>
+        </force>
+        <force name="sw233-winch" frame="BODY" unit="LBS">
+            <location unit="IN">
+                <x>10.62992125984252</x>
+                <y>0.0</y>
+                <z>-16.53543307086614</z>
+            </location>
+            <direction>
+                <x>0</x>
+                <y>0</y>
+                <z>0</z>
+            </direction>
+        </force>
+    </external_reactions>
     <flight_control name="SW233 original controls">
         <channel name="Pilot controls">
             <summer name="pitch-demand">

@@ -94,3 +94,5 @@ La recette complète se trouve dans [le maillage](02-maillage.md).
 Les mesures réelles, la vérification sur un gros plan identifiable et l’interaction restent à compléter.
 
 Publication : [alpha.31](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.31), révision `1ffdaa5`. 174 tests, quatre contrôles GitHub et quatre empreintes publiées vérifiés. L’image ci-dessus provient du paquet publié ; séance fermée. La géométrie correspond au candidat, avec finalisation des matériaux du tableau lors de l’emballage.
+
+Suite : [largage fonctionnel aux deux postes](74-largage-fonctionnel.md), alpha.32.

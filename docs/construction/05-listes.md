@@ -43,7 +43,7 @@ Fais une boîte checklist n=0. Pour chaque ligne, name est ce que tu cherches ; 
         </item>
         <item>
             <name>R - Mécanisme de largage</name>
-            <value>Répétition verbale ; câble non simulé</value>
+            <value>Essayer les deux poignées ; vérifier les crochets ouverts</value>
         </item>
         <item>
             <name>S - Sangles et harnais</name>
@@ -74,7 +74,7 @@ Ajoute une deuxième carte dans la même racine. Dans cette version, aucun câbl
         </item>
         <item>
             <name>A - Assiette et position derrière le remorqueur</name>
-            <value>Assiette et position revues ; remorquage non simulé</value>
+            <value>Assiette et position revues ; remorquage expérimental</value>
         </item>
         <item>
             <name>T - Circulation aérienne</name>
@@ -226,7 +226,7 @@ Sépare l’observation du vent et du trafic, la lecture de vitesse et la dispon
         </item>
         <item>
             <name>Release</name>
-            <value>Verbal rehearsal only; tow cable not simulated</value>
+            <value>Test both handles; check that hitches are open</value>
         </item>
         <item>
             <name>Straps</name>
@@ -249,7 +249,7 @@ Sépare l’observation du vent et du trafic, la lecture de vitesse et la dispon
         </item>
         <item>
             <name>Attitude/Position</name>
-            <value>Attitude and position reviewed; tow not simulated</value>
+            <value>Attitude and position reviewed; experimental towing</value>
         </item>
         <item>
             <name>Traffic</name>
@@ -723,8 +723,9 @@ puis compare les lignes à la carte correspondante du cockpit.
 
 ![Sécurité, cinq rubriques](https://github.com/steveprudhomme/sw233-flightgear/releases/download/checklists-recette-35/fr-liste-3.jpg)
 
-Les mots « câble non simulé » et « vrille non validée » sont importants :
-afficher une liste ne crée pas ces fonctions dans le planeur. Ces listes
+Depuis alpha.32, les poignées commandent le largage natif. Le remorquage reste expérimental et la vrille non validée.
+Les limites restent importantes :
+afficher une liste ne valide pas ces fonctions dans le planeur. Ces listes
 sont des rappels de simulation. Elles n'actionnent ni les gouvernes ni le
 largage. Le bouton natif *Toggle marker* n'est pas un certificat de réalisation
 de chaque vérification ; notre liste n'a pas de case à cocher par ligne.

@@ -26,7 +26,7 @@
         </item>
         <item>
             <name>Release</name>
-            <value>Verbal rehearsal only; tow cable not simulated</value>
+            <value>Test both handles; check that hitches are open</value>
         </item>
         <item>
             <name>Straps</name>
@@ -49,7 +49,7 @@
         </item>
         <item>
             <name>Attitude/Position</name>
-            <value>Attitude and position reviewed; tow not simulated</value>
+            <value>Attitude and position reviewed; experimental towing</value>
         </item>
         <item>
             <name>Traffic</name>

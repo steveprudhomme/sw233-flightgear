@@ -1,0 +1,82 @@
+{
+  "scope": "Native JSBSim release integration; seeded force fixtures, not a tow flight",
+  "cases": [
+    {
+      "seat": "rear",
+      "fixtures": "Both closed, each force input 125 lb",
+      "result": {
+        "aerotow": {
+          "open": true,
+          "force_lbs": 0
+        },
+        "winch": {
+          "open": true,
+          "force_lbs": 0
+        }
+      }
+    },
+    {
+      "seat": "front",
+      "fixtures": "Both closed, each force input 125 lb",
+      "result": {
+        "aerotow": {
+          "open": true,
+          "force_lbs": 0
+        },
+        "winch": {
+          "open": true,
+          "force_lbs": 0
+        }
+      }
+    },
+    {
+      "seat": "rear",
+      "fixtures": "Both closed, each force input 125 lb",
+      "result": {
+        "aerotow": {
+          "open": true,
+          "force_lbs": 0
+        },
+        "winch": {
+          "open": true,
+          "force_lbs": 0
+        }
+      }
+    },
+    {
+      "case": "Already open, repeated release",
+      "passed": true
+    },
+    {
+      "case": "Display reset does not close hitches",
+      "passed": true
+    },
+    {
+      "case": "Missing native API returns failure",
+      "passed": true
+    },
+    {
+      "case": "Visual return after unfreezing leaves hitches open",
+      "passed": true
+    }
+  ],
+  "version": "2024.1.7",
+  "frames": [
+    {
+      "image": "release-fr.jpg",
+      "sha256": "40e19da000b34dcf139f8d859251993cbde3d4ddc5da544ad077993a44bf77aa"
+    },
+    {
+      "image": "release-en.jpg",
+      "sha256": "35657fa0acc908e495b597fb65b7e9a99b9176898984946d6bf500a43c061157"
+    }
+  ],
+  "session_closed": true,
+  "ui_checks": {
+    "rear_knob_click": "passed, last-seat=rear",
+    "front_knob_click": "passed, last-seat=front",
+    "menu_and_rear_button": "passed, last-seat=rear",
+    "physical_keyboard": "unverified: automation produced keyboard events [0,0], not letter o"
+  },
+  "native_towing_sha256": "804a1687527f724cfb639bedac387240ade5bcde9797749225adc874a6d29c31"
+}
