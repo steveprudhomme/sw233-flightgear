@@ -1701,3 +1701,17 @@ Ce lot vérifie l'intégration du câble au sol, pas les performances d'un vol r
 [Bilan VIS-81.3 FR](docs/construction/75-cable-natif.md) / [EN](docs/en/construction/75-cable-natif.md). Plan : `a5306f8`. Essai natif réussi ; séance fermée. / Native test passed; session closed.
 
 Publication : PR #38 fusionnée (`2fbfaf3`), quatre contrôles GitHub réussis. 58 paires de traductions et reconstruction du tutoriel vérifiées. Alpha.32 inchangée. / Published: PR #38 merged (`2fbfaf3`), four GitHub checks passed. 58 translation pairs and workbook reconstruction checked. Alpha.32 unchanged.
+
+### VIS-81.4 — Aligner le câble et le crochet / Align cable and hitch
+
+- [x] Relever le crochet principal dans le manuel D44–D48 et les vues cotées ; distinguer mesures et estimations. / Review the main hitch in manual D44–D48 and dimensioned views; distinguish measurements from estimates.
+- [x] Comparer le crochet visible, le point de force JSBSim et l’origine du câble natif dans leurs repères respectifs. / Compare the visible hitch, JSBSim force point and native cable origin in their coordinate frames.
+- [ ] Corriger tout décalage reproduit ; conserver le petit tube de manutention comme pièce distincte. / Correct any reproduced offset; retain the handling tube as a separate part.
+- [x] Vérifier l’accrochage et le largage dans FlightGear avec vues rapprochées et relevés avant/après ; fermer la séance. / Check attachment and release in FlightGear with close views and before/after measurements; close the session.
+- [ ] Documenter FR/EN avec images, tester les recettes et publier les changements sur GitHub avec SemVer si nécessaire. / Document FR/EN with images, test recipes and publish changes to GitHub with SemVer when needed.
+
+Périmètre : alignement du crochet principal ; le crochet CG optionnel et les performances de lancement restent hors validation. / Scope: main hitch alignment; optional CG hitch and launch performance remain unvalidated.
+
+Diagnostic : vide vertical de 211 mm sous la coque, crochet extérieur absent. Conversion native correcte pour le treuil. Correction géométrique non réalisée : D44–D48 ne cotent pas le raccord ; identifier la variante et construire le crochet avant de recaler le câble. EXT-47e reste ouvert. / Diagnosis: 211 mm vertical gap below the shell, external hook absent. Native winch conversion correct. Geometry correction not performed: D44–D48 do not dimension the attachment; identify the variant and build the hook before relocating the cable. EXT-47e remains open.
+
+[Bilan FR](docs/construction/76-alignement-cable.md) / [EN](docs/en/construction/76-alignement-cable.md). Plan : `bc90dd7`. Alpha.32 inchangée. / Alpha.32 unchanged.

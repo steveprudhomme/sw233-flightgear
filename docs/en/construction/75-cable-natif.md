@@ -82,3 +82,5 @@ This automatic test calls the shared controller. It does not validate a physical
 It validates neither an aerotow flight nor a complete winch launch or their performance.
 No functional defect was reproduced within this scope. The model and its alpha.32 version remain unchanged.
 This guide extends the Markdown pages; previously published PDFs do not include this workshop.
+
+Next: [check the attachment below the nose](76-alignement-cable.md).

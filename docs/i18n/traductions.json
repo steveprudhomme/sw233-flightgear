@@ -289,7 +289,12 @@
     {
       "source": "docs/construction/75-cable-natif.md",
       "translation": "docs/en/construction/75-cable-natif.md",
-      "source_sha256": "851210130e2ae4a2751b02e503f206461a43b605a900b30e9e92614c1995596a"
+      "source_sha256": "283aabc87df4dede9c9bdfe5fd8cc3cead96a82896440ee9cc2f08b5ce93d2a0"
+    },
+    {
+      "source": "docs/construction/76-alignement-cable.md",
+      "translation": "docs/en/construction/76-alignement-cable.md",
+      "source_sha256": "103e0fefb6c12095fff633f4cd0a4e23a5006ba30cf4fd8ecba6d2f5afa337ae"
     }
   ]
 }
