@@ -186,7 +186,7 @@ TILES = {
     "skin": (2, (177, 132, 104)),
     "hair": (3, (64, 49, 39)),
     "boot": (4, (29, 30, 29)),
-    "strap": (5, (102, 102, 84)),
+    "strap": (5, (137, 137, 79)),
     "metal": (6, (151, 155, 149)),
     "dark": (7, (34, 39, 39)),
     "name_front": (8, (25, 38, 51)),
@@ -678,42 +678,37 @@ def _person(mesh, prefix, seat, cloth, head_z):
             )
         # Breast pocket flaps and zip, right nametape is above pocket.
         yc = sign * 0.095
-        patch(
-            s + "-pocket",
-            cloth,
-            [
-                (-0.060, yc - 0.034, 0.073),
-                (-0.060, yc + 0.034, 0.073),
-                (-0.057, yc + 0.034, 0.159),
-                (-0.057, yc - 0.034, 0.159),
-            ],
-        )
-        limb(
-            s + "-pocket-zip",
-            "metal",
-            (-0.062, yc - 0.030, 0.155),
-            (-0.062, yc + 0.030, 0.155),
-            0.0017,
-        )
-        limb(
-            s + "-pocket-edge",
-            seam,
-            (-0.063, yc - 0.033, 0.074),
-            (-0.063, yc + 0.033, 0.074),
-            0.0015,
-        )
-        # Seat belt lap and shoulder webbing, broad strips over garment.
+        # FR : Les poches suivent aussi le torse et restent sous les sangles.
+        # EN: Pockets also follow the chest and remain below the straps.
+        for row in range(4):
+            for column in range(4):
+                points = []
+                for u, v in ((column, row), (column+1, row),
+                             (column+1, row+1), (column, row+1)):
+                    y, z = yc - 0.034 + u*0.068/4, 0.073 + v*0.086/4
+                    points.append((_chest_front(y, z)-0.001, y, z))
+                patch(s + f"-pocket-{row}-{column}", cloth, points)
+        for index in range(4):
+            for label, z, material, radius in (
+                ("zip", 0.155, "metal", 0.0017), ("edge", 0.074, seam, 0.0015)
+            ):
+                a, b = yc-0.030+index*0.015, yc-0.030+(index+1)*0.015
+                limb(s + f"-pocket-{label}-{index}", material,
+                     (_chest_front(a, z)-0.002, a, z),
+                     (_chest_front(b, z)-0.002, b, z), radius)
+        # FR : Petites faces pour suivre le torse ; les grands triangles le traversaient.
+        # EN: Small faces follow the chest; the former large triangles crossed it.
         strap_path = ((0.040, -0.068), (0.142, 0.182), (0.116, 0.272))
         for index, (a, b) in enumerate(zip(strap_path, strap_path[1:])):
-            corners = []
-            for y, z in (
-                (a[0] - 0.015, a[1]),
-                (a[0] + 0.015, a[1]),
-                (b[0] + 0.015, b[1]),
-                (b[0] - 0.015, b[1]),
-            ):
-                corners.append((_chest_front(sign * y, z) - 0.002, sign * y, z))
-            patch(s + f"-shoulder-harness-{index}", "strap", corners)
+            count = 8 if mesh.low_detail else 20
+            for row in range(count):
+                corners = []
+                for t, edge in ((row/count, -1), (row/count, 1),
+                                ((row+1)/count, 1), ((row+1)/count, -1)):
+                    y = sign * (a[0] + (b[0]-a[0])*t + edge*0.015)
+                    z = a[1] + (b[1]-a[1])*t
+                    corners.append((_chest_front(y, z) - 0.006, y, z))
+                patch(s + f"-shoulder-harness-{index}-{row}", "strap", corners)
         patch(
             s + "-lap-harness",
             "strap",
@@ -724,12 +719,17 @@ def _person(mesh, prefix, seat, cloth, head_z):
                 (-0.112, sign * 0.012, -0.090),
             ],
         )
-        e(
-            s + "-harness-adjuster",
-            "metal",
-            (_chest_front(sign * 0.113, 0.110) - 0.008, sign * 0.113, 0.110),
-            (0.008, 0.020, 0.023),
-        )
+        # FR : Cadre ajouré, placé sur le trajet de sangle ; dimensions estimées.
+        # EN: Open frame placed on the strap path; dimensions are estimates.
+        adjust_z = 0.110
+        adjust_y = sign * (0.040 + (0.142-0.040)*(adjust_z+0.068)/0.250)
+        frame = [(adjust_y-0.020, adjust_z-0.020),
+                 (adjust_y+0.020, adjust_z-0.020),
+                 (adjust_y+0.020, adjust_z+0.020),
+                 (adjust_y-0.020, adjust_z+0.020)]
+        for index, (a, b) in enumerate(zip(frame, frame[1:]+frame[:1])):
+            limb(s + f"-harness-adjuster-{index}", "metal",
+                 (_chest_front(*a)-0.010, *a), (_chest_front(*b)-0.010, *b), 0.003)
         # Shoulder project labels are original and are not official insignia.
         outer = sign * 0.218
         patch(
@@ -946,4 +946,5 @@ if __name__ == "__main__":
     if args.parts_atlas:
         export_atlas_source(args.parts_atlas)
     print(json.dumps(finish_crew(args.models), indent=2))
+
 ```
