@@ -1568,3 +1568,9 @@ VIS-79C.6 : matériau confirmé ; 226 paires de triangles en traversée par occu
 - [x] Comparer les limites des occupants, du panneau et des coussins ; distinguer repères d’occupant et surface d’appui. / Compare occupant, panel and cushion bounds; distinguish occupant references from support surfaces.
 - [x] Placer les volumes derrière le dos et devant le panneau, puis vérifier les deux niveaux de détail. / Place volumes behind the back and ahead of the panel, then check both detail levels.
 - [x] Refaire les vues natives et la reconstruction ; documenter les dimensions estimées FR/EN. / Repeat native views and workbook rebuild; document estimated dimensions in FR/EN.
+
+### VIS-79C.8 — Valider le candidat / Validate the candidate
+
+- [ ] Vérifier les volumes fermés, les normales et les dégagements des coussins ; exécuter les contrôles du dépôt. / Check closed volumes, normals and cushion clearances; run repository checks.
+- [ ] Comparer les captures natives au manuel et à DET-06 ; consigner les écarts restants sans inventer de cotes. / Compare native captures with the manual and DET-06; record remaining differences without invented dimensions.
+- [ ] Réconcilier le ROADMAP et le CHANGELOG, documenter FR/EN, puis publier alpha.27 après les contrôles GitHub. / Reconcile ROADMAP and CHANGELOG, document in FR/EN, then publish alpha.27 after GitHub checks.
