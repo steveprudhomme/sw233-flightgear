@@ -25,13 +25,13 @@ It does not replace real flight instruction.
 | **In progress** | Shape, dimension and flight fidelity against the manual and photographs. |
 | **In progress** | A1 top and front comparisons, native underside views; further bilingual documentation and manual conversion. |
 
-The right rear door now opens on the ground. Door and canopy travel, and several small-part dimensions remain estimates.
+The right rear door and front canopy open on the ground. Door and canopy travel, and several small-part dimensions remain estimates.
 The **livery** is the glider’s decoration. SW233 is the project name, not the manufacturer’s designation.
 The [roadmap](ROADMAP.md) separates completed tasks from open tasks.
 
 ## Maturity and project pace
 
-The latest checked candidate is **0.1.0-alpha.23**: [right rear door opening](docs/en/construction/63-ouverture-porte.md).
+Checked prerelease **0.1.0-alpha.29** corrects [worn harnesses](docs/en/construction/72-harnais-portes.md), following the [grey panel outline](docs/en/construction/71-contour-panneau.md).
 The documented automated and visual checks passed; visual acceptance and flight validation remain open.
 [VERSION](VERSION) gives the working version, which can differ from the [published packages](https://github.com/steveprudhomme/sw233-flightgear/releases).
 

@@ -31,7 +31,7 @@ La [feuille de route](ROADMAP.md) distingue les tâches réalisées et les tâch
 
 ## Maturité et rythme du projet
 
-Le dernier candidat contrôlé est **0.1.0-alpha.23** : [ouverture de la porte arrière droite](docs/construction/63-ouverture-porte.md).
+La préversion contrôlée **0.1.0-alpha.29** corrige les [harnais portés](docs/construction/72-harnais-portes.md), après le [contour du panneau gris](docs/construction/71-contour-panneau.md).
 Les contrôles automatisés et visuels décrits ont réussi ; l’acceptation visuelle et la validation de vol restent ouvertes.
 Le fichier [VERSION](VERSION) indique la version de travail, qui peut différer des [paquets publiés](https://github.com/steveprudhomme/sw233-flightgear/releases).
 
