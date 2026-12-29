@@ -1,0 +1,49 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "harness-front.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": -15,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.26,
+        "z-offset-m": 1.04,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 70
+      },
+      "sha256": "1958865da256a8f1d40a8f453265992575683969dbd80d75b62c914e7a248f37"
+    },
+    {
+      "image": "harness-rear.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": -15,
+      "crew": 1,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.26,
+        "z-offset-m": 1.8,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 65
+      },
+      "sha256": "670ef764f5f222ddb398ee2f1cfe6297c38bd4f3f0a89987459f2d45cc51d7cd"
+    }
+  ]
+}

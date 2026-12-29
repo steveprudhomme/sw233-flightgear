@@ -4,6 +4,15 @@
 
 Aucun autre changement. / No additional changes.
 
+## 0.1.0-alpha.29
+
+- FR : Faire suivre les sangles et les poches à la courbe du torse. Rendre les cadres métalliques et les sangles olive visibles.
+- EN: Make straps and pockets follow the chest curve. Make metal frames and olive straps visible.
+- FR : Ajouter un contrôle des dégagements aux deux niveaux de détail et l’atelier 72 FR/EN, avec vues natives avant/après.
+- EN: Add clearance checks at both detail levels and FR/EN workshop 72, with native before/after views.
+- FR : Dimensions estimées ; épaisseur, mécanisme exact, ancrages cachés et harnais au repos restent ouverts.
+- EN: Dimensions are estimates; thickness, exact mechanism, hidden anchors and resting harnesses remain open.
+
 ## 0.1.0-alpha.28
 
 - FR : Resserrer le haut du panneau gris d’après B22 et DET-06 ; replacer les fixations supérieures. Largeur estimée.

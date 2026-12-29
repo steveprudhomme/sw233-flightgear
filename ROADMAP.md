@@ -1611,3 +1611,20 @@ Alpha.27 release: PR #30 merged after four successful checks. Package built from
 VIS-79C : corrections des écarts établis terminées ; acceptation et cotes inconnues suivies séparément ci-dessus. / Established geometry differences corrected; acceptance and unknown dimensions tracked separately above.
 
 Publication alpha.28 : PR #31 fusionnée après quatre contrôles GitHub réussis. Paquet issu de `dda6533`, identique au candidat natif hors aperçu ajouté et fins de ligne XML/Nasal. Archive et quatre empreintes publiées vérifiées. 171 tests et 54 paires FR/EN réussis ; deux séances FlightGear fermées. VIS-79C.12 reste ouvert. / Alpha.28 publication: PR #31 merged after four successful GitHub checks. Package built from `dda6533`, matching the native candidate except added preview and XML/Nasal line endings. Archive and four published digests verified. 171 tests and 54 FR/EN pairs passed; both FlightGear sessions closed. VIS-79C.12 remains open.
+
+### VIS-80 — Rendre les harnais portés visibles / Make worn harnesses visible
+
+- [x] Relire les photos DET-01/02/06 et les mentions du manuel ; distinguer dimensions connues et estimations. / Reread DET-01/02/06 photographs and manual references; distinguish known dimensions from estimates.
+- [x] Mesurer les traversées des sangles avec les vêtements dans les deux niveaux de détail ; identifier la cause. / Measure strap crossings with clothing at both detail levels; identify the cause.
+- [x] Corriger le cheminement visible, la largeur et les réglages sans inventer les ancrages cachés. Synchroniser la recette. / Correct visible routing, width and adjusters without inventing hidden anchors. Synchronize the recipe.
+- [x] Vérifier les contacts et les vues natives avant/arrière ; conserver les images, fermer FlightGear et documenter FR/EN. / Check contacts and native front/rear views; retain images, close FlightGear and document in FR/EN.
+- [ ] Publier la prochaine préversion après les contrôles ; garder le harnais au repos et les ancrages non documentés ouverts. / Publish the next prerelease after checks; keep resting harnesses and undocumented anchors open.
+
+### VIS-80.1 — Intégrer et publier les harnais / Integrate and publish harnesses
+
+- [x] Reprendre les vues avant/arrière sur le panneau alpha.28, avec cadrage dégagé ; comparer au même cadrage avant correction. / Retake front/rear views with the alpha.28 panel and a clear camera; compare the same framing before correction.
+- [x] Vérifier les contacts des sangles, les recettes et les contrôles complets ; fermer les séances FlightGear. / Check strap clearances, recipes and full checks; close FlightGear sessions.
+- [x] Documenter les références K1–K3 et DET-02, les limites et les captures dans l’atelier 72 FR/EN. / Document K1–K3 and DET-02 references, limitations and captures in FR/EN workshop 72.
+- [ ] Publier alpha.29 après les contrôles GitHub ; ne pas réutiliser alpha.28. / Publish alpha.29 after GitHub checks; do not reuse alpha.28.
+
+- [ ] VIS-80.2 : documenter et réaliser l’épaisseur, les retours cachés, les ancrages et le harnais au repos lorsque les références le permettent. / Document and implement thickness, hidden returns, anchors and resting harnesses when references support them.
