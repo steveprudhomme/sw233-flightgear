@@ -1539,3 +1539,8 @@ VIS-79E.1: workbook rebuilt without differences; sources and 53 FR/EN pairs chec
 - [x] Documenter FR/EN les concordances et écarts ; ne clôturer que les éléments prouvés. / Document FR/EN matches and differences; close only supported items.
 
 - [ ] VIS-79C.5 : identifier le volume rectangulaire en vue vide et séparer effet de lumière et relief géométrique avant correction. / Identify the rectangular volume in the empty view and separate lighting from geometric relief before correction.
+
+### VIS-79C.5a — Identifier le volume en vue vide / Identify the empty-view volume
+
+- [ ] Extraire les faces des sièges et leur matériau ; retrouver la recette qui les produit. / Extract seat faces and material; locate their generating recipe.
+- [ ] Consigner les dimensions exportées et la limite du diagnostic avant de modifier le modèle. / Record exported dimensions and diagnostic limits before changing the model.
