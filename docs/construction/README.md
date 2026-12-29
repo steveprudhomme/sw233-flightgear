@@ -152,3 +152,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [70 — Reprendre le cadrage cockpit](70-cadrage-cockpit.md)
 
 - [71 — Vérifier le contour du panneau gris](71-contour-panneau.md)
+
+- [72 — Rendre les harnais portés visibles](72-harnais-portes.md)

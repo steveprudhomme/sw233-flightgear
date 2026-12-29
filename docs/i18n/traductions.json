@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "7df66024776ac9ce2336c82370b8883fc2c8e54a3f920e4b565dee263ea9aa33"
+      "source_sha256": "c0b389e3b1cb7b1345b177af5bdf3ae9ddcdc7d39afe122c3989740289aaceb6"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -270,6 +270,11 @@
       "source": "docs/construction/71-contour-panneau.md",
       "translation": "docs/en/construction/71-contour-panneau.md",
       "source_sha256": "46e383f32dc9fbd205f14fc31ee5f71ee18eb4839bce7e2a1cc6118c4e83975f"
+    },
+    {
+      "source": "docs/construction/72-harnais-portes.md",
+      "translation": "docs/en/construction/72-harnais-portes.md",
+      "source_sha256": "e9abba60c4722d1bcd84cce1e87627034deaf39f623a4d240af93fcb23cad610"
     }
   ]
 }

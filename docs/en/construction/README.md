@@ -163,3 +163,5 @@ Each task states its goal, actions, images and expected result.
 - [70 — Reframe the cockpit](70-cadrage-cockpit.md)
 
 - [71 — Check the grey panel outline](71-contour-panneau.md)
+
+- [72 — Make worn harnesses visible](72-harnais-portes.md)

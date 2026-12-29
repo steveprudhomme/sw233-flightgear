@@ -1,0 +1,17 @@
+{
+  "method": "Proper triangle crossings and triangle-centroid containment against torso/pelvis; strap vertex and centroid longitudinal rays against torso/pelvis/pockets/nametape. Not a continuous or complete-contact proof.",
+  "before": {
+    "parts": 28,
+    "triangle_crossings": 278,
+    "inside_centroids": 128
+  },
+  "after": {
+    "parts": 248,
+    "triangle_crossings": 0,
+    "inside_centroids": 0
+  },
+  "sampled_clearances_m": {
+    "fine": 0.0013337395237025262,
+    "coarse": 0.0070367965996891435
+  }
+}
