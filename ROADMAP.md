@@ -1641,3 +1641,10 @@ Publication alpha.29 : PR #32 fusionnée après quatre contrôles GitHub réussi
 Les retours cachés et le harnais au repos restent dans VIS-80.2. / Hidden returns and resting harnesses remain in VIS-80.2.
 
 Publication alpha.30 : PR #33 fusionnée après quatre contrôles GitHub réussis. 173 tests, reconstruction et 55 paires FR/EN vérifiés. Paquet construit depuis `74dac8a`, comparé au candidat natif ; archive et quatre empreintes GitHub vérifiées. Séance FlightGear fermée. Retours cachés, ancrages et harnais au repos restent ouverts dans VIS-80.2. / Alpha.30 publication: PR #33 merged after four successful GitHub checks. 173 tests, workbook reconstruction and 55 FR/EN pairs verified. Package built from `74dac8a`, compared with the native candidate; archive and four GitHub digests verified. FlightGear session closed. Hidden returns, anchors and resting harnesses remain open in VIS-80.2.
+
+### VIS-81 — Identifier la commande de largage arrière / Identify the rear release control
+
+- [ ] Retrouver le dessin et la nomenclature du largage dans le manuel ; distinguer commandes avant/arrière et crochets. / Locate the release drawing and parts list in the manual; distinguish front/rear controls and hooks.
+- [ ] Relever les pièces et positions du modèle ; comparer aux photos sans attribuer de fonction à l’objet rouge/blanc masqué. / Survey model parts and positions; compare photographs without assigning a function to the obscured red/white object.
+- [ ] Documenter les cotes disponibles, les repères et les inconnues FR/EN avec images ; corriger seulement les écarts établis. / Document available dimensions, references and unknowns in FR/EN with images; correct only established differences.
+- [ ] Vérifier dans FlightGear les détails concernés et fermer la séance ; publier les preuves et toute correction validée sur GitHub. / Check relevant details in FlightGear and close the session; publish evidence and any validated correction on GitHub.
