@@ -99,3 +99,15 @@ The recipe is in chapter 02, section F. Each face is 540 mm wide.
 Its projected height is 350 mm and its longitudinal offset is 130 mm. It has no thickness.
 These values describe the mesh, not manufacturer dimensions.
 These faces may explain the visible rectangles. A native test with this group hidden is still needed to confirm attribution.
+
+### Attribution confirmed in FlightGear
+
+In a temporary package, only the `sieges` group received a visibility switch. The mesh remains identical.
+Both views use the same camera without occupants. The rectangles disappear when this group is hidden.
+The moulded panel does not change. The cause is confirmed: the old flat seat faces.
+
+![Old faces visible in front of the panel.](../../images/lot98/seats-visible.jpg)
+![Same view with only the old faces hidden.](../../images/lot98/seats-hidden.jpg)
+
+[Isolated test report](../../images/lot98/report.json). The session is closed. The released package remains unchanged.
+The next correction must build blue cushions, not merely remove the seats.

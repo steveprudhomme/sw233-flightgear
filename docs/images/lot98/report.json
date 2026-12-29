@@ -1,0 +1,54 @@
+{
+  "mode": "Static null-FDM fixture, not a flight test",
+  "frames": [
+    {
+      "image": "seats-hidden.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "d1fa2d39b9279bb2533d36a34c8a3b68a504336a294bee271df6681b623d1cbb",
+      "crew": 0,
+      "show_seats": 0
+    },
+    {
+      "image": "seats-visible.jpg",
+      "yaw": 180,
+      "heading": 180,
+      "pitch": 0,
+      "door": 1,
+      "size": [
+        1260,
+        717
+      ],
+      "camera": {
+        "view-number": 0,
+        "x-offset-m": 0,
+        "y-offset-m": 0.45,
+        "z-offset-m": 1,
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 0,
+        "field-of-view": 85
+      },
+      "sha256": "9c3c1c8aa54ca734e54693fa2ec63466caa53d6fbb28d854d4622e266f66bceb",
+      "crew": 0,
+      "show_seats": 1
+    }
+  ],
+  "mesh_sha256": "b7aeaadae5a88240b90a1a879fab6e589eca53e9731487cab165a54d3745163d",
+  "temporary_change": "select animation for sieges only",
+  "session_closed": true
+}

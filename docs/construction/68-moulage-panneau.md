@@ -99,3 +99,15 @@ La recette se trouve dans le chapitre 02, section F. Chaque face mesure 540 mm e
 Sa hauteur projetée est de 350 mm et son décalage longitudinal de 130 mm. Elle n’a aucune épaisseur.
 Ces valeurs décrivent le maillage, pas des cotes constructeur.
 Les faces peuvent expliquer les rectangles visibles. Un essai natif avec ce groupe masqué reste nécessaire pour confirmer cette attribution.
+
+### Attribution confirmée dans FlightGear
+
+Dans un paquet temporaire, seul le groupe `sieges` a reçu un interrupteur de visibilité. Le maillage reste identique.
+Les deux vues utilisent la même caméra, sans occupants. Les rectangles disparaissent lorsque ce groupe est masqué.
+Le panneau moulé ne change pas. La cause est donc confirmée : les anciennes faces planes des sièges.
+
+![Anciennes faces visibles devant le panneau.](../images/lot98/seats-visible.jpg)
+![Même vue avec seulement les anciennes faces masquées.](../images/lot98/seats-hidden.jpg)
+
+[Rapport de l’essai isolé](../images/lot98/report.json). La séance est fermée. Le paquet publié reste inchangé.
+La prochaine correction doit construire les coussins bleus, pas simplement supprimer les sièges.

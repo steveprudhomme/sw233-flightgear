@@ -2,6 +2,9 @@
 
 ## Non publié / Unreleased
 
+- VIS-79C.5b : attribution native des rectangles aux anciennes faces des sièges ; paquet publié inchangé.
+- VIS-79C.5b: native attribution of rectangles to legacy seat faces; released package unchanged.
+
 - VIS-79C.4 : manuel et photo confrontés à deux nouvelles captures ; écarts consignés, clôture non justifiée.
 - VIS-79C.4: manual and photo compared with two new captures; differences recorded, closure unsupported.
 
@@ -19,6 +22,9 @@
 
 
 ## Non publié / Unreleased
+
+- VIS-79C.5b : attribution native des rectangles aux anciennes faces des sièges ; paquet publié inchangé.
+- VIS-79C.5b: native attribution of rectangles to legacy seat faces; released package unchanged.
 
 - VIS-79C.4 : manuel et photo confrontés à deux nouvelles captures ; écarts consignés, clôture non justifiée.
 - VIS-79C.4: manual and photo compared with two new captures; differences recorded, closure unsupported.
