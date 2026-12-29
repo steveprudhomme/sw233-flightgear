@@ -4,6 +4,15 @@
 
 Aucun autre changement. / No additional changes.
 
+## 0.1.0-alpha.28
+
+- FR : Resserrer le haut du panneau gris d’après B22 et DET-06 ; replacer les fixations supérieures. Largeur estimée.
+- EN: Narrow the upper grey panel using B22 and DET-06; reposition upper fasteners. Estimated width.
+- FR : Conserver le creux central, la demi-lune et les 120 autres groupes. Ajouter l’atelier 71 FR/EN et quatre captures natives.
+- EN: Retain the central recess, half-moon and other 120 groups. Add FR/EN workshop 71 and four native captures.
+- FR : Terminer les corrections établies de VIS-79C ; garder l’acceptation visuelle et les cotes inconnues explicites.
+- EN: Complete established VIS-79C corrections; keep visual acceptance and unknown dimensions explicit.
+
 ## 0.1.0-alpha.27
 
 - FR : Remplacer les faces des sièges par des coussins bleus fermés, à coins arrondis. Conserver les sangles olive.

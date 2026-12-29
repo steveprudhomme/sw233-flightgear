@@ -417,6 +417,14 @@ def build_root_details(poly, rod):
     ys = sorted({-0.33 + 0.66 * i / 32 for i in range(33)} | {-0.065, 0.065})
     zs = sorted({-0.19 + 1.01 * i / 48 for i in range(49)} | {0.20, 0.265})
     def point(y, z):
+        # FR : B22 et DET-06 : haut resserré. Retrait de 60 mm par côté estimé.
+        # EN: B22 and DET-06: narrower top. Estimated 60 mm inset on each side.
+        # FR : Conserver le creux central et le passage de sangle sans déformation.
+        # EN: Keep the central recess and strap opening without deformation.
+        height = max(0.0, min(1.0, (z - 0.265) / (0.82 - 0.265)))
+        height = height * height * (3 - 2 * height)
+        edge = max(0.0, (abs(y) - 0.16) / (0.33 - 0.16))
+        y -= (1 if y >= 0 else -1) * 0.060 * height * edge
         x = rear_back_x(y, z)
         if z > 0.70:
             roof = wing_roof(x) + roof_rise(x) * (1 - (y / ROOT_Y) ** 2) - 0.004
@@ -465,8 +473,8 @@ def build_root_details(poly, rod):
             wing_point((cx + v, -ROOT_Y + 0.004, cz + reach)), 0.001)
     for y in (-0.29, 0.29):
         for z in (-0.14, 0.77):
-            x = rear_back_x(y, z)
-            rod('vis-dossier-arriere', 9, (x - 0.006, y, z), (x, y, z), 0.006)
+            x, sy, sz = point(y, z)
+            rod('vis-dossier-arriere', 9, (x - 0.006, sy, sz), (x, sy, sz), 0.006)
 
 
 
