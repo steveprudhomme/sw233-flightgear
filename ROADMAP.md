@@ -1720,9 +1720,9 @@ Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre c
 
 ### VIS-81.5 — Construire le crochet / Build the hitch
 
-- [ ] Définir une géométrie estimée d’après D44, séparée du tube de manutention. / Define estimated geometry from D44, separate from the handling tube.
-- [ ] Construire le support et le crochet ; aligner le point de traction et le câble. / Build support and hook; align force point and cable.
-- [ ] Vérifier maillage, recettes et largage natif avec gros plans ; fermer FlightGear. / Check mesh, recipes and native release with close views; close FlightGear.
+- [x] Définir une géométrie estimée d’après D44, séparée du tube de manutention. / Define estimated geometry from D44, separate from the handling tube.
+- [x] Construire le support et le crochet ; aligner le point de traction et le câble. / Build support and hook; align force point and cable.
+- [x] Vérifier maillage, recettes et largage natif avec gros plans ; fermer FlightGear. / Check mesh, recipes and native release with close views; close FlightGear.
 - [ ] Documenter FR/EN avec images, versionner et publier sur GitHub. / Document FR/EN with images, version and publish to GitHub.
 
 Les dimensions restent estimées ; aucune conformité au montage d’un numéro de série précis n’est annoncée. / Dimensions remain estimates; no claim of matching a specific serial-number assembly.
@@ -1741,3 +1741,5 @@ Objectif demandé : reconstituer en vidéo, dans FlightGear, les leçons pratiqu
 - [ ] Tester la compréhension avec des débutants ; corriger puis publier et versionner les vidéos et leurs sources. / Test comprehension with beginners; revise, publish and version videos and their sources.
 
 Portée : complément pédagogique, sans prétendre remplacer l’instruction réelle ni représenter une formation officiellement approuvée. Aucune musique protégée à reconstituer. / Scope: supplementary learning material, without claiming to replace real instruction or constitute officially approved training. Do not reconstruct protected music.
+
+VIS-81.5 : crochet simplifié construit, câble aligné et largages vérifiés ; atelier [FR](docs/construction/77-crochet-nez.md) / [EN](docs/en/construction/77-crochet-nez.md). Les cotes constructeur, la variante et le mécanisme détaillé restent ouverts (EXT-47e). / Simplified hook built, cable aligned and releases checked; manufacturer dimensions, variant and detailed mechanism remain open (EXT-47e).

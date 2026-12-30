@@ -719,6 +719,27 @@ mat.append(("habillage-gris", (.45, .48, .50), 0))
 cushion_material = len(mat)
 mat.append(("coussins-bleus", (.12, .25, .43), 0))
 parts["sieges"] = [(cushion_material, vertices) for _, vertices in parts["sieges"]]
+# FR : Crochet principal simplifié ; dimensions estimées, non cotées dans D44.
+# EN: Simplified main hitch; estimated dimensions, not dimensioned in D44.
+def hitch_tube(name, points, radius):
+    rings = []
+    for i, center in enumerate(points):
+        tangent = np.array(points[min(i+1, len(points)-1)]) - np.array(points[max(i-1, 0)])
+        tangent /= np.linalg.norm(tangent)
+        side = np.array([0., 1., 0.])
+        normal = np.cross(tangent, side)
+        rings.append([np.array(center) + radius * (side*cos(j*pi/4) + normal*sin(j*pi/4))
+                      for j in range(8)])
+    for a, b in zip(rings, rings[1:]):
+        bridge(name, 9, a, b)
+    poly(name, 9, *reversed(rings[0]))
+    poly(name, 9, *rings[-1])
+
+hook_path = [(.57 + .035*cos(pi+i*pi/16), 0, -.425 + .035*sin(pi+i*pi/16))
+             for i in range(17)]
+hitch_tube('crochet-remorquage', hook_path, .01)
+hitch_tube('support-crochet', [(.605, 0, -.425), (.605, 0, -.385)], .018)
+
 out = ["AC3Db"]
 for n, c, t in mat:
     glow = {"ivoire": ".5 .48 .4", "orange": ".4 .12 .04", "laine": ".7 .04 .02"}.get(n, "0 0 0")

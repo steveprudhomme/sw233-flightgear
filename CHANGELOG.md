@@ -1,5 +1,12 @@
 # Historique
 
+## 0.1.0-alpha.33
+
+- FR : Ajouter un crochet principal simplifié et son support ; aligner câble et force sur son extrémité. Dimensions estimées, mécanisme statique.
+- EN: Add a simplified main hook and support; align cable and force with its end. Estimated dimensions, static mechanism.
+- FR : Vérifier les deux largages dans FlightGear et documenter les gros plans dans l’atelier 77 FR/EN.
+- EN: Check both releases in FlightGear and document close views in FR/EN workshop 77.
+
 ## Vérification VIS-81.4 / VIS-81.4 verification
 
 - FR : Mesurer un vide vertical de 211 mm entre le point du câble et la coque ; confirmer le défaut dans FlightGear et relire D44–D48.
