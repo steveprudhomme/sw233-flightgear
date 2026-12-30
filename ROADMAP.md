@@ -1717,3 +1717,12 @@ Diagnostic : vide vertical de 211 mm sous la coque, crochet extérieur absent. C
 [Bilan FR](docs/construction/76-alignement-cable.md) / [EN](docs/en/construction/76-alignement-cable.md). Plan : `bc90dd7`. Alpha.32 inchangée. / Alpha.32 unchanged.
 
 Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre contrôles GitHub réussis. 59 paires FR/EN vérifiées ; FlightGear fermé. La case de correction reste volontairement ouverte. / Diagnostic published: PR #39 merged (`79bba37`), 178 tests and four GitHub checks passed. 59 FR/EN pairs checked; FlightGear closed. The correction checkbox intentionally remains open.
+
+### VIS-81.5 — Construire le crochet / Build the hitch
+
+- [ ] Définir une géométrie estimée d’après D44, séparée du tube de manutention. / Define estimated geometry from D44, separate from the handling tube.
+- [ ] Construire le support et le crochet ; aligner le point de traction et le câble. / Build support and hook; align force point and cable.
+- [ ] Vérifier maillage, recettes et largage natif avec gros plans ; fermer FlightGear. / Check mesh, recipes and native release with close views; close FlightGear.
+- [ ] Documenter FR/EN avec images, versionner et publier sur GitHub. / Document FR/EN with images, version and publish to GitHub.
+
+Les dimensions restent estimées ; aucune conformité au montage d’un numéro de série précis n’est annoncée. / Dimensions remain estimates; no claim of matching a specific serial-number assembly.
