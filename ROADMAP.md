@@ -1726,3 +1726,14 @@ Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre c
 - [ ] Documenter FR/EN avec images, versionner et publier sur GitHub. / Document FR/EN with images, version and publish to GitHub.
 
 Les dimensions restent estimées ; aucune conformité au montage d’un numéro de série précis n’est annoncée. / Dimensions remain estimates; no claim of matching a specific serial-number assembly.
+
+### PED-01 — Leçons de pilotage des cadets en vidéo / Cadet flying lessons on video
+
+- [ ] Identifier le programme officiel, son édition et les leçons pertinentes ; vérifier les droits des supports. / Identify the official syllabus, edition and relevant lessons; check source-material rights.
+- [ ] Définir le public, les prérequis et un objectif vérifiable par vidéo. / Define audience, prerequisites and one checkable objective per video.
+- [ ] Écrire des scénarios originaux FR/EN avec références et limites du simulateur. / Write original FR/EN scripts with references and simulator limitations.
+- [ ] Produire une leçon pilote dans FlightGear, puis faire vérifier les explications et manœuvres par une personne qualifiée. / Produce a pilot lesson in FlightGear, then have a qualified person review explanations and manoeuvres.
+- [ ] Ajouter narration, sous-titres, transcription et description des informations visuelles essentielles dans les deux langues. / Add narration, captions, transcripts and descriptions of essential visual information in both languages.
+- [ ] Tester la compréhension avec des débutants ; corriger puis publier et versionner les vidéos et leurs sources. / Test comprehension with beginners; revise, publish and version videos and their sources.
+
+Portée : complément pédagogique, sans prétendre remplacer l’instruction réelle ni représenter une formation officiellement approuvée. Aucune musique protégée à reconstituer. / Scope: supplementary learning material, without claiming to replace real instruction or constitute officially approved training. Do not reconstruct protected music.
