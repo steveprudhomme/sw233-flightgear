@@ -1727,9 +1727,13 @@ Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre c
 
 Les dimensions restent estimées ; aucune conformité au montage d’un numéro de série précis n’est annoncée. / Dimensions remain estimates; no claim of matching a specific serial-number assembly.
 
-### PED-01 — Leçons de pilotage des cadets en vidéo / Cadet flying lessons on video
+### PED-01 — Leçons pratiques du camp d’été en vidéo / Summer camp practical flying lessons on video
 
-- [ ] Identifier le programme officiel, son édition et les leçons pertinentes ; vérifier les droits des supports. / Identify the official syllabus, edition and relevant lessons; check source-material rights.
+Objectif demandé : reconstituer en vidéo, dans FlightGear, les leçons pratiques de pilotage de planeur données au camp d’été des cadets de l’aviation. / Requested goal: recreate in FlightGear videos the practical glider flying lessons taught at Air Cadet summer camp.
+
+- [ ] Retrouver le programme pratique du camp d’été, son édition et l’ordre des leçons ; vérifier les droits des supports. / Locate the summer camp practical syllabus, its edition and lesson sequence; check source-material rights.
+- [ ] Inventorier chaque leçon pratique : préparation, démonstration, exercice de l’élève et retour après le vol, selon les sources confirmées. / Inventory each practical lesson: preparation, demonstration, student exercise and post-flight review, following confirmed sources.
+- [ ] Prévoir une vidéo par leçon ou exercice, dans l’ordre de progression du camp. / Plan one video per lesson or exercise, following the camp progression.
 - [ ] Définir le public, les prérequis et un objectif vérifiable par vidéo. / Define audience, prerequisites and one checkable objective per video.
 - [ ] Écrire des scénarios originaux FR/EN avec références et limites du simulateur. / Write original FR/EN scripts with references and simulator limitations.
 - [ ] Produire une leçon pilote dans FlightGear, puis faire vérifier les explications et manœuvres par une personne qualifiée. / Produce a pilot lesson in FlightGear, then have a qualified person review explanations and manoeuvres.
