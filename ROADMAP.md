@@ -1811,10 +1811,34 @@ Owner: maintainer. Deliverable: bilingual report with references and native imag
 
 - [ ] Identifier la variante du crochet dans D44–D48 et relever les cotes disponibles ; lister les valeurs encore estimées. / Identify the hook variant in D44–D48 and record available dimensions; list remaining estimates.
 - [ ] Confirmer la touche o avec un clavier physique ; conserver le résultat dans VIS-81.2. / Confirm the o key with a physical keyboard; record the result in VIS-81.2.
-- [ ] Définir un scénario natif reproductible pour le treuil et un autre pour le remorquage aérien, avec résultats attendus. / Define a reproducible native winch scenario and a separate aerotow scenario, with expected results.
-- [ ] Vérifier raccord, largage et forces ; documenter les limites des performances et fermer les séances. / Check connection, release and forces; document performance limits and close sessions.
+- [x] Définir un scénario natif reproductible pour le treuil et un autre pour le remorquage aérien, avec résultats attendus. / Define a reproducible native winch scenario and a separate aerotow scenario, with expected results.
+- [x] Vérifier raccord, largage et forces au sol ; documenter les limites des performances et fermer les séances. / Check ground connection, release and forces; document performance limits and close sessions.
 
 Réussite : résultats observés comparés aux résultats attendus ; aucun essai au sol présenté comme un vol validé.
 Success: observed results compared with expected results; no ground test presented as a validated flight.
 Ce lot reprend la touche o de VIS-81.2 et EXT-47e ; il ne crée pas une seconde exigence indépendante.
 This stage follows the VIS-81.2 o-key task and EXT-47e; it does not create a second independent requirement.
+
+#### VIS-81.6 — Plan d’exécution / Execution plan
+
+- [x] A — Relire D44–D48 et les numéros de série ; consigner références, cotes absentes et estimations du modèle. / Reread D44–D48 and serial ranges; record references, missing dimensions and model estimates.
+- [x] B — Contrôler la liaison clavier o sans confondre appel logiciel, événement synthétique et clavier physique. / Check the o binding without confusing software calls, synthetic events and a physical keyboard.
+- [x] C — Rejouer le treuil natif au sol : traction calculée positive, largage avant/arrière, force nulle après une seconde. / Repeat native ground winch checks: positive calculated tension, front/rear release, zero force after one second.
+- [x] D — Préparer un remorqueur natif reproductible ; relever raccord, force, état et largage. Identifier toute condition artificielle du scénario. / Prepare a reproducible native tow target; record connection, force, state and release. Identify artificial scenario conditions.
+- [x] E — Capturer avant/après, fermer uniquement les séances créées, publier rapport et atelier FR/EN avec limites. / Capture before/after, close only owned sessions, publish report and FR/EN workshop with limits.
+- [x] F — Vérifier les contrôles adaptés, synchroniser le tutoriel, commiter et mettre à jour GitHub. / Run relevant checks, synchronize the tutorial, commit and update GitHub.
+
+Critère : ne pas injecter une force pour prétendre valider la traction native. Une fixture de remorqueur n’est pas un vol remorqué validé.
+Criterion: do not inject force and claim native tension validation. A tow-target fixture is not a validated tow flight.
+Sans numéro de série confirmé, conserver l’identification de variante ouverte. Sans action humaine, conserver l’essai physique ouvert.
+Without a confirmed serial number, keep variant identification open. Without human input, keep the physical-key check open.
+
+VIS-81.6 — Bilan technique : [atelier 78 FR](docs/construction/78-limites-largage.md) / [EN](docs/en/construction/78-limites-largage.md).
+D44–D48 relus ; deux familles de numéros de série documentées. Variante de l’appareil toujours inconnue.
+Treuil natif et cible aérienne artificielle au sol : traction coupée aux deux postes, encore nulle après une seconde.
+Le script de la touche o fonctionne ; aucune pression humaine n’a été vérifiée. Séances fermées. Modèle alpha.33 inchangé.
+Technical result: D44–D48 reviewed; two serial-number families documented. Aircraft variant still unknown.
+Native winch and artificial ground aerotow target: both controls remove tension, still zero after one second.
+The o-key script works; no human keypress was checked. Sessions closed. Alpha.33 model unchanged.
+Les cases A–F clôturent les vérifications techniques décrites ; VIS-81.6 reste partiel pour la variante et le clavier physique.
+Boxes A–F close the described technical checks; VIS-81.6 remains partial for the variant and physical keyboard.

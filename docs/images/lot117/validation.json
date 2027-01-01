@@ -1,0 +1,13 @@
+{
+  "aircraft_version": "0.1.0-alpha.33",
+  "plan_commit": "cc7eb32",
+  "rebuilt_aircraft_matches_tested_package_files": 60,
+  "line_endings_normalized": true,
+  "unit_tests_passed": 181,
+  "translation_pairs": 62,
+  "workbook_rebuild": "passed",
+  "ruff": "passed",
+  "physical_keyboard": "not tested",
+  "manufacturer_variant": "unconfirmed",
+  "full_tow_flight": "not tested"
+}

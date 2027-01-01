@@ -1,0 +1,324 @@
+{
+  "scope_fr": "Cible artificielle dans ai/models ; calcul natif ; aucun vol remorqué.",
+  "scope_en": "Artificial ai/models target; native calculation; no tow flight.",
+  "physical_keyboard_tested": false,
+  "cases": [
+    {
+      "control": "rear",
+      "attached": {
+        "open": false,
+        "rope": true,
+        "distance_m": 50.50516,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 8.2e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "tensioned": {
+        "open": false,
+        "rope": true,
+        "distance_m": 60.488609,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 16.679501,
+        "wow": true,
+        "groundspeed_kt": 0.000113,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "released": {
+        "open": true,
+        "rope": false,
+        "distance_m": 60.488605,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 4.6e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "after_1s": {
+        "open": true,
+        "rope": false,
+        "distance_m": 60.488605,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 2.9e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      }
+    },
+    {
+      "control": "front",
+      "attached": {
+        "open": false,
+        "rope": true,
+        "distance_m": 50.505075,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 1.4e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "tensioned": {
+        "open": false,
+        "rope": true,
+        "distance_m": 60.488586,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 16.678713,
+        "wow": true,
+        "groundspeed_kt": 7.2e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "released": {
+        "open": true,
+        "rope": false,
+        "distance_m": 60.48858,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 7.1e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "after_1s": {
+        "open": true,
+        "rope": false,
+        "distance_m": 60.48858,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 1.8e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      }
+    },
+    {
+      "control": "keyboard-binding",
+      "attached": {
+        "open": false,
+        "rope": true,
+        "distance_m": 50.505072,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 6.454944e-08,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "tensioned": {
+        "open": false,
+        "rope": true,
+        "distance_m": 60.488587,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 16.67869,
+        "wow": true,
+        "groundspeed_kt": 5.5e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "released": {
+        "open": true,
+        "rope": false,
+        "distance_m": 60.488579,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 7.3e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      },
+      "after_1s": {
+        "open": true,
+        "rope": false,
+        "distance_m": 60.488579,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 7.73818e-08,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      }
+    }
+  ],
+  "frames": [
+    {
+      "image": "rear-attached.jpg",
+      "sha256": "e19bb2a379b053768241298346be77cc82fe8ce8fc4c5a78ad163a82d5efba14"
+    },
+    {
+      "image": "rear-released.jpg",
+      "sha256": "96dbbee6d0200b3dff8676707bf41b31503ef49872ca98c71b73f3055c625062"
+    },
+    {
+      "image": "front-attached.jpg",
+      "sha256": "02be60c90010ddabf7e7817bce0d27769132efbe3307cdb47203844ec7453421"
+    },
+    {
+      "image": "front-released.jpg",
+      "sha256": "4862aa0fc94c7c2ff478bc0bc4196fac0d5cab2d7227f62e064264e28d6dcec7"
+    },
+    {
+      "image": "keyboard-binding-attached.jpg",
+      "sha256": "78c6f1cec996cfe0a99f3ace618ef09b77b934be1f64ae3d3a40f50810bccbda"
+    },
+    {
+      "image": "keyboard-binding-released.jpg",
+      "sha256": "247567ebfb3acb409aa43d3fa48e193099ce268d5f2f0f79cb7313721450fc09"
+    }
+  ],
+  "passed": true,
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "native_module_sha256": "804a1687527f724cfb639bedac387240ade5bcde9797749225adc874a6d29c31",
+  "keyboard_binding": "sw233_release.request(\"rear\");",
+  "session_closed": true
+}
