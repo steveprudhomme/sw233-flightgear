@@ -8,6 +8,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from capture_validation import validate_capture
 from flightgear import execute
 from PIL import Image
 
@@ -57,6 +58,7 @@ def capture(folder, port):
                 before = value(node + "indicated-speed-kt")
                 name = f"ias-{kt}.jpg"
                 content = read("/screenshot?type=jpg")
+                validate_capture(content)
                 with Image.open(io.BytesIO(content)) as image:
                     if image.width < 1024 or image.height < 600:
                         raise RuntimeError("Capture vide : restaurer la fenetre FlightGear")

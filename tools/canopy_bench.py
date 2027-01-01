@@ -9,6 +9,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.glass_bench import CAMERA_KEYS, VIEW, Session
 
@@ -49,6 +50,7 @@ def capture(output, port):
                     time.sleep(.5)
                     name = f'{label}-equipage-{crew}-{pct:03d}.jpg'
                     data = urlopen(fg.base+'/screenshot?type=jpg', timeout=30).read()
+                    validate_capture(data)
                     # FR : Une fenêtre minimisée peut produire une image vide de 1 pixel.
                     # EN: A minimized window can produce an empty one-pixel image.
                     with Image.open(BytesIO(data)) as frame:

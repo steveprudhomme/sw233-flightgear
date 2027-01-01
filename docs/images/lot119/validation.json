@@ -1,0 +1,80 @@
+{
+  "plan_commit": "4b7f4ae",
+  "full_suite_tests": 193,
+  "legacy_entry_points_checked": 24,
+  "native_tools": [
+    "capture_preview",
+    "airframe_bench"
+  ],
+  "native_visual_review_fr": "Onze images examinées ; appareil visible dans chaque vue. Aucune validation aérodynamique.",
+  "native_visual_review_en": "Eleven images examined; aircraft visible in each view. No aerodynamic validation.",
+  "all_owned_sessions_closed": true,
+  "images": [
+    {
+      "file": "jpeg/exterior.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9dcaaf7a64a787b3bf24f591c11f7809f440573851c71595df020b1f6001dd46"
+    },
+    {
+      "file": "png/crew-far.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "28ec36735c52ac080badf72d172c0161a656ae93969217ed885f106576b55b2e"
+    },
+    {
+      "file": "png/crew-near.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b902ee2ed180f0637d15923a7f5d483ce34e2150315a21cb0cbfe0b0f7e21932"
+    },
+    {
+      "file": "png/elevator-down.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8671ff0f0136252beebb7fcef4972617c42875cedeae3a632345527c6bda0bc4"
+    },
+    {
+      "file": "png/elevator-up.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fef29e858f0c441d9cec287353d3e8c48272c3d65857f40bd165aa25b124bedd"
+    },
+    {
+      "file": "png/grid-bottom.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a3ebbd3fe60870d2b0704458435aad46d87c18f44b187452896b4db9ea498a15"
+    },
+    {
+      "file": "png/grid-top.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1c43301df0da64ca98c649602fd6c89e6f22a5fac83ba20135a60ff62eb7978b"
+    },
+    {
+      "file": "png/paint-bottom.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c709627cd6d9564fdeb1b6bb6a927f18d2d66d3a9d95e4015e35ec3b47a96c5f"
+    },
+    {
+      "file": "png/paint-top.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "05ad10a3d4f87693ed3152028a6054ed67d81964a4b865988ad5c1df634e8a19"
+    },
+    {
+      "file": "png/spoilers-in.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9fe9f367f1692931623e60585c1fc68ccf92093ab76d9b44393d45f9347f47b6"
+    },
+    {
+      "file": "png/spoilers-out.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2b9ec47c13df01dc016fd991cb85b80e18d1f8ab3d5ad6e63adff650bc65fb3c"
+    }
+  ]
+}

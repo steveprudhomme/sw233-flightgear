@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 
@@ -32,6 +33,7 @@ def capture(folder, port):
         altitude = get('/position/altitude-ft')
         with urlopen(base + '/screenshot?type=jpg', timeout=20) as response:
             content = response.read()
+            validate_capture(content)
         if len(content) < 10000 or abs(get('/position/altitude-ft')-altitude) > 0.1:
             raise ValueError('Empty or moving scene; inspect the paused session.')
         (folder / 'exterior.jpg').write_bytes(content)

@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.request import urlopen
 
 from tools.balance import source_balance
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 
@@ -46,7 +47,9 @@ def capture(folder, port):
             time.sleep(0.5)
             name = f'chargement-{front}-{rear}.jpg'
             with urlopen(base + '/screenshot?type=jpg', timeout=20) as response:
-                (folder / name).write_bytes(response.read())
+                data = response.read()
+                validate_capture(data)
+                (folder / name).write_bytes(data)
             if abs(value(prefix + 'cg-x-in') - cg) > 1e-5:
                 raise AssertionError('CG changed during capture')
             rows.append(dict(front_lbs=front, rear_lbs=rear, weight_lbs=weight,

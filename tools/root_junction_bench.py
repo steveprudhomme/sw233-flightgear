@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.glass_bench import VIEW, Session
 
@@ -53,6 +54,7 @@ def capture(output, port):
                     time.sleep(.5)
                     name = f'{label}-equipage-{crew}-ouvert-{opened}.png'
                     data = urlopen(fg.base+'/screenshot?type=png', timeout=30).read()
+                    validate_capture(data)
                     (output/name).write_bytes(data)
                     report['frames'].append({'image': name, 'view': values, 'crew': crew,
                                              'opened': opened,

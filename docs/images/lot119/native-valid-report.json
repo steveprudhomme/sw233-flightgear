@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "tools": [
+    "capture_preview",
+    "airframe_bench"
+  ],
+  "scope_fr": "Scène statique ; contrôle des captures, aucun vol.",
+  "scope_en": "Static scene; capture validation, no flight.",
+  "version": "2024.1.7",
+  "session_closed": true
+}

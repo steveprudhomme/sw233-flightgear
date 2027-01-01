@@ -9,6 +9,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_validation import validate_capture
 from tools.glass_bench import CAMERA_KEYS as ANGLE_KEYS
 from tools.glass_bench import VIEW, Session
 
@@ -79,6 +80,7 @@ def capture(output, port):
                 raise RuntimeError(f'Frame settings not applied for {name}: {actual}')
             with urlopen(fg.base+'/screenshot?type=png', timeout=30) as response:
                 data = response.read()
+                validate_capture(data)
             with Image.open(io.BytesIO(data)) as image:
                 if image.format != 'PNG' or image.width < 1024 or image.height < 600:
                     raise ValueError('Native PNG of at least 1024 x 600 required')

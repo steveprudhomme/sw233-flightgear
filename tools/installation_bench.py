@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.launch import verify
 
@@ -29,6 +30,7 @@ def check(package, output, port):
     def capture(name):
         with urlopen(base + '/screenshot?type=jpg', timeout=20) as response:
             content = response.read()
+            validate_capture(content)
         if len(content) < 10000:
             raise AssertionError('FlightGear must have a visible rendered window')
         (output / name).write_bytes(content)

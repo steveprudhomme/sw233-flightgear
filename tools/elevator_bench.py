@@ -7,6 +7,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 
@@ -45,7 +46,9 @@ def capture(folder, port, limit):
             if abs(math.degrees(before) - demand * limit) > 0.001:
                 raise AssertionError('Effective travel does not match requested limit')
             with urlopen(base + '/screenshot?type=jpg', timeout=20) as response:
-                (folder / f'{name}.jpg').write_bytes(response.read())
+                data = response.read()
+                validate_capture(data)
+                (folder / f'{name}.jpg').write_bytes(data)
             after = value(actual)
             if abs(after - before) > 1e-6:
                 raise AssertionError('Deflection changed during capture')

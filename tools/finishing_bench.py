@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.request import urlopen
 
 from tools import airframe_bench as bench
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 
@@ -66,6 +67,7 @@ def capture(output, port):
             fg.put(p, v)
         time.sleep(1)
         data = urlopen(fg.base + "/screenshot?type=png", timeout=30).read()
+        validate_capture(data)
         (output / "cockpit.png").write_bytes(data)
         (output / "cockpit.json").write_text(
             json.dumps(

@@ -179,3 +179,5 @@ Each task states its goal, actions, images and expected result.
 - [78 — Check release limitations](78-limites-largage.md)
 
 - [79 — Reject empty captures](79-captures-valides.md)
+
+- [80 — Protect legacy capture tools](80-captures-anciennes.md)

@@ -9,6 +9,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 
@@ -49,6 +50,7 @@ def capture(output, port):
                 time.sleep(1)
                 with urlopen(base + "/screenshot?type=jpg", timeout=30) as response:
                     content = response.read()
+                    validate_capture(content)
                 with Image.open(io.BytesIO(content)) as frame:
                     if frame.width < 1024 or frame.height < 600:
                         raise ValueError("Restore the FlightGear window before capturing")

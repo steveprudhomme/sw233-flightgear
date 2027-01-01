@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "14514fd60ff73dd78bd8c60486b4175920da31383c334bd4561ce04128d68acb"
+      "source_sha256": "ec1ad25c4bb12e631a3ef144dbac0684dba651b983ecc7c057f79d0477e8c402"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -315,6 +315,11 @@
       "source": "docs/construction/79-captures-valides.md",
       "translation": "docs/en/construction/79-captures-valides.md",
       "source_sha256": "5385f57dc4c4c70c0b0add585297855ac85fd2bf72a02c863058bf560b52580e"
+    },
+    {
+      "source": "docs/construction/80-captures-anciennes.md",
+      "translation": "docs/en/construction/80-captures-anciennes.md",
+      "source_sha256": "399df6e10cc078950e1c08df4e6c4f3b3cb65a09fefa423b88de7a5ab244a663"
     }
   ]
 }
