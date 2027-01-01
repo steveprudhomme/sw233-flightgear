@@ -4,6 +4,15 @@
 
 ### Corrigé / Fixed
 
+- FR : Diagnostiquer les réponses HTTP 1 × 1 (VIS-81.11) : deux cycles contrôlés reproduisent le défaut en réduisant la fenêtre FlightGear.
+- EN: Diagnose 1 × 1 HTTP responses (VIS-81.11): two controlled cycles reproduce the failure by minimizing the FlightGear window.
+- FR : Ajouter un relevé des réponses et de l’état Windows, huit tests et l’atelier 83 bilingue. Conserver les réponses refusées séparément.
+- EN: Add response and Windows-state recording, eight tests and bilingual workshop 83. Retain rejected responses separately.
+- FR : Fermer 14 séances ; conserver 104 réponses, dont 20 refusées. Vérifier 205 tests et 67 paires FR/EN. Alpha.33 inchangée.
+- EN: Close 14 sessions; retain records for 104 responses, including 20 rejections. Check 205 tests and 67 FR/EN pairs. Alpha.33 unchanged.
+- FR : Garder ouverts l’origine des réductions au lancement, l’attribution des anciens refus, la prévention dans les lanceurs et les autres validations.
+- EN: Keep startup minimization, attribution of earlier rejections, launcher prevention and other validations open.
+
 - FR : Fusionner la [PR #45](https://github.com/steveprudhomme/sw233-flightgear/pull/45) le 1 janvier 2027 (`316ad4d`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #45](https://github.com/steveprudhomme/sw233-flightgear/pull/45) on 1 January 2027 (`316ad4d`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Intégrer les cadrages de VIS-81.10. Garder ouverts le diagnostic 1 × 1, la revue vidéo, les validations physiques et l’essai débutant.

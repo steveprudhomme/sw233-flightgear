@@ -21,8 +21,8 @@ PR #40 fusionnée après quatre contrôles réussis. / PR #40 merged after four 
 | Formes / Shapes | Reprises nez, coque, ailes et empennages avec superpositions / Nose, shell, wing and tail revisions with overlays | Fidélité globale, dessous constructeur, cotes inconnues / Overall fidelity, manufacturer underside view, unknown dimensions |
 | Cockpit | Moulage accepté ; coussins, harnais portés, verrière et porte mobiles / Accepted moulding; cushions, worn harnesses, moving canopy and door | Dimensions du moulage, harnais au repos, mécanismes réels / Moulding dimensions, resting harnesses, real mechanisms |
 | Largage / Release | Deux commandes fonctionnelles, crochet simplifié et câble aligné / Two working controls, simplified hook and aligned cable | Touche physique o, mécanisme détaillé, lancement en vol / Physical o key, detailed mechanism, airborne launch |
-| Validation | 197 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 197 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
-| Documentation | 66 paires FR/EN ; chaîne DITA quatre formats / 66 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
+| Validation | 205 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 205 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
+| Documentation | 67 paires FR/EN ; chaîne DITA quatre formats / 67 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
 | Livrée / Livery | Jaune/bleu C-FYLP provisoire / Provisional yellow/blue C-FYLP | Références propres à chaque appareil / Aircraft-specific references |
 
 Une case cochée confirme son travail précis, pas toutes les dimensions ni la fidélité globale.
@@ -37,6 +37,7 @@ Owner of each stage: maintainer; visual review with the user. External reviewers
 
 | Ordre / Order | Objectif et étapes / Goal and steps | Livrable et critère de fin / Deliverable and completion criterion |
 |---|---|---|
+| Préalable — VIS-81.12 | Prévenir les captures de fenêtres réduites sans reprise silencieuse / Prevent minimized-window captures without silent retries | Relever l’état réel de la fenêtre ; conserver tout refus / Record actual window state; retain every rejection |
 | 1 — VIS-81.6, EXT-47e | Identifier variante et cotes du crochet ; vérifier la touche o ; préparer les scénarios de traction / Identify hook variant and dimensions; check the o key; prepare towing scenarios | Fiche de référence et rapport natif ; distinguer treuil au sol, remorquage en vol et estimations / Reference sheet and native report; distinguish ground winch, airborne tow and estimates |
 | 2 — VIS-05, VIS-66 | Poursuivre les comparaisons image sur image ; cibler dessous, accessoires et détails encore non confirmés / Continue image overlays; target underside, accessories and unconfirmed details | Une fiche et des vues FlightGear par pièce ; validation visuelle explicite / One record and FlightGear views per part; explicit visual acceptance |
 | 3 — VIS-50, EXT-47, VIS-80.2 | Identifier tableau et ouvertures d’aile ; compléter accessoires et harnais selon les références / Identify placard and wing openings; complete accessories and harnesses from references | Pièces sourcées, dimensions ou estimations indiquées, images bilingues / Sourced parts, labelled dimensions or estimates, bilingual images |
@@ -2014,3 +2015,33 @@ Vérifications restantes / Remaining checks:
 - [ ] Vérifier la variante et les cotes réelles avec les références. / Check the variant and actual dimensions against references.
 - [ ] Vérifier la touche physique `o`, le treuillage complet et le vol remorqué. / Check the physical `o` key, a full winch launch and tow flight.
 - [ ] Faire essayer la procédure à un lecteur débutant. / Test the procedure with a beginner reader.
+
+### VIS-81.11 — Diagnostiquer les captures 1 × 1 / Diagnose 1 × 1 captures
+
+- [x] A — Examiner les refus conservés et le chemin de capture HTTP de FlightGear. / Inspect retained rejections and FlightGear’s HTTP capture path.
+- [x] B — Ajouter un relevé borné des réponses, dimensions, délais et états de rendu ; conserver chaque refus séparément. / Add bounded recording of responses, dimensions, timings and rendering state; retain each rejection separately.
+- [x] C — Comparer plusieurs lancements dans FlightGear avec des paramètres explicites ; fermer chaque séance créée. / Compare multiple FlightGear launches with explicit parameters; close every created session.
+- [x] D — Distinguer cause démontrée, corrélation et hypothèses ; tester le diagnostic sans assouplir le rejet des captures vides. / Separate demonstrated cause, correlation and hypotheses; test diagnostics without weakening empty-capture rejection.
+- [x] E — Documenter la méthode et les résultats en français et en anglais ; publier les preuves et mettre à jour GitHub. / Document methods and results in French and English; publish evidence and update GitHub.
+
+Le diagnostic peut enregistrer une réponse invalide comme pièce d’enquête. Elle ne devient jamais une preuve visuelle acceptée.
+Diagnostics may retain an invalid response as investigation evidence. It never becomes accepted visual evidence.
+Une série de sondages planifiés ne doit pas transformer un échec antérieur en réussite ni ajouter une reprise silencieuse aux outils.
+A planned probe series must not turn an earlier failure into success or add silent retries to tools.
+
+Bilan : [atelier 83 FR](docs/construction/83-diagnostic-captures.md) / [EN](docs/en/construction/83-diagnostic-captures.md).
+Deux cycles contrôlés démontrent le lien : fenêtre réduite, réponse 1 × 1 ; fenêtre restaurée, réponse 1280 × 720.
+Two controlled cycles demonstrate the link: minimized window, 1 × 1 response; restored window, 1280 × 720 response.
+14 séances fermées, dont un arrêt initial du diagnostic ; 104 réponses, 84 acceptées et 20 refusées conservées. 205 tests réussis.
+14 closed sessions, including one initial diagnostic stop; 104 responses, 84 accepted and 20 retained rejections. 205 tests passed.
+Le diagnostic reste en échec de capture si une réponse est refusée. Aucun assouplissement du garde-fou ni reprise silencieuse.
+Diagnostics still report capture failure if any response is rejected. No relaxed guard or silent retries.
+La version 0.1.0-alpha.33 reste inchangée. Les validations physiques et la revue vidéo restent ouvertes.
+Version 0.1.0-alpha.33 remains unchanged. Physical validations and video review remain open.
+
+### VIS-81.12 — Prévenir les captures d’une fenêtre réduite / Prevent minimized-window captures
+
+- [ ] Déterminer pourquoi certaines fenêtres démarrent réduites sur ce poste. / Determine why some windows start minimized on this computer.
+- [ ] Ajouter un contrôle explicite de la fenêtre propre aux lanceurs ; refuser avec un message utile sans masquer un échec. / Add an explicit owned-window check to launchers; reject with a useful message without hiding a failure.
+- [ ] Tester les fenêtres normales, réduites et ambiguës ; préserver les séances étrangères. / Test normal, minimized and ambiguous windows; preserve unrelated sessions.
+- [ ] Reproduire sur un autre poste ; ne pas attribuer les anciens refus sans preuve d’état de fenêtre. / Reproduce on another computer; do not attribute earlier rejections without window-state evidence.
