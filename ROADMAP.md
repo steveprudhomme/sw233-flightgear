@@ -1854,3 +1854,21 @@ PR #41 merged on 1 January 2027 at `cc9655b`, after four successful GitHub check
 
 Restent ouverts : numéro de série et variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
 Still open: serial number and variant, actual dimensions, physical o key, full winch launch and tow flight.
+
+### VIS-81.7 — Refuser les captures vides / Reject empty captures
+
+Responsable : mainteneur. Livrable : contrôle partagé, tests et bilan bilingue.
+Owner: maintainer. Deliverable: shared validation, tests and bilingual report.
+
+- [ ] A — Définir les refus : données illisibles, image tronquée, dimensions inférieures à 320 × 180, image uniforme. / Define rejection: unreadable data, truncated image, dimensions below 320 × 180, uniform image.
+- [ ] B — Valider dans Session.screenshot avant écriture ; protéger les essais treuil et câble aérien, sans reprise silencieuse. / Validate in Session.screenshot before writing; protect winch and aerotow tests without silent retries.
+- [ ] C — Tester images valides, erreurs et régression 1 × 1 ; vérifier propagation de l’échec et fermeture de séance. / Test valid images, errors and the 1 × 1 regression; check failure propagation and session closure.
+- [ ] D — Rejouer les deux essais dans FlightGear ; examiner les captures acceptées et documenter les contrôles FR/EN. / Repeat both FlightGear tests; inspect accepted images and document FR/EN checks.
+- [ ] E — Vérifier sources, traductions et tutoriel ; commiter et publier sur GitHub. / Check sources, translations and workbook; commit and publish to GitHub.
+
+Réussite : aucune capture refusée n’est enregistrée comme preuve ; le rapport indique un échec, et la séance créée est fermée.
+Success: no rejected capture is saved as evidence; the report records failure, and the owned session closes.
+Limite : une image non uniforme peut montrer le mauvais cadrage. La revue visuelle reste nécessaire.
+Limit: a non-uniform image can show the wrong view. Visual review remains necessary.
+Les anciens outils qui lisent directement le serveur d’images feront l’objet d’un lot distinct ; aucune couverture globale annoncée.
+Older tools that read the image server directly require a separate stage; no global coverage is claimed.
