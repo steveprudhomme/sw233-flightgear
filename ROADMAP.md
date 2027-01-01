@@ -1978,3 +1978,16 @@ Les trois vérifications ci-dessus restent ouvertes : cadrages de VIS-81.10, cau
 The three checks above remain open: VIS-81.10 framing, the cause of 1 × 1 captures and full sequence review.
 Restent également ouverts : variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
 Also still open: variant, actual dimensions, physical o key, full winch launch and tow flight.
+
+### VIS-81.10 — Cadrer les scènes arrière et latérale / Frame rear and lateral scenes
+
+- [ ] A — Relever les limites et réglages de caméra ; comparer avec les captures du lot120. / Inspect camera limits and settings; compare with lot120 captures.
+- [ ] B — Définir les positions et angles des deux scènes ; préserver et restaurer tous les réglages modifiés. / Define positions and angles for both scenes; preserve and restore all changed settings.
+- [ ] C — Tester les limites et la restauration après succès ou échec. / Test limits and restoration after success or failure.
+- [ ] D — Rejouer les sept scènes dans FlightGear ; examiner le poste arrière et les spoilers rentrés et sortis ; fermer les séances. / Replay all seven scenes in FlightGear; inspect the rear seat and retracted and extended spoilers; close sessions.
+- [ ] E — Publier les preuves et le tutoriel FR/EN ; mettre à jour le CHANGELOG et GitHub. / Publish evidence and the FR/EN workshop; update CHANGELOG and GitHub.
+
+Réussite : siège et harnais visibles dans la scène arrière ; mouvement des spoilers visible dans la scène latérale ; réglages restaurés.
+Success: seat and harness visible in the rear scene; spoiler movement visible in the lateral scene; settings restored.
+Aucune modification des dimensions ou du modèle de vol. Le diagnostic des captures 1 × 1 reste distinct.
+No dimensions or flight-model changes. Diagnosis of 1 × 1 captures remains separate.
