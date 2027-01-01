@@ -1890,3 +1890,21 @@ Les deux tâches ci-dessus restent ouvertes. La revue visuelle de chaque nouvell
 The two tasks above remain open. Each new capture still needs visual review.
 Restent également ouverts : variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
 Also still open: variant, actual dimensions, physical o key, full winch launch and tow flight.
+
+### VIS-81.8 — Protéger les anciens outils / Protect legacy tools
+
+Responsable : mainteneur. Livrable : contrôle partagé dans chaque ancien chemin de capture, tests et atelier bilingue.
+Owner: maintainer. Deliverable: shared validation in each legacy capture path, tests and bilingual workshop.
+
+- [ ] A — Inventorier les accès directs aux images JPEG et PNG. / Inventory direct JPEG and PNG access.
+- [ ] B — Valider avant écriture, sans reprise ; conserver les exigences locales plus strictes. / Validate before saving, without retries; retain stricter local requirements.
+- [ ] C — Tester le rejet avant écriture, les images valides et la couverture de l’inventaire. / Test rejection before saving, valid images and inventory coverage.
+- [ ] D — Vérifier un ancien outil JPEG et un outil PNG dans FlightGear ; fermer les séances créées. / Check a legacy JPEG and PNG tool in FlightGear; close owned sessions.
+- [ ] E — Publier le bilan illustré FR/EN, les contrôles et les commits sur GitHub. / Publish the illustrated FR/EN report, checks and commits on GitHub.
+
+Réussite : aucune image refusée n’est enregistrée par les chemins inventoriés. Les exceptions restent visibles.
+Success: no rejected image is saved by inventoried paths. Exceptions remain visible.
+Les séances existantes utilisées par les outils restent sous le contrôle de leur propriétaire.
+Existing sessions used by tools remain under their owner's control.
+La cause des images 1 × 1 et le bon cadrage restent des vérifications distinctes.
+The cause of 1 × 1 images and correct framing remain separate checks.
