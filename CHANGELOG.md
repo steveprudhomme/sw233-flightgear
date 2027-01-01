@@ -2,6 +2,13 @@
 
 ## En développement / Unreleased
 
+### Corrigé / Fixed
+
+- FR : Intégrer la [PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) après quatre contrôles réussis (`cc9655b`). Remplacer les captures aériennes inutilisables par les preuves du premier essai et leur rapport.
+- EN: Merge [PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) after four successful checks (`cc9655b`). Replace unusable aerotow captures with first-run evidence and its report.
+- FR : Conserver ouverts variante, cotes réelles, clavier physique, treuillage complet et vol remorqué. Ajouter le rejet des captures vides aux travaux restants. Alpha.33 inchangée.
+- EN: Keep variant, actual dimensions, physical keyboard, full winch launch and tow flight open. Add empty-capture rejection to remaining work. Alpha.33 unchanged.
+
 ### Ajouté / Added
 
 - FR : Ajouter un essai natif du câble aérien avec cible artificielle au sol ; vérifier les deux commandes et le script clavier (VIS-81.6).

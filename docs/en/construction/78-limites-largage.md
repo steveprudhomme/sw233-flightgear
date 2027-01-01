@@ -121,3 +121,12 @@ The new evidence does not close these limitations. Previously published PDFs do 
 All 181 tests, Ruff, 62 translation pairs and workbook reconstruction pass.
 The 60 rebuilt aircraft files match the tested package, apart from line endings.
 The [validation record](../../images/lot117/validation.json) records these results and unperformed checks.
+
+## Integration and evidence correction
+
+[PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) was merged after four successful checks, at `cc9655b`.
+The second run's six aerotow captures were 1 × 1 pixel and provided no visual evidence.
+They are replaced with the first run's 1280 × 720 images, matching report and image digests.
+Rounded table results are unchanged. The automatic coordinate check was added for the second run.
+The first report's coordinates also support this conversion check; they do not certify actual dimensions.
+Automatic empty-capture rejection remains to be added before the next test.

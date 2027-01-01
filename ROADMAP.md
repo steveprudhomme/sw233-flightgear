@@ -1848,8 +1848,8 @@ Boxes A–F close the described technical checks; VIS-81.6 remains partial for t
 PR #41 fusionnée le 1 janvier 2027, commit `cc9655b`, après quatre contrôles GitHub réussis.
 PR #41 merged on 1 January 2027 at `cc9655b`, after four successful GitHub checks.
 
-- [ ] Remplacer les captures aériennes 1 × 1 du second essai par les images valides du premier essai et leur rapport correspondant. / Replace second-run 1 × 1 aerotow captures with valid first-run images and their matching report.
-- [ ] Vérifier dimensions, empreintes et liens ; publier la correction documentaire FR/EN. / Check dimensions, hashes and links; publish the FR/EN evidence correction.
+- [x] Remplacer les captures aériennes 1 × 1 du second essai par les images valides du premier essai et leur rapport correspondant. / Replace second-run 1 × 1 aerotow captures with valid first-run images and their matching report.
+- [x] Vérifier dimensions, empreintes et liens ; publier la correction documentaire FR/EN. / Check dimensions, hashes and links; publish the FR/EN evidence correction.
 - [ ] Ajouter un refus des captures vides dans les outils d’essai avant leur prochaine utilisation. / Add empty-capture rejection to test tools before their next use.
 
 Restent ouverts : numéro de série et variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.

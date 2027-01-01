@@ -121,3 +121,12 @@ Les nouvelles preuves ne ferment pas ces réserves. Les PDF déjà publiés ne c
 Les 181 tests, le contrôle Ruff, les 62 paires de traductions et la reconstruction du tutoriel réussissent.
 Les 60 fichiers reconstruits de l’appareil correspondent au paquet essayé, hors fins de ligne.
 Le [bilan de validation](../images/lot117/validation.json) conserve ces résultats et les essais non réalisés.
+
+## Intégration et correction des preuves
+
+La [PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) a été fusionnée après quatre contrôles réussis, sous `cc9655b`.
+Les six captures aériennes du second essai mesuraient 1 × 1 pixel et ne constituaient pas une preuve visuelle.
+Elles sont remplacées par les images 1280 × 720 du premier essai, avec son rapport et ses empreintes correspondantes.
+Les résultats arrondis du tableau restent identiques. La vérification dimensionnelle automatique avait été ajoutée pour le second essai.
+Les coordonnées du premier rapport permettent aussi de vérifier cette conversion ; elles ne certifient pas les dimensions réelles.
+Le refus automatique des captures vides reste à ajouter avant le prochain essai.
