@@ -1,0 +1,81 @@
+{
+  "plan_commit": "6e32ebe",
+  "unit_tests_passed": 188,
+  "targeted_tests_passed": 7,
+  "ruff": "passed",
+  "workbook": "passed",
+  "native_rejection": {
+    "injected": false,
+    "error_size": [
+      1,
+      1
+    ],
+    "saved_frames": 0,
+    "session_closed": true
+  },
+  "images": [
+    {
+      "file": "aerotow/front-attached.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d51749c3cf43cdce47e0a4a7c52cc3b20ade1188fc7ec825d2b089cfc1b102c9"
+    },
+    {
+      "file": "aerotow/front-released.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "afd7d8264c48174df4b8f17908c893528d6393ba3308f8bb234ba28e2807f636"
+    },
+    {
+      "file": "aerotow/keyboard-binding-attached.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fe6ec1325bb937fad1fd30c9015dbfbdad35ab181db153ce788ce7266e3a35a7"
+    },
+    {
+      "file": "aerotow/keyboard-binding-released.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "816410c59cde87851c8a78b175a70625f2dd9b3ddec0eac2543439af1a92349d"
+    },
+    {
+      "file": "aerotow/rear-attached.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "cf2f78deac8f15dc94ef25ccd67ab0b513bda80bf3fce4e25d3a3a36cb353eeb"
+    },
+    {
+      "file": "aerotow/rear-released.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9e476dd72186e6ac834ab92dc0b2c4da571d4ea9edbbe12f7621dd045c3b636a"
+    },
+    {
+      "file": "winch/front-attached.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b9cc94d7948fd0057352eca532482fd44bc6c99eba357d0b07184b329301dd1e"
+    },
+    {
+      "file": "winch/front-released.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f8b23add9d20421676c939185bc41bfe7adab6d8f813eab7ad9dabf1e8004e95"
+    },
+    {
+      "file": "winch/rear-attached.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fc11060f5d2a07f8e764e505fffc145717a7d0c7949d9335f57e8321f91609a2"
+    },
+    {
+      "file": "winch/rear-released.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "25a4cdea3f9b7023f7e1f65b186fb226769ad7d69b19fad9937d081d8244880f"
+    }
+  ],
+  "visual_review_en": "Ten accepted frames inspected; aircraft nose and hook visible. Winch cable visible before release. Aerotow image content alone does not prove tension.",
+  "visual_review_fr": "Dix images acceptées examinées ; nez et crochet visibles. Câble du treuil visible avant largage. Une image aérienne seule ne prouve pas la traction.",
+  "translation_pairs_checked": 63
+}

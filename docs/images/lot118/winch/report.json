@@ -1,0 +1,264 @@
+{
+  "scope_fr": "Câble de treuil natif au sol ; aucune force injectée ; aucun vol qualifié.",
+  "scope_en": "Native ground winch cable; no injected force; no flight qualification.",
+  "cases": [
+    {
+      "seat": "rear",
+      "samples": [
+        {
+          "open": false,
+          "rope": true,
+          "force_lbs": 0,
+          "aerotow_force_lbs": 0,
+          "distance_m": 996.037428,
+          "length_m": 997.890863,
+          "groundspeed_kt": 3.8e-05,
+          "agl_ft": 2.337912,
+          "wow": true,
+          "status": "Au moins un crochet fermé",
+          "elapsed_s": 0.501
+        },
+        {
+          "open": false,
+          "rope": true,
+          "force_lbs": 6.602336,
+          "aerotow_force_lbs": 0,
+          "distance_m": 996.037426,
+          "length_m": 994.096044,
+          "groundspeed_kt": 0.000518,
+          "agl_ft": 2.337893,
+          "wow": true,
+          "status": "Au moins un crochet fermé",
+          "elapsed_s": 1.1
+        },
+        {
+          "open": false,
+          "rope": true,
+          "force_lbs": 59.541101,
+          "aerotow_force_lbs": 0,
+          "distance_m": 996.037388,
+          "length_m": 987.454068,
+          "groundspeed_kt": 0.000925,
+          "agl_ft": 2.337791,
+          "wow": true,
+          "status": "Au moins un crochet fermé",
+          "elapsed_s": 1.7
+        }
+      ],
+      "attached": {
+        "open": false,
+        "rope": true,
+        "force_lbs": 0,
+        "aerotow_force_lbs": 0,
+        "distance_m": 996.037421,
+        "length_m": 999.816929,
+        "groundspeed_kt": 7.7e-05,
+        "agl_ft": 2.337936,
+        "wow": true,
+        "status": "Au moins un crochet fermé"
+      },
+      "hitch_coordinates": {
+        "aerotow": {
+          "force_structural_m": [
+            0.5349999968,
+            0.0,
+            -0.42499998819999996
+          ],
+          "rope_local_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        "winch": {
+          "force_structural_m": [
+            0.5349999968,
+            0.0,
+            -0.42499998819999996
+          ],
+          "rope_local_m": [
+            -0.535,
+            0,
+            -0.425
+          ]
+        }
+      },
+      "released": {
+        "open": true,
+        "rope": true,
+        "force_lbs": 0,
+        "aerotow_force_lbs": 0,
+        "distance_m": 986.025337,
+        "length_m": 984.088686,
+        "groundspeed_kt": 0.00145,
+        "agl_ft": 2.337847,
+        "wow": true,
+        "status": "Crochets ouverts"
+      },
+      "after_1s": {
+        "open": true,
+        "rope": true,
+        "force_lbs": 0,
+        "aerotow_force_lbs": 0,
+        "distance_m": 922.275176,
+        "length_m": 920.666913,
+        "groundspeed_kt": 1.3e-05,
+        "agl_ft": 2.337846,
+        "wow": true,
+        "status": "Crochets ouverts"
+      }
+    },
+    {
+      "seat": "front",
+      "samples": [
+        {
+          "open": false,
+          "rope": true,
+          "force_lbs": 0,
+          "aerotow_force_lbs": 0,
+          "distance_m": 996.037433,
+          "length_m": 997.858063,
+          "groundspeed_kt": 1.4e-05,
+          "agl_ft": 2.337807,
+          "wow": true,
+          "status": "Au moins un crochet fermé",
+          "elapsed_s": 0.502
+        },
+        {
+          "open": false,
+          "rope": true,
+          "force_lbs": 6.606582,
+          "aerotow_force_lbs": 0,
+          "distance_m": 996.037431,
+          "length_m": 994.095594,
+          "groundspeed_kt": 0.000543,
+          "agl_ft": 2.337783,
+          "wow": true,
+          "status": "Au moins un crochet fermé",
+          "elapsed_s": 1.1
+        },
+        {
+          "open": false,
+          "rope": true,
+          "force_lbs": 59.554987,
+          "aerotow_force_lbs": 0,
+          "distance_m": 996.03739,
+          "length_m": 987.564301,
+          "groundspeed_kt": 0.000919,
+          "agl_ft": 2.337679,
+          "wow": true,
+          "status": "Au moins un crochet fermé",
+          "elapsed_s": 1.699
+        }
+      ],
+      "attached": {
+        "open": false,
+        "rope": true,
+        "force_lbs": 0,
+        "aerotow_force_lbs": 0,
+        "distance_m": 996.037433,
+        "length_m": 999.816857,
+        "groundspeed_kt": 1.3e-05,
+        "agl_ft": 2.337831,
+        "wow": true,
+        "status": "Au moins un crochet fermé"
+      },
+      "hitch_coordinates": {
+        "aerotow": {
+          "force_structural_m": [
+            0.5349999968,
+            0.0,
+            -0.42499998819999996
+          ],
+          "rope_local_m": [
+            0,
+            0,
+            0
+          ]
+        },
+        "winch": {
+          "force_structural_m": [
+            0.5349999968,
+            0.0,
+            -0.42499998819999996
+          ],
+          "rope_local_m": [
+            -0.535,
+            0,
+            -0.425
+          ]
+        }
+      },
+      "released": {
+        "open": true,
+        "rope": true,
+        "force_lbs": 0,
+        "aerotow_force_lbs": 0,
+        "distance_m": 986.06626,
+        "length_m": 983.814692,
+        "groundspeed_kt": 0.001437,
+        "agl_ft": 2.337732,
+        "wow": true,
+        "status": "Crochets ouverts"
+      },
+      "after_1s": {
+        "open": true,
+        "rope": true,
+        "force_lbs": 0,
+        "aerotow_force_lbs": 0,
+        "distance_m": 922.058488,
+        "length_m": 920.450277,
+        "groundspeed_kt": 1.9e-05,
+        "agl_ft": 2.337736,
+        "wow": true,
+        "status": "Crochets ouverts"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "image": "rear-attached.jpg",
+      "sha256": "fc11060f5d2a07f8e764e505fffc145717a7d0c7949d9335f57e8321f91609a2"
+    },
+    {
+      "image": "rear-released.jpg",
+      "sha256": "25a4cdea3f9b7023f7e1f65b186fb226769ad7d69b19fad9937d081d8244880f"
+    },
+    {
+      "image": "front-attached.jpg",
+      "sha256": "b9cc94d7948fd0057352eca532482fd44bc6c99eba357d0b07184b329301dd1e"
+    },
+    {
+      "image": "front-released.jpg",
+      "sha256": "f8b23add9d20421676c939185bc41bfe7adab6d8f813eab7ad9dabf1e8004e95"
+    }
+  ],
+  "passed": true,
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "initial": {
+    "open": true,
+    "rope": false,
+    "force_lbs": 0,
+    "aerotow_force_lbs": 0,
+    "distance_m": 0,
+    "length_m": 0,
+    "groundspeed_kt": 0.000126,
+    "agl_ft": 2.337953,
+    "wow": true,
+    "status": "Crochets ouverts"
+  },
+  "final": {
+    "open": true,
+    "rope": true,
+    "force_lbs": 0,
+    "aerotow_force_lbs": 0,
+    "distance_m": 786.972996,
+    "length_m": 785.043267,
+    "groundspeed_kt": 7.269378e-08,
+    "agl_ft": 2.337736,
+    "wow": true,
+    "status": "Crochets ouverts"
+  },
+  "session_closed": true
+}
