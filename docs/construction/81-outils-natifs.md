@@ -157,6 +157,8 @@ Image conservée comme preuve du défaut de cadrage. Elle n’est pas présenté
 
 ## Lire les mesures sans dépasser leur portée
 
+Consulter les mesures du [compas en vol](../images/lot120/attempt1/record_compass/captures/vol.csv) et du [variomètre en vol](../images/lot120/attempt2/record_variometer/captures/vol.csv).
+
 Les trois chargements donnent 970, 790 et 970 lb. Leur centre de gravité correspond aux calculs du modèle installé.
 Ces valeurs ne valident pas l’enveloppe de centrage du planeur réel.
 La profondeur atteint environ −23°, 0° et +23°, selon les commandes de cet essai.

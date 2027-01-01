@@ -157,6 +157,8 @@ This image is kept as evidence of incorrect framing. It is not presented as a va
 
 ## Read measurements within their scope
 
+Read the [compass flight measurements](../../images/lot120/attempt1/record_compass/captures/vol.csv) and [variometer flight measurements](../../images/lot120/attempt2/record_variometer/captures/vol.csv).
+
 The three loads give 970, 790 and 970 lb. Their centre of gravity matches calculations for the installed model.
 These values do not validate the real glider’s loading envelope.
 The elevator reaches approximately −23°, 0° and +23°, following the test commands.
