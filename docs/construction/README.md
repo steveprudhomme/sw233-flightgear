@@ -156,3 +156,13 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [72 — Rendre les harnais portés visibles](72-harnais-portes.md)
 
 - [73 — Identifier les deux commandes de largage](73-commandes-largage.md)
+
+- [74 — Vérifier le largage fonctionnel](74-largage-fonctionnel.md)
+
+- [75 — Vérifier le câble natif](75-cable-natif.md)
+
+- [76 — Vérifier le raccord sous le nez](76-alignement-cable.md)
+
+- [77 — Relier le câble au crochet](77-crochet-nez.md)
+
+- [78 — Vérifier les limites du largage](78-limites-largage.md)

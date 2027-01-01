@@ -2,6 +2,13 @@
 
 ## En développement / Unreleased
 
+### Ajouté / Added
+
+- FR : Ajouter un essai natif du câble aérien avec cible artificielle au sol ; vérifier les deux commandes et le script clavier (VIS-81.6).
+- EN: Add a native aerotow cable test with an artificial ground target; check both controls and the keyboard script (VIS-81.6).
+- FR : Documenter les variantes D44–D48 et les limites dans l’atelier 78 FR/EN illustré. Le modèle reste en alpha.33.
+- EN: Document D44–D48 variants and limitations in illustrated FR/EN workshop 78. The model remains alpha.33.
+
 ### Modifié / Changed
 
 - FR : Réorganiser la feuille de route par priorité ; rapprocher les cases des preuves et conserver les limites non vérifiées (DOC-82).

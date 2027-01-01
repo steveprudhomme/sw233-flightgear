@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "6cc521a1507c26e56337db6e928ec5546907ba8786d19c58010382f086f4b2de"
+      "source_sha256": "10a0ff235f3ed1da75f523fb595a072308aefeac6f49bb7c37ce1bb1cbe1dd1d"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -305,6 +305,11 @@
       "source": "docs/planification/revue-roadmap-2027-01-01.md",
       "translation": "docs/en/planification/revue-roadmap-2027-01-01.md",
       "source_sha256": "8a9b7432e5c398e8bbdfb2f3a2b9f67024fc6e34485195df66e92b56bbbb921b"
+    },
+    {
+      "source": "docs/construction/78-limites-largage.md",
+      "translation": "docs/en/construction/78-limites-largage.md",
+      "source_sha256": "d63bd7d99a85de3f07f21580e7ef9ad25cd9980b0a7e4efb42c7b3986aed7405"
     }
   ]
 }

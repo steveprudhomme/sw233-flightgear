@@ -167,3 +167,13 @@ Each task states its goal, actions, images and expected result.
 - [72 — Make worn harnesses visible](72-harnais-portes.md)
 
 - [73 — Identify both release controls](73-commandes-largage.md)
+
+- [74 — Check the functional release](74-largage-fonctionnel.md)
+
+- [75 — Check the native cable](75-cable-natif.md)
+
+- [76 — Check the nose connection](76-alignement-cable.md)
+
+- [77 — Connect the cable to the hook](77-crochet-nez.md)
+
+- [78 — Check release limitations](78-limites-largage.md)
