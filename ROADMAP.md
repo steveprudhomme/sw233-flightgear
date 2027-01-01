@@ -2039,6 +2039,19 @@ Diagnostics still report capture failure if any response is rejected. No relaxed
 La version 0.1.0-alpha.33 reste inchangée. Les validations physiques et la revue vidéo restent ouvertes.
 Version 0.1.0-alpha.33 remains unchanged. Physical validations and video review remain open.
 
+#### VIS-81.11 — Fusion / Merge
+
+- [x] Fusionner la [PR #46](https://github.com/steveprudhomme/sw233-flightgear/pull/46) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #46 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 1 janvier 2027 : `d8a1648`. Le diagnostic et ses preuves sont intégrés. Alpha.33 reste inchangée.
+Merged on 1 January 2027: `d8a1648`. Diagnostics and their evidence are integrated. Alpha.33 remains unchanged.
+La réduction de la fenêtre est une cause reproduite. L’origine des réductions au lancement et l’attribution des anciens refus restent ouvertes.
+Window minimization is a reproduced cause. Startup minimization origin and attribution of earlier rejections remain open.
+VIS-81.12 reste entièrement ouvert : prévention dans les lanceurs, essais des états de fenêtre et reproduction sur un autre poste.
+VIS-81.12 remains entirely open: launcher prevention, window-state tests and reproduction on another computer.
+La revue vidéo complète, les validations physiques et l’essai avec un lecteur débutant restent également ouverts.
+Full video review, physical validations and beginner reader testing also remain open.
+
 ### VIS-81.12 — Prévenir les captures d’une fenêtre réduite / Prevent minimized-window captures
 
 - [ ] Déterminer pourquoi certaines fenêtres démarrent réduites sur ce poste. / Determine why some windows start minimized on this computer.

@@ -4,6 +4,13 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #46](https://github.com/steveprudhomme/sw233-flightgear/pull/46) le 1 janvier 2027 (`d8a1648`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #46](https://github.com/steveprudhomme/sw233-flightgear/pull/46) on 1 January 2027 (`d8a1648`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Intégrer le diagnostic VIS-81.11. Garder VIS-81.12 ouvert, ainsi que l’attribution des anciens refus et les validations non réalisées.
+- EN: Integrate VIS-81.11 diagnostics. Keep VIS-81.12 open, together with attribution of earlier rejections and outstanding validations.
+- FR : Conserver la version 0.1.0-alpha.33 ; aucune nouvelle publication de l’appareil.
+- EN: Keep version 0.1.0-alpha.33; no new aircraft release.
+
 - FR : Diagnostiquer les réponses HTTP 1 × 1 (VIS-81.11) : deux cycles contrôlés reproduisent le défaut en réduisant la fenêtre FlightGear.
 - EN: Diagnose 1 × 1 HTTP responses (VIS-81.11): two controlled cycles reproduce the failure by minimizing the FlightGear window.
 - FR : Ajouter un relevé des réponses et de l’état Windows, huit tests et l’atelier 83 bilingue. Conserver les réponses refusées séparément.
