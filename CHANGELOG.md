@@ -4,6 +4,13 @@
 
 ### Corrigé / Fixed
 
+- FR : Corriger les cadrages arrière et latéral de `visual_demo` (VIS-81.10). Désactiver temporairement les limites et restaurer les six réglages de caméra.
+- EN: Correct rear and lateral `visual_demo` framing (VIS-81.10). Temporarily disable limits and restore all six camera settings.
+- FR : Vérifier les sept scènes dans FlightGear : 224 captures valides, 21 images examinées et toutes les séances fermées. Ajouter l’atelier 82 FR/EN illustré.
+- EN: Check all seven scenes in FlightGear: 224 valid captures, 21 reviewed images and all sessions closed. Add illustrated FR/EN workshop 82.
+- FR : Conserver ouverts le diagnostic des captures 1 × 1, la revue exhaustive des vidéos et les validations physiques. Alpha.33 inchangée.
+- EN: Keep the 1 × 1 capture diagnosis, exhaustive video review and physical validations open. Alpha.33 unchanged.
+
 - FR : Fusionner la [PR #44](https://github.com/steveprudhomme/sw233-flightgear/pull/44) le 1 janvier 2027 (`63a6fcb`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #44](https://github.com/steveprudhomme/sw233-flightgear/pull/44) on 1 January 2027 (`63a6fcb`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Conserver ouverts les cadrages de VIS-81.10, le diagnostic des captures 1 × 1, la revue complète des séquences et les validations physiques restantes. Alpha.33 inchangée.

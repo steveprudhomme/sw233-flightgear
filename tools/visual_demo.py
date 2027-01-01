@@ -13,15 +13,17 @@ from tools.flightgear import execute
 
 VIEW = "/sim/current-view/"
 CAMERA = [VIEW + name for name in (
-    "heading-offset-deg", "pitch-offset-deg", "field-of-view", "z-offset-m")]
+    "heading-offset-deg", "pitch-offset-deg", "field-of-view",
+    "z-offset-m", "x-offset-m", "y-offset-m")]
+LIMITS = "/sim/view[0]/config/limits/enabled"
 BRAKE = "/fdm/jsbsim/fcs/speedbrake-pos-norm"
 SCENES = (
     ("Extérieur — présentation statique", 1, 140, 18, 40, 0, False),
     ("Spoilers : sortie puis rentrée", 1, 140, 10, 35, 0, True),
     ("Grille UV — contrôle des surfaces", 1, 140, 38, 38, 1, False),
     ("Vue pilote — instruments et verre", 0, 0, -18, 65, 0, False),
-    ("Vue latérale — spoilers", 0, 90, 12, 85, 0, True),
-    ("Poste arrière — tenue et harnais", 0, 180, -15, 80, 0, False),
+    ("Vue latérale — spoilers", 0, 105, -20, 65, 0, True),
+    ("Poste arrière — tenue et harnais", 0, 180, -25, 90, 0, False),
     ("Retour au poste avant", 0, 0, -18, 65, 0, False),
 )
 
@@ -43,7 +45,7 @@ def record(folder, port, fps=8, seconds=4):
     if fps <= 0 or seconds < 1:
         raise ValueError("Positive frame rate and at least one second per scene required")
     properties = ["/sim/menubar/visibility", "/sim/freeze/master", BRAKE,
-                  "/sim/sw233/visuals/uv-grid"]
+                  "/sim/sw233/visuals/uv-grid", LIMITS]
     saved = {p: get(p) for p in properties}
     if any(v is None for v in saved.values()):
         raise ValueError("Initialize visual test properties before recording")
@@ -60,10 +62,12 @@ def record(folder, port, fps=8, seconds=4):
     cameras = {initial_view: camera_snapshot()}
     folder.mkdir(parents=True, exist_ok=False)
     report = {"scope": "Native static presentation, not a flight or slip validation",
-              "encoding_fps": fps, "frames": [], "restored": False}
+              "encoding_fps": fps, "frames": [], "scenes": [], "restored": False}
     start = time.monotonic()
     try:
-        put({"/sim/menubar/visibility": 0, "/sim/freeze/master": 1})
+        # FR : Libérer la rotation pour les vues d’inspection, puis restaurer les limites.
+        # EN: Unlock rotation for inspection views, then restore the limits.
+        put({"/sim/menubar/visibility": 0, "/sim/freeze/master": 1, LIMITS: 0})
         frame_id = 0
         for title, view, heading, pitch, fov, grid, animate in SCENES:
             put({VIEW + "view-number": view})
@@ -71,8 +75,13 @@ def record(folder, port, fps=8, seconds=4):
                 cameras[view] = camera_snapshot()
             put({CAMERA[0]: heading, CAMERA[1]: pitch, CAMERA[2]: fov,
                  CAMERA[3]: -25 if view == 1 else 1.65,
+                 CAMERA[4]: 0, CAMERA[5]: 1.8 if animate and view == 0 else .5,
                  "/sim/sw233/visuals/uv-grid": grid, BRAKE: 0})
             time.sleep(.3)
+            # FR : Conserver les réglages observés, pas seulement les valeurs demandées.
+            # EN: Record observed settings, not only requested values.
+            report["scenes"].append({"title": title, "view": view,
+                                     "camera": camera_snapshot(), "limits": get(LIMITS)})
             for index in range(fps * seconds):
                 begin = time.monotonic()
                 fraction = index / max(1, fps * seconds - 1)

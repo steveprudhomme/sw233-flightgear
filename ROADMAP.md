@@ -21,8 +21,8 @@ PR #40 fusionnée après quatre contrôles réussis. / PR #40 merged after four 
 | Formes / Shapes | Reprises nez, coque, ailes et empennages avec superpositions / Nose, shell, wing and tail revisions with overlays | Fidélité globale, dessous constructeur, cotes inconnues / Overall fidelity, manufacturer underside view, unknown dimensions |
 | Cockpit | Moulage accepté ; coussins, harnais portés, verrière et porte mobiles / Accepted moulding; cushions, worn harnesses, moving canopy and door | Dimensions du moulage, harnais au repos, mécanismes réels / Moulding dimensions, resting harnesses, real mechanisms |
 | Largage / Release | Deux commandes fonctionnelles, crochet simplifié et câble aligné / Two working controls, simplified hook and aligned cable | Touche physique o, mécanisme détaillé, lancement en vol / Physical o key, detailed mechanism, airborne launch |
-| Validation | 196 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 196 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
-| Documentation | 65 paires FR/EN ; chaîne DITA quatre formats / 65 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
+| Validation | 197 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 197 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
+| Documentation | 66 paires FR/EN ; chaîne DITA quatre formats / 66 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
 | Livrée / Livery | Jaune/bleu C-FYLP provisoire / Provisional yellow/blue C-FYLP | Références propres à chaque appareil / Aircraft-specific references |
 
 Une case cochée confirme son travail précis, pas toutes les dimensions ni la fidélité globale.
@@ -1964,7 +1964,7 @@ Bilan : [atelier 81 FR](docs/construction/81-outils-natifs.md) / [EN](docs/en/co
 196 tests réussis. La réussite technique ne clôt pas les défauts visuels ni la fidélité physique. Alpha.33 reste inchangée.
 196 tests passed. Technical success does not close visual defects or physical fidelity checks. Alpha.33 remains unchanged.
 
-- [ ] VIS-81.10 — Corriger les cadrages « Poste arrière » et « Vue latérale — spoilers » de `visual_demo`, puis rejouer les sept scènes. / Correct the rear-seat and lateral spoiler views in `visual_demo`, then replay all seven scenes.
+- [x] VIS-81.10 — Corriger les cadrages « Poste arrière » et « Vue latérale — spoilers » de `visual_demo`, puis rejouer les sept scènes. / Correct the rear-seat and lateral spoiler views in `visual_demo`, then replay all seven scenes.
 - [ ] Établir la cause des captures 1 × 1 intermittentes ; ne pas masquer les refus par une reprise automatique. / Establish the cause of intermittent 1 × 1 captures; do not hide rejections through automatic retries.
 - [ ] Compléter la revue visuelle des séquences si elles doivent servir de preuve détaillée ou de vidéo publiée. / Complete visual sequence review before using them as detailed evidence or published video.
 
@@ -1974,7 +1974,28 @@ Bilan : [atelier 81 FR](docs/construction/81-outils-natifs.md) / [EN](docs/en/co
 
 Fusion du 1 janvier 2027 : `63a6fcb`. Le lanceur et les preuves des 22 outils sont intégrés. Alpha.33 reste inchangée.
 Merged on 1 January 2027: `63a6fcb`. The runner and evidence for the 22 tools are integrated. Alpha.33 remains unchanged.
-Les trois vérifications ci-dessus restent ouvertes : cadrages de VIS-81.10, cause des captures 1 × 1 et revue complète des séquences.
-The three checks above remain open: VIS-81.10 framing, the cause of 1 × 1 captures and full sequence review.
+À la fusion de la PR #44, trois vérifications restaient ouvertes. VIS-81.10 termine maintenant les cadrages ; les deux autres restent ouvertes.
+At PR #44 merge, three checks remained open. VIS-81.10 now completes framing; the other two remain open.
 Restent également ouverts : variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
 Also still open: variant, actual dimensions, physical o key, full winch launch and tow flight.
+
+### VIS-81.10 — Cadrer les scènes arrière et latérale / Frame rear and lateral scenes
+
+- [x] A — Relever les limites et réglages de caméra ; comparer avec les captures du lot120. / Inspect camera limits and settings; compare with lot120 captures.
+- [x] B — Définir les positions et angles des deux scènes ; préserver et restaurer tous les réglages modifiés. / Define positions and angles for both scenes; preserve and restore all changed settings.
+- [x] C — Tester les limites et la restauration après succès ou échec. / Test limits and restoration after success or failure.
+- [x] D — Rejouer les sept scènes dans FlightGear ; examiner le poste arrière et les spoilers rentrés et sortis ; fermer les séances. / Replay all seven scenes in FlightGear; inspect the rear seat and retracted and extended spoilers; close sessions.
+- [x] E — Publier les preuves et le tutoriel FR/EN ; mettre à jour le CHANGELOG et GitHub. / Publish evidence and the FR/EN workshop; update CHANGELOG and GitHub.
+
+Réussite : siège et harnais visibles dans la scène arrière ; mouvement des spoilers visible dans la scène latérale ; réglages restaurés.
+Success: seat and harness visible in the rear scene; spoiler movement visible in the lateral scene; settings restored.
+Aucune modification des dimensions ou du modèle de vol. Le diagnostic des captures 1 × 1 reste distinct.
+No dimensions or flight-model changes. Diagnosis of 1 × 1 captures remains separate.
+
+Bilan : [atelier 82 FR](docs/construction/82-cadrages-demo.md) / [EN](docs/en/construction/82-cadrages-demo.md).
+Sept scènes rejouées : 224 captures valides, 21 images examinées, réglages restaurés et six séances créées fermées.
+Seven scenes replayed: 224 valid captures, 21 reviewed images, settings restored and all six created sessions closed.
+Deux sondages préalables ont refusé des captures 1 × 1. Leur diagnostic reste ouvert, comme la revue exhaustive avant publication vidéo.
+Two preliminary probes rejected 1 × 1 captures. Diagnosis remains open, as does exhaustive review before video publication.
+La caméra latérale surélevée est une vue d’inspection. Elle ne représente pas la position des yeux du pilote.
+The raised lateral camera is an inspection view. It does not represent the pilot’s eye position.

@@ -183,3 +183,5 @@ Each task states its goal, actions, images and expected result.
 - [80 — Protect legacy capture tools](80-captures-anciennes.md)
 
 - [81 — Check the other 22 tools in FlightGear](81-outils-natifs.md)
+
+- [82 — Frame the rear seat and spoilers](82-cadrages-demo.md)

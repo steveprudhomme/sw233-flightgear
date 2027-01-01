@@ -1,0 +1,33 @@
+{
+  "method_fr": "Observations des cinq sondages natifs, puis rapport automatique du scénario complet.",
+  "method_en": "Observations from five native probes, then automated full-scenario report.",
+  "probes": [
+    {
+      "folder": "D:/SW233-work/vis121/probe1",
+      "capture_rejected_1x1": true,
+      "session_closed": true
+    },
+    {
+      "folder": "D:/SW233-work/vis121/probe2",
+      "capture_rejected_1x1": false,
+      "session_closed": true
+    },
+    {
+      "folder": "D:/SW233-work/vis121/probe3",
+      "capture_rejected_1x1": true,
+      "session_closed": true
+    },
+    {
+      "folder": "D:/SW233-work/vis121/probe4",
+      "capture_rejected_1x1": false,
+      "session_closed": true
+    },
+    {
+      "folder": "D:/SW233-work/vis121/probe5",
+      "capture_rejected_1x1": false,
+      "session_closed": true
+    }
+  ],
+  "full_scenario": "report.json",
+  "total_closed_sessions": 6
+}

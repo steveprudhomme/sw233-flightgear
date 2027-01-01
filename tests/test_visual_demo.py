@@ -10,18 +10,18 @@ from unittest.mock import patch
 
 from PIL import Image
 
-from tools.visual_demo import BRAKE, CAMERA, VIEW, record
+from tools.visual_demo import BRAKE, CAMERA, LIMITS, VIEW, record
 
 
 class DemoSession:
     def __init__(self, fail_frame=None, fail_restore=False):
         self.view = 0
-        self.cameras = {0: dict(zip(CAMERA, (17, -3, 83, 1.8))),
-                        1: dict(zip(CAMERA, (29, 14, 51, -37)))}
-        self.defaults = dict(zip(CAMERA, (0, -18, 80, 1.65)))
+        self.cameras = {0: dict(zip(CAMERA, (17, -3, 83, 1.8, .12, .65))),
+                        1: dict(zip(CAMERA, (29, 14, 51, -37, .2, .3)))}
+        self.defaults = dict(zip(CAMERA, (0, -18, 80, 1.65, 0, .5)))
         self.properties = {'/sim/aircraft': 'sw233', '/sim/flight-model': 'null',
                            '/sim/menubar/visibility': True, '/sim/freeze/master': False,
-                           BRAKE: .2, '/sim/sw233/visuals/uv-grid': True}
+                           LIMITS: True, BRAKE: .2, '/sim/sw233/visuals/uv-grid': True}
         self.initial = copy.deepcopy((self.cameras, self.properties))
         self.fail_frame = fail_frame
         self.fail_restore = fail_restore
@@ -59,6 +59,10 @@ class DemoSession:
                 if value == 0:
                     self.cameras[0] = copy.deepcopy(self.defaults)
             elif path in CAMERA:
+                # FR : Reproduire une limite pour détecter une rotation arrière bloquée.
+                # EN: Simulate a limit to detect a blocked rear rotation.
+                if path == CAMERA[0] and self.view == 0 and self.properties[LIMITS]:
+                    value = max(-90, min(90, value))
                 self.cameras[self.view][path] = value
             else:
                 self.properties[path] = value
@@ -86,6 +90,15 @@ class VisualDemoTests(unittest.TestCase):
         for view, camera in session.observed_cameras:
             self.assertEqual(camera[CAMERA[3]], -25 if view == 1 else 1.65)
         self.assertEqual(session.observed_cameras[1][1][CAMERA[1]], 10)
+
+    def test_inspection_views_unlock_rotation_and_restore_position_and_limits(self):
+        session = DemoSession()
+        report = self.run_record(session)
+        self.assertEqual(session.observed_cameras[5][1][CAMERA[0]], 180)
+        self.assertEqual(session.observed_cameras[4][1][CAMERA[5]], 1.8)
+        self.assertEqual(session.observed_cameras[6][1][CAMERA[5]], .5)
+        self.assertTrue(all(not scene['limits'] for scene in report['scenes']))
+        self.assertEqual((session.cameras, session.properties), session.initial)
 
     def test_capture_exception_restores_both_cameras_and_reports_error(self):
         session = DemoSession(fail_frame=4)
