@@ -1879,3 +1879,14 @@ Results: 188 tests passed. FlightGear: one real 1 × 1 rejection, then 10 valid 
 
 - [ ] Étendre le contrôle aux anciens outils qui accèdent directement au serveur d’images. / Extend the check to older tools that access the image server directly.
 - [ ] Établir la cause des réponses 1 × 1 intermittentes ; le rejet les détecte sans les réparer. / Establish the cause of intermittent 1 × 1 responses; rejection detects them but does not repair them.
+
+#### VIS-81.7 — Fusion / Merge
+
+- [x] Fusionner la [PR #42](https://github.com/steveprudhomme/sw233-flightgear/pull/42) après les quatre contrôles GitHub réussis, Python 3.11 et 3.13. / Merge PR #42 after all four successful GitHub checks, Python 3.11 and 3.13.
+
+Fusion du 1 janvier 2027 : `ace04de`. Le rejet des captures est intégré ; le modèle reste en alpha.33.
+Merged on 1 January 2027: `ace04de`. Capture rejection is integrated; the model remains alpha.33.
+Les deux tâches ci-dessus restent ouvertes. La revue visuelle de chaque nouvelle capture reste nécessaire.
+The two tasks above remain open. Each new capture still needs visual review.
+Restent également ouverts : variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
+Also still open: variant, actual dimensions, physical o key, full winch launch and tow flight.

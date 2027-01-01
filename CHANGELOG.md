@@ -4,6 +4,11 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #42](https://github.com/steveprudhomme/sw233-flightgear/pull/42) le 1 janvier 2027 (`ace04de`), après quatre contrôles GitHub réussis. Le rejet automatique est intégré.
+- EN: Merge [PR #42](https://github.com/steveprudhomme/sw233-flightgear/pull/42) on 1 January 2027 (`ace04de`), after four successful GitHub checks. Automatic rejection is integrated.
+- FR : Garder ouverts l’adaptation des anciens outils et le diagnostic des images 1 × 1. La revue visuelle et les vérifications restantes de VIS-81.6 restent nécessaires.
+- EN: Keep integration into older tools and diagnosis of 1 × 1 images open. Visual review and the remaining VIS-81.6 checks are still necessary.
+
 - FR : Refuser les captures illisibles, tronquées, trop petites ou uniformes avant enregistrement via Session.screenshot (VIS-81.7). Aucun remplacement automatique.
 - EN: Reject unreadable, truncated, undersized or uniform captures before saving through Session.screenshot (VIS-81.7). No automatic replacement.
 - FR : Vérifier un refus réel 1 × 1 et la fermeture de FlightGear ; accepter et examiner dix captures lors d’essais réussis. Ajouter sept tests et l’atelier 79 bilingue illustré.
@@ -11,8 +16,8 @@
 
 - FR : Intégrer la [PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) après quatre contrôles réussis (`cc9655b`). Remplacer les captures aériennes inutilisables par les preuves du premier essai et leur rapport.
 - EN: Merge [PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) after four successful checks (`cc9655b`). Replace unusable aerotow captures with first-run evidence and its report.
-- FR : Conserver ouverts variante, cotes réelles, clavier physique, treuillage complet et vol remorqué. Ajouter le rejet des captures vides aux travaux restants. Alpha.33 inchangée.
-- EN: Keep variant, actual dimensions, physical keyboard, full winch launch and tow flight open. Add empty-capture rejection to remaining work. Alpha.33 unchanged.
+- FR : Conserver ouverts variante, cotes réelles, clavier physique, treuillage complet et vol remorqué. Le rejet partagé est maintenant intégré par la PR #42 ; son extension aux anciens outils reste ouverte. Alpha.33 inchangée.
+- EN: Keep variant, actual dimensions, physical keyboard, full winch launch and tow flight open. Shared rejection is now integrated through PR #42; extension to older tools remains open. Alpha.33 unchanged.
 
 ### Ajouté / Added
 
