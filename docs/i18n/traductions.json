@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "22e0c7673dc098e4501ce1b7e8659c1d0f33967125afb3701b566c3134e58ca2"
+      "source_sha256": "f03fa09bd898846b8cd958127b3b67e498b2b19bcef1338dc9657fd2012e0845"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -325,6 +325,11 @@
       "source": "docs/construction/81-outils-natifs.md",
       "translation": "docs/en/construction/81-outils-natifs.md",
       "source_sha256": "ccc7e1bfebd86bd15cd990ee909ac9deba5a33cb4a0c3f15ffddb5d8a8d81119"
+    },
+    {
+      "source": "docs/construction/82-cadrages-demo.md",
+      "translation": "docs/en/construction/82-cadrages-demo.md",
+      "source_sha256": "0d6c6d33637387e1b3aeb23b0aea11ca4920f2468fe37669af34769d9e1cf59b"
     }
   ]
 }
