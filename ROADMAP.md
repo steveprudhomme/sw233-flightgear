@@ -1967,3 +1967,14 @@ Bilan : [atelier 81 FR](docs/construction/81-outils-natifs.md) / [EN](docs/en/co
 - [ ] VIS-81.10 — Corriger les cadrages « Poste arrière » et « Vue latérale — spoilers » de `visual_demo`, puis rejouer les sept scènes. / Correct the rear-seat and lateral spoiler views in `visual_demo`, then replay all seven scenes.
 - [ ] Établir la cause des captures 1 × 1 intermittentes ; ne pas masquer les refus par une reprise automatique. / Establish the cause of intermittent 1 × 1 captures; do not hide rejections through automatic retries.
 - [ ] Compléter la revue visuelle des séquences si elles doivent servir de preuve détaillée ou de vidéo publiée. / Complete visual sequence review before using them as detailed evidence or published video.
+
+#### VIS-81.9 — Fusion / Merge
+
+- [x] Fusionner la [PR #44](https://github.com/steveprudhomme/sw233-flightgear/pull/44) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #44 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 1 janvier 2027 : `63a6fcb`. Le lanceur et les preuves des 22 outils sont intégrés. Alpha.33 reste inchangée.
+Merged on 1 January 2027: `63a6fcb`. The runner and evidence for the 22 tools are integrated. Alpha.33 remains unchanged.
+Les trois vérifications ci-dessus restent ouvertes : cadrages de VIS-81.10, cause des captures 1 × 1 et revue complète des séquences.
+The three checks above remain open: VIS-81.10 framing, the cause of 1 × 1 captures and full sequence review.
+Restent également ouverts : variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
+Also still open: variant, actual dimensions, physical o key, full winch launch and tow flight.

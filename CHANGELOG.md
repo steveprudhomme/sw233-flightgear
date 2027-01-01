@@ -4,6 +4,11 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #44](https://github.com/steveprudhomme/sw233-flightgear/pull/44) le 1 janvier 2027 (`63a6fcb`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #44](https://github.com/steveprudhomme/sw233-flightgear/pull/44) on 1 January 2027 (`63a6fcb`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Conserver ouverts les cadrages de VIS-81.10, le diagnostic des captures 1 × 1, la revue complète des séquences et les validations physiques restantes. Alpha.33 inchangée.
+- EN: Keep VIS-81.10 framing, the 1 × 1 capture diagnosis, full sequence review and remaining physical validations open. Alpha.33 unchanged.
+
 - FR : Rejouer les 22 autres outils dans FlightGear (VIS-81.9) : 24 scénarios réussis techniquement après reprises, 32 séances fermées et 7 refus 1 × 1 conservés.
 - EN: Replay the other 22 tools in FlightGear (VIS-81.9): 24 technically successful scenarios after repeated attempts, 32 closed sessions and 7 retained 1 × 1 rejections.
 - FR : Ajouter un lanceur isolé, trois tests et l’atelier 81 FR/EN illustré. Vérifier 196 tests, 1793 images automatiquement et un échantillon visuel de 83 images.
