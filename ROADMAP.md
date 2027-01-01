@@ -50,6 +50,10 @@ The model remains the priority. Bilingual documentation accompanies each correct
 
 Ce lot précède tout réglage du modèle de vol ou des instruments. / Complete this stage before tuning the flight model or instruments.
 
+Critères et cibles / Criteria and targets: [cahier des charges français](docs/cahier-des-charges.md) · [English requirements](docs/en/cahier-des-charges.md).
+
+- [x] Comparaison documentaire des familles FS98, Piper, GrandSkies, FlightGear et X-Plane consignée ; niveau de preuve indiqué par version. / Recorded comparison of the FS98, Piper, GrandSkies, FlightGear and X-Plane families, with evidence limits by version.
+
 - [ ] REF-233 — Identifier variante, numéro de série, révision des manuels et équipement du planeur cible. / Identify the target variant, serial number, manual revisions and installed equipment.
 - [ ] FDM-233 — Mesurer le centrage, les débattements et la polaire du modèle actuel. / Measure the current model’s centre of gravity, control travel and glide polar.
 - [ ] INS-233 — Essayer les cadrans sur banc puis en vol simulé. / Test the gauges on the bench and in simulated flight.
