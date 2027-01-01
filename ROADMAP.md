@@ -1915,3 +1915,14 @@ Results: 193 tests passed; 24 help commands checked. Live JPEG and PNG tests: 11
 
 - [ ] Rejouer les scénarios complets des 22 autres outils dans FlightGear avant de valider leur comportement natif. / Replay full scenarios for the other 22 tools in FlightGear before validating native behaviour.
 - [ ] Diagnostiquer la cause intermittente des images 1 × 1 ; conserver la revue visuelle de toute nouvelle preuve. / Diagnose the intermittent cause of 1 × 1 images; retain visual review of all new evidence.
+
+#### VIS-81.8 — Fusion / Merge
+
+- [x] Fusionner la [PR #43](https://github.com/steveprudhomme/sw233-flightgear/pull/43) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #43 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 1 janvier 2027 : `c060c83`. Le contrôle des 24 anciens outils est intégré. Alpha.33 reste inchangée.
+Merged on 1 January 2027: `c060c83`. Validation for the 24 legacy tools is integrated. Alpha.33 remains unchanged.
+Les scénarios complets des 22 autres outils et le diagnostic des images 1 × 1 restent ouverts.
+Full scenarios for the other 22 tools and diagnosis of 1 × 1 images remain open.
+La revue visuelle reste nécessaire. Variante, cotes réelles, touche o physique, treuillage complet et vol remorqué restent à vérifier.
+Visual review remains necessary. Variant, actual dimensions, physical o key, full winch launch and tow flight still need verification.

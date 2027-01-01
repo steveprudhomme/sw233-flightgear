@@ -4,6 +4,11 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #43](https://github.com/steveprudhomme/sw233-flightgear/pull/43) le 1 janvier 2027 (`c060c83`), après quatre contrôles GitHub réussis. Le contrôle des 24 anciens outils est intégré.
+- EN: Merge [PR #43](https://github.com/steveprudhomme/sw233-flightgear/pull/43) on 1 January 2027 (`c060c83`), after four successful GitHub checks. Validation for the 24 legacy tools is integrated.
+- FR : Garder ouverts les scénarios complets des 22 autres outils, le diagnostic des images 1 × 1 et les vérifications restantes du modèle. Maintenir la revue visuelle des preuves.
+- EN: Keep full scenarios for the other 22 tools, diagnosis of 1 × 1 images and remaining model checks open. Retain visual review of evidence.
+
 - FR : Étendre le rejet partagé aux 24 anciens outils JPEG et PNG (VIS-81.8), avant écriture et sans reprise automatique. Conserver leurs critères plus stricts.
 - EN: Extend shared rejection to 24 legacy JPEG and PNG tools (VIS-81.8), before writing and without automatic retries. Retain their stricter criteria.
 - FR : Vérifier 193 tests, un refus réel 1 × 1 et onze images acceptées dans FlightGear. Ajouter l’atelier 80 bilingue ; les autres scénarios natifs restent ouverts. Alpha.33 inchangée.
@@ -11,8 +16,8 @@
 
 - FR : Fusionner la [PR #42](https://github.com/steveprudhomme/sw233-flightgear/pull/42) le 1 janvier 2027 (`ace04de`), après quatre contrôles GitHub réussis. Le rejet automatique est intégré.
 - EN: Merge [PR #42](https://github.com/steveprudhomme/sw233-flightgear/pull/42) on 1 January 2027 (`ace04de`), after four successful GitHub checks. Automatic rejection is integrated.
-- FR : Garder ouverts l’adaptation des anciens outils et le diagnostic des images 1 × 1. La revue visuelle et les vérifications restantes de VIS-81.6 restent nécessaires.
-- EN: Keep integration into older tools and diagnosis of 1 × 1 images open. Visual review and the remaining VIS-81.6 checks are still necessary.
+- FR : À la fusion de la PR #42, l’adaptation des anciens outils et le diagnostic des images 1 × 1 restaient ouverts. La revue visuelle et les vérifications restantes de VIS-81.6 restent nécessaires.
+- EN: At PR #42 merge time, integration into older tools and diagnosis of 1 × 1 images remained open. Visual review and the remaining VIS-81.6 checks are still necessary.
 
 - FR : Refuser les captures illisibles, tronquées, trop petites ou uniformes avant enregistrement via Session.screenshot (VIS-81.7). Aucun remplacement automatique.
 - EN: Reject unreadable, truncated, undersized or uniform captures before saving through Session.screenshot (VIS-81.7). No automatic replacement.
