@@ -185,3 +185,5 @@ Each task states its goal, actions, images and expected result.
 - [81 — Check the other 22 tools in FlightGear](81-outils-natifs.md)
 
 - [82 — Frame the rear seat and spoilers](82-cadrages-demo.md)
+
+- [83 — Diagnose 1 × 1 pixel captures](83-diagnostic-captures.md)

@@ -1,0 +1,16 @@
+    6.89 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+    7.04 [DBUG]:network    Screenshot is ready, size=632
+    7.53 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+    7.57 [DBUG]:network    Screenshot is ready, size=69
+    9.84 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+    9.96 [DBUG]:network    Screenshot is ready, size=633
+   10.49 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+   10.63 [DBUG]:network    Screenshot is ready, size=69
+   16.84 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+   16.89 [DBUG]:network    Screenshot is ready, size=631
+   17.38 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+   17.43 [DBUG]:network    Screenshot is ready, size=69
+   26.84 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+   26.89 [DBUG]:network    Screenshot is ready, size=631
+   27.38 [DBUG]:network    Looking for last Camera of window 'FlightGear'
+   27.43 [DBUG]:network    Screenshot is ready, size=69

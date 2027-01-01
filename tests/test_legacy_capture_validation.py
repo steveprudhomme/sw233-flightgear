@@ -40,8 +40,18 @@ class LegacyCaptureTests(unittest.TestCase):
                        and n.module in ('capture_validation', 'tools.capture_validation')]
             with self.subTest(tool=path.name):
                 self.assertTrue(imports)
+                # FR : Le diagnostic conserve les refus à part et teste leur statut.
+                # EN: Diagnostics retain rejections separately and test their status.
+                helper = ('inspect_response' if path.name == 'capture_diagnosis.py'
+                          else 'validate_capture')
                 calls = [n.lineno for n in ast.walk(tree) if isinstance(n, ast.Call)
-                         and isinstance(n.func, ast.Name) and n.func.id == 'validate_capture']
+                         and isinstance(n.func, ast.Name) and n.func.id == helper]
+                if helper == 'inspect_response':
+                    wrapper = next(n for n in tree.body if isinstance(n, ast.FunctionDef)
+                                   and n.name == helper)
+                    self.assertTrue(any(isinstance(n, ast.Call) and isinstance(n.func, ast.Name)
+                                        and n.func.id == 'validate_capture'
+                                        for n in ast.walk(wrapper)))
                 for line, text in enumerate(source.splitlines(), 1):
                     if '/screenshot?' in text:
                         self.assertTrue(any(line < n <= line + 5 for n in calls), path.name)

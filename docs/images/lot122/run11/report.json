@@ -1,0 +1,742 @@
+{
+  "command": [
+    "C:\\Program Files\\FlightGear 2024.1\\bin\\fgfs.exe",
+    "--fg-root=C:\\Users\\steve\\FlightGear\\Downloads\\fgdata_2024_1",
+    "--fg-aircraft=D:\\SW233-work\\vis116\\package\\Aircraft",
+    "--fg-scenery=C:\\Users\\steve\\FlightGear\\Downloads\\TerraSync",
+    "--aircraft=sw233",
+    "--fdm=null",
+    "--in-air",
+    "--altitude=6000",
+    "--vc=60",
+    "--geometry=1280x720",
+    "--disable-sound",
+    "--disable-real-weather-fetch",
+    "--disable-terrasync",
+    "--read-only",
+    "--ignore-autosave",
+    "--start-date-gmt=2026:06:21:16:45:00",
+    "--httpd=18339",
+    "--prop:/sim/sw233/test-session-id=1728d3426b2a4d7eb33a3294b14ef17d",
+    "--log-level=debug",
+    "--log-class=network"
+  ],
+  "prepare_visuals": false,
+  "schedule_seconds": [
+    0,
+    3,
+    10,
+    20
+  ],
+  "samples": [
+    {
+      "planned_seconds": 0,
+      "type": "jpg",
+      "elapsed_seconds": 0.05,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 38,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.jpg\"",
+        "Content-Type": "image/jpg",
+        "Date": "Fri, 01 Jan 2027 23:40:13 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 57227,
+      "sha256": "43b69c6b20e170d5451f680be8eb6b90df378163cb4ddbf55db7dda28484c457",
+      "width": 1280,
+      "height": 720,
+      "format": "JPEG",
+      "accepted": true,
+      "file": "accepted/00-jpg.jpg",
+      "request_seconds": 0.318,
+      "frame_after": 62
+    },
+    {
+      "planned_seconds": 0,
+      "type": "png",
+      "elapsed_seconds": 0.814,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 71,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.png\"",
+        "Content-Type": "image/png",
+        "Date": "Fri, 01 Jan 2027 23:40:14 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 609035,
+      "sha256": "45578c38ae2af6e66ed73c96dd4257db79213ce8b1f343421e88a5913b70453c",
+      "width": 1280,
+      "height": 720,
+      "format": "PNG",
+      "accepted": true,
+      "file": "accepted/00-png.png",
+      "request_seconds": 3.332,
+      "frame_after": 289
+    },
+    {
+      "planned_seconds": 3,
+      "type": "jpg",
+      "elapsed_seconds": 4.598,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 298,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.jpg\"",
+        "Content-Type": "image/jpg",
+        "Date": "Fri, 01 Jan 2027 23:40:17 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 57406,
+      "sha256": "87369a3ace7580d601b85b49ca29a3cdbc93d0cb8cf48dbfa8210f9e7f36369b",
+      "width": 1280,
+      "height": 720,
+      "format": "JPEG",
+      "accepted": true,
+      "file": "accepted/03-jpg.jpg",
+      "request_seconds": 0.159,
+      "frame_after": 325
+    },
+    {
+      "planned_seconds": 3,
+      "type": "png",
+      "elapsed_seconds": 5.199,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 334,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.png\"",
+        "Content-Type": "image/png",
+        "Date": "Fri, 01 Jan 2027 23:40:18 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 613552,
+      "sha256": "188c343bd6861a2d968ef001d824c5f425c4a893e6957257482bf91d41d927a3",
+      "width": 1280,
+      "height": 720,
+      "format": "PNG",
+      "accepted": true,
+      "file": "accepted/03-png.png",
+      "request_seconds": 3.819,
+      "frame_after": 581
+    },
+    {
+      "planned_seconds": 10,
+      "type": "jpg",
+      "elapsed_seconds": 10.0,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 622,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.jpg\"",
+        "Content-Type": "image/jpg",
+        "Date": "Fri, 01 Jan 2027 23:40:23 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 57423,
+      "sha256": "9b0af88e9487ba1c165e72bc3a074cef1914dfb6fafd0b39bc457dbc4fb1462f",
+      "width": 1280,
+      "height": 720,
+      "format": "JPEG",
+      "accepted": true,
+      "file": "accepted/10-jpg.jpg",
+      "request_seconds": 0.095,
+      "frame_after": 645
+    },
+    {
+      "planned_seconds": 10,
+      "type": "png",
+      "elapsed_seconds": 10.532,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 654,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.png\"",
+        "Content-Type": "image/png",
+        "Date": "Fri, 01 Jan 2027 23:40:23 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 614796,
+      "sha256": "475fdedbfed730ce3052344f880d1d8e75940f95269cc9a56fb4e4493ee2592f",
+      "width": 1280,
+      "height": 720,
+      "format": "PNG",
+      "accepted": true,
+      "file": "accepted/10-png.png",
+      "request_seconds": 3.686,
+      "frame_after": 893
+    },
+    {
+      "planned_seconds": 20,
+      "type": "jpg",
+      "elapsed_seconds": 20.0,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 1222,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.jpg\"",
+        "Content-Type": "image/jpg",
+        "Date": "Fri, 01 Jan 2027 23:40:33 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 56916,
+      "sha256": "dffaa87b9614f08e2c8a7f517708d7c2258a0ec05218a4e038842c869b0386a1",
+      "width": 1280,
+      "height": 720,
+      "format": "JPEG",
+      "accepted": true,
+      "file": "accepted/20-jpg.jpg",
+      "request_seconds": 0.093,
+      "frame_after": 1245
+    },
+    {
+      "planned_seconds": 20,
+      "type": "png",
+      "elapsed_seconds": 20.532,
+      "properties": {
+        "/sim/initialized": true,
+        "/sim/sceneryloaded": true,
+        "/sim/frame-number": 1254,
+        "/sim/startup/xsize": 1280,
+        "/sim/startup/ysize": 720,
+        "/sim/rendering/threading-model": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/rendering/compositor": {
+          "unavailable": "HTTP Error 404: Not Found"
+        },
+        "/sim/current-view/view-number": 0
+      },
+      "windows": [
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": 200,
+      "headers": {
+        "Cache-Control": "no-cache",
+        "Connection": "keep-alive",
+        "Content-Disposition": "inline; filename=\"fgfs-screen.png\"",
+        "Content-Type": "image/png",
+        "Date": "Fri, 01 Jan 2027 23:40:33 GMT",
+        "Server": "FlightGear/2024.1.7 Mongoose/5.5",
+        "Transfer-Encoding": "chunked"
+      },
+      "bytes": 616460,
+      "sha256": "6ceaee5e19c36a1d0606fd0e047529cc70b976e7b8df18ef83ba1a168236a363",
+      "width": 1280,
+      "height": 720,
+      "format": "PNG",
+      "accepted": true,
+      "file": "accepted/20-png.png",
+      "request_seconds": 3.832,
+      "frame_after": 1502
+    }
+  ],
+  "completed": true,
+  "all_accepted": true,
+  "ready_seconds": 5.979,
+  "version": "2024.1.7",
+  "session_closed": true
+}

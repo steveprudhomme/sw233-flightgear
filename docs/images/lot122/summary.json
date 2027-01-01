@@ -1,0 +1,156 @@
+[
+  {
+    "run": 1,
+    "completed": false,
+    "samples": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "run": 2,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 3,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 4,
+    "completed": true,
+    "samples": 8,
+    "accepted": 0,
+    "rejected": 8,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 5,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 6,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": true,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 7,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": true,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 8,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": true,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 9,
+    "completed": true,
+    "samples": 8,
+    "accepted": 0,
+    "rejected": 8,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 10,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 11,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 12,
+    "completed": true,
+    "samples": 8,
+    "accepted": 8,
+    "rejected": 0,
+    "window_cycle": false,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 13,
+    "completed": true,
+    "samples": 8,
+    "accepted": 6,
+    "rejected": 2,
+    "window_cycle": true,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  },
+  {
+    "run": 14,
+    "completed": true,
+    "samples": 8,
+    "accepted": 6,
+    "rejected": 2,
+    "window_cycle": true,
+    "prepare_visuals": false,
+    "session_closed": true,
+    "error": null
+  }
+]

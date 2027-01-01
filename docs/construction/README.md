@@ -174,3 +174,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [81 — Vérifier les 22 autres outils dans FlightGear](81-outils-natifs.md)
 
 - [82 — Cadrer le poste arrière et les spoilers](82-cadrages-demo.md)
+
+- [83 — Diagnostiquer les captures de 1 × 1 pixel](83-diagnostic-captures.md)

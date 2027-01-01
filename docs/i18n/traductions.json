@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "f03fa09bd898846b8cd958127b3b67e498b2b19bcef1338dc9657fd2012e0845"
+      "source_sha256": "33e0e92207d3b1ebd624690d9effdc9923268d31352c6eaeb4e8e6fa404e8417"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -330,6 +330,11 @@
       "source": "docs/construction/82-cadrages-demo.md",
       "translation": "docs/en/construction/82-cadrages-demo.md",
       "source_sha256": "0d6c6d33637387e1b3aeb23b0aea11ca4920f2468fe37669af34769d9e1cf59b"
+    },
+    {
+      "source": "docs/construction/83-diagnostic-captures.md",
+      "translation": "docs/en/construction/83-diagnostic-captures.md",
+      "source_sha256": "1ddaa2c05b6833cacac75f63c94868a3ba8083787d53539424950cbdb103bffc"
     }
   ]
 }

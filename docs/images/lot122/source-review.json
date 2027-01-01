@@ -1,0 +1,7 @@
+{
+  "commit": "1a90b46e105f835299f85e63e735d4351850a60e",
+  "branch": "release/2024.1",
+  "file": "src/Network/http/ScreenshotUriHandler.cxx",
+  "url": "https://github.com/FlightGear/flightgear/blob/1a90b46e105f835299f85e63e735d4351850a60e/src/Network/http/ScreenshotUriHandler.cxx",
+  "scope": "Branch source review, not verified binary provenance / Revue de branche, provenance exacte du binaire non vérifiée"
+}
