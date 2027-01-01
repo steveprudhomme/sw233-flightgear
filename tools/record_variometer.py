@@ -7,6 +7,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from capture_validation import validate_capture
 from flightgear import execute
 
 
@@ -35,7 +36,9 @@ def record(folder, port):
             state = json.loads(read("/json/sim/sw233/vario?d=1"))
             vals = {v["name"]: v.get("value") for v in state["children"]}
             frame = f"{i:04d}.jpg"
-            (folder / frame).write_bytes(read("/screenshot?type=jpg"))
+            data = read("/screenshot?type=jpg")
+            validate_capture(data)
+            (folder / frame).write_bytes(data)
             table.writerow([frame, *(vals[k] for k in fields)])
             stream.flush()
             if vals["done"]:

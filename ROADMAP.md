@@ -1877,7 +1877,7 @@ Bilan : [atelier 79 FR](docs/construction/79-captures-valides.md) / [EN](docs/en
 188 tests réussis. FlightGear : un refus réel 1 × 1, puis 10 images valides examinées ; toutes les séances fermées.
 Results: 188 tests passed. FlightGear: one real 1 × 1 rejection, then 10 valid images reviewed; all sessions closed.
 
-- [ ] Étendre le contrôle aux anciens outils qui accèdent directement au serveur d’images. / Extend the check to older tools that access the image server directly.
+- [x] Étendre le contrôle aux 24 anciens outils qui accèdent directement au serveur d’images (VIS-81.8). / Extend the check to the 24 legacy tools that access the image server directly (VIS-81.8).
 - [ ] Établir la cause des réponses 1 × 1 intermittentes ; le rejet les détecte sans les réparer. / Establish the cause of intermittent 1 × 1 responses; rejection detects them but does not repair them.
 
 #### VIS-81.7 — Fusion / Merge
@@ -1886,8 +1886,8 @@ Results: 188 tests passed. FlightGear: one real 1 × 1 rejection, then 10 valid 
 
 Fusion du 1 janvier 2027 : `ace04de`. Le rejet des captures est intégré ; le modèle reste en alpha.33.
 Merged on 1 January 2027: `ace04de`. Capture rejection is integrated; the model remains alpha.33.
-Les deux tâches ci-dessus restent ouvertes. La revue visuelle de chaque nouvelle capture reste nécessaire.
-The two tasks above remain open. Each new capture still needs visual review.
+À la fusion, les deux tâches ci-dessus restaient ouvertes. L’extension est maintenant réalisée par VIS-81.8.
+At merge time, the two tasks above remained open. VIS-81.8 now completes the extension.
 Restent également ouverts : variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
 Also still open: variant, actual dimensions, physical o key, full winch launch and tow flight.
 
@@ -1896,11 +1896,11 @@ Also still open: variant, actual dimensions, physical o key, full winch launch a
 Responsable : mainteneur. Livrable : contrôle partagé dans chaque ancien chemin de capture, tests et atelier bilingue.
 Owner: maintainer. Deliverable: shared validation in each legacy capture path, tests and bilingual workshop.
 
-- [ ] A — Inventorier les accès directs aux images JPEG et PNG. / Inventory direct JPEG and PNG access.
-- [ ] B — Valider avant écriture, sans reprise ; conserver les exigences locales plus strictes. / Validate before saving, without retries; retain stricter local requirements.
-- [ ] C — Tester le rejet avant écriture, les images valides et la couverture de l’inventaire. / Test rejection before saving, valid images and inventory coverage.
-- [ ] D — Vérifier un ancien outil JPEG et un outil PNG dans FlightGear ; fermer les séances créées. / Check a legacy JPEG and PNG tool in FlightGear; close owned sessions.
-- [ ] E — Publier le bilan illustré FR/EN, les contrôles et les commits sur GitHub. / Publish the illustrated FR/EN report, checks and commits on GitHub.
+- [x] A — Inventorier les accès directs aux images JPEG et PNG. / Inventory direct JPEG and PNG access.
+- [x] B — Valider avant écriture, sans reprise ; conserver les exigences locales plus strictes. / Validate before saving, without retries; retain stricter local requirements.
+- [x] C — Tester le rejet avant écriture, les images valides et la couverture de l’inventaire. / Test rejection before saving, valid images and inventory coverage.
+- [x] D — Vérifier un ancien outil JPEG et un outil PNG dans FlightGear ; fermer les séances créées. / Check a legacy JPEG and PNG tool in FlightGear; close owned sessions.
+- [x] E — Publier le bilan illustré FR/EN, les contrôles et les commits sur GitHub. / Publish the illustrated FR/EN report, checks and commits on GitHub.
 
 Réussite : aucune image refusée n’est enregistrée par les chemins inventoriés. Les exceptions restent visibles.
 Success: no rejected image is saved by inventoried paths. Exceptions remain visible.
@@ -1908,3 +1908,10 @@ Les séances existantes utilisées par les outils restent sous le contrôle de l
 Existing sessions used by tools remain under their owner's control.
 La cause des images 1 × 1 et le bon cadrage restent des vérifications distinctes.
 The cause of 1 × 1 images and correct framing remain separate checks.
+
+Bilan : [atelier 80 FR](docs/construction/80-captures-anciennes.md) / [EN](docs/en/construction/80-captures-anciennes.md).
+193 tests réussis ; 24 commandes d’aide vérifiées. Essais réels JPEG et PNG : 11 images examinées, réglages restaurés et séances fermées.
+Results: 193 tests passed; 24 help commands checked. Live JPEG and PNG tests: 11 reviewed images, restored settings and closed sessions.
+
+- [ ] Rejouer les scénarios complets des 22 autres outils dans FlightGear avant de valider leur comportement natif. / Replay full scenarios for the other 22 tools in FlightGear before validating native behaviour.
+- [ ] Diagnostiquer la cause intermittente des images 1 × 1 ; conserver la revue visuelle de toute nouvelle preuve. / Diagnose the intermittent cause of 1 × 1 images; retain visual review of all new evidence.

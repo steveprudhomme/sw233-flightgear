@@ -5,6 +5,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 
@@ -46,6 +47,7 @@ def bench(folder, port):
             if any(abs(a-b) > 0.0002 for a, b in zip(values, expected)):
                 raise AssertionError((name, values, expected))
             data = urlopen(base + '/screenshot?type=jpg', timeout=20).read()
+            validate_capture(data)
             if len(data) < 10000:
                 raise RuntimeError('Restore FlightGear window before capturing')
             (folder / (name + '.jpg')).write_bytes(data)

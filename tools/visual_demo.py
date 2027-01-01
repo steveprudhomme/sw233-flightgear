@@ -8,6 +8,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 VIEW = "/sim/current-view/"
@@ -79,6 +80,7 @@ def record(folder, port, fps=8, seconds=4):
                 put({BRAKE: brake})
                 with urlopen(base + "/screenshot?type=jpg", timeout=25) as response:
                     data = response.read()
+                    validate_capture(data)
                 with Image.open(io.BytesIO(data)) as image:
                     if image.width < 1024 or image.height < 600:
                         raise ValueError("Restore the FlightGear window before capture")

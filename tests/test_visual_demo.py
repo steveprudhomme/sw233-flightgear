@@ -28,7 +28,9 @@ class DemoSession:
         self.frames = 0
         self.observed_cameras = []
         buf = io.BytesIO()
-        Image.new('RGB', (1024, 600), 'gray').save(buf, format='JPEG')
+        image = Image.new('RGB', (1024, 600), 'gray')
+        image.paste('white', (0, 0, 512, 600))
+        image.save(buf, format='JPEG')
         self.jpeg = buf.getvalue()
 
     def urlopen(self, url, **kwargs):
@@ -93,6 +95,19 @@ class VisualDemoTests(unittest.TestCase):
         report = json.loads((self.folder/'record.json').read_text())
         self.assertTrue(report['restored'])
         self.assertEqual(report['error'], 'screenshot unavailable')
+
+    def test_uniform_capture_restores_state_without_saving_frame(self):
+        session = DemoSession()
+        buf = io.BytesIO()
+        Image.new('RGB', (1024, 600), 'gray').save(buf, format='JPEG')
+        session.jpeg = buf.getvalue()
+        with self.assertRaisesRegex(ValueError, 'Uniform capture'):
+            self.run_record(session)
+        self.assertEqual((session.cameras, session.properties), session.initial)
+        report = json.loads((self.folder / 'record.json').read_text())
+        self.assertTrue(report['restored'])
+        self.assertEqual(report['frames'], [])
+        self.assertFalse(list(self.folder.glob('*.jpg')))
 
     def test_restore_failure_does_not_skip_later_properties_or_report(self):
         session = DemoSession(fail_frame=4, fail_restore=True)

@@ -1,0 +1,12 @@
+{
+  "passed": false,
+  "tools": [
+    "capture_preview",
+    "airframe_bench"
+  ],
+  "scope_fr": "Scène statique ; contrôle des captures, aucun vol.",
+  "scope_en": "Static scene; capture validation, no flight.",
+  "version": "2024.1.7",
+  "error": "Initialize required properties before capture: {'/sim/sw233/visuals/livery': True, '/sim/sw233/visuals/uv-grid': False, '/sim/sw233/visuals/crew': True, '/sim/sw233/visuals/wings': False, '/fdm/jsbsim/inertia/pointmass-weight-lbs': None, '/fdm/jsbsim/inertia/pointmass-weight-lbs[1]': None, '/fdm/jsbsim/fcs/speedbrake-pos-norm': None, '/fdm/jsbsim/fcs/elevator-pos-rad': None, '/sim/menubar/visibility': True, '/sim/freeze/master': True, '/orientation/heading-deg': 270.01}",
+  "session_closed": true
+}

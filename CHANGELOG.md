@@ -4,6 +4,11 @@
 
 ### Corrigé / Fixed
 
+- FR : Étendre le rejet partagé aux 24 anciens outils JPEG et PNG (VIS-81.8), avant écriture et sans reprise automatique. Conserver leurs critères plus stricts.
+- EN: Extend shared rejection to 24 legacy JPEG and PNG tools (VIS-81.8), before writing and without automatic retries. Retain their stricter criteria.
+- FR : Vérifier 193 tests, un refus réel 1 × 1 et onze images acceptées dans FlightGear. Ajouter l’atelier 80 bilingue ; les autres scénarios natifs restent ouverts. Alpha.33 inchangée.
+- EN: Verify 193 tests, a real 1 × 1 rejection and eleven accepted FlightGear images. Add bilingual workshop 80; other native scenarios remain open. Alpha.33 unchanged.
+
 - FR : Fusionner la [PR #42](https://github.com/steveprudhomme/sw233-flightgear/pull/42) le 1 janvier 2027 (`ace04de`), après quatre contrôles GitHub réussis. Le rejet automatique est intégré.
 - EN: Merge [PR #42](https://github.com/steveprudhomme/sw233-flightgear/pull/42) on 1 January 2027 (`ace04de`), after four successful GitHub checks. Automatic rejection is integrated.
 - FR : Garder ouverts l’adaptation des anciens outils et le diagnostic des images 1 × 1. La revue visuelle et les vérifications restantes de VIS-81.6 restent nécessaires.

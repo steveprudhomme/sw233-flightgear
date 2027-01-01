@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 from urllib.request import urlopen
 
+from capture_validation import validate_capture
 from flightgear import execute
 from PIL import Image
 
@@ -51,6 +52,7 @@ def capture(folder, port, seams=False):
                 time.sleep(.6)
                 before = value(heading)
                 data = read("/screenshot?type=jpg")
+                validate_capture(data)
                 with Image.open(io.BytesIO(data)) as im:
                     if im.width < 1024 or im.height < 600:
                         raise RuntimeError("Restaurer FlightGear : image vide")

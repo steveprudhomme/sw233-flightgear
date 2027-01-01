@@ -10,6 +10,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
 VIEW = '/sim/current-view/'
@@ -102,6 +103,7 @@ def capture(output, port=18142, samples=8, interval=1.0,
                 previous_frame, previous_time = frame_number, sampled_time
             with urlopen(base + '/screenshot?type=jpg', timeout=20) as response:
                 content = response.read()
+                validate_capture(content)
             with Image.open(io.BytesIO(content)) as frame:
                 if frame.width < 1024 or frame.height < 600:
                     raise ValueError('Restore FlightGear window before capturing')

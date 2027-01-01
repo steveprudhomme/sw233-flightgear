@@ -11,6 +11,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.package import ROOT
 
@@ -68,6 +69,7 @@ def capture(output, port):
         time.sleep(.5)
         with urlopen(base + "/screenshot?type=jpg", timeout=30) as response:
             data = response.read()
+            validate_capture(data)
         with Image.open(io.BytesIO(data)) as image:
             assert image.width >= 1024 and image.height >= 600
         (output / name).write_bytes(data)
