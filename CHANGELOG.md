@@ -4,6 +4,13 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #45](https://github.com/steveprudhomme/sw233-flightgear/pull/45) le 1 janvier 2027 (`316ad4d`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #45](https://github.com/steveprudhomme/sw233-flightgear/pull/45) on 1 January 2027 (`316ad4d`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Intégrer les cadrages de VIS-81.10. Garder ouverts le diagnostic 1 × 1, la revue vidéo, les validations physiques et l’essai débutant.
+- EN: Integrate VIS-81.10 framing. Keep the 1 × 1 diagnosis, video review, physical validations and beginner testing open.
+- FR : Conserver la version 0.1.0-alpha.33 ; aucune nouvelle publication de l’appareil.
+- EN: Keep version 0.1.0-alpha.33; no new aircraft release.
+
 - FR : Corriger les cadrages arrière et latéral de `visual_demo` (VIS-81.10). Désactiver temporairement les limites et restaurer les six réglages de caméra.
 - EN: Correct rear and lateral `visual_demo` framing (VIS-81.10). Temporarily disable limits and restore all six camera settings.
 - FR : Vérifier les sept scènes dans FlightGear : 224 captures valides, 21 images examinées et toutes les séances fermées. Ajouter l’atelier 82 FR/EN illustré.

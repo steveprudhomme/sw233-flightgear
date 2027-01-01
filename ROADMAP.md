@@ -1999,3 +1999,18 @@ Deux sondages préalables ont refusé des captures 1 × 1. Leur diagnostic reste
 Two preliminary probes rejected 1 × 1 captures. Diagnosis remains open, as does exhaustive review before video publication.
 La caméra latérale surélevée est une vue d’inspection. Elle ne représente pas la position des yeux du pilote.
 The raised lateral camera is an inspection view. It does not represent the pilot’s eye position.
+
+#### VIS-81.10 — Fusion / Merge
+
+- [x] Fusionner la [PR #45](https://github.com/steveprudhomme/sw233-flightgear/pull/45) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #45 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 1 janvier 2027 : `316ad4d`. Les cadrages corrigés et leurs preuves sont intégrés. Alpha.33 reste inchangée.
+Merged on 1 January 2027: `316ad4d`. Corrected framing and its evidence are integrated. Alpha.33 remains unchanged.
+
+Vérifications restantes / Remaining checks:
+
+- [ ] Expliquer les captures 1 × 1 intermittentes sans masquer les refus. / Explain intermittent 1 × 1 captures without hiding rejections.
+- [ ] Examiner toutes les images avant publication d’une vidéo. / Review every frame before video publication.
+- [ ] Vérifier la variante et les cotes réelles avec les références. / Check the variant and actual dimensions against references.
+- [ ] Vérifier la touche physique `o`, le treuillage complet et le vol remorqué. / Check the physical `o` key, a full winch launch and tow flight.
+- [ ] Faire essayer la procédure à un lecteur débutant. / Test the procedure with a beginner reader.
