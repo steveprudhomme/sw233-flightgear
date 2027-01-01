@@ -1,0 +1,82 @@
+{
+  "tool": "checklist_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/bascule-ouverte-en.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1bb618722c49b25323ef325230d5f49c2b80ecf85c55fe90b64517fdc5e01fdd"
+    },
+    {
+      "file": "captures/bascule-ouverte-fr.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "04c2792bdbe70df28711fe6d93eaa52499cdd58c840ef6fe5fd58e3414471d65"
+    },
+    {
+      "file": "captures/en-liste-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "87b934cd5c61bed02cb8197eb0757dc32abb3c1ee26306d926d32cf6f38ac2de"
+    },
+    {
+      "file": "captures/en-liste-1.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "35ffc5ba39ddae9fcbd859d2e55644f544642ef56d11716ba1006d53d7c014bd"
+    },
+    {
+      "file": "captures/en-liste-2.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "38ad01b0e09408861662a0f869a1b0d9091299b08f5a19d2c00b8f79a649e0e5"
+    },
+    {
+      "file": "captures/en-liste-3.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "918cbc783cae1b25044dcd3361bab0424e2dde30bd47ad49388cb17a94b6dc47"
+    },
+    {
+      "file": "captures/fr-liste-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ffbbccef5919d4901edde9f6708db30fc3aa8c65015c256be8019900d89c5928"
+    },
+    {
+      "file": "captures/fr-liste-1.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d6cbc00716607299a09bcf23e2f1caa772d51b965ff04f7820ddca2148f46734"
+    },
+    {
+      "file": "captures/fr-liste-2.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "043c3130bd00797e96694b7dd61744ffc14252fd57082944b598949d9c6a07c0"
+    },
+    {
+      "file": "captures/fr-liste-3.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6861c06ad7cd88f607c57eff9254770448243b83d812b674c592de2aba6c4caa"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.checklist_bench",
+    "D:\\SW233-work\\vis120\\attempt3\\checklist_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 34.66
+}

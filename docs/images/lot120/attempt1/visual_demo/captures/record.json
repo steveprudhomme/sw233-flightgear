@@ -1,0 +1,22 @@
+{
+  "scope": "Native static presentation, not a flight or slip validation",
+  "encoding_fps": 8,
+  "frames": [],
+  "restored": true,
+  "error": "Capture trop petite / Capture too small: 1 x 1; minimum 320 x 180",
+  "saved_cameras": {
+    "0": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": -18,
+      "/sim/current-view/field-of-view": 80,
+      "/sim/current-view/z-offset-m": 1.65
+    },
+    "1": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": 0,
+      "/sim/current-view/field-of-view": 55,
+      "/sim/current-view/z-offset-m": -25
+    }
+  },
+  "restoration_errors": []
+}

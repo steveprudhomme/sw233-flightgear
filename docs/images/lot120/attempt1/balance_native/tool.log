@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\SW233-work\vis107\repo\tools\balance_native.py", line 68, in <module>
+    capture(args.folder, args.port)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\balance_native.py", line 51, in capture
+    validate_capture(data)
+    ~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\capture_validation.py", line 30, in validate_capture
+    raise CaptureError(
+        f'Capture trop petite / Capture too small: {width} x {height}; '
+        'minimum 320 x 180')
+tools.capture_validation.CaptureError: Capture trop petite / Capture too small: 1 x 1; minimum 320 x 180

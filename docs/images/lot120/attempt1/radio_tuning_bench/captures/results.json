@@ -1,0 +1,137 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis116/package/Aircraft/SW233",
+  "scope": "Tuning/display only; no audio or network validation",
+  "cases": [
+    {
+      "case": "fine-plus",
+      "initial": 118.3,
+      "channels": 1,
+      "expected": 118.325,
+      "actual": 118.325,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "fine-minus",
+      "initial": 118.325,
+      "channels": -1,
+      "expected": 118.3,
+      "actual": 118.3,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "carry",
+      "initial": 118.975,
+      "channels": 1,
+      "expected": 119.0,
+      "actual": 119,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "borrow",
+      "initial": 119.0,
+      "channels": -1,
+      "expected": 118.975,
+      "actual": 118.975,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "coarse-plus",
+      "initial": 123.45,
+      "channels": 40,
+      "expected": 124.45,
+      "actual": 124.45,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "coarse-minus",
+      "initial": 124.45,
+      "channels": -40,
+      "expected": 123.45,
+      "actual": 123.45,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "lower-stop",
+      "initial": 118.0,
+      "channels": -1,
+      "expected": 118.0,
+      "actual": 118,
+      "message": "Butee COM1"
+    },
+    {
+      "case": "upper-stop",
+      "initial": 136.975,
+      "channels": 1,
+      "expected": 136.975,
+      "actual": 136.975,
+      "message": "Butee COM1"
+    },
+    {
+      "case": "lower-coarse",
+      "initial": 118.025,
+      "channels": -40,
+      "expected": 118.0,
+      "actual": 118,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "upper-coarse",
+      "initial": 136.95,
+      "channels": 40,
+      "expected": 136.975,
+      "actual": 136.975,
+      "message": "COM1 active reglee"
+    },
+    {
+      "case": "external-25",
+      "initial": 125.125,
+      "channels": 0,
+      "expected": 125.125,
+      "actual": 125.125,
+      "message": "Butee COM1"
+    },
+    {
+      "case": "external-833",
+      "initial": 118.005,
+      "channels": 1,
+      "expected": 118.005,
+      "actual": 118.005,
+      "message": "Refus : canal hors grille 25 kHz ; utiliser le dialogue radio FlightGear"
+    },
+    {
+      "case": "invalid",
+      "initial": 117.0,
+      "channels": 1,
+      "expected": 117.0,
+      "actual": 117,
+      "message": "Refus : frequence hors plage 118.000-136.975 MHz"
+    }
+  ],
+  "saved": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.65,
+    "/sim/menubar/visibility": true,
+    "/instrumentation/comm/frequencies/selected-mhz": 118.3,
+    "/instrumentation/comm/frequencies/standby-mhz": 119.3,
+    "/instrumentation/comm[1]/frequencies/selected-mhz": 121.9
+  },
+  "restored": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.65,
+    "/sim/menubar/visibility": true,
+    "/instrumentation/comm/frequencies/selected-mhz": 118.3,
+    "/instrumentation/comm/frequencies/standby-mhz": 119.3,
+    "/instrumentation/comm[1]/frequencies/selected-mhz": 121.9
+  }
+}

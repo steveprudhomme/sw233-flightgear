@@ -1,0 +1,58 @@
+{
+  "tool": "visuals_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/both.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6b3135fcf2c8446a1d04196d472e210c411d3af27a00905f4f753945cef91179"
+    },
+    {
+      "file": "captures/front-only.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d21228c3038dd4b54ab9efaf8934bf845cd65716dfd59447c4242648e8938bc3"
+    },
+    {
+      "file": "captures/livery-off.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0c178766f85820f225cfd3fdac577696bf546cbdc4c312e07a69019dcf8135a5"
+    },
+    {
+      "file": "captures/no-crew.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "290c3eb322f02949e58035a751012d7308efc513332e3656470d765fe7c974eb"
+    },
+    {
+      "file": "captures/rear-only.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b724c07004fb526c3fa373ea18d80e9e64a2b89d3d98fa6c844911f3cdf3d5dc"
+    },
+    {
+      "file": "captures/wings.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5082f7aeebee724a89fb915bb84b107e15eb7446206c3281730d3cf3fb7b33d1"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.visuals_bench",
+    "D:\\SW233-work\\vis120\\attempt1\\visuals_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 74.61
+}

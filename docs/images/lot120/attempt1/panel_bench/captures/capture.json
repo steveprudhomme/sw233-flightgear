@@ -1,0 +1,25 @@
+{
+  "aircraft_dir": "D:/SW233-work/vis116/package/Aircraft/SW233",
+  "version": "2024.1.7",
+  "camera": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 65,
+    "/sim/menubar/visibility": 0,
+    "/orientation/heading-deg": 10
+  },
+  "scope": "Paused visual comparison, not flight validation",
+  "frames": [
+    {
+      "file": "heading-010.jpg",
+      "heading": 10,
+      "local_time": "12:45:13"
+    },
+    {
+      "file": "heading-100.jpg",
+      "heading": 100,
+      "local_time": "12:45:15"
+    }
+  ]
+}

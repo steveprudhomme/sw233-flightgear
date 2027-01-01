@@ -21,8 +21,8 @@ PR #40 fusionnée après quatre contrôles réussis. / PR #40 merged after four 
 | Formes / Shapes | Reprises nez, coque, ailes et empennages avec superpositions / Nose, shell, wing and tail revisions with overlays | Fidélité globale, dessous constructeur, cotes inconnues / Overall fidelity, manufacturer underside view, unknown dimensions |
 | Cockpit | Moulage accepté ; coussins, harnais portés, verrière et porte mobiles / Accepted moulding; cushions, worn harnesses, moving canopy and door | Dimensions du moulage, harnais au repos, mécanismes réels / Moulding dimensions, resting harnesses, real mechanisms |
 | Largage / Release | Deux commandes fonctionnelles, crochet simplifié et câble aligné / Two working controls, simplified hook and aligned cable | Touche physique o, mécanisme détaillé, lancement en vol / Physical o key, detailed mechanism, airborne launch |
-| Validation | 178 tests au lot VIS-81.5 ; essais natifs au sol / 178 tests at VIS-81.5; native ground checks | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
-| Documentation | 60 paires FR/EN avant cette revue ; chaîne DITA quatre formats / 60 FR/EN pairs before this review; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
+| Validation | 196 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 196 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
+| Documentation | 65 paires FR/EN ; chaîne DITA quatre formats / 65 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
 | Livrée / Livery | Jaune/bleu C-FYLP provisoire / Provisional yellow/blue C-FYLP | Références propres à chaque appareil / Aircraft-specific references |
 
 Une case cochée confirme son travail précis, pas toutes les dimensions ni la fidélité globale.
@@ -1913,7 +1913,7 @@ Bilan : [atelier 80 FR](docs/construction/80-captures-anciennes.md) / [EN](docs/
 193 tests réussis ; 24 commandes d’aide vérifiées. Essais réels JPEG et PNG : 11 images examinées, réglages restaurés et séances fermées.
 Results: 193 tests passed; 24 help commands checked. Live JPEG and PNG tests: 11 reviewed images, restored settings and closed sessions.
 
-- [ ] Rejouer les scénarios complets des 22 autres outils dans FlightGear avant de valider leur comportement natif. / Replay full scenarios for the other 22 tools in FlightGear before validating native behaviour.
+- [x] Rejouer les scénarios complets des 22 autres outils dans FlightGear avant de valider leur comportement natif. / Replay full scenarios for the other 22 tools in FlightGear before validating native behaviour.
 - [ ] Diagnostiquer la cause intermittente des images 1 × 1 ; conserver la revue visuelle de toute nouvelle preuve. / Diagnose the intermittent cause of 1 × 1 images; retain visual review of all new evidence.
 
 #### VIS-81.8 — Fusion / Merge
@@ -1922,8 +1922,8 @@ Results: 193 tests passed; 24 help commands checked. Live JPEG and PNG tests: 11
 
 Fusion du 1 janvier 2027 : `c060c83`. Le contrôle des 24 anciens outils est intégré. Alpha.33 reste inchangée.
 Merged on 1 January 2027: `c060c83`. Validation for the 24 legacy tools is integrated. Alpha.33 remains unchanged.
-Les scénarios complets des 22 autres outils et le diagnostic des images 1 × 1 restent ouverts.
-Full scenarios for the other 22 tools and diagnosis of 1 × 1 images remain open.
+À la fusion, les 22 scénarios d’outils et le diagnostic des images 1 × 1 restaient ouverts. VIS-81.9 documente leur reprise.
+At merge time, the 22 tool scenarios and diagnosis of 1 × 1 images remained open. VIS-81.9 documents the replay.
 La revue visuelle reste nécessaire. Variante, cotes réelles, touche o physique, treuillage complet et vol remorqué restent à vérifier.
 Visual review remains necessary. Variant, actual dimensions, physical o key, full winch launch and tow flight still need verification.
 
@@ -1932,13 +1932,25 @@ Visual review remains necessary. Variant, actual dimensions, physical o key, ful
 Responsable : mainteneur. Livrable : matrice des essais, rapports natifs, images et atelier FR/EN.
 Owner: maintainer. Deliverable: test matrix, native reports, images and FR/EN workshop.
 
-- [ ] A — Classer les 22 outils : instruments statiques, géométrie et interface, masse et commandes, séquences en vol. / Classify the 22 tools: static instruments, geometry and interface, mass and controls, flight sequences.
-- [ ] B — Préparer un lanceur séquentiel avec dossiers distincts, délais bornés et fermeture du seul processus créé. / Prepare a sequential runner with separate folders, bounded timeouts and closure of only the owned process.
-- [ ] C — Exécuter les scénarios complets et options pertinentes ; conserver les échecs sans remplacer leurs preuves. / Run full scenarios and relevant options; preserve failures without replacing their evidence.
-- [ ] D — Examiner images, mesures et restaurations ; distinguer succès technique et validation visuelle. / Inspect images, measurements and restoration; distinguish technical success from visual validation.
-- [ ] E — Documenter FR/EN avec images ; vérifier, commiter et publier sur GitHub. / Document in FR/EN with images; check, commit and publish on GitHub.
+- [x] A — Classer les 22 outils : instruments statiques, géométrie et interface, masse et commandes, séquences en vol. / Classify the 22 tools: static instruments, geometry and interface, mass and controls, flight sequences.
+- [x] B — Préparer un lanceur séquentiel avec dossiers distincts, délais bornés et fermeture du seul processus créé. / Prepare a sequential runner with separate folders, bounded timeouts and closure of only the owned process.
+- [x] C — Exécuter les scénarios complets et options pertinentes ; conserver les échecs sans remplacer leurs preuves. / Run full scenarios and relevant options; preserve failures without replacing their evidence.
+- [x] D — Examiner images, mesures et restaurations ; distinguer succès technique et validation visuelle. / Inspect images, measurements and restoration; distinguish technical success from visual validation.
+- [x] E — Documenter FR/EN avec images ; vérifier, commiter et publier sur GitHub. / Document in FR/EN with images; check, commit and publish on GitHub.
 
 Un outil n’est validé que si son scénario se termine et si ses preuves sont lisibles. Un blocage reste explicitement ouvert.
 A tool is validated only if its scenario completes and its evidence is readable. A blocker remains explicitly open.
 Les mesures d’essai ne certifient pas la fidélité physique du modèle ; la comparaison au manuel reste un travail distinct.
 Test measurements do not certify model fidelity; comparison with the manual remains separate work.
+
+Bilan : [atelier 81 FR](docs/construction/81-outils-natifs.md) / [EN](docs/en/construction/81-outils-natifs.md).
+22 outils, 24 scénarios techniquement réussis après reprises ; 32 séances fermées, 7 refus réels de captures 1 × 1 conservés.
+22 tools, 24 technically successful scenarios after repeated attempts; 32 closed sessions, 7 retained real 1 × 1 capture rejections.
+1793 images dans les essais réussis retenus ; 83 images examinées et publiées. Les séquences complètes ne sont pas toutes examinées visuellement.
+1793 images in retained successful runs; 83 reviewed and published images. Full sequences have not all been visually examined.
+196 tests réussis. La réussite technique ne clôt pas les défauts visuels ni la fidélité physique. Alpha.33 reste inchangée.
+196 tests passed. Technical success does not close visual defects or physical fidelity checks. Alpha.33 remains unchanged.
+
+- [ ] VIS-81.10 — Corriger les cadrages « Poste arrière » et « Vue latérale — spoilers » de `visual_demo`, puis rejouer les sept scènes. / Correct the rear-seat and lateral spoiler views in `visual_demo`, then replay all seven scenes.
+- [ ] Établir la cause des captures 1 × 1 intermittentes ; ne pas masquer les refus par une reprise automatique. / Establish the cause of intermittent 1 × 1 captures; do not hide rejections through automatic retries.
+- [ ] Compléter la revue visuelle des séquences si elles doivent servir de preuve détaillée ou de vidéo publiée. / Complete visual sequence review before using them as detailed evidence or published video.

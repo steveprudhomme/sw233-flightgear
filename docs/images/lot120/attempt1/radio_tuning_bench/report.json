@@ -1,0 +1,99 @@
+{
+  "tool": "radio_tuning_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/borrow.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2f9af3cb3217d40e5a3340cdbb81c06408741e07b2964306a990dcb6af0e06f9"
+    },
+    {
+      "file": "captures/carry.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "de9170237ec28338344be0548d2cf125ccd3a9236441063eaab959a588acbb4f"
+    },
+    {
+      "file": "captures/coarse-minus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "22d4b54508f71199cce751adab3f8eba9dcffe89fdf041611f96b95817c21de3"
+    },
+    {
+      "file": "captures/coarse-plus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ecc541f125c1aab4e2495a66401624d075af1cbd6ee1eb6e6f74566908090d03"
+    },
+    {
+      "file": "captures/external-25.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1c1d38d5bc49d93f70b71fb1bde74e8c75ecba58c48e411efe6b2b8ede0a119c"
+    },
+    {
+      "file": "captures/external-833.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2205ebd4408be2dbd01128d43e8e0e391006b144837c4b3990034e5b668a61ad"
+    },
+    {
+      "file": "captures/fine-minus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b67c8dc8e632cb7d9614ff3a64b3a461868db15045bc785e62a5359aa58f7622"
+    },
+    {
+      "file": "captures/fine-plus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8298a6329098276d27bc8a8b9e869052a3ab6a89e27f894018659c9b11598012"
+    },
+    {
+      "file": "captures/invalid.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ee583597e2c32d5b6147139044060e07903b5a917a44a4ff72a1300bb2baf422"
+    },
+    {
+      "file": "captures/lower-coarse.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c08f4116c2cdcef83789021a3f34e4034b58d6af3e38e69c4cde6da1d33552f4"
+    },
+    {
+      "file": "captures/lower-stop.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e7e4099dafaeb2e1619280f4c6fe9d12f76f6702df5cb5999ab0b30d1017de7a"
+    },
+    {
+      "file": "captures/upper-coarse.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "912d60c41db49cf795eb4954b524ba65084cff6e5cfa08a6c49370696b721f86"
+    },
+    {
+      "file": "captures/upper-stop.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c7e4090a75b40527e783799f4e5fe940c4ff68aac9605636139a3547e0db10ed"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\radio_tuning_bench.py",
+    "D:\\SW233-work\\vis120\\attempt1\\radio_tuning_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 23.13
+}

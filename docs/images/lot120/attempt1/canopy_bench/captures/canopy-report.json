@@ -1,0 +1,188 @@
+{
+  "version": "2024.1.7",
+  "aircraft": "D:/SW233-work/vis116/package/Aircraft/SW233",
+  "method": "Static position fixtures, not timed animation measurements",
+  "frames": [
+    {
+      "image": "exterieur-equipage-0-000.jpg",
+      "position": 0,
+      "crew": 0,
+      "sha256": "8cf381e0cc099b4b065200df0379cf672f1739219ca9f3537208b24bbc64fc40"
+    },
+    {
+      "image": "exterieur-equipage-0-025.jpg",
+      "position": 0.25,
+      "crew": 0,
+      "sha256": "a1f5d8f98402e64e17faef92427a968ed1d1e87fc7d52407f741e564893a1357"
+    },
+    {
+      "image": "exterieur-equipage-0-050.jpg",
+      "position": 0.5,
+      "crew": 0,
+      "sha256": "cce681d5eb57ee74d89ee2ebe690b0b15ea7cb2a81152464450507689f092784"
+    },
+    {
+      "image": "exterieur-equipage-0-075.jpg",
+      "position": 0.75,
+      "crew": 0,
+      "sha256": "0f6094afa93c27c77f2c7c4de6c7c056c84c0871f3ae446f5735fbdb8b00a9f0"
+    },
+    {
+      "image": "exterieur-equipage-0-100.jpg",
+      "position": 1,
+      "crew": 0,
+      "sha256": "7dd380be44e38083b6d6eb1064d3b3bb9ea92e7722c3500a7fa5564058bbd9bb"
+    },
+    {
+      "image": "exterieur-equipage-1-000.jpg",
+      "position": 0,
+      "crew": 1,
+      "sha256": "77335edc7858a077e713e4d4772d03b18e1e04b5cd997d4e3777ba301e977ee7"
+    },
+    {
+      "image": "exterieur-equipage-1-025.jpg",
+      "position": 0.25,
+      "crew": 1,
+      "sha256": "9755d0beca4dbdf5f7947db68a2c8f3ddfc12a29bad467e16adca8e9b02afce5"
+    },
+    {
+      "image": "exterieur-equipage-1-050.jpg",
+      "position": 0.5,
+      "crew": 1,
+      "sha256": "277fb3ce3dfc32a612a2b58ff6c975d98f91622b337c77ebb5089cef5a3d332b"
+    },
+    {
+      "image": "exterieur-equipage-1-075.jpg",
+      "position": 0.75,
+      "crew": 1,
+      "sha256": "73aa926cb1739e4233894bd276abefbdfd04d2417cd2c227f4e4f0e907e7a1c6"
+    },
+    {
+      "image": "exterieur-equipage-1-100.jpg",
+      "position": 1,
+      "crew": 1,
+      "sha256": "d4c25dde03629e647a57f97d65b8635b6854b2d5fb8f0d281e3d1316af0778da"
+    },
+    {
+      "image": "cockpit-equipage-0-000.jpg",
+      "position": 0,
+      "crew": 0,
+      "sha256": "930b1b333b4227d448a12cb7f8b65461fdb694bdcaf83bf00bc83c94593c1f84"
+    },
+    {
+      "image": "cockpit-equipage-0-025.jpg",
+      "position": 0.25,
+      "crew": 0,
+      "sha256": "e842dff629e89d36cf68bb0db0add473733bf1a33c230e078ef0e5b6d0857994"
+    },
+    {
+      "image": "cockpit-equipage-0-050.jpg",
+      "position": 0.5,
+      "crew": 0,
+      "sha256": "ee697b2fda4b07414c5fe630f0f72e06bb5cb33161d02a622b8c7923cda503bc"
+    },
+    {
+      "image": "cockpit-equipage-0-075.jpg",
+      "position": 0.75,
+      "crew": 0,
+      "sha256": "ef40cb021d25f0904e5483ff2aef969799b1541dde51e7a3b87278a250781393"
+    },
+    {
+      "image": "cockpit-equipage-0-100.jpg",
+      "position": 1,
+      "crew": 0,
+      "sha256": "87745cc4b3ed0cf5c272044c25da55e8e21f04adbc1c0dfeecdbde8261333670"
+    },
+    {
+      "image": "cockpit-equipage-1-000.jpg",
+      "position": 0,
+      "crew": 1,
+      "sha256": "eaf97fcf36cf85ac6bd2d561452e5c6cd6786ce079d0351cefba8bc67e827ac7"
+    },
+    {
+      "image": "cockpit-equipage-1-025.jpg",
+      "position": 0.25,
+      "crew": 1,
+      "sha256": "f08e1835f17655c5deda11e7a836a04508494e93ba94b73f85fb5bd91904ea79"
+    },
+    {
+      "image": "cockpit-equipage-1-050.jpg",
+      "position": 0.5,
+      "crew": 1,
+      "sha256": "76c805463f589e850d907b764a83b5d2d257b8472ae636d1bebb83c46db7e7ed"
+    },
+    {
+      "image": "cockpit-equipage-1-075.jpg",
+      "position": 0.75,
+      "crew": 1,
+      "sha256": "78d405cbd842c8a703bd9428d16995393aac3286382f9e5e00b98ddfa356b18f"
+    },
+    {
+      "image": "cockpit-equipage-1-100.jpg",
+      "position": 1,
+      "crew": 1,
+      "sha256": "e0ad6c3993d2e2f5bff09f2e630419bafc24e6e0cd7f40939efc4dd8f6a1a71b"
+    },
+    {
+      "image": "dessus-equipage-0-000.jpg",
+      "position": 0,
+      "crew": 0,
+      "sha256": "a759ba59098a2166d8efac3dab20bce5e9399ed26fcda68ec384cfb1f037f44c"
+    },
+    {
+      "image": "dessus-equipage-0-025.jpg",
+      "position": 0.25,
+      "crew": 0,
+      "sha256": "9013b3a9170f1f308dd9c3abea72533870802d69384f2f730dae479c5b0896d2"
+    },
+    {
+      "image": "dessus-equipage-0-050.jpg",
+      "position": 0.5,
+      "crew": 0,
+      "sha256": "71a3f06c188a87052b7924b05c1bdb81bc86b5771a425b0bbece1de779c70b24"
+    },
+    {
+      "image": "dessus-equipage-0-075.jpg",
+      "position": 0.75,
+      "crew": 0,
+      "sha256": "3ac53aa83476b92a47638643f4da6bfb9c4dcbd0a81c0e041051a3c1a68586ef"
+    },
+    {
+      "image": "dessus-equipage-0-100.jpg",
+      "position": 1,
+      "crew": 0,
+      "sha256": "3b4b3e4ab48141448e27ee5bfe4bfe83d3058fd93a2057efe1c790be9b2cb911"
+    },
+    {
+      "image": "dessus-equipage-1-000.jpg",
+      "position": 0,
+      "crew": 1,
+      "sha256": "b741729f35f5b3f7b884c7b9c794c480bf87b9f8acacce4d125a5b4b0bbc908a"
+    },
+    {
+      "image": "dessus-equipage-1-025.jpg",
+      "position": 0.25,
+      "crew": 1,
+      "sha256": "9a5952dd79949a32a7f39fe46ee523c08cc5f7754bd4255994e2f6be29dd40ac"
+    },
+    {
+      "image": "dessus-equipage-1-050.jpg",
+      "position": 0.5,
+      "crew": 1,
+      "sha256": "4b9a5c69605d0a1ac3551d657fb01ee05ef7aa419abbe7cb26fac8914d0e2a16"
+    },
+    {
+      "image": "dessus-equipage-1-075.jpg",
+      "position": 0.75,
+      "crew": 1,
+      "sha256": "f51d5ce3a79f1d5ed5a817f79ef7d24cd5867e68743d1f81fd8800680f522c75"
+    },
+    {
+      "image": "dessus-equipage-1-100.jpg",
+      "position": 1,
+      "crew": 1,
+      "sha256": "27f892c428977722379b65590c4ef76819336a8ef7147236316ac8704a893773"
+    }
+  ],
+  "native_assertions": 14
+}

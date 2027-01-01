@@ -181,3 +181,5 @@ Each task states its goal, actions, images and expected result.
 - [79 — Reject empty captures](79-captures-valides.md)
 
 - [80 — Protect legacy capture tools](80-captures-anciennes.md)
+
+- [81 — Check the other 22 tools in FlightGear](81-outils-natifs.md)

@@ -1,0 +1,58 @@
+{
+  "tool": "placard_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/en-biais.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "efc09a223b194dd9410fe9a696bde8b93420a0161d65569a7e3861dee0c306a4"
+    },
+    {
+      "file": "captures/en-compare.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "990bfc002edaaf1ce577a991f1de1f19c26c1eaf1482dd728ac4b62331c2c100"
+    },
+    {
+      "file": "captures/en-pilote.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5b1358b67674a774d629961f586301876ea58e081d9d927a1c453fed90159d5e"
+    },
+    {
+      "file": "captures/fr-biais.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "795eca3cfcf1f76ac14676ef4942fc15dca309e8456b1772d2f1fcc5ea982970"
+    },
+    {
+      "file": "captures/fr-compare.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d5d5b225964cbdb782dfd168b85dbfa9ff5edeae8e17d3a6bb87d179762793e5"
+    },
+    {
+      "file": "captures/fr-pilote.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6356eec6226b83ad5096fed213b61929ac98049e56fc3997e89679b2d439d58d"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.placard_bench",
+    "D:\\SW233-work\\vis120\\attempt1\\placard_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 19.76
+}

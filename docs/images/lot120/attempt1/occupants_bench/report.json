@@ -1,0 +1,70 @@
+{
+  "tool": "occupants_bench",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/arriere-moins.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2d22110eb6dc01d54bd6edd8953ca59ebd19166e14f4789d216c0b8c45caf02c"
+    },
+    {
+      "file": "captures/avant-plus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "da982a4aeae4e13cb1e80ce144a79a9b50d4609b3d2380ea6d84a1789ecab3f7"
+    },
+    {
+      "file": "captures/biplace.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "acc48abbd8ceab7a475e9c5351f4912d4f466be218c03ddb13a551b62a6e2cb4"
+    },
+    {
+      "file": "captures/personnalise.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f570a9c554650419ce2355908bb5e41231aa821be9c1d4dfbc58a4eb989d23fd"
+    },
+    {
+      "file": "captures/refus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4849c6ddce6559e11cd3921cb420bd2ddcec3f272488bb99f7c5f92e09af2735"
+    },
+    {
+      "file": "captures/restaure.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e541ee821ed1b068a11df01e05d26abfd4094a0ef887142d82d9a9dee1fbb850"
+    },
+    {
+      "file": "captures/solo.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "527c343f6727e108a3910ba51db4ae9546d256603d3e0a84e9e42086afa91948"
+    },
+    {
+      "file": "captures/texte.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a8b6b35935db52dcda1b77bfacdd7913a596bf6b3118f1880f7dca223e90d57a"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.occupants_bench",
+    "D:\\SW233-work\\vis120\\attempt1\\occupants_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 23.08
+}

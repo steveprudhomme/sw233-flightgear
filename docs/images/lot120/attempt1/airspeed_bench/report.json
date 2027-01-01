@@ -1,0 +1,45 @@
+{
+  "tool": "airspeed_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/ias-120.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3258acd9d9baa68b23c75f451eeabd35b547090891258a8f9fe3569caf60f81f"
+    },
+    {
+      "file": "captures/ias-40.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ee4e197b2449752bea284294b549597948489b502d5b1aff58a07e8db57b8566"
+    },
+    {
+      "file": "captures/ias-60.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c3b11efd6aefd6c43636cf5dae403c5dd8c8ba864704ed5606ab925d9bed40bc"
+    },
+    {
+      "file": "captures/ias-85.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "da681a8fd011a5acee996a38c59cd9a64b00594e2d90eb49d597f0cf251f418a"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\airspeed_bench.py",
+    "D:\\SW233-work\\vis120\\attempt1\\airspeed_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 16.55
+}

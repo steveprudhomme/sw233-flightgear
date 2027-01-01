@@ -1,0 +1,64 @@
+{
+  "tool": "variometer_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/vario--1000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "76bfc32ad222de70757fe8228edd4f9764a8a0bc97034468cb956754e1b9bc5f"
+    },
+    {
+      "file": "captures/vario--2000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3b775a9ea2f0fccd2306f296fb09fb6172cf3de4a45f467babf522c3f41b4d5a"
+    },
+    {
+      "file": "captures/vario--500.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "da9ca106a29e46adcc92b20837cdd27f0b4bb5752399df91149a7b98f8b778bb"
+    },
+    {
+      "file": "captures/vario-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f0df1d4ece1e76d3e2a9cbcd0b8086e5280b1c3058fc9aae6e8e96b7305f7b0a"
+    },
+    {
+      "file": "captures/vario-1000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9328affb347270e14749d835300edf7d6e68a785e6e3d80e52d05461bcf3357a"
+    },
+    {
+      "file": "captures/vario-2000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "57bcdc39fb42b530876d229cdf237665d8b929b87b44e9bc84064c6f0949a2a2"
+    },
+    {
+      "file": "captures/vario-500.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8e1b8c1e0319a0e8db4ca54d0f2e12bba0bd81d1d27cd7c46f5c867f6556f457"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\variometer_bench.py",
+    "D:\\SW233-work\\vis120\\attempt2\\variometer_bench-oblique\\captures",
+    "--port",
+    "18337",
+    "--oblique"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 20.13
+}

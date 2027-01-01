@@ -1,0 +1,35 @@
+{
+  "tool": "installation_bench",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/cockpit.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "07db19253502ecbbf930a5ef138d901d9a55eb745a53c631c01ba77c294826b6"
+    },
+    {
+      "file": "captures/occupants.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "52f38013005ac3f7c589cccd64f4416dff43141e9ff64c9a49b7aba327675504"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.installation_bench",
+    "D:\\SW233-work\\vis116\\package",
+    "D:\\SW233-work\\vis120\\attempt1\\installation_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 15.73
+}

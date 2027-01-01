@@ -1,0 +1,36 @@
+{
+  "camera": {
+    "/controls/flight/elevator-trim": 0,
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 1.4,
+    "/sim/current-view/z-offset-m": 10,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -25,
+    "/sim/current-view/field-of-view": 85,
+    "/sim/menubar/visibility": 0
+  },
+  "rows": [
+    {
+      "command": 0,
+      "before_rad": 0,
+      "after_rad": 0,
+      "degrees": 0.0,
+      "image": "neutre.jpg"
+    },
+    {
+      "command": -1,
+      "before_rad": -0.401426,
+      "after_rad": -0.401426,
+      "degrees": -23.000015586818584,
+      "image": "haut.jpg"
+    },
+    {
+      "command": 1,
+      "before_rad": 0.401426,
+      "after_rad": 0.401426,
+      "degrees": 23.000015586818584,
+      "image": "bas.jpg"
+    }
+  ]
+}

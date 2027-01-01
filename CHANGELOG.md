@@ -4,10 +4,17 @@
 
 ### Corrigé / Fixed
 
+- FR : Rejouer les 22 autres outils dans FlightGear (VIS-81.9) : 24 scénarios réussis techniquement après reprises, 32 séances fermées et 7 refus 1 × 1 conservés.
+- EN: Replay the other 22 tools in FlightGear (VIS-81.9): 24 technically successful scenarios after repeated attempts, 32 closed sessions and 7 retained 1 × 1 rejections.
+- FR : Ajouter un lanceur isolé, trois tests et l’atelier 81 FR/EN illustré. Vérifier 196 tests, 1793 images automatiquement et un échantillon visuel de 83 images.
+- EN: Add an isolated runner, three tests and illustrated FR/EN workshop 81. Verify 196 tests, 1793 images automatically and a visual sample of 83 images.
+- FR : Garder ouverts les cadrages arrière et latéral de `visual_demo`, la cause des images 1 × 1 et les vérifications physiques. Alpha.33 inchangée.
+- EN: Keep rear and lateral `visual_demo` framing, the cause of 1 × 1 images and physical checks open. Alpha.33 unchanged.
+
 - FR : Fusionner la [PR #43](https://github.com/steveprudhomme/sw233-flightgear/pull/43) le 1 janvier 2027 (`c060c83`), après quatre contrôles GitHub réussis. Le contrôle des 24 anciens outils est intégré.
 - EN: Merge [PR #43](https://github.com/steveprudhomme/sw233-flightgear/pull/43) on 1 January 2027 (`c060c83`), after four successful GitHub checks. Validation for the 24 legacy tools is integrated.
-- FR : Garder ouverts les scénarios complets des 22 autres outils, le diagnostic des images 1 × 1 et les vérifications restantes du modèle. Maintenir la revue visuelle des preuves.
-- EN: Keep full scenarios for the other 22 tools, diagnosis of 1 × 1 images and remaining model checks open. Retain visual review of evidence.
+- FR : À la fusion de la PR #43, les scénarios complets des 22 autres outils restaient ouverts. VIS-81.9 les rejoue ; le diagnostic 1 × 1 et les vérifications restantes du modèle demeurent ouverts.
+- EN: At PR #43 merge time, full scenarios for the other 22 tools remained open. VIS-81.9 replays them; the 1 × 1 diagnosis and remaining model checks stay open.
 
 - FR : Étendre le rejet partagé aux 24 anciens outils JPEG et PNG (VIS-81.8), avant écriture et sans reprise automatique. Conserver leurs critères plus stricts.
 - EN: Extend shared rejection to 24 legacy JPEG and PNG tools (VIS-81.8), before writing and without automatic retries. Retain their stricter criteria.

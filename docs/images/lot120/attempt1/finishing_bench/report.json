@@ -1,0 +1,58 @@
+{
+  "tool": "finishing_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/cockpit.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0fda57f32774606b4dd0b24f9d5c72dc2f67541f3db9351e84c3638b2a6809f6"
+    },
+    {
+      "file": "captures/exterieur/cadres.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4c1ea3e99665041abc5d43a1805c525d409afcb75cb62fd2ed5a3f9c72f0f654"
+    },
+    {
+      "file": "captures/exterieur/coque-sans-livree.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0d687944289f4d92c861e32ba85aac258d9de603b84574d5d0da20ebda467998"
+    },
+    {
+      "file": "captures/exterieur/grille.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6b36cc110b3013e843c949b7de92d552e4d68beaf5c36eaf8e165aa3f46fcc7f"
+    },
+    {
+      "file": "captures/exterieur/lumiere-a.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d2ac20cc305d829a7c3755bab23848fbce63d0ec42a69878e7b297dcc88acb57"
+    },
+    {
+      "file": "captures/exterieur/lumiere-b.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8358f021ba1bf70f99ff808c94061b140f4d44919cc0a52600af010d11fdf917"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.finishing_bench",
+    "D:\\SW233-work\\vis120\\attempt1\\finishing_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 46.96
+}

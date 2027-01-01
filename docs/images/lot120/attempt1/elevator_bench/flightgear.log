@@ -1,0 +1,17 @@
+    0.00 [INFO]:general    Running with FG_HOME readonly
+    0.05 [ALRT]:general    Ignoring user settings. Restoring defaults.
+    0.10 [ALRT]:view       Creating osgViewer::CompositeViewer
+    0.10 [ALRT]:general    affinity=none
+    0.10 [ALRT]:view       Calling composite_viewer->setUseConfigureAffinity() with flag=0
+    0.37 [WARN]:general    Enabling ATI/AMD viewport hack
+    0.40 [ALRT]:view       affinity=none
+    0.76 [ALRT]:general    initTerrasync() failing because /sim/fghome-readonly is true
+Now checking for plug-in osgPlugins-3.6.5/osgdb_nvtt.dll
+Throttle 0 does not exist! 0 engines exist, but throttle setting for engine 0 is selected
+    2.83 [ALRT]:sound      No path in sim/sound/path
+    3.85 [INFO]:nasal      towing is active!
+Throttle 0 does not exist! 0 engines exist, but throttle setting for engine 0 is selected
+    5.29 [ALRT]:flight     Failed to save initial FDM property state
+    6.19 [INFO]:nasal      setWeight() - not supported for jsb
+    7.37 [INFO]:nasal      Model load Eisenhower /ai/models/carrier[1]
+    7.38 [INFO]:nasal      Model load Nimitz /ai/models/carrier
