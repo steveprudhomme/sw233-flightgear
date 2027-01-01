@@ -1,6 +1,6 @@
 # Feuille de route — Schweizer SGS 2-33
 
-Mise à jour : **17 novembre 2026**. Les lots définissent du contenu, pas des dates promises.
+Revue : **1 janvier 2027**. Les lots définissent du contenu, pas des dates promises. / Reviewed: **1 January 2027**. Stages define scope, not promised dates.
 
 ## Vision et périmètre
 
@@ -8,21 +8,63 @@ Reproduire dans FlightGear un Schweizer SGS 2-33 crédible aux couleurs des Cade
 
 Prototype de simulation sous GPL-3.0-only, non certifié pour l’instruction réelle. Les ressources tierces gardent leurs droits ; aucune fidélité exacte de géométrie, d’uniforme ou de performances n’est annoncée sans référence.
 
-## État actuel
+## État actuel / Current status
 
-| Domaine | Réalisé | Limite restante |
+**Public :** mainteneur et personnes qui suivent le projet. **But :** trouver le prochain travail et sa preuve de fin.
+**Audience:** maintainer and project followers. **Goal:** find the next task and its completion evidence.
+
+**Version publiée / Published version:** [0.1.0-alpha.33](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.33).
+PR #40 fusionnée après quatre contrôles réussis. / PR #40 merged after four successful checks.
+
+| Domaine / Area | Réalisé / Completed | Reste à vérifier / Still to verify |
 |---|---|---|
-| Cockpit | Enveloppe, cadres, relief des instruments, calage, COM1 et compas | Reflets de ciel statique sous ALS ; profondeurs estimées ; audio radio non validé |
-| Checklists | FR/EN, accents, initiales rouges, souris et format 1024 × 600 | Ctrl+L physiquement confirmé ouvert ; essai fermé encore à préciser |
-| Extérieur | Livrée jaune/bleu C-FYLP provisoire, spoilers et ficelle animés | Formes et peinture à reprendre (VIS-05) ; identité/date des nouvelles photos à compléter |
-| Occupants | Deux personnages détaillés bleu/vert, noms, harnais et visibilité liée aux masses | Proportions artistiques ; insignes officiels et animations non validés |
-| Validation | Essais natifs Windows à CYJN, 66 tests pour la préversion 0.1.0-alpha.2, reconstruction du tutoriel | Polaire réelle, Linux et relecture autonome du tutoriel non validés |
+| Formes / Shapes | Reprises nez, coque, ailes et empennages avec superpositions / Nose, shell, wing and tail revisions with overlays | Fidélité globale, dessous constructeur, cotes inconnues / Overall fidelity, manufacturer underside view, unknown dimensions |
+| Cockpit | Moulage accepté ; coussins, harnais portés, verrière et porte mobiles / Accepted moulding; cushions, worn harnesses, moving canopy and door | Dimensions du moulage, harnais au repos, mécanismes réels / Moulding dimensions, resting harnesses, real mechanisms |
+| Largage / Release | Deux commandes fonctionnelles, crochet simplifié et câble aligné / Two working controls, simplified hook and aligned cable | Touche physique o, mécanisme détaillé, lancement en vol / Physical o key, detailed mechanism, airborne launch |
+| Validation | 178 tests au lot VIS-81.5 ; essais natifs au sol / 178 tests at VIS-81.5; native ground checks | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
+| Documentation | 60 paires FR/EN avant cette revue ; chaîne DITA quatre formats / 60 FR/EN pairs before this review; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
+| Livrée / Livery | Jaune/bleu C-FYLP provisoire / Provisional yellow/blue C-FYLP | Références propres à chaque appareil / Aircraft-specific references |
 
-Statuts : **en cours** = lot commencé ; **prévu** = travail accepté à réaliser ; **attend une référence** = détail non confirmé ; **terminé** = preuve publiée. Les anciens protocoles sont dans l’[archive du 17 novembre](docs/planification/archive-roadmap-2026-11-17.md), et ne constituent plus une deuxième liste active.
+Une case cochée confirme son travail précis, pas toutes les dimensions ni la fidélité globale.
+A checked box confirms its specific task, not every dimension or overall fidelity.
+Les objectifs parents restent ouverts si une partie du critère manque. Les résultats datés plus bas décrivent leur version historique.
+Parent goals stay open when part of their criterion is missing. Dated results below describe their historical version.
 
-## Priorité actuelle — VIS-05 : reprise de la fidélité visuelle
+## Prochaines étapes, dans l’ordre / Next steps, in order
 
-**Statut : en cours, rendu du lot40 non accepté visuellement par l’utilisateur.** Le lot40 reste une livraison technique ; il ne clôt pas l’objectif de ressemblance. Les dix nouvelles références sont conservées localement et analysées dans le [dossier extérieur lot01](docs/references/analyse-exterieur-lot-01.md), avec [manifeste des originaux](docs/references/exterieur-lot-01.json).
+Responsable de chaque lot : mainteneur ; validation visuelle avec l’utilisateur. Les intervenants externes restent à confirmer.
+Owner of each stage: maintainer; visual review with the user. External reviewers remain to be confirmed.
+
+| Ordre / Order | Objectif et étapes / Goal and steps | Livrable et critère de fin / Deliverable and completion criterion |
+|---|---|---|
+| 1 — VIS-81.6, EXT-47e | Identifier variante et cotes du crochet ; vérifier la touche o ; préparer les scénarios de traction / Identify hook variant and dimensions; check the o key; prepare towing scenarios | Fiche de référence et rapport natif ; distinguer treuil au sol, remorquage en vol et estimations / Reference sheet and native report; distinguish ground winch, airborne tow and estimates |
+| 2 — VIS-05, VIS-66 | Poursuivre les comparaisons image sur image ; cibler dessous, accessoires et détails encore non confirmés / Continue image overlays; target underside, accessories and unconfirmed details | Une fiche et des vues FlightGear par pièce ; validation visuelle explicite / One record and FlightGear views per part; explicit visual acceptance |
+| 3 — VIS-50, EXT-47, VIS-80.2 | Identifier tableau et ouvertures d’aile ; compléter accessoires et harnais selon les références / Identify placard and wing openings; complete accessories and harnesses from references | Pièces sourcées, dimensions ou estimations indiquées, images bilingues / Sourced parts, labelled dimensions or estimates, bilingual images |
+| 4 — DOC-60/61, I18N-01 | Étendre DITA et les traductions ; vérifier parcours et accessibilité / Expand DITA and translations; verify workflows and accessibility | Quatre formats FR/EN vérifiés ; essai débutant consigné / Four verified FR/EN formats; recorded beginner trial |
+| 5 — PED-01 | Retrouver le programme pratique des camps, puis préparer une leçon pilote / Locate the camp practical syllabus, then prepare a pilot lesson | Scénario bilingue sourcé, revue qualifiée, sous-titres et transcription / Sourced bilingual script, qualified review, captions and transcript |
+
+Le modèle reste prioritaire. La documentation bilingue accompagne chaque correction ; sa révision globale suit en deuxième priorité.
+The model remains the priority. Bilingual documentation accompanies each correction; its full review is the second priority.
+
+## Guide appliqué et preuves / Applied guide and evidence
+
+Le [bilan DOC-82](docs/planification/revue-roadmap-2027-01-01.md) explique les changements de cases et les réserves.
+The [DOC-82 review](docs/en/planification/revue-roadmap-2027-01-01.md) explains checkbox changes and remaining limits.
+Il applique le guide de projet consulté sur Google Drive : responsable, objectif, livrable, étapes et résultat vérifiable.
+It applies the project guide read on Google Drive: owner, goal, deliverable, steps and checkable result.
+Les essais de simulation, la revue visuelle et les mesures constructeur restent distincts.
+Simulation checks, visual review and manufacturer measurements remain separate.
+
+## Détail des objectifs et historique / Detailed goals and history
+
+Les identifiants et les liens existants sont conservés. Les anciennes mentions « en attente » décrivent leur lot, pas l’état actuel.
+Existing identifiers and links are retained. Old “pending” statements describe their stage, not the current state.
+L’[archive du 17 novembre](docs/planification/archive-roadmap-2026-11-17.md) conserve les protocoles antérieurs.
+The [17 November archive](docs/planification/archive-roadmap-2026-11-17.md) preserves earlier protocols.
+
+## VIS-05 — Objectifs de fidélité visuelle / Visual fidelity goals
+
+**Statut global : en cours.** Le rejet du lot40 appartient à l’historique. Les corrections ultérieures et leurs acceptations sont suivies par sous-lot. / **Overall status: in progress.** Stage40 rejection is historical. Later corrections and acceptance are tracked by substage. Les dix nouvelles références sont conservées localement et analysées dans le [dossier extérieur lot01](docs/references/analyse-exterieur-lot-01.md), avec [manifeste des originaux](docs/references/exterieur-lot-01.json).
 
 Responsable : mainteneur, avec revue visuelle utilisateur. Ordre : références et comparaison → nez/coque/verrière → ailes et queue → équipements → livrée/matériaux → intégration. Pas de date ferme. Chaque lot doit comporter un plan commité avant modification, un tutoriel illustré et des preuves FlightGear.
 
@@ -111,7 +153,7 @@ La reprise des ailes ne clôt pas ces réserves.
 - [x] **VIS-05c.2 — ouverture au sol :** commande de menu FR/EN et poignée cliquable reliées au même état ; animation progressive, fermeture/verrouillage, ouverture autorisée au sol immobilisé ; définir détection sol/vitesse, pause et réinitialisation. Menu et poignée livrés ; aucun nouveau raccourci. Réinitialisation complète limitée par FG-44-01.
 - [ ] **VIS-05c.3 — recette d'ouverture :** captures 0/25/50/75/100 %, intérieur/extérieur, occupants présents/absents ; absence de collision avec aile/nez/tableau ; refus en vol, commande répétée et cohérence de la checklist. Aucun largage de verrière ou effet aérodynamique inventé.
 - [ ] **VIS-05k.1 — panneau arrière gris :** panneau principal, relief supérieur, raccord sous aile, ouverture de sangle, vis, plaque et habillages latéraux ; comparer cockpit vide/occupé (DET-02/06).
-- [ ] **VIS-05k.2 — coussins bleus :** volumes séparés, épaisseur, coins adoucis et texture textile ; sièges toujours présents sans personnages ; mesures réelles ou estimations explicitement identifiées.
+- [x] **VIS-05k.2 — coussins bleus :** volumes séparés, épaisseur, coins adoucis et texture textile ; sièges toujours présents sans personnages ; mesures réelles ou estimations explicitement identifiées.
 - [ ] **VIS-05k.3 — harnais olive :** cheminement, largeur/épaisseur, boucles et retours, ancrages à confirmer ; états porté/reposant sur siège, pas de traversée du corps ; ne pas inventer de point d'ancrage caché (DET-01/02/05/06).
 - [ ] **VIS-05g.1 — mât/Pitot/ficelle :** embase, branches coudées, diamètre, espacement, extrémités et attaches ; confirmer fonctions par référence technique ; relevés en pixels puis échelle documentée, conserver animation et visibilité de ficelle.
 - [ ] **VIS-05g.2 — largage arrière :** identifier boule, support et course par schéma et gros plan concordants ; prévoir action commune avec largage avant ; ne pas attribuer cette fonction à l'objet rouge/blanc masqué de DET-06 sans confirmation.
@@ -1287,7 +1329,8 @@ Le sondage préliminaire des sommets exportés trouve des points du cadre, du jo
 A preliminary exported-vertex probe finds moving-frame, seal and fastener points inside the wing volume. Contact occurs near closure, between 0 and 10% in this probe. Confirm this finding with a reproducible check; it does not yet measure all aircraft collisions.
 
 - [x] Construire un contrôle indépendant sur les triangles exportés, avec points témoins, tolérance et cas de vérification connus. Identifier chaque pièce en contact. / Build an independent check on exported triangles, with witness points, tolerance and known verification cases. Identify each contacting part.
-- [ ] Examiner les contacts entre 0 et 100 %, avec pas plus fins près de la fermeture. Distinguer sommet intérieur, face croisée et simple tangence. / Examine contact from 0 to 100%, with finer steps near closure. Distinguish interior vertices, intersecting faces and simple tangency.
+- [x] Examiner sommets intérieurs et traversées de faces sur 137 poses, avec pas fins près de la fermeture (ateliers 57/58). / Examine interior vertices and face crossings at 137 poses, with finer steps near closure (workshops 57/58).
+- [ ] Certifier les tangences coplanaires et le mouvement entre les poses ; ces limites restent hors du contrôle actuel. / Certify coplanar tangencies and motion between poses; these limits remain outside the current check.
 - [x] Corriger le raccord du cadre, du joint et des fixations en gardant les ailes cotées. Faire suivre le vitrage si nécessaire, sans ouvrir une fente visible au neutre. Documenter tout jeu choisi comme estimation. / Correct the frame, seal and fastener junction while retaining dimensioned wings. Move glazing if needed without leaving a visible neutral gap. Document chosen clearances as estimates.
 - [x] Refaire superpositions E15/A12 et gros plans FlightGear au neutre, au début du mouvement et à pleine ouverture. Contrôler les occupants, puis fermer les séances. / Repeat E15/A12 overlays and FlightGear close-ups at neutral, early motion and full opening. Check occupants, then close sessions.
 - [x] Synchroniser recettes, tests et documentation FR/EN ; publier alpha.19 seulement après contrôles et vérification du paquet. / Synchronize recipes, tests and FR/EN documentation; publish alpha.19 only after checks and package verification.
@@ -1646,8 +1689,8 @@ Publication alpha.30 : PR #33 fusionnée après quatre contrôles GitHub réussi
 
 - [x] Retrouver le dessin et la nomenclature du largage dans le manuel ; distinguer commandes avant/arrière et crochets. / Locate the release drawing and parts list in the manual; distinguish front/rear controls and hooks.
 - [x] Relever les pièces et positions du modèle ; comparer aux photos sans attribuer de fonction à l’objet rouge/blanc masqué. / Survey model parts and positions; compare photographs without assigning a function to the obscured red/white object.
-- [ ] Documenter les cotes disponibles, les repères et les inconnues FR/EN avec images ; corriger seulement les écarts établis. / Document available dimensions, references and unknowns in FR/EN with images; correct only established differences.
-- [ ] Vérifier dans FlightGear les détails concernés et fermer la séance ; publier les preuves et toute correction validée sur GitHub. / Check relevant details in FlightGear and close the session; publish evidence and any validated correction on GitHub.
+- [x] Documenter les cotes disponibles, les repères et les inconnues FR/EN avec images ; corriger seulement les écarts établis. / Document available dimensions, references and unknowns in FR/EN with images; correct only established differences.
+- [x] Vérifier dans FlightGear les détails concernés et fermer la séance ; publier les preuves et toute correction validée sur GitHub. / Check relevant details in FlightGear and close the session; publish evidence and any validated correction on GitHub.
 
 ### VIS-79C.13 — Recontrôle du modèle courant / Recheck the current model
 
@@ -1656,7 +1699,7 @@ Publication alpha.30 : PR #33 fusionnée après quatre contrôles GitHub réussi
 - [x] Reprendre les vues natives vide et occupée ; examiner le moulage et fermer FlightGear. / Capture empty and occupied native views; inspect the moulding and close FlightGear.
 - [x] Ajouter les preuves FR/EN à l’atelier 71 et au CHANGELOG ; publier sur GitHub sans cocher les mesures inconnues. / Add FR/EN evidence to workshop 71 and CHANGELOG; publish on GitHub without marking unknown dimensions complete.
 
-VIS-81 : D44–D48 identifiés, deux boutons R-16 confirmés. Montage arrière absent du modèle ; emplacement exact et course restent ouverts. [Bilan FR](docs/construction/73-commandes-largage.md) / [EN](docs/en/construction/73-commandes-largage.md). Deux vues natives, séance fermée. / D44–D48 identified, two R-16 knobs confirmed. Rear installation absent from the model; exact location and travel remain open. Two native views, session closed.
+Diagnostic historique VIS-81 : D44–D48 identifiés, deux boutons R-16 confirmés. Le montage absent a depuis été ajouté dans VIS-81.1 ; station exacte et course restent estimées. [Bilan FR](docs/construction/73-commandes-largage.md) / [EN](docs/en/construction/73-commandes-largage.md). Deux vues natives, séance fermée. / D44–D48 identified, two R-16 knobs confirmed. The rear installation was later added in VIS-81.1; exact station and travel remain estimated. Two native views, session closed.
 
 
 ### VIS-81.1 — Construire la commande arrière identifiée / Build the identified rear control
@@ -1668,7 +1711,7 @@ VIS-81 : D44–D48 identifiés, deux boutons R-16 confirmés. Montage arrière a
 
 Le manuel de vol établit maintenant le côté gauche et le dossier avant. Les cotes exactes et la course restent inconnues. / The flight manual now establishes the left side and front backrest. Exact dimensions and travel remain unknown.
 
-Validation du mainteneur reçue : moulage VIS-79C accepté visuellement. Les cotes inconnues restent ouvertes. Exécuter maintenant VIS-81.1 selon le plan ci-dessus. / Maintainer validation received: VIS-79C moulding visually accepted. Unknown dimensions remain open. Execute VIS-81.1 using the plan above.
+Validation du mainteneur reçue : moulage VIS-79C accepté visuellement. Les cotes inconnues restent ouvertes. VIS-81.1 est maintenant terminé selon le bilan de publication ci-dessous. / Maintainer validation received: VIS-79C moulding visually accepted. Unknown dimensions remain open. VIS-81.1 is now complete, as recorded in the publication report below.
 
 Publication alpha.31 : PR #36 fusionnée, 174 tests et quatre contrôles GitHub réussis. Archive et quatre empreintes vérifiées. Vue finale prise depuis le paquet publié, séance fermée. Géométrie du candidat identique ; indices de matériaux du tableau finalisés dans le paquet. Interaction, mesures réelles et détails cachés restent ouverts. / Alpha.31 published: PR #36 merged, 174 tests and four GitHub checks passed. Archive and four asset digests verified. Final view captured from the published package, session closed. Candidate geometry matches; panel material indices finalized in the package. Interaction, actual measurements and hidden details remain open.
 
@@ -1706,26 +1749,30 @@ Publication : PR #38 fusionnée (`2fbfaf3`), quatre contrôles GitHub réussis. 
 
 - [x] Relever le crochet principal dans le manuel D44–D48 et les vues cotées ; distinguer mesures et estimations. / Review the main hitch in manual D44–D48 and dimensioned views; distinguish measurements from estimates.
 - [x] Comparer le crochet visible, le point de force JSBSim et l’origine du câble natif dans leurs repères respectifs. / Compare the visible hitch, JSBSim force point and native cable origin in their coordinate frames.
-- [ ] Corriger tout décalage reproduit ; conserver le petit tube de manutention comme pièce distincte. / Correct any reproduced offset; retain the handling tube as a separate part.
+- [x] Corriger tout décalage reproduit ; conserver le petit tube de manutention comme pièce distincte. / Correct any reproduced offset; retain the handling tube as a separate part.
 - [x] Vérifier l’accrochage et le largage dans FlightGear avec vues rapprochées et relevés avant/après ; fermer la séance. / Check attachment and release in FlightGear with close views and before/after measurements; close the session.
 - [x] Documenter FR/EN avec images, tester les recettes et publier les changements sur GitHub avec SemVer si nécessaire. / Document FR/EN with images, test recipes and publish changes to GitHub with SemVer when needed.
 
 Périmètre : alignement du crochet principal ; le crochet CG optionnel et les performances de lancement restent hors validation. / Scope: main hitch alignment; optional CG hitch and launch performance remain unvalidated.
 
-Diagnostic : vide vertical de 211 mm sous la coque, crochet extérieur absent. Conversion native correcte pour le treuil. Correction géométrique non réalisée : D44–D48 ne cotent pas le raccord ; identifier la variante et construire le crochet avant de recaler le câble. EXT-47e reste ouvert. / Diagnosis: 211 mm vertical gap below the shell, external hook absent. Native winch conversion correct. Geometry correction not performed: D44–D48 do not dimension the attachment; identify the variant and build the hook before relocating the cable. EXT-47e remains open.
+Diagnostic historique alpha.32 : vide vertical de 211 mm sous la coque, crochet extérieur absent. Conversion native correcte pour le treuil. Au moment du diagnostic, correction géométrique non réalisée : D44–D48 ne cotent pas le raccord ; identifier la variante et construire le crochet avant de recaler le câble. EXT-47e reste ouvert. / Diagnosis: 211 mm vertical gap below the shell, external hook absent. Native winch conversion correct. At diagnosis time, geometry correction not performed: D44–D48 do not dimension the attachment; identify the variant and build the hook before relocating the cable. EXT-47e remains open.
 
 [Bilan FR](docs/construction/76-alignement-cable.md) / [EN](docs/en/construction/76-alignement-cable.md). Plan : `bc90dd7`. Alpha.32 inchangée. / Alpha.32 unchanged.
 
-Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre contrôles GitHub réussis. 59 paires FR/EN vérifiées ; FlightGear fermé. La case de correction reste volontairement ouverte. / Diagnostic published: PR #39 merged (`79bba37`), 178 tests and four GitHub checks passed. 59 FR/EN pairs checked; FlightGear closed. The correction checkbox intentionally remains open.
+Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre contrôles GitHub réussis. 59 paires FR/EN vérifiées ; FlightGear fermé. Correction maintenant réalisée sous forme estimée dans VIS-81.5 ; fidélité constructeur toujours ouverte. / Diagnostic published: PR #39 merged (`79bba37`), 178 tests and four GitHub checks passed. 59 FR/EN pairs checked; FlightGear closed. An estimated correction is now implemented in VIS-81.5; manufacturer fidelity remains open.
 
 ### VIS-81.5 — Construire le crochet / Build the hitch
 
 - [x] Définir une géométrie estimée d’après D44, séparée du tube de manutention. / Define estimated geometry from D44, separate from the handling tube.
 - [x] Construire le support et le crochet ; aligner le point de traction et le câble. / Build support and hook; align force point and cable.
 - [x] Vérifier maillage, recettes et largage natif avec gros plans ; fermer FlightGear. / Check mesh, recipes and native release with close views; close FlightGear.
-- [ ] Documenter FR/EN avec images, versionner et publier sur GitHub. / Document FR/EN with images, version and publish to GitHub.
+- [x] Documenter FR/EN avec images, versionner et publier sur GitHub. / Document FR/EN with images, version and publish to GitHub.
 
 Les dimensions restent estimées ; aucune conformité au montage d’un numéro de série précis n’est annoncée. / Dimensions remain estimates; no claim of matching a specific serial-number assembly.
+
+VIS-81.5 : crochet simplifié construit, câble aligné et largages vérifiés ; atelier [FR](docs/construction/77-crochet-nez.md) / [EN](docs/en/construction/77-crochet-nez.md). Les cotes constructeur, la variante et le mécanisme détaillé restent ouverts (EXT-47e). / Simplified hook built, cable aligned and releases checked; manufacturer dimensions, variant and detailed mechanism remain open (EXT-47e).
+
+Publication alpha.33 : PR #40 fusionnée (`5b77f72`), quatre contrôles réussis. Archive ZIP et SHA-256 publiés et empreintes vérifiées ; aucun nouveau PDF. / Alpha.33 published: PR #40 merged (`5b77f72`), four checks passed. ZIP and SHA-256 published and digests verified; no new PDF.
 
 ### PED-01 — Leçons pratiques du camp d’été en vidéo / Summer camp practical flying lessons on video
 
@@ -1742,17 +1789,32 @@ Objectif demandé : reconstituer en vidéo, dans FlightGear, les leçons pratiqu
 
 Portée : complément pédagogique, sans prétendre remplacer l’instruction réelle ni représenter une formation officiellement approuvée. Aucune musique protégée à reconstituer. / Scope: supplementary learning material, without claiming to replace real instruction or constitute officially approved training. Do not reconstruct protected music.
 
-VIS-81.5 : crochet simplifié construit, câble aligné et largages vérifiés ; atelier [FR](docs/construction/77-crochet-nez.md) / [EN](docs/en/construction/77-crochet-nez.md). Les cotes constructeur, la variante et le mécanisme détaillé restent ouverts (EXT-47e). / Simplified hook built, cable aligned and releases checked; manufacturer dimensions, variant and detailed mechanism remain open (EXT-47e).
+
 
 ### DOC-82 — Réviser la feuille de route / Review the roadmap
 
 Responsable : mainteneur. Livrable : feuille de route organisée et bilan bilingue des preuves.
 Owner: maintainer. Deliverable: organized roadmap and bilingual evidence review.
 
-- [ ] Consulter le guide de projet Google Drive et les consignes locales. / Read the Google Drive project guide and local instructions.
-- [ ] Rapprocher les cases des ateliers, rapports et publications ; séparer réalisation et fidélité non confirmée. / Match checkboxes to workshops, reports and releases; separate implementation from unconfirmed fidelity.
-- [ ] Actualiser le résumé, classer les prochaines étapes et conserver les preuves historiques. / Update the summary, order next steps and preserve historical evidence.
-- [ ] Vérifier les liens et les traductions modifiées ; commiter et publier le bilan. / Check changed links and translations; commit and publish the review.
+- [x] Consulter le guide de projet Google Drive et les consignes locales. / Read the Google Drive project guide and local instructions.
+- [x] Rapprocher les cases des ateliers, rapports et publications ; séparer réalisation et fidélité non confirmée. / Match checkboxes to workshops, reports and releases; separate implementation from unconfirmed fidelity.
+- [x] Actualiser le résumé, classer les prochaines étapes et conserver les preuves historiques. / Update the summary, order next steps and preserve historical evidence.
+- [x] Vérifier les liens et les traductions modifiées ; commiter et publier le bilan. / Check changed links and translations; commit and publish the review.
 
 Réussite : chaque changement de case possède une preuve ; les limites restent explicites.
 Success: every checkbox change has evidence; limitations remain explicit.
+
+### VIS-81.6 — Valider les limites du largage / Validate release limitations
+
+Responsable : mainteneur. Livrable : rapport bilingue avec références et captures natives.
+Owner: maintainer. Deliverable: bilingual report with references and native images.
+
+- [ ] Identifier la variante du crochet dans D44–D48 et relever les cotes disponibles ; lister les valeurs encore estimées. / Identify the hook variant in D44–D48 and record available dimensions; list remaining estimates.
+- [ ] Confirmer la touche o avec un clavier physique ; conserver le résultat dans VIS-81.2. / Confirm the o key with a physical keyboard; record the result in VIS-81.2.
+- [ ] Définir un scénario natif reproductible pour le treuil et un autre pour le remorquage aérien, avec résultats attendus. / Define a reproducible native winch scenario and a separate aerotow scenario, with expected results.
+- [ ] Vérifier raccord, largage et forces ; documenter les limites des performances et fermer les séances. / Check connection, release and forces; document performance limits and close sessions.
+
+Réussite : résultats observés comparés aux résultats attendus ; aucun essai au sol présenté comme un vol validé.
+Success: observed results compared with expected results; no ground test presented as a validated flight.
+Ce lot reprend la touche o de VIS-81.2 et EXT-47e ; il ne crée pas une seconde exigence indépendante.
+This stage follows the VIS-81.2 o-key task and EXT-47e; it does not create a second independent requirement.

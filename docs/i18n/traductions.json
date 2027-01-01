@@ -300,6 +300,11 @@
       "source": "docs/construction/77-crochet-nez.md",
       "translation": "docs/en/construction/77-crochet-nez.md",
       "source_sha256": "ecb806cf3711f71264343eed43afa056a3532adcd30a00f122e11f02bd9bce8a"
+    },
+    {
+      "source": "docs/planification/revue-roadmap-2027-01-01.md",
+      "translation": "docs/en/planification/revue-roadmap-2027-01-01.md",
+      "source_sha256": "8a9b7432e5c398e8bbdfb2f3a2b9f67024fc6e34485195df66e92b56bbbb921b"
     }
   ]
 }

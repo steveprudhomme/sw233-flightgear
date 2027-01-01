@@ -1,6 +1,19 @@
 # Historique
 
-## 0.1.0-alpha.33
+## En développement / Unreleased
+
+### Modifié / Changed
+
+- FR : Réorganiser la feuille de route par priorité ; rapprocher les cases des preuves et conserver les limites non vérifiées (DOC-82).
+- EN: Organize the roadmap by priority; match checkboxes to evidence and retain unverified limits (DOC-82).
+- FR : Appliquer le guide de projet Google Drive à cette revue ; préciser responsables, livrables et critères de fin.
+- EN: Apply the Google Drive project guide to this review; state owners, deliverables and completion criteria.
+
+## 0.1.0-alpha.33 — 2027-01-01
+
+[Publication / Release](https://github.com/steveprudhomme/sw233-flightgear/releases/tag/v0.1.0-alpha.33) · [PR #40](https://github.com/steveprudhomme/sw233-flightgear/pull/40)
+
+### Ajouté / Added
 
 - FR : Ajouter un crochet principal simplifié et son support ; aligner câble et force sur son extrémité. Dimensions estimées, mécanisme statique.
 - EN: Add a simplified main hook and support; align cable and force with its end. Estimated dimensions, static mechanism.
