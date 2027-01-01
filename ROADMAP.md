@@ -1743,3 +1743,16 @@ Objectif demandé : reconstituer en vidéo, dans FlightGear, les leçons pratiqu
 Portée : complément pédagogique, sans prétendre remplacer l’instruction réelle ni représenter une formation officiellement approuvée. Aucune musique protégée à reconstituer. / Scope: supplementary learning material, without claiming to replace real instruction or constitute officially approved training. Do not reconstruct protected music.
 
 VIS-81.5 : crochet simplifié construit, câble aligné et largages vérifiés ; atelier [FR](docs/construction/77-crochet-nez.md) / [EN](docs/en/construction/77-crochet-nez.md). Les cotes constructeur, la variante et le mécanisme détaillé restent ouverts (EXT-47e). / Simplified hook built, cable aligned and releases checked; manufacturer dimensions, variant and detailed mechanism remain open (EXT-47e).
+
+### DOC-82 — Réviser la feuille de route / Review the roadmap
+
+Responsable : mainteneur. Livrable : feuille de route organisée et bilan bilingue des preuves.
+Owner: maintainer. Deliverable: organized roadmap and bilingual evidence review.
+
+- [ ] Consulter le guide de projet Google Drive et les consignes locales. / Read the Google Drive project guide and local instructions.
+- [ ] Rapprocher les cases des ateliers, rapports et publications ; séparer réalisation et fidélité non confirmée. / Match checkboxes to workshops, reports and releases; separate implementation from unconfirmed fidelity.
+- [ ] Actualiser le résumé, classer les prochaines étapes et conserver les preuves historiques. / Update the summary, order next steps and preserve historical evidence.
+- [ ] Vérifier les liens et les traductions modifiées ; commiter et publier le bilan. / Check changed links and translations; commit and publish the review.
+
+Réussite : chaque changement de case possède une preuve ; les limites restent explicites.
+Success: every checkbox change has evidence; limitations remain explicit.
