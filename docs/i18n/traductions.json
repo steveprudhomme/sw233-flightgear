@@ -295,6 +295,11 @@
       "source": "docs/construction/76-alignement-cable.md",
       "translation": "docs/en/construction/76-alignement-cable.md",
       "source_sha256": "103e0fefb6c12095fff633f4cd0a4e23a5006ba30cf4fd8ecba6d2f5afa337ae"
+    },
+    {
+      "source": "docs/construction/77-crochet-nez.md",
+      "translation": "docs/en/construction/77-crochet-nez.md",
+      "source_sha256": "ecb806cf3711f71264343eed43afa056a3532adcd30a00f122e11f02bd9bce8a"
     }
   ]
 }

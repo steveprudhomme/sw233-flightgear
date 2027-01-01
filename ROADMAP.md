@@ -1717,3 +1717,29 @@ Diagnostic : vide vertical de 211 mm sous la coque, crochet extérieur absent. C
 [Bilan FR](docs/construction/76-alignement-cable.md) / [EN](docs/en/construction/76-alignement-cable.md). Plan : `bc90dd7`. Alpha.32 inchangée. / Alpha.32 unchanged.
 
 Publication du diagnostic : PR #39 fusionnée (`79bba37`), 178 tests et quatre contrôles GitHub réussis. 59 paires FR/EN vérifiées ; FlightGear fermé. La case de correction reste volontairement ouverte. / Diagnostic published: PR #39 merged (`79bba37`), 178 tests and four GitHub checks passed. 59 FR/EN pairs checked; FlightGear closed. The correction checkbox intentionally remains open.
+
+### VIS-81.5 — Construire le crochet / Build the hitch
+
+- [x] Définir une géométrie estimée d’après D44, séparée du tube de manutention. / Define estimated geometry from D44, separate from the handling tube.
+- [x] Construire le support et le crochet ; aligner le point de traction et le câble. / Build support and hook; align force point and cable.
+- [x] Vérifier maillage, recettes et largage natif avec gros plans ; fermer FlightGear. / Check mesh, recipes and native release with close views; close FlightGear.
+- [ ] Documenter FR/EN avec images, versionner et publier sur GitHub. / Document FR/EN with images, version and publish to GitHub.
+
+Les dimensions restent estimées ; aucune conformité au montage d’un numéro de série précis n’est annoncée. / Dimensions remain estimates; no claim of matching a specific serial-number assembly.
+
+### PED-01 — Leçons pratiques du camp d’été en vidéo / Summer camp practical flying lessons on video
+
+Objectif demandé : reconstituer en vidéo, dans FlightGear, les leçons pratiques de pilotage de planeur données au camp d’été des cadets de l’aviation. / Requested goal: recreate in FlightGear videos the practical glider flying lessons taught at Air Cadet summer camp.
+
+- [ ] Retrouver le programme pratique du camp d’été, son édition et l’ordre des leçons ; vérifier les droits des supports. / Locate the summer camp practical syllabus, its edition and lesson sequence; check source-material rights.
+- [ ] Inventorier chaque leçon pratique : préparation, démonstration, exercice de l’élève et retour après le vol, selon les sources confirmées. / Inventory each practical lesson: preparation, demonstration, student exercise and post-flight review, following confirmed sources.
+- [ ] Prévoir une vidéo par leçon ou exercice, dans l’ordre de progression du camp. / Plan one video per lesson or exercise, following the camp progression.
+- [ ] Définir le public, les prérequis et un objectif vérifiable par vidéo. / Define audience, prerequisites and one checkable objective per video.
+- [ ] Écrire des scénarios originaux FR/EN avec références et limites du simulateur. / Write original FR/EN scripts with references and simulator limitations.
+- [ ] Produire une leçon pilote dans FlightGear, puis faire vérifier les explications et manœuvres par une personne qualifiée. / Produce a pilot lesson in FlightGear, then have a qualified person review explanations and manoeuvres.
+- [ ] Ajouter narration, sous-titres, transcription et description des informations visuelles essentielles dans les deux langues. / Add narration, captions, transcripts and descriptions of essential visual information in both languages.
+- [ ] Tester la compréhension avec des débutants ; corriger puis publier et versionner les vidéos et leurs sources. / Test comprehension with beginners; revise, publish and version videos and their sources.
+
+Portée : complément pédagogique, sans prétendre remplacer l’instruction réelle ni représenter une formation officiellement approuvée. Aucune musique protégée à reconstituer. / Scope: supplementary learning material, without claiming to replace real instruction or constitute officially approved training. Do not reconstruct protected music.
+
+VIS-81.5 : crochet simplifié construit, câble aligné et largages vérifiés ; atelier [FR](docs/construction/77-crochet-nez.md) / [EN](docs/en/construction/77-crochet-nez.md). Les cotes constructeur, la variante et le mécanisme détaillé restent ouverts (EXT-47e). / Simplified hook built, cable aligned and releases checked; manufacturer dimensions, variant and detailed mechanism remain open (EXT-47e).

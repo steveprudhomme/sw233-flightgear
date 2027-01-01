@@ -1,0 +1,12 @@
+{
+  "crochet-remorquage": {
+    "closed": true,
+    "min_triangle_area": 1.8726046860522776e-05,
+    "signed_volume": 3.090715091533384e-05
+  },
+  "support-crochet": {
+    "closed": true,
+    "min_triangle_area": 6.708709999999996e-05,
+    "signed_volume": 3.6662400000000186e-05
+  }
+}

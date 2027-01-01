@@ -117,7 +117,7 @@ external = sub(fdm, 'external_reactions')
 for name in ('sw233-aerotow', 'sw233-winch'):
     force = sub(external, 'force', name=name, frame='BODY', unit='LBS')
     point = sub(force, 'location', unit='IN')
-    for axis, value in zip('xyz', (0.27, 0, -0.42)):
+    for axis, value in zip('xyz', (0.535, 0, -0.425)):
         sub(point, axis, value / 0.0254)
     direction = sub(force, 'direction')
     for axis in 'xyz':

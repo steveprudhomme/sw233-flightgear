@@ -193,9 +193,9 @@
     <external_reactions>
         <force name="sw233-aerotow" frame="BODY" unit="LBS">
             <location unit="IN">
-                <x>10.62992125984252</x>
+                <x>21.062992125984255</x>
                 <y>0.0</y>
-                <z>-16.53543307086614</z>
+                <z>-16.73228346456693</z>
             </location>
             <direction>
                 <x>0</x>
@@ -205,9 +205,9 @@
         </force>
         <force name="sw233-winch" frame="BODY" unit="LBS">
             <location unit="IN">
-                <x>10.62992125984252</x>
+                <x>21.062992125984255</x>
                 <y>0.0</y>
-                <z>-16.53543307086614</z>
+                <z>-16.73228346456693</z>
             </location>
             <direction>
                 <x>0</x>
