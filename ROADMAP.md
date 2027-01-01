@@ -2014,3 +2014,16 @@ Vérifications restantes / Remaining checks:
 - [ ] Vérifier la variante et les cotes réelles avec les références. / Check the variant and actual dimensions against references.
 - [ ] Vérifier la touche physique `o`, le treuillage complet et le vol remorqué. / Check the physical `o` key, a full winch launch and tow flight.
 - [ ] Faire essayer la procédure à un lecteur débutant. / Test the procedure with a beginner reader.
+
+### VIS-81.11 — Diagnostiquer les captures 1 × 1 / Diagnose 1 × 1 captures
+
+- [ ] A — Examiner les refus conservés et le chemin de capture HTTP de FlightGear. / Inspect retained rejections and FlightGear’s HTTP capture path.
+- [ ] B — Ajouter un relevé borné des réponses, dimensions, délais et états de rendu ; conserver chaque refus séparément. / Add bounded recording of responses, dimensions, timings and rendering state; retain each rejection separately.
+- [ ] C — Comparer plusieurs lancements dans FlightGear avec des paramètres explicites ; fermer chaque séance créée. / Compare multiple FlightGear launches with explicit parameters; close every created session.
+- [ ] D — Distinguer cause démontrée, corrélation et hypothèses ; tester le diagnostic sans assouplir le rejet des captures vides. / Separate demonstrated cause, correlation and hypotheses; test diagnostics without weakening empty-capture rejection.
+- [ ] E — Documenter la méthode et les résultats en français et en anglais ; publier les preuves et mettre à jour GitHub. / Document methods and results in French and English; publish evidence and update GitHub.
+
+Le diagnostic peut enregistrer une réponse invalide comme pièce d’enquête. Elle ne devient jamais une preuve visuelle acceptée.
+Diagnostics may retain an invalid response as investigation evidence. It never becomes accepted visual evidence.
+Une série de sondages planifiés ne doit pas transformer un échec antérieur en réussite ni ajouter une reprise silencieuse aux outils.
+A planned probe series must not turn an earlier failure into success or add silent retries to tools.
