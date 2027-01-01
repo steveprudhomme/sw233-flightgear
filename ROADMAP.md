@@ -1926,3 +1926,19 @@ Les scénarios complets des 22 autres outils et le diagnostic des images 1 × 1 
 Full scenarios for the other 22 tools and diagnosis of 1 × 1 images remain open.
 La revue visuelle reste nécessaire. Variante, cotes réelles, touche o physique, treuillage complet et vol remorqué restent à vérifier.
 Visual review remains necessary. Variant, actual dimensions, physical o key, full winch launch and tow flight still need verification.
+
+### VIS-81.9 — Rejouer les 22 outils dans FlightGear / Replay 22 tools in FlightGear
+
+Responsable : mainteneur. Livrable : matrice des essais, rapports natifs, images et atelier FR/EN.
+Owner: maintainer. Deliverable: test matrix, native reports, images and FR/EN workshop.
+
+- [ ] A — Classer les 22 outils : instruments statiques, géométrie et interface, masse et commandes, séquences en vol. / Classify the 22 tools: static instruments, geometry and interface, mass and controls, flight sequences.
+- [ ] B — Préparer un lanceur séquentiel avec dossiers distincts, délais bornés et fermeture du seul processus créé. / Prepare a sequential runner with separate folders, bounded timeouts and closure of only the owned process.
+- [ ] C — Exécuter les scénarios complets et options pertinentes ; conserver les échecs sans remplacer leurs preuves. / Run full scenarios and relevant options; preserve failures without replacing their evidence.
+- [ ] D — Examiner images, mesures et restaurations ; distinguer succès technique et validation visuelle. / Inspect images, measurements and restoration; distinguish technical success from visual validation.
+- [ ] E — Documenter FR/EN avec images ; vérifier, commiter et publier sur GitHub. / Document in FR/EN with images; check, commit and publish on GitHub.
+
+Un outil n’est validé que si son scénario se termine et si ses preuves sont lisibles. Un blocage reste explicitement ouvert.
+A tool is validated only if its scenario completes and its evidence is readable. A blocker remains explicitly open.
+Les mesures d’essai ne certifient pas la fidélité physique du modèle ; la comparaison au manuel reste un travail distinct.
+Test measurements do not certify model fidelity; comparison with the manual remains separate work.
