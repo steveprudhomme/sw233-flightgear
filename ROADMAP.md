@@ -1818,3 +1818,17 @@ Réussite : résultats observés comparés aux résultats attendus ; aucun essai
 Success: observed results compared with expected results; no ground test presented as a validated flight.
 Ce lot reprend la touche o de VIS-81.2 et EXT-47e ; il ne crée pas une seconde exigence indépendante.
 This stage follows the VIS-81.2 o-key task and EXT-47e; it does not create a second independent requirement.
+
+#### VIS-81.6 — Plan d’exécution / Execution plan
+
+- [ ] A — Relire D44–D48 et les numéros de série ; consigner références, cotes absentes et estimations du modèle. / Reread D44–D48 and serial ranges; record references, missing dimensions and model estimates.
+- [ ] B — Contrôler la liaison clavier o sans confondre appel logiciel, événement synthétique et clavier physique. / Check the o binding without confusing software calls, synthetic events and a physical keyboard.
+- [ ] C — Rejouer le treuil natif au sol : traction calculée positive, largage avant/arrière, force nulle après une seconde. / Repeat native ground winch checks: positive calculated tension, front/rear release, zero force after one second.
+- [ ] D — Préparer un remorqueur natif reproductible ; relever raccord, force, état et largage. Identifier toute condition artificielle du scénario. / Prepare a reproducible native tow target; record connection, force, state and release. Identify artificial scenario conditions.
+- [ ] E — Capturer avant/après, fermer uniquement les séances créées, publier rapport et atelier FR/EN avec limites. / Capture before/after, close only owned sessions, publish report and FR/EN workshop with limits.
+- [ ] F — Vérifier les contrôles adaptés, synchroniser le tutoriel, commiter et mettre à jour GitHub. / Run relevant checks, synchronize the tutorial, commit and update GitHub.
+
+Critère : ne pas injecter une force pour prétendre valider la traction native. Une fixture de remorqueur n’est pas un vol remorqué validé.
+Criterion: do not inject force and claim native tension validation. A tow-target fixture is not a validated tow flight.
+Sans numéro de série confirmé, conserver l’identification de variante ouverte. Sans action humaine, conserver l’essai physique ouvert.
+Without a confirmed serial number, keep variant identification open. Without human input, keep the physical-key check open.
