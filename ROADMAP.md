@@ -1842,3 +1842,15 @@ Native winch and artificial ground aerotow target: both controls remove tension,
 The o-key script works; no human keypress was checked. Sessions closed. Alpha.33 model unchanged.
 Les cases A–F clôturent les vérifications techniques décrites ; VIS-81.6 reste partiel pour la variante et le clavier physique.
 Boxes A–F close the described technical checks; VIS-81.6 remains partial for the variant and physical keyboard.
+
+#### VIS-81.6 — Intégration et contrôle des preuves / Integration and evidence check
+
+PR #41 fusionnée le 1 janvier 2027, commit `cc9655b`, après quatre contrôles GitHub réussis.
+PR #41 merged on 1 January 2027 at `cc9655b`, after four successful GitHub checks.
+
+- [ ] Remplacer les captures aériennes 1 × 1 du second essai par les images valides du premier essai et leur rapport correspondant. / Replace second-run 1 × 1 aerotow captures with valid first-run images and their matching report.
+- [ ] Vérifier dimensions, empreintes et liens ; publier la correction documentaire FR/EN. / Check dimensions, hashes and links; publish the FR/EN evidence correction.
+- [ ] Ajouter un refus des captures vides dans les outils d’essai avant leur prochaine utilisation. / Add empty-capture rejection to test tools before their next use.
+
+Restent ouverts : numéro de série et variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
+Still open: serial number and variant, actual dimensions, physical o key, full winch launch and tow flight.
