@@ -1,0 +1,36 @@
+    0.00 [INFO]:general    Running with FG_HOME readonly
+    0.06 [ALRT]:general    Ignoring user settings. Restoring defaults.
+    0.11 [ALRT]:view       Creating osgViewer::CompositeViewer
+    0.11 [ALRT]:general    affinity=none
+    0.11 [ALRT]:view       Calling composite_viewer->setUseConfigureAffinity() with flag=0
+    0.42 [WARN]:general    Enabling ATI/AMD viewport hack
+    0.45 [ALRT]:view       affinity=none
+    0.83 [ALRT]:general    initTerrasync() failing because /sim/fghome-readonly is true
+Now checking for plug-in osgPlugins-3.6.5/osgdb_nvtt.dll
+Throttle 0 does not exist! 0 engines exist, but throttle setting for engine 0 is selected
+    3.11 [ALRT]:sound      No path in sim/sound/path
+    4.14 [INFO]:nasal      towing is active!
+  Sorry, udot doesn't appear to be trimmable
+  Trim Results:
+       Angle of Attack:    1.9  wdot:  1.08e+01 Tolerance: 1e-03  Failed
+              Throttle:    0.5  udot: -2.04e+00 Tolerance: 1e-03  Failed
+            Pitch Trim:  -0.49  qdot: -1.07e+00 Tolerance: 1e-04  Failed
+            Roll Angle:  -0.02  vdot:  1.12e-02 Tolerance: 1e-03  Failed
+              Ailerons: -5.1e-06  pdot:  1.61e-09 Tolerance: 1e-04  Passed
+                Rudder: -3.4e-05  rdot: -3.31e-11 Tolerance: 1e-04  Passed
+
+  Trim Statistics:
+    Total Iterations: 4
+    Sub-iterations:
+    wdot: 10 average: 2.5  successful:  1  stability: 2
+    udot: 0 average: 0  successful:  0  stability: 2
+    qdot: 7 average: 1.75  successful:  4  stability: 2
+    vdot: 7 average: 1.75  successful:  4  stability: 2
+    pdot: 6 average: 1.5  successful:  4  stability: 2
+    rdot: 6 average: 1.5  successful:  4  stability: 2
+    Run Count: 174
+Throttle 0 does not exist! 0 engines exist, but throttle setting for engine 0 is selected
+    6.07 [ALRT]:flight     Failed to save initial FDM property state
+    7.02 [INFO]:nasal      setWeight() - not supported for jsb
+    7.96 [INFO]:nasal      Model load Eisenhower /ai/models/carrier[1]
+    7.97 [INFO]:nasal      Model load Nimitz /ai/models/carrier

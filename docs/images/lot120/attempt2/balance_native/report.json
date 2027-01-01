@@ -1,0 +1,40 @@
+{
+  "tool": "balance_native",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/chargement-140-220.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d58f867c4b456fd0b8f85b6bc7cc32f57f07a6e153848bdac384936b478453ea"
+    },
+    {
+      "file": "captures/chargement-180-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "86b305e22d6bf41901593c29597356e454aaa7f3aab35e7af274dd9ed5e99c1c"
+    },
+    {
+      "file": "captures/chargement-180-180.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8f596cd92449778b4c0fe92d6f215787763fefe06b213d0e708843c6d16a7e40"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.balance_native",
+    "D:\\SW233-work\\vis120\\attempt2\\balance_native\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 14.17
+}

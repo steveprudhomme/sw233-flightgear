@@ -1,0 +1,45 @@
+{
+  "tool": "radio_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/biais-10.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fd1902f19cbf9a37871df14d0f179285ff7503dc1a896bc36602a6c525ad44eb"
+    },
+    {
+      "file": "captures/biais-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e2292cbcd644505c0a2f68d32d7ec7676629549a0464eb21c611a8a9db6e7b9f"
+    },
+    {
+      "file": "captures/face-10.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a236374b5177b306d8e19e96c80756b104d5b1bd3ac0ab6e6b8b6075854b7d21"
+    },
+    {
+      "file": "captures/face-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f9bba7df30ab5a34f8e657e9f6d48f50bca04cc7aa120d18d90132c7c36c4cd4"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\radio_bench.py",
+    "D:\\SW233-work\\vis120\\attempt1\\radio_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 21.71
+}

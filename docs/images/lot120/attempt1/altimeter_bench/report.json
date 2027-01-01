@@ -1,0 +1,70 @@
+{
+  "tool": "altimeter_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/alt-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f3da4278db1edb30a169f0c3608b0f802e4a1be79a462a20da2c5e58baf7dc8e"
+    },
+    {
+      "file": "captures/alt-1000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f68dfee8abac98266b8227b1a707e6133ff0ef0a0939dd59921fec42ca449765"
+    },
+    {
+      "file": "captures/alt-1050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "75e01aaa525572b8d48913864fd7a91ffa226340e42f29a9b0b6f1786aeb1b0c"
+    },
+    {
+      "file": "captures/alt-2500.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d4fdaea1b562a528c229d5279440abddf5b457475083516693a84b274ef95d1b"
+    },
+    {
+      "file": "captures/alt-950.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f25ce6598cc2a0a05b7f877e2d171967d916f529e81a8f9b8381b9fc5e930fca"
+    },
+    {
+      "file": "captures/pression-28.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6df1a627894c7962bc5096ac09fa9a9fa383d894b9bfc81afb7c651fbe1fec66"
+    },
+    {
+      "file": "captures/pression-29.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "13fcc2956b3cb1ac569e545370af1e89d867ce59682366da34e34ce557248dca"
+    },
+    {
+      "file": "captures/pression-30.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "84105896f2bd7b9116ddc757a362cff0f1c96a85a0f10ae798e51d248c015336"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\altimeter_bench.py",
+    "D:\\SW233-work\\vis120\\attempt1\\altimeter_bench\\captures",
+    "--port",
+    "18337",
+    "--pressure"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 21.02
+}

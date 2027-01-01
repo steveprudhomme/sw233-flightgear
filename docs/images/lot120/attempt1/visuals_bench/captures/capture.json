@@ -1,0 +1,310 @@
+{
+  "aircraft": "sw233",
+  "flight_model": "null",
+  "aircraft_dir": "D:/SW233-work/vis116/package/Aircraft/SW233",
+  "version": "2024.1.7",
+  "purpose": "Native visual evidence only; null FDM cannot validate weight or flight dynamics",
+  "fps_note": "Sequential samples; paused scene, camera and graphics settings held fixed. Not a hardware-independent performance benchmark.",
+  "initial_properties": {
+    "/sim/sw233/visuals/crew": true,
+    "/sim/sw233/visuals/livery": true,
+    "/sim/sw233/visuals/wings": false,
+    "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+    "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+    "/sim/freeze/master": true,
+    "/sim/menubar/visibility": true
+  },
+  "initial_camera": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80
+  },
+  "states": {
+    "no-crew": {
+      "properties": {
+        "/sim/sw233/visuals/crew": false,
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180
+      },
+      "expected_visibility": {
+        "front": false,
+        "rear": false,
+        "wings": false,
+        "livery": true
+      },
+      "screenshot": "no-crew.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "290c3eb322f02949e58035a751012d7308efc513332e3656470d765fe7c974eb",
+      "fps_samples": [
+        59.99849458255846,
+        60.016002447916975,
+        59.950077936916095,
+        60.01395597223471,
+        59.98232157391719,
+        60.01880225221513,
+        59.97736672310577,
+        60.01767247574176
+      ],
+      "fps_method": "delta /sim/frame-number divided by monotonic elapsed seconds",
+      "frame_rate_property_samples": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "fps_median": 60.00622527739658,
+      "fps_min": 59.950077936916095,
+      "fps_max": 60.01880225221513,
+      "fps_delta_from_no_crew": 0.0
+    },
+    "both": {
+      "properties": {
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180
+      },
+      "expected_visibility": {
+        "front": true,
+        "rear": true,
+        "wings": false,
+        "livery": true
+      },
+      "screenshot": "both.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "6b3135fcf2c8446a1d04196d472e210c411d3af27a00905f4f753945cef91179",
+      "fps_samples": [
+        59.95942382270742,
+        60.07055559934808,
+        59.861688188741624,
+        60.02298334439701,
+        60.08482338558058,
+        59.93984219467662,
+        59.983112027098336,
+        59.99071780027474
+      ],
+      "fps_method": "delta /sim/frame-number divided by monotonic elapsed seconds",
+      "frame_rate_property_samples": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "fps_median": 59.98691491368653,
+      "fps_min": 59.861688188741624,
+      "fps_max": 60.08482338558058,
+      "fps_delta_from_no_crew": -0.019310363710047795
+    },
+    "front-only": {
+      "properties": {
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 0
+      },
+      "expected_visibility": {
+        "front": true,
+        "rear": false,
+        "wings": false,
+        "livery": true
+      },
+      "screenshot": "front-only.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "d21228c3038dd4b54ab9efaf8934bf845cd65716dfd59447c4242648e8938bc3",
+      "fps_samples": [
+        59.918812773037224,
+        60.03942406874075,
+        60.027110427109754,
+        60.00628429599322,
+        60.0110802275318,
+        59.95951642228274,
+        60.00410755470327,
+        59.97567168672524
+      ],
+      "fps_method": "delta /sim/frame-number divided by monotonic elapsed seconds",
+      "frame_rate_property_samples": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "fps_median": 60.00519592534825,
+      "fps_min": 59.918812773037224,
+      "fps_max": 60.03942406874075,
+      "fps_delta_from_no_crew": -0.001029352048334431
+    },
+    "rear-only": {
+      "properties": {
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 0,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180
+      },
+      "expected_visibility": {
+        "front": false,
+        "rear": true,
+        "wings": false,
+        "livery": true
+      },
+      "screenshot": "rear-only.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "b724c07004fb526c3fa373ea18d80e9e64a2b89d3d98fa6c844911f3cdf3d5dc",
+      "fps_samples": [
+        60.02334362197838,
+        59.973132036637736,
+        60.05378635572378,
+        59.991530286946116,
+        59.95337807467252,
+        59.91972968584216,
+        60.10591755499701,
+        60.00812232966981
+      ],
+      "fps_method": "delta /sim/frame-number divided by monotonic elapsed seconds",
+      "frame_rate_property_samples": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "fps_median": 59.99982630830796,
+      "fps_min": 59.91972968584216,
+      "fps_max": 60.10591755499701,
+      "fps_delta_from_no_crew": -0.006398969088621698
+    },
+    "wings": {
+      "properties": {
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/wings": true,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180
+      },
+      "expected_visibility": {
+        "front": true,
+        "rear": true,
+        "wings": true,
+        "livery": true
+      },
+      "screenshot": "wings.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "5082f7aeebee724a89fb915bb84b107e15eb7446206c3281730d3cf3fb7b33d1",
+      "fps_samples": [
+        59.997011224543066,
+        59.963422314363335,
+        60.029818447611824,
+        59.91251139444509,
+        60.066269474264644,
+        60.04024880225938,
+        59.937343680376,
+        60.001920061456964
+      ],
+      "fps_method": "delta /sim/frame-number divided by monotonic elapsed seconds",
+      "frame_rate_property_samples": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "fps_median": 59.999465643000015,
+      "fps_min": 59.91251139444509,
+      "fps_max": 60.066269474264644,
+      "fps_delta_from_no_crew": -0.006759634396566128
+    },
+    "livery-off": {
+      "properties": {
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/livery": false,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180
+      },
+      "expected_visibility": {
+        "front": true,
+        "rear": true,
+        "wings": false,
+        "livery": false
+      },
+      "screenshot": "livery-off.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "0c178766f85820f225cfd3fdac577696bf546cbdc4c312e07a69019dcf8135a5",
+      "fps_samples": [
+        60.02922037952529,
+        59.93571387430054,
+        60.027268750351425,
+        59.995980271730986,
+        60.01871492424394,
+        59.891561260832546,
+        60.013699491643926,
+        60.052168958256246
+      ],
+      "fps_method": "delta /sim/frame-number divided by monotonic elapsed seconds",
+      "frame_rate_property_samples": [
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60,
+        60
+      ],
+      "fps_median": 60.016207207943935,
+      "fps_min": 59.891561260832546,
+      "fps_max": 60.052168958256246,
+      "fps_delta_from_no_crew": 0.009981930547354523
+    }
+  },
+  "camera": {
+    "/sim/current-view/view-number": 1,
+    "/sim/current-view/heading-offset-deg": 120,
+    "/sim/current-view/pitch-offset-deg": 15,
+    "/sim/current-view/field-of-view": 30
+  },
+  "visibility_note": "Expected visibility follows XML conditions; inspect images to confirm rendering, placement and occlusion.",
+  "restored": true,
+  "restoration_errors": []
+}

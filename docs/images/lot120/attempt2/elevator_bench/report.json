@@ -1,0 +1,40 @@
+{
+  "tool": "elevator_bench",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/bas.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f503a033ae25732ff4cc8516730b6f38503e623630bbbf511a767a6d3a9278bd"
+    },
+    {
+      "file": "captures/haut.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2f870a68d1835303506829cb93b75915cd33e149fee1688270738e6a39b4378c"
+    },
+    {
+      "file": "captures/neutre.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6a28119ddafde4bd282eef1b6683a6ae7a96838154f363d3af9a374e006e1f14"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.elevator_bench",
+    "D:\\SW233-work\\vis120\\attempt2\\elevator_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 18.01
+}

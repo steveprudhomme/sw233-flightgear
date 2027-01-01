@@ -1,0 +1,85 @@
+{
+  "scope": "Static display test, not flight validation",
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis116/package/Aircraft/SW233",
+  "frames": [
+    {
+      "file": "fr-compare.jpg",
+      "camera": {
+        "view-number": 0,
+        "heading-offset-deg": 0,
+        "y-offset-m": 0.5,
+        "x-offset-m": 0,
+        "z-offset-m": 1.7,
+        "pitch-offset-deg": -23,
+        "field-of-view": 32
+      },
+      "language": "fr"
+    },
+    {
+      "file": "fr-pilote.jpg",
+      "camera": {
+        "view-number": 0,
+        "heading-offset-deg": 0,
+        "y-offset-m": 0.5,
+        "x-offset-m": 0,
+        "z-offset-m": 1.65,
+        "pitch-offset-deg": -18,
+        "field-of-view": 80
+      },
+      "language": "fr"
+    },
+    {
+      "file": "fr-biais.jpg",
+      "camera": {
+        "view-number": 0,
+        "heading-offset-deg": 0,
+        "y-offset-m": 0.5,
+        "x-offset-m": 0.13,
+        "z-offset-m": 1.7,
+        "pitch-offset-deg": -23,
+        "field-of-view": 32
+      },
+      "language": "fr"
+    },
+    {
+      "file": "en-compare.jpg",
+      "camera": {
+        "view-number": 0,
+        "heading-offset-deg": 0,
+        "y-offset-m": 0.5,
+        "x-offset-m": 0,
+        "z-offset-m": 1.7,
+        "pitch-offset-deg": -23,
+        "field-of-view": 32
+      },
+      "language": "en"
+    },
+    {
+      "file": "en-pilote.jpg",
+      "camera": {
+        "view-number": 0,
+        "heading-offset-deg": 0,
+        "y-offset-m": 0.5,
+        "x-offset-m": 0,
+        "z-offset-m": 1.65,
+        "pitch-offset-deg": -18,
+        "field-of-view": 80
+      },
+      "language": "en"
+    },
+    {
+      "file": "en-biais.jpg",
+      "camera": {
+        "view-number": 0,
+        "heading-offset-deg": 0,
+        "y-offset-m": 0.5,
+        "x-offset-m": 0.13,
+        "z-offset-m": 1.7,
+        "pitch-offset-deg": -23,
+        "field-of-view": 32
+      },
+      "language": "en"
+    }
+  ]
+}

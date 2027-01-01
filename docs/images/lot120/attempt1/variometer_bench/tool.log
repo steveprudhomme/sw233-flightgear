@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "D:\SW233-work\vis107\repo\tools\variometer_bench.py", line 87, in <module>
+    capture(args.folder, args.port, args.oblique)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\variometer_bench.py", line 68, in capture
+    (folder / name).write_bytes(screenshot())
+                                ~~~~~~~~~~^^
+  File "D:\SW233-work\vis107\repo\tools\variometer_bench.py", line 25, in screenshot
+    validate_capture(content)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\capture_validation.py", line 30, in validate_capture
+    raise CaptureError(
+        f'Capture trop petite / Capture too small: {width} x {height}; '
+        'minimum 320 x 180')
+capture_validation.CaptureError: Capture trop petite / Capture too small: 1 x 1; minimum 320 x 180

@@ -1,0 +1,212 @@
+{
+  "date": "2027-01-01",
+  "flightgear": "2024.1.7",
+  "aircraft": "0.1.0-alpha.33",
+  "tools": 22,
+  "scenarios": 24,
+  "attempts": 32,
+  "failed_attempts": 7,
+  "closed_sessions": 32,
+  "selected_images": 83,
+  "retained_success_frames": 1793,
+  "results": [
+    {
+      "case": "airspeed_bench",
+      "tool": "airspeed_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 4,
+      "report": "attempt1/airspeed_bench/report.json"
+    },
+    {
+      "case": "altimeter_bench",
+      "tool": "altimeter_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 8,
+      "report": "attempt1/altimeter_bench/report.json"
+    },
+    {
+      "case": "balance_native",
+      "tool": "balance_native",
+      "attempt": "attempt2",
+      "passed": true,
+      "frames": 3,
+      "report": "attempt2/balance_native/report.json"
+    },
+    {
+      "case": "canopy_bench",
+      "tool": "canopy_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 30,
+      "report": "attempt1/canopy_bench/report.json"
+    },
+    {
+      "case": "checklist_bench",
+      "tool": "checklist_bench",
+      "attempt": "attempt3",
+      "passed": true,
+      "frames": 10,
+      "report": "attempt3/checklist_bench/report.json"
+    },
+    {
+      "case": "compass_bench",
+      "tool": "compass_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 24,
+      "report": "attempt1/compass_bench/report.json"
+    },
+    {
+      "case": "elevator_bench",
+      "tool": "elevator_bench",
+      "attempt": "attempt2",
+      "passed": true,
+      "frames": 3,
+      "report": "attempt2/elevator_bench/report.json"
+    },
+    {
+      "case": "enclosure_bench",
+      "tool": "enclosure_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 5,
+      "report": "attempt1/enclosure_bench/report.json"
+    },
+    {
+      "case": "finishing_bench",
+      "tool": "finishing_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 6,
+      "report": "attempt1/finishing_bench/report.json"
+    },
+    {
+      "case": "installation_bench",
+      "tool": "installation_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 2,
+      "report": "attempt1/installation_bench/report.json"
+    },
+    {
+      "case": "occupants_bench",
+      "tool": "occupants_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 8,
+      "report": "attempt1/occupants_bench/report.json"
+    },
+    {
+      "case": "panel_bench",
+      "tool": "panel_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 2,
+      "report": "attempt1/panel_bench/report.json"
+    },
+    {
+      "case": "placard_bench",
+      "tool": "placard_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 6,
+      "report": "attempt1/placard_bench/report.json"
+    },
+    {
+      "case": "pressure_window_bench",
+      "tool": "pressure_window_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 8,
+      "report": "attempt1/pressure_window_bench/report.json"
+    },
+    {
+      "case": "pressure_window_bench-oblique",
+      "tool": "pressure_window_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 8,
+      "report": "attempt1/pressure_window_bench-oblique/report.json"
+    },
+    {
+      "case": "radio_bench",
+      "tool": "radio_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 4,
+      "report": "attempt1/radio_bench/report.json"
+    },
+    {
+      "case": "radio_tuning_bench",
+      "tool": "radio_tuning_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 13,
+      "report": "attempt1/radio_tuning_bench/report.json"
+    },
+    {
+      "case": "record_compass",
+      "tool": "record_compass",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 785,
+      "report": "attempt1/record_compass/report.json"
+    },
+    {
+      "case": "record_variometer",
+      "tool": "record_variometer",
+      "attempt": "attempt2",
+      "passed": true,
+      "frames": 600,
+      "report": "attempt2/record_variometer/report.json"
+    },
+    {
+      "case": "root_junction_bench",
+      "tool": "root_junction_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 20,
+      "report": "attempt1/root_junction_bench/report.json"
+    },
+    {
+      "case": "variometer_bench",
+      "tool": "variometer_bench",
+      "attempt": "attempt2",
+      "passed": true,
+      "frames": 7,
+      "report": "attempt2/variometer_bench/report.json"
+    },
+    {
+      "case": "variometer_bench-oblique",
+      "tool": "variometer_bench",
+      "attempt": "attempt2",
+      "passed": true,
+      "frames": 7,
+      "report": "attempt2/variometer_bench-oblique/report.json"
+    },
+    {
+      "case": "visual_demo",
+      "tool": "visual_demo",
+      "attempt": "attempt2",
+      "passed": true,
+      "frames": 224,
+      "report": "attempt2/visual_demo/report.json"
+    },
+    {
+      "case": "visuals_bench",
+      "tool": "visuals_bench",
+      "attempt": "attempt1",
+      "passed": true,
+      "frames": 6,
+      "report": "attempt1/visuals_bench/report.json"
+    }
+  ],
+  "visual_review": {
+    "all_frames_reviewed": false,
+    "sample_count": 83,
+    "open_fr": "visual_demo : cadrages arrière et latéral à corriger.",
+    "open_en": "visual_demo: rear and lateral framing needs correction."
+  }
+}

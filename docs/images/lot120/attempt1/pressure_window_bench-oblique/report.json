@@ -1,0 +1,70 @@
+{
+  "tool": "pressure_window_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/pression-28.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ec43047744ab1bbf140d04fb5401bf82fa057e1f2abfa226c899c309abaaf253"
+    },
+    {
+      "file": "captures/pression-28.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "734bc50cc111f2f4aa2768d0ebbe6b2189932b8889d5147f5b67d2612742435c"
+    },
+    {
+      "file": "captures/pression-29.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e04781823370478158ce00b15b12d8161a9fc4a15069720b325382ba99bbe633"
+    },
+    {
+      "file": "captures/pression-29.99.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1b5996543e8e321fde22f4f7ea144d5abf44c7ec453f48dd51539b20ecdc2a75"
+    },
+    {
+      "file": "captures/pression-30.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "74e8be74a2bb6b432429a4ff748db75b429d93b4512e5f008d26685c93c28edb"
+    },
+    {
+      "file": "captures/pression-30.01.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b1ff873c2113480f7fa734fd27b63a9798092e440c9d0d6df9dec06e7b46a291"
+    },
+    {
+      "file": "captures/pression-30.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "50107a4e53ad3b175bb27fb18b95f0bb89e12277551bafc3420021d8b4637c6a"
+    },
+    {
+      "file": "captures/pression-31.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "808754f6ef599e225de156595f537d996c6f0af3aa3a0226a3ed02cb0d144bb7"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\pressure_window_bench.py",
+    "D:\\SW233-work\\vis120\\attempt1\\pressure_window_bench-oblique\\captures",
+    "--port",
+    "18337",
+    "--oblique"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 21.32
+}

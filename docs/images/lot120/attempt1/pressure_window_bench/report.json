@@ -1,0 +1,69 @@
+{
+  "tool": "pressure_window_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/pression-28.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a73d09e958fe841ff590263ca2abf5895232fa3e01dbcf81670ecdc0d567a9be"
+    },
+    {
+      "file": "captures/pression-28.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "38bd4fc386b3abcea342598049b3a040853c5a8a7d6144bb8744b965bde729a2"
+    },
+    {
+      "file": "captures/pression-29.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c77932c3437a26fa921a5fd59b26fe9894e4ff1c3bbf8ef17e4cf13183cca8c4"
+    },
+    {
+      "file": "captures/pression-29.99.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fd0f4800342415cb50d56cec5fe5fe6ee6458b101a5a2872a70acf24ce342f60"
+    },
+    {
+      "file": "captures/pression-30.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b8e1280a2709730dde595635b1a8546973a186f485802d6b68767a4e1306f331"
+    },
+    {
+      "file": "captures/pression-30.01.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "505519550fcd6715cf0b21e9200630f2ea247242f7559bc6d871d63a802a6e9b"
+    },
+    {
+      "file": "captures/pression-30.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "bf5a36ea0273d0cf323768054950c3aad6e5ff29506ee8ecd261208db6382604"
+    },
+    {
+      "file": "captures/pression-31.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "bfc7789f463dc2d1077b2f75542125d2d65a654df4920e62fe75b9392ab09448"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\pressure_window_bench.py",
+    "D:\\SW233-work\\vis120\\attempt1\\pressure_window_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 23.19
+}

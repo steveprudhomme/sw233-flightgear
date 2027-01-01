@@ -1,0 +1,1366 @@
+{
+  "scope": "Native static presentation, not a flight or slip validation",
+  "encoding_fps": 8,
+  "frames": [
+    {
+      "file": "0000.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 1.021209699974861,
+      "spoilers": 0
+    },
+    {
+      "file": "0001.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 1.259140699985437,
+      "spoilers": 0
+    },
+    {
+      "file": "0002.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 1.3911658999859355,
+      "spoilers": 0
+    },
+    {
+      "file": "0003.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 1.5266723999520764,
+      "spoilers": 0
+    },
+    {
+      "file": "0004.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 1.6571423999848776,
+      "spoilers": 0
+    },
+    {
+      "file": "0005.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 1.7902671999763697,
+      "spoilers": 0
+    },
+    {
+      "file": "0006.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 1.9241014999570325,
+      "spoilers": 0
+    },
+    {
+      "file": "0007.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 2.0585636000032537,
+      "spoilers": 0
+    },
+    {
+      "file": "0008.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 2.1914289999986067,
+      "spoilers": 0
+    },
+    {
+      "file": "0009.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 2.3242821999592707,
+      "spoilers": 0
+    },
+    {
+      "file": "0010.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 2.4566444999654777,
+      "spoilers": 0
+    },
+    {
+      "file": "0011.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 2.5917567999567837,
+      "spoilers": 0
+    },
+    {
+      "file": "0012.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 2.724203299963847,
+      "spoilers": 0
+    },
+    {
+      "file": "0013.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 2.858308799972292,
+      "spoilers": 0
+    },
+    {
+      "file": "0014.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.006559500005096,
+      "spoilers": 0
+    },
+    {
+      "file": "0015.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.12511609995272,
+      "spoilers": 0
+    },
+    {
+      "file": "0016.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.2584295999840833,
+      "spoilers": 0
+    },
+    {
+      "file": "0017.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.391165299981367,
+      "spoilers": 0
+    },
+    {
+      "file": "0018.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.524576600000728,
+      "spoilers": 0
+    },
+    {
+      "file": "0019.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.658179999969434,
+      "spoilers": 0
+    },
+    {
+      "file": "0020.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.790753199951723,
+      "spoilers": 0
+    },
+    {
+      "file": "0021.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 3.923613899969496,
+      "spoilers": 0
+    },
+    {
+      "file": "0022.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 4.057334499957506,
+      "spoilers": 0
+    },
+    {
+      "file": "0023.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 4.191249499970581,
+      "spoilers": 0
+    },
+    {
+      "file": "0024.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 4.323963599978015,
+      "spoilers": 0
+    },
+    {
+      "file": "0025.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 4.474606300005689,
+      "spoilers": 0
+    },
+    {
+      "file": "0026.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 4.590080699999817,
+      "spoilers": 0
+    },
+    {
+      "file": "0027.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 4.725464599963743,
+      "spoilers": 0
+    },
+    {
+      "file": "0028.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 4.857168099959381,
+      "spoilers": 0
+    },
+    {
+      "file": "0029.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 5.007625299971551,
+      "spoilers": 0
+    },
+    {
+      "file": "0030.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 5.123616299999412,
+      "spoilers": 0
+    },
+    {
+      "file": "0031.jpg",
+      "scene": "Ext\u00e9rieur \u2014 pr\u00e9sentation statique",
+      "seconds_since_start": 5.259230499970727,
+      "spoilers": 0
+    },
+    {
+      "file": "0032.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 5.7906238999566995,
+      "spoilers": 0
+    },
+    {
+      "file": "0033.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 5.923759699973743,
+      "spoilers": 0.06451612903225801
+    },
+    {
+      "file": "0034.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.056233899958897,
+      "spoilers": 0.12903225806451613
+    },
+    {
+      "file": "0035.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.190895699954126,
+      "spoilers": 0.19354838709677424
+    },
+    {
+      "file": "0036.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.324091699963901,
+      "spoilers": 0.25806451612903225
+    },
+    {
+      "file": "0037.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.45681149995653,
+      "spoilers": 0.32258064516129026
+    },
+    {
+      "file": "0038.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.608283799956553,
+      "spoilers": 0.3870967741935484
+    },
+    {
+      "file": "0039.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.7255135999876074,
+      "spoilers": 0.4516129032258065
+    },
+    {
+      "file": "0040.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.857519099954516,
+      "spoilers": 0.5161290322580645
+    },
+    {
+      "file": "0041.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 6.9903262999723665,
+      "spoilers": 0.5806451612903226
+    },
+    {
+      "file": "0042.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 7.124118399980944,
+      "spoilers": 0.6451612903225806
+    },
+    {
+      "file": "0043.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 7.258203699951991,
+      "spoilers": 0.7096774193548387
+    },
+    {
+      "file": "0044.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 7.391826599952765,
+      "spoilers": 0.7741935483870968
+    },
+    {
+      "file": "0045.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 7.525223799981177,
+      "spoilers": 0.8387096774193549
+    },
+    {
+      "file": "0046.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 7.656762600003276,
+      "spoilers": 0.9032258064516129
+    },
+    {
+      "file": "0047.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 7.808527499961201,
+      "spoilers": 0.967741935483871
+    },
+    {
+      "file": "0048.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.05855919996975,
+      "spoilers": 0.967741935483871
+    },
+    {
+      "file": "0049.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.192837099952158,
+      "spoilers": 0.903225806451613
+    },
+    {
+      "file": "0050.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.323074399959296,
+      "spoilers": 0.8387096774193548
+    },
+    {
+      "file": "0051.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.459475299983751,
+      "spoilers": 0.7741935483870968
+    },
+    {
+      "file": "0052.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.606155399989802,
+      "spoilers": 0.7096774193548387
+    },
+    {
+      "file": "0053.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.725202999950852,
+      "spoilers": 0.6451612903225807
+    },
+    {
+      "file": "0054.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.857170599978417,
+      "spoilers": 0.5806451612903225
+    },
+    {
+      "file": "0055.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 8.991558799985796,
+      "spoilers": 0.5161290322580645
+    },
+    {
+      "file": "0056.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 9.122806900006253,
+      "spoilers": 0.4516129032258065
+    },
+    {
+      "file": "0057.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 9.25767649995396,
+      "spoilers": 0.3870967741935485
+    },
+    {
+      "file": "0058.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 9.391752899973653,
+      "spoilers": 0.32258064516129026
+    },
+    {
+      "file": "0059.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 9.526787699956913,
+      "spoilers": 0.25806451612903225
+    },
+    {
+      "file": "0060.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 9.656284499971662,
+      "spoilers": 0.19354838709677424
+    },
+    {
+      "file": "0061.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 9.80685709998943,
+      "spoilers": 0.12903225806451624
+    },
+    {
+      "file": "0062.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 9.923670499993023,
+      "spoilers": 0.06451612903225801
+    },
+    {
+      "file": "0063.jpg",
+      "scene": "Spoilers : sortie puis rentr\u00e9e",
+      "seconds_since_start": 10.057990000001155,
+      "spoilers": 0
+    },
+    {
+      "file": "0064.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 10.77335370000219,
+      "spoilers": 0
+    },
+    {
+      "file": "0065.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 10.907329799956642,
+      "spoilers": 0
+    },
+    {
+      "file": "0066.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.039651300001424,
+      "spoilers": 0
+    },
+    {
+      "file": "0067.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.191176299995277,
+      "spoilers": 0
+    },
+    {
+      "file": "0068.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.30713420000393,
+      "spoilers": 0
+    },
+    {
+      "file": "0069.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.456728899967857,
+      "spoilers": 0
+    },
+    {
+      "file": "0070.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.573481999977957,
+      "spoilers": 0
+    },
+    {
+      "file": "0071.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.708598500001244,
+      "spoilers": 0
+    },
+    {
+      "file": "0072.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.84077809995506,
+      "spoilers": 0
+    },
+    {
+      "file": "0073.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 11.97323119995417,
+      "spoilers": 0
+    },
+    {
+      "file": "0074.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 12.107993399957195,
+      "spoilers": 0
+    },
+    {
+      "file": "0075.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 12.241358499974012,
+      "spoilers": 0
+    },
+    {
+      "file": "0076.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 12.372784100007266,
+      "spoilers": 0
+    },
+    {
+      "file": "0077.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 12.507065799960401,
+      "spoilers": 0
+    },
+    {
+      "file": "0078.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 12.642087699961849,
+      "spoilers": 0
+    },
+    {
+      "file": "0079.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 12.774351299973205,
+      "spoilers": 0
+    },
+    {
+      "file": "0080.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 12.906678100000136,
+      "spoilers": 0
+    },
+    {
+      "file": "0081.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.040249899961054,
+      "spoilers": 0
+    },
+    {
+      "file": "0082.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.190288999991026,
+      "spoilers": 0
+    },
+    {
+      "file": "0083.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.308197899954394,
+      "spoilers": 0
+    },
+    {
+      "file": "0084.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.440516499977093,
+      "spoilers": 0
+    },
+    {
+      "file": "0085.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.573043199954554,
+      "spoilers": 0
+    },
+    {
+      "file": "0086.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.723071399959736,
+      "spoilers": 0
+    },
+    {
+      "file": "0087.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.841264199989382,
+      "spoilers": 0
+    },
+    {
+      "file": "0088.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 13.973661699972581,
+      "spoilers": 0
+    },
+    {
+      "file": "0089.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 14.125407599960454,
+      "spoilers": 0
+    },
+    {
+      "file": "0090.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 14.260514199966565,
+      "spoilers": 0
+    },
+    {
+      "file": "0091.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 14.392046099994332,
+      "spoilers": 0
+    },
+    {
+      "file": "0092.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 14.506610199983697,
+      "spoilers": 0
+    },
+    {
+      "file": "0093.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 14.656880699971225,
+      "spoilers": 0
+    },
+    {
+      "file": "0094.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 14.790723799960688,
+      "spoilers": 0
+    },
+    {
+      "file": "0095.jpg",
+      "scene": "Grille UV \u2014 contr\u00f4le des surfaces",
+      "seconds_since_start": 14.906625899951905,
+      "spoilers": 0
+    },
+    {
+      "file": "0096.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 15.44095809996361,
+      "spoilers": 0
+    },
+    {
+      "file": "0097.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 15.573963499977253,
+      "spoilers": 0
+    },
+    {
+      "file": "0098.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 15.72842679999303,
+      "spoilers": 0
+    },
+    {
+      "file": "0099.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 15.860112499969546,
+      "spoilers": 0
+    },
+    {
+      "file": "0100.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 15.975566599983722,
+      "spoilers": 0
+    },
+    {
+      "file": "0101.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 16.126105599978473,
+      "spoilers": 0
+    },
+    {
+      "file": "0102.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 16.259604099963326,
+      "spoilers": 0
+    },
+    {
+      "file": "0103.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 16.375167999998666,
+      "spoilers": 0
+    },
+    {
+      "file": "0104.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 16.525151799956802,
+      "spoilers": 0
+    },
+    {
+      "file": "0105.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 16.642632299975958,
+      "spoilers": 0
+    },
+    {
+      "file": "0106.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 16.792319000000134,
+      "spoilers": 0
+    },
+    {
+      "file": "0107.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 16.926380999968387,
+      "spoilers": 0
+    },
+    {
+      "file": "0108.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.041410799953155,
+      "spoilers": 0
+    },
+    {
+      "file": "0109.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.193045699968934,
+      "spoilers": 0
+    },
+    {
+      "file": "0110.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.309114300005604,
+      "spoilers": 0
+    },
+    {
+      "file": "0111.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.461024899967015,
+      "spoilers": 0
+    },
+    {
+      "file": "0112.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.574356800003443,
+      "spoilers": 0
+    },
+    {
+      "file": "0113.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.708490399993025,
+      "spoilers": 0
+    },
+    {
+      "file": "0114.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.840752199990675,
+      "spoilers": 0
+    },
+    {
+      "file": "0115.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 17.97598469996592,
+      "spoilers": 0
+    },
+    {
+      "file": "0116.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 18.125110199966002,
+      "spoilers": 0
+    },
+    {
+      "file": "0117.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 18.240992399980314,
+      "spoilers": 0
+    },
+    {
+      "file": "0118.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 18.376034099957906,
+      "spoilers": 0
+    },
+    {
+      "file": "0119.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 18.509440099995118,
+      "spoilers": 0
+    },
+    {
+      "file": "0120.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 18.64335349999601,
+      "spoilers": 0
+    },
+    {
+      "file": "0121.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 18.792474199959543,
+      "spoilers": 0
+    },
+    {
+      "file": "0122.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 18.92696029995568,
+      "spoilers": 0
+    },
+    {
+      "file": "0123.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 19.041546699998435,
+      "spoilers": 0
+    },
+    {
+      "file": "0124.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 19.192480099969544,
+      "spoilers": 0
+    },
+    {
+      "file": "0125.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 19.325192099960987,
+      "spoilers": 0
+    },
+    {
+      "file": "0126.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 19.44214070000453,
+      "spoilers": 0
+    },
+    {
+      "file": "0127.jpg",
+      "scene": "Vue pilote \u2014 instruments et verre",
+      "seconds_since_start": 19.592981099965982,
+      "spoilers": 0
+    },
+    {
+      "file": "0128.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 20.25801849999698,
+      "spoilers": 0
+    },
+    {
+      "file": "0129.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 20.3909897999838,
+      "spoilers": 0.06451612903225801
+    },
+    {
+      "file": "0130.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 20.524273699964397,
+      "spoilers": 0.12903225806451613
+    },
+    {
+      "file": "0131.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 20.659326099965256,
+      "spoilers": 0.19354838709677424
+    },
+    {
+      "file": "0132.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 20.79186389996903,
+      "spoilers": 0.25806451612903225
+    },
+    {
+      "file": "0133.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 20.924752999970224,
+      "spoilers": 0.32258064516129026
+    },
+    {
+      "file": "0134.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 21.058067499950994,
+      "spoilers": 0.3870967741935484
+    },
+    {
+      "file": "0135.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 21.191919799952302,
+      "spoilers": 0.4516129032258065
+    },
+    {
+      "file": "0136.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 21.32350729999598,
+      "spoilers": 0.5161290322580645
+    },
+    {
+      "file": "0137.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 21.45771639997838,
+      "spoilers": 0.5806451612903226
+    },
+    {
+      "file": "0138.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 21.59193439997034,
+      "spoilers": 0.6451612903225806
+    },
+    {
+      "file": "0139.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 21.726225799997337,
+      "spoilers": 0.7096774193548387
+    },
+    {
+      "file": "0140.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 21.85902769997483,
+      "spoilers": 0.7741935483870968
+    },
+    {
+      "file": "0141.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.0076111999806,
+      "spoilers": 0.8387096774193549
+    },
+    {
+      "file": "0142.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.124261899967678,
+      "spoilers": 0.9032258064516129
+    },
+    {
+      "file": "0143.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.260062099958304,
+      "spoilers": 0.967741935483871
+    },
+    {
+      "file": "0144.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.392702199984342,
+      "spoilers": 0.967741935483871
+    },
+    {
+      "file": "0145.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.525228199956473,
+      "spoilers": 0.903225806451613
+    },
+    {
+      "file": "0146.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.675967299961485,
+      "spoilers": 0.8387096774193548
+    },
+    {
+      "file": "0147.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.797663799952716,
+      "spoilers": 0.7741935483870968
+    },
+    {
+      "file": "0148.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 22.943116899987217,
+      "spoilers": 0.7096774193548387
+    },
+    {
+      "file": "0149.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.076778699993156,
+      "spoilers": 0.6451612903225807
+    },
+    {
+      "file": "0150.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.212204199982807,
+      "spoilers": 0.5806451612903225
+    },
+    {
+      "file": "0151.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.328158299962524,
+      "spoilers": 0.5161290322580645
+    },
+    {
+      "file": "0152.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.459212799964007,
+      "spoilers": 0.4516129032258065
+    },
+    {
+      "file": "0153.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.592642200004775,
+      "spoilers": 0.3870967741935485
+    },
+    {
+      "file": "0154.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.7413380999933,
+      "spoilers": 0.32258064516129026
+    },
+    {
+      "file": "0155.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.86233400000492,
+      "spoilers": 0.25806451612903225
+    },
+    {
+      "file": "0156.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 23.992969599959906,
+      "spoilers": 0.19354838709677424
+    },
+    {
+      "file": "0157.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 24.125822399975732,
+      "spoilers": 0.12903225806451624
+    },
+    {
+      "file": "0158.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 24.26074159995187,
+      "spoilers": 0.06451612903225801
+    },
+    {
+      "file": "0159.jpg",
+      "scene": "Vue lat\u00e9rale \u2014 spoilers",
+      "seconds_since_start": 24.39581239997642,
+      "spoilers": 0
+    },
+    {
+      "file": "0160.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 24.926457099965774,
+      "spoilers": 0
+    },
+    {
+      "file": "0161.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.058775999990758,
+      "spoilers": 0
+    },
+    {
+      "file": "0162.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.193422999989707,
+      "spoilers": 0
+    },
+    {
+      "file": "0163.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.326121099991724,
+      "spoilers": 0
+    },
+    {
+      "file": "0164.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.458237099985126,
+      "spoilers": 0
+    },
+    {
+      "file": "0165.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.5966026999522,
+      "spoilers": 0
+    },
+    {
+      "file": "0166.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.748783999995794,
+      "spoilers": 0
+    },
+    {
+      "file": "0167.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.87637839996023,
+      "spoilers": 0
+    },
+    {
+      "file": "0168.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 25.991406599991024,
+      "spoilers": 0
+    },
+    {
+      "file": "0169.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 26.141182599996682,
+      "spoilers": 0
+    },
+    {
+      "file": "0170.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 26.258544599986635,
+      "spoilers": 0
+    },
+    {
+      "file": "0171.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 26.396329699957278,
+      "spoilers": 0
+    },
+    {
+      "file": "0172.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 26.525191799970344,
+      "spoilers": 0
+    },
+    {
+      "file": "0173.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 26.675863499986008,
+      "spoilers": 0
+    },
+    {
+      "file": "0174.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 26.792492699983995,
+      "spoilers": 0
+    },
+    {
+      "file": "0175.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 26.926070899993647,
+      "spoilers": 0
+    },
+    {
+      "file": "0176.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.07358559995191,
+      "spoilers": 0
+    },
+    {
+      "file": "0177.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.190755799994804,
+      "spoilers": 0
+    },
+    {
+      "file": "0178.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.323838499956764,
+      "spoilers": 0
+    },
+    {
+      "file": "0179.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.459818999981508,
+      "spoilers": 0
+    },
+    {
+      "file": "0180.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.590764499967918,
+      "spoilers": 0
+    },
+    {
+      "file": "0181.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.742214999976568,
+      "spoilers": 0
+    },
+    {
+      "file": "0182.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.875545499962755,
+      "spoilers": 0
+    },
+    {
+      "file": "0183.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 27.994295899989083,
+      "spoilers": 0
+    },
+    {
+      "file": "0184.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 28.142102199955843,
+      "spoilers": 0
+    },
+    {
+      "file": "0185.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 28.25762259995099,
+      "spoilers": 0
+    },
+    {
+      "file": "0186.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 28.40887489996385,
+      "spoilers": 0
+    },
+    {
+      "file": "0187.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 28.527133199968375,
+      "spoilers": 0
+    },
+    {
+      "file": "0188.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 28.658143499982543,
+      "spoilers": 0
+    },
+    {
+      "file": "0189.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 28.791485399997327,
+      "spoilers": 0
+    },
+    {
+      "file": "0190.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 28.941733099985868,
+      "spoilers": 0
+    },
+    {
+      "file": "0191.jpg",
+      "scene": "Poste arri\u00e8re \u2014 tenue et harnais",
+      "seconds_since_start": 29.059775299974717,
+      "spoilers": 0
+    },
+    {
+      "file": "0192.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 29.593192700005602,
+      "spoilers": 0
+    },
+    {
+      "file": "0193.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 29.74068799999077,
+      "spoilers": 0
+    },
+    {
+      "file": "0194.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 29.876319899980444,
+      "spoilers": 0
+    },
+    {
+      "file": "0195.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.01023419998819,
+      "spoilers": 0
+    },
+    {
+      "file": "0196.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.141897799971048,
+      "spoilers": 0
+    },
+    {
+      "file": "0197.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.25818619999336,
+      "spoilers": 0
+    },
+    {
+      "file": "0198.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.393386199953966,
+      "spoilers": 0
+    },
+    {
+      "file": "0199.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.54226269997889,
+      "spoilers": 0
+    },
+    {
+      "file": "0200.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.659165999968536,
+      "spoilers": 0
+    },
+    {
+      "file": "0201.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.79316070000641,
+      "spoilers": 0
+    },
+    {
+      "file": "0202.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 30.941810699994676,
+      "spoilers": 0
+    },
+    {
+      "file": "0203.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 31.061175299983006,
+      "spoilers": 0
+    },
+    {
+      "file": "0204.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 31.20827449997887,
+      "spoilers": 0
+    },
+    {
+      "file": "0205.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 31.341434800007846,
+      "spoilers": 0
+    },
+    {
+      "file": "0206.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 31.45833589998074,
+      "spoilers": 0
+    },
+    {
+      "file": "0207.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 31.59348029998364,
+      "spoilers": 0
+    },
+    {
+      "file": "0208.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 31.741950499999803,
+      "spoilers": 0
+    },
+    {
+      "file": "0209.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 31.858715199981816,
+      "spoilers": 0
+    },
+    {
+      "file": "0210.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.00788150000153,
+      "spoilers": 0
+    },
+    {
+      "file": "0211.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.14297159999842,
+      "spoilers": 0
+    },
+    {
+      "file": "0212.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.258689099980984,
+      "spoilers": 0
+    },
+    {
+      "file": "0213.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.39937739999732,
+      "spoilers": 0
+    },
+    {
+      "file": "0214.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.540912299999036,
+      "spoilers": 0
+    },
+    {
+      "file": "0215.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.65861099999165,
+      "spoilers": 0
+    },
+    {
+      "file": "0216.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.79126480000559,
+      "spoilers": 0
+    },
+    {
+      "file": "0217.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 32.92573779996019,
+      "spoilers": 0
+    },
+    {
+      "file": "0218.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 33.05788679997204,
+      "spoilers": 0
+    },
+    {
+      "file": "0219.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 33.209808599960525,
+      "spoilers": 0
+    },
+    {
+      "file": "0220.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 33.342272499983665,
+      "spoilers": 0
+    },
+    {
+      "file": "0221.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 33.47526189999189,
+      "spoilers": 0
+    },
+    {
+      "file": "0222.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 33.60790539998561,
+      "spoilers": 0
+    },
+    {
+      "file": "0223.jpg",
+      "scene": "Retour au poste avant",
+      "seconds_since_start": 33.72716999996919,
+      "spoilers": 0
+    }
+  ],
+  "restored": true,
+  "saved_cameras": {
+    "0": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": -18,
+      "/sim/current-view/field-of-view": 80,
+      "/sim/current-view/z-offset-m": 1.65
+    },
+    "1": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": 0,
+      "/sim/current-view/field-of-view": 55,
+      "/sim/current-view/z-offset-m": -25
+    }
+  },
+  "restoration_errors": []
+}

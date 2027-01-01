@@ -1,0 +1,52 @@
+{
+  "tool": "enclosure_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/cockpit.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a0442308ff07baeda1120e3149c8bfeee681853e7737d11812519e37fe871782"
+    },
+    {
+      "file": "captures/dessus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "969314affdbd07b214bc2501a4490ac4464f0287dc60eed9ec6c2a24332b8e35"
+    },
+    {
+      "file": "captures/profil-droit.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "556b02d00cd2064597cd30f1b1c5afc1fb34847aa3d8ca55bc03982f66fd4d96"
+    },
+    {
+      "file": "captures/profil-gauche.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b2e110dad33b46cc0b5850b65fd05e36adfcbeaea472b50777daa4987e7974b0"
+    },
+    {
+      "file": "captures/trois-quarts.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6c9d388eea842857dfece680acb27d35332d3cbc37c2e9d3cf64dcab084621ed"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.enclosure_bench",
+    "D:\\SW233-work\\vis120\\attempt1\\enclosure_bench\\captures",
+    "--port",
+    "18337"
+  ],
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 16.64
+}
