@@ -166,3 +166,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [77 — Relier le câble au crochet](77-crochet-nez.md)
 
 - [78 — Vérifier les limites du largage](78-limites-largage.md)
+
+- [79 — Refuser les captures vides](79-captures-valides.md)

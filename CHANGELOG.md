@@ -4,6 +4,11 @@
 
 ### Corrigé / Fixed
 
+- FR : Refuser les captures illisibles, tronquées, trop petites ou uniformes avant enregistrement via Session.screenshot (VIS-81.7). Aucun remplacement automatique.
+- EN: Reject unreadable, truncated, undersized or uniform captures before saving through Session.screenshot (VIS-81.7). No automatic replacement.
+- FR : Vérifier un refus réel 1 × 1 et la fermeture de FlightGear ; accepter et examiner dix captures lors d’essais réussis. Ajouter sept tests et l’atelier 79 bilingue illustré.
+- EN: Verify a real 1 × 1 rejection and FlightGear closure; accept and review ten captures in successful tests. Add seven tests and illustrated bilingual workshop 79.
+
 - FR : Intégrer la [PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) après quatre contrôles réussis (`cc9655b`). Remplacer les captures aériennes inutilisables par les preuves du premier essai et leur rapport.
 - EN: Merge [PR #41](https://github.com/steveprudhomme/sw233-flightgear/pull/41) after four successful checks (`cc9655b`). Replace unusable aerotow captures with first-run evidence and its report.
 - FR : Conserver ouverts variante, cotes réelles, clavier physique, treuillage complet et vol remorqué. Ajouter le rejet des captures vides aux travaux restants. Alpha.33 inchangée.

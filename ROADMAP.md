@@ -1850,7 +1850,32 @@ PR #41 merged on 1 January 2027 at `cc9655b`, after four successful GitHub check
 
 - [x] Remplacer les captures aériennes 1 × 1 du second essai par les images valides du premier essai et leur rapport correspondant. / Replace second-run 1 × 1 aerotow captures with valid first-run images and their matching report.
 - [x] Vérifier dimensions, empreintes et liens ; publier la correction documentaire FR/EN. / Check dimensions, hashes and links; publish the FR/EN evidence correction.
-- [ ] Ajouter un refus des captures vides dans les outils d’essai avant leur prochaine utilisation. / Add empty-capture rejection to test tools before their next use.
+- [x] Refuser les captures vides dans les essais utilisant Session.screenshot, dont treuil et câble aérien (VIS-81.7). / Reject empty captures in tests using Session.screenshot, including winch and aerotow (VIS-81.7).
 
 Restent ouverts : numéro de série et variante, cotes réelles, touche o physique, treuillage complet et vol remorqué.
 Still open: serial number and variant, actual dimensions, physical o key, full winch launch and tow flight.
+
+### VIS-81.7 — Refuser les captures vides / Reject empty captures
+
+Responsable : mainteneur. Livrable : contrôle partagé, tests et bilan bilingue.
+Owner: maintainer. Deliverable: shared validation, tests and bilingual report.
+
+- [x] A — Définir les refus : données illisibles, image tronquée, dimensions inférieures à 320 × 180, image uniforme. / Define rejection: unreadable data, truncated image, dimensions below 320 × 180, uniform image.
+- [x] B — Valider dans Session.screenshot avant écriture ; protéger les essais treuil et câble aérien, sans reprise silencieuse. / Validate in Session.screenshot before writing; protect winch and aerotow tests without silent retries.
+- [x] C — Tester images valides, erreurs et régression 1 × 1 ; vérifier propagation de l’échec et fermeture de séance. / Test valid images, errors and the 1 × 1 regression; check failure propagation and session closure.
+- [x] D — Rejouer les deux essais dans FlightGear ; examiner les captures acceptées et documenter les contrôles FR/EN. / Repeat both FlightGear tests; inspect accepted images and document FR/EN checks.
+- [x] E — Vérifier sources, traductions et tutoriel ; commiter et publier sur GitHub. / Check sources, translations and workbook; commit and publish to GitHub.
+
+Réussite : aucune capture refusée n’est enregistrée comme preuve ; le rapport indique un échec, et la séance créée est fermée.
+Success: no rejected capture is saved as evidence; the report records failure, and the owned session closes.
+Limite : une image non uniforme peut montrer le mauvais cadrage. La revue visuelle reste nécessaire.
+Limit: a non-uniform image can show the wrong view. Visual review remains necessary.
+Les anciens outils qui lisent directement le serveur d’images feront l’objet d’un lot distinct ; aucune couverture globale annoncée.
+Older tools that read the image server directly require a separate stage; no global coverage is claimed.
+
+Bilan : [atelier 79 FR](docs/construction/79-captures-valides.md) / [EN](docs/en/construction/79-captures-valides.md).
+188 tests réussis. FlightGear : un refus réel 1 × 1, puis 10 images valides examinées ; toutes les séances fermées.
+Results: 188 tests passed. FlightGear: one real 1 × 1 rejection, then 10 valid images reviewed; all sessions closed.
+
+- [ ] Étendre le contrôle aux anciens outils qui accèdent directement au serveur d’images. / Extend the check to older tools that access the image server directly.
+- [ ] Établir la cause des réponses 1 × 1 intermittentes ; le rejet les détecte sans les réparer. / Establish the cause of intermittent 1 × 1 responses; rejection detects them but does not repair them.

@@ -1,0 +1,41 @@
+{
+  "scope_fr": "Cible artificielle dans ai/models ; calcul natif ; aucun vol remorqué.",
+  "scope_en": "Artificial ai/models target; native calculation; no tow flight.",
+  "physical_keyboard_tested": false,
+  "cases": [
+    {
+      "control": "rear",
+      "attached": {
+        "open": false,
+        "rope": true,
+        "distance_m": 50.505144,
+        "length_m": 60,
+        "target": "SW233-TEST-FIXTURE",
+        "broken": false,
+        "elastic_constant": 9111,
+        "break_force_n": 12345,
+        "force_lbs": 0,
+        "wow": true,
+        "groundspeed_kt": 5.8e-05,
+        "rope_local_m": [
+          -0.535,
+          0,
+          -0.425
+        ],
+        "force_structural_m": [
+          0.5349999968,
+          0.0,
+          -0.42499998819999996
+        ]
+      }
+    }
+  ],
+  "frames": [],
+  "passed": false,
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "native_module_sha256": "804a1687527f724cfb639bedac387240ade5bcde9797749225adc874a6d29c31",
+  "keyboard_binding": "sw233_release.request(\"rear\");",
+  "error": "Capture trop petite / Capture too small: 1 x 1; minimum 320 x 180",
+  "session_closed": true
+}

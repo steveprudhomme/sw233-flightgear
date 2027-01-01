@@ -177,3 +177,5 @@ Each task states its goal, actions, images and expected result.
 - [77 — Connect the cable to the hook](77-crochet-nez.md)
 
 - [78 — Check release limitations](78-limites-largage.md)
+
+- [79 — Reject empty captures](79-captures-valides.md)
