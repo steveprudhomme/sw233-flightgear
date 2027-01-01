@@ -46,6 +46,15 @@ Owner of each stage: maintainer; visual review with the user. External reviewers
 Le modèle reste prioritaire. La documentation bilingue accompagne chaque correction ; sa révision globale suit en deuxième priorité.
 The model remains the priority. Bilingual documentation accompanies each correction; its full review is the second priority.
 
+## Comparaison SGS 2-33 et essais préalables / SGS 2-33 comparison and baseline tests
+
+Ce lot précède tout réglage du modèle de vol ou des instruments. / Complete this stage before tuning the flight model or instruments.
+
+- [ ] REF-233 — Identifier variante, numéro de série, révision des manuels et équipement du planeur cible. / Identify the target variant, serial number, manual revisions and installed equipment.
+- [ ] FDM-233 — Mesurer le centrage, les débattements et la polaire du modèle actuel. / Measure the current model’s centre of gravity, control travel and glide polar.
+- [ ] INS-233 — Essayer les cadrans sur banc puis en vol simulé. / Test the gauges on the bench and in simulated flight.
+- [ ] REV-233 — Archiver les mesures, les écarts et les limites avant de choisir une correction. / Archive measurements, discrepancies and limitations before selecting a correction.
+
 ## Guide appliqué et preuves / Applied guide and evidence
 
 Le [bilan DOC-82](docs/planification/revue-roadmap-2027-01-01.md) explique les changements de cases et les réserves.
