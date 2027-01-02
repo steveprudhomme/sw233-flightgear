@@ -1,30 +1,30 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "D:\SW233-work\vis107\repo\tools\glass_bench.py", line 183, in <module>
-    capture(args.output, args.port, args.repeats, args.interval)
-    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\SW233-work\vis107\repo\tools\glass_bench.py", line 77, in capture
-    vsync_enable=fg.get('/sim/rendering/vsync-enable'),
-                 ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\SW233-work\vis107\repo\tools\glass_bench.py", line 35, in get
-    with urlopen(self.base + '/json' + path, timeout=15) as response:
-         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "D:\SW233-work\vis107\repo\tools\capture_http.py", line 71, in urlopen
-    return raw_urlopen(url, *args, **kwargs)
-  File "C:\Python313\Lib\urllib\request.py", line 189, in urlopen
-    return opener.open(url, data, timeout)
-           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-  File "C:\Python313\Lib\urllib\request.py", line 495, in open
-    response = meth(req, response)
-  File "C:\Python313\Lib\urllib\request.py", line 604, in http_response
-    response = self.parent.error(
-        'http', request, response, code, msg, hdrs)
-  File "C:\Python313\Lib\urllib\request.py", line 533, in error
-    return self._call_chain(*args)
-           ~~~~~~~~~~~~~~~~^^^^^^^
-  File "C:\Python313\Lib\urllib\request.py", line 466, in _call_chain
-    result = func(*args)
-  File "C:\Python313\Lib\urllib\request.py", line 613, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 404: Not Found
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\SW233-work\vis107\repo\tools\glass_bench.py", line 183, in <module>
+    capture(args.output, args.port, args.repeats, args.interval)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\glass_bench.py", line 77, in capture
+    vsync_enable=fg.get('/sim/rendering/vsync-enable'),
+                 ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\glass_bench.py", line 35, in get
+    with urlopen(self.base + '/json' + path, timeout=15) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\capture_http.py", line 71, in urlopen
+    return raw_urlopen(url, *args, **kwargs)
+  File "C:\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found
