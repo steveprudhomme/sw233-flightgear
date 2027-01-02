@@ -4,6 +4,7 @@ import json
 import math
 from pathlib import Path
 
+from tools.capture_http import parse_capture_args
 from tools.flightgear import execute
 from tools.glass_bench import Session
 from tools.parts_atlas import read_mesh
@@ -52,7 +53,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, required=True)
     parser.add_argument('--output', type=Path, required=True)
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     results = native_checks(args.port)
     args.output.write_text(json.dumps(results, indent=2)+'\n', encoding='utf-8')
     print(f'{len(results)} native tyre checks passed')

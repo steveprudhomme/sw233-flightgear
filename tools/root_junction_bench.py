@@ -5,7 +5,7 @@ import json
 import time
 from pathlib import Path
 
-from tools.capture_http import urlopen
+from tools.capture_http import parse_capture_args, urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.glass_bench import VIEW, Session
@@ -75,5 +75,5 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('output', type=Path)
     p.add_argument('--port', required=True, type=int)
-    args = p.parse_args()
+    args = parse_capture_args(p)
     capture(args.output, args.port)

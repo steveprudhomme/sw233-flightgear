@@ -193,3 +193,5 @@ Each task states its goal, actions, images and expected result.
 - [85 — Check every legacy capture](85-captures-repetees.md)
 
 - [86 — Check the other per-capture scenarios](86-scenarios-par-capture.md)
+
+- [87 — Protect a capture without the launcher](87-captures-autonomes.md)

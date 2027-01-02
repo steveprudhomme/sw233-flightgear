@@ -1,0 +1,152 @@
+[
+  {
+    "tool": "airframe_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "airspeed_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "altimeter_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "balance_native",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "canopy_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "capture_preview",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "checklist_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "compass_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "elevator_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "enclosure_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "finishing_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "installation_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "occupants_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "panel_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "placard_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "pressure_window_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "radio_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "radio_tuning_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "record_compass",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "record_variometer",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "root_junction_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "variometer_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "visual_demo",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "visuals_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "glass_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "reference_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "tire_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "wingtip_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "rolling_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  },
+  {
+    "tool": "slope_bench",
+    "help_exit_code": 0,
+    "binding_options": true
+  }
+]

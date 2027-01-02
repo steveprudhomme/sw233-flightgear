@@ -182,3 +182,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [85 — Contrôler chaque capture ancienne](85-captures-repetees.md)
 
 - [86 — Vérifier les autres scénarios par capture](86-scenarios-par-capture.md)
+
+- [87 — Protéger une capture sans lanceur](87-captures-autonomes.md)

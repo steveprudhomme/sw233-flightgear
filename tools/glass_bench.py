@@ -9,7 +9,7 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageStat
 
-from tools.capture_http import urlopen
+from tools.capture_http import parse_capture_args, urlopen
 from tools.capture_validation import validate_capture
 from tools.capture_window import check_capture_window
 from tools.flightgear import execute
@@ -42,7 +42,8 @@ class Session:
     def screenshot(self):
         if self.capture_pid is not None:
             check_capture_window(self.capture_pid)
-        with urlopen(self.base + '/screenshot?type=jpg', timeout=30) as response:
+        with urlopen(self.base + '/screenshot?type=jpg', timeout=30,
+                     owned_pid=self.capture_pid) as response:
             data = response.read()
         # FR : Échouer avant que l'appelant enregistre une preuve vide ; aucune reprise.
         # EN: Fail before the caller saves empty evidence; do not retry.
@@ -178,5 +179,5 @@ if __name__ == '__main__':
     parser.add_argument('--port', type=int, required=True)
     parser.add_argument('--repeats', type=int, default=3)
     parser.add_argument('--interval', type=float, default=1.0)
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     capture(args.output, args.port, args.repeats, args.interval)

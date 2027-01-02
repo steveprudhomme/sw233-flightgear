@@ -5,7 +5,7 @@ import math
 import time
 from pathlib import Path
 
-from tools.capture_http import urlopen
+from tools.capture_http import parse_capture_args, urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.launch import verify
@@ -71,5 +71,5 @@ if __name__ == '__main__':
     parser.add_argument('package', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--port', type=int, default=18099)
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     check(args.package.resolve(), args.output, args.port)

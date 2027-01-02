@@ -9,7 +9,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from tools.capture_http import urlopen
+from tools.capture_http import parse_capture_args, urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
@@ -163,6 +163,6 @@ if __name__ == '__main__':
     parser.add_argument('--heading', type=float, default=120)
     parser.add_argument('--pitch', type=float, default=15)
     parser.add_argument('--fov', type=float, default=30)
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     capture(args.output, args.port, args.samples, args.interval,
             args.heading, args.pitch, args.fov)

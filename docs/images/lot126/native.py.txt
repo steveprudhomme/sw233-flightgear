@@ -1,0 +1,57 @@
+import sys,json,time,subprocess,threading,os
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+sys.path.insert(0,'D:/SW233-work/vis107/repo')
+from tools.capture_window import capture_startupinfo,check_capture_window
+from tools.capture_diagnosis import set_window_state
+from tools.glass_bench import Session
+from tools.rolling_session import stop_owned,SESSION_ID
+from tools import legacy_native_suite as suite
+root=Path('D:/SW233-work/vis126/native');root.mkdir(parents=True)
+port=18347;sid='vis126-standalone';report={'cases':[]};process=None
+command=['C:/Program Files/FlightGear 2024.1/bin/fgfs.exe','--fg-root=C:/Users/steve/FlightGear/Downloads/fgdata_2024_1','--fg-aircraft=D:/SW233-work/vis116/package/Aircraft','--fg-scenery=C:/Users/steve/FlightGear/Downloads/TerraSync','--aircraft=sw233','--fdm=null','--in-air','--altitude=6000','--vc=60','--geometry=1280x720','--disable-sound','--disable-real-weather-fetch','--disable-terrasync','--read-only','--ignore-autosave',f'--httpd={port}',f'--prop:{SESSION_ID}={sid}']
+environment=dict(os.environ);environment.pop('SW233_CAPTURE_CONTEXT',None)
+try:
+ with (root/'flightgear.log').open('w') as log:
+  process=subprocess.Popen(command,stdout=log,stderr=log,startupinfo=capture_startupinfo())
+  fg=Session(port,capture_pid=process.pid)
+  for _ in range(90):
+   try:
+    if fg.get('/sim/initialized') and fg.get('/sim/sceneryloaded'):break
+   except (OSError,ValueError):pass
+   time.sleep(1)
+  else:raise TimeoutError('loading')
+  set_window_state(process.pid,False);time.sleep(1);check_capture_window(process.pid)
+  for label,tool,kind in [('missing','airspeed_bench','missing'),('foreign','airspeed_bench','foreign'),('wrong-pid','airspeed_bench','wrong-pid'),('jpeg','airspeed_bench','normal'),('png','root_junction_bench','normal'),('midtest','airspeed_bench','midtest')]:
+   folder=root/label;folder.mkdir();output=folder/'captures'
+   cmd=[sys.executable, 'tools/airspeed_bench.py'] if tool=='airspeed_bench' else [sys.executable,'-m','tools.root_junction_bench']
+   cmd += [str(output),'--port',str(port)]
+   if kind!='missing':cmd += ['--capture-pid',str(2147483647 if kind=='wrong-pid' else process.pid),'--capture-session-id','foreign' if kind=='foreign' else sid,'--capture-rejections',str(folder/'rejections.jsonl')]
+   stop=threading.Event();thread=None
+   if kind=='midtest':
+    def minimize():
+     while not stop.wait(.02):
+      if list(output.glob('*.jpg')):set_window_state(process.pid,True);return
+    thread=threading.Thread(target=minimize);thread.start()
+   before=fg.get('/sim/current-view/view-number')
+   try:
+    with (folder/'tool.log').open('w',encoding='utf-8') as log:
+     child=subprocess.run(cmd,cwd='D:/SW233-work/vis107/repo',env=environment,stdout=log,stderr=log,timeout=180)
+   finally:
+    stop.set()
+    if thread:thread.join(2)
+   item={'case':label,'command':cmd,'exit_code':child.returncode,'images':[p.name for p in output.glob('*') if p.suffix in ('.jpg','.png')],'simulator_preserved':process.poll() is None,'view_before':before,'view_after':fg.get('/sim/current-view/view-number')}
+   report['cases'].append(item);print(item,flush=True)
+   assert item['simulator_preserved']
+   assert (child.returncode==0)==(kind=='normal')
+finally:
+ if process:stop_owned(process)
+ report['session_closed']=process is None or process.poll() is not None
+ (root/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+args=SimpleNamespace(fgfs=Path(command[0]),fg_root=Path('C:/Users/steve/FlightGear/Downloads/fgdata_2024_1'),package=Path('D:/SW233-work/vis116/package'),scenery=Path('C:/Users/steve/FlightGear/Downloads/TerraSync'),port=18348,output=root/'inherited')
+def prepare(pid):
+ set_window_state(pid,False);time.sleep(1);return check_capture_window(pid)
+with patch.object(suite,'check_capture_window',side_effect=prepare):
+ result=suite.run_case(args,'airspeed_bench')
+assert result['passed'] and result['session_closed']

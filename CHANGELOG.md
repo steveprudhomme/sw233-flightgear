@@ -4,6 +4,17 @@
 
 ### Corrigé / Fixed
 
+- FR : VIS-81.15 — Protéger 30 commandes de capture autonomes. Exiger `--capture-pid` et `--capture-session-id` sans contexte hérité.
+- EN: VIS-81.15 — Protect 30 standalone capture commands. Require `--capture-pid` and `--capture-session-id` without inherited context.
+- FR : Vérifier le raccord avant les réglages et chaque image ; conserver les refus dans un journal facultatif. Les anciennes commandes doivent ajouter ces options.
+- EN: Check binding before settings and each image; retain rejections in an optional log. Older commands must add these options.
+- FR : Vérifier 224 tests, l’aide de 30 commandes et 36 images natives. Fermer trois séances ; conserver un premier essai PNG interrompu et son nouvel essai réussi.
+- EN: Check 224 tests, help for 30 commands and 36 native images. Close three sessions; retain an interrupted first PNG test and its successful new test.
+- FR : Documenter le lot dans l’atelier 87 FR/EN. Garder ouverts la matrice autonome complète, les autres plateformes, les causes des réductions et les essais physiques.
+- EN: Document the batch in FR/EN workshop 87. Keep the full standalone matrix, other platforms, minimization causes and physical tests open.
+- FR : Modèle alpha.33 inchangé ; aucune nouvelle publication de l’appareil.
+- EN: Alpha.33 model unchanged; no new aircraft release.
+
 - FR : Fusionner la [PR #49](https://github.com/steveprudhomme/sw233-flightgear/pull/49) le 2 janvier 2027 (`629710b`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #49](https://github.com/steveprudhomme/sw233-flightgear/pull/49) on 2 January 2027 (`629710b`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Intégrer le bilan VIS-81.14. Garder ouverts les outils sans contexte, les autres postes et plateformes, et les causes des réductions.

@@ -2164,3 +2164,33 @@ Tools without context, other computers and platforms, minimization causes and at
 La revue vidéo complète, les validations physiques et l’essai débutant restent à faire.
 Full video review, physical validation and beginner testing remain outstanding.
 Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unchanged: **0.1.0-alpha.33**.
+
+### VIS-81.15 — Protéger les outils autonomes / Protect standalone tools
+
+- [x] A — Définir un raccord explicite au processus, au port et à l’identifiant de séance ; refuser une capture sans raccord. / Define explicit process, port and session binding; reject captures without binding.
+- [x] B — Ajouter les options communes aux outils autonomes ; conserver le contexte hérité du lanceur et les séances déjà liées. / Add shared options to standalone tools; preserve inherited launcher context and already-bound sessions.
+- [x] C — Tester les paramètres manquants, les destinations étrangères et les réductions ; préserver le diagnostic brut. / Test missing parameters, foreign destinations and minimization; preserve raw diagnostics.
+- [x] D — Vérifier des commandes autonomes dans FlightGear, conserver les refus et fermer les séances créées pour les essais. / Check standalone commands in FlightGear, retain rejections and close sessions created for testing.
+- [x] E — Documenter les commandes FR/EN avec images, mettre à jour le bilan et publier sur GitHub. / Document FR/EN commands with images, update results and publish on GitHub.
+
+L’outil autonome ne ferme ni ne restaure la séance fournie par l’utilisateur. Le banc ferme uniquement les processus créés pour ses essais.
+The standalone tool neither closes nor restores the user-provided session. The fixture closes only processes created for its tests.
+Les autres postes et plateformes, les causes des réductions et les validations physiques restent ouverts.
+Other computers and platforms, minimization causes and physical validation remain open.
+
+Bilan : 30 commandes protégées ; 224 tests automatisés réussis et aide des 30 commandes vérifiée.
+Results: 30 commands protected; 224 automated tests passed and help checked for all 30 commands.
+Trois séances FlightGear fermées ; 36 images contrôlées, dont deux examinées visuellement. Premier refus PNG conservé, nouvel essai distinct réussi.
+Three FlightGear sessions closed; 36 images checked, including two visually reviewed. First PNG rejection retained; separate new test passed.
+Le refus après réduction volontaire et la compatibilité avec le contexte hérité sont vérifiés.
+Rejection after deliberate minimization and inherited-context compatibility are verified.
+Le travail « outils sans contexte » des bilans précédents est couvert par ce lot : un raccord est désormais obligatoire.
+The earlier “tools without context” work is covered by this batch: binding is now required.
+Voir [l’atelier 87](docs/construction/87-captures-autonomes.md) / See [workshop 87](docs/en/construction/87-captures-autonomes.md).
+
+- [ ] Vérifier toute la matrice des 30 commandes autonomes dans FlightGear. / Check the full 30-command standalone matrix in FlightGear.
+- [ ] Vérifier d’autres postes et plateformes ; expliquer les réductions non provoquées. / Check other computers and platforms; explain unprompted minimization.
+- [ ] Effectuer l’essai débutant, la revue vidéo complète et les validations physiques encore ouvertes. / Complete beginner testing, full video review and outstanding physical validation.
+
+Modèle et version de l’appareil inchangés : 0.1.0-alpha.33. Aucune nouvelle publication de l’appareil dans ce lot.
+Aircraft model and version unchanged: 0.1.0-alpha.33. No new aircraft release in this batch.

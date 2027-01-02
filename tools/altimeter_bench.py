@@ -7,7 +7,7 @@ import json
 import time
 from pathlib import Path
 
-from capture_http import urlopen
+from capture_http import parse_capture_args, urlopen
 from capture_validation import validate_capture
 from flightgear import execute
 from PIL import Image
@@ -120,5 +120,5 @@ if __name__ == "__main__":
     parser.add_argument("folder", type=Path)
     parser.add_argument("--port", type=int, default=18097)
     parser.add_argument("--pressure", action="store_true")
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     capture(args.folder, args.port, args.pressure)

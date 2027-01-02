@@ -2,6 +2,7 @@
 EN: Check rejection between captures and child-context isolation.
 """
 
+import argparse
 import io
 import json
 import tempfile
@@ -63,25 +64,88 @@ class CaptureHTTPTests(unittest.TestCase):
                     http.urlopen('http://127.0.0.1:18345/screenshot?type=jpg')
                 request.assert_not_called()
 
-    def test_property_requests_and_unbound_sessions_keep_existing_behavior(self):
+    def test_unbound_image_rejected_but_property_requests_work(self):
+        with patch.object(http.os, 'environ', {}), \
+                patch.object(http, 'raw_urlopen') as request:
+            with self.assertRaises(CaptureWindowError):
+                http.urlopen('http://127.0.0.1:18345/screenshot?type=jpg')
+            request.assert_not_called()
+            http.urlopen('http://127.0.0.1:18345/json/sim/initialized')
+            request.assert_called_once()
+
+    def test_owned_session_still_checks_window(self):
         with patch.object(http.os, 'environ', {}), \
                 patch.object(http, 'raw_urlopen') as request, \
                 patch.object(http, 'check_capture_window') as guard:
-            http.urlopen('http://127.0.0.1:18345/screenshot?type=jpg', timeout=20)
-            request.assert_called_once_with(
-                'http://127.0.0.1:18345/screenshot?type=jpg', timeout=20)
-            with patch.object(http.os, 'environ', {http.CONTEXT: 'invalid'}):
-                http.urlopen('http://127.0.0.1:18345/json/sim/initialized')
-            guard.assert_not_called()
+            http.urlopen('http://127.0.0.1:18345/screenshot?type=jpg', owned_pid=123)
+            guard.assert_called_once_with(123)
+            request.assert_called_once_with('http://127.0.0.1:18345/screenshot?type=jpg')
+
+    def parser(self):
+        parser = argparse.ArgumentParser()
+        parser.add_argument('--port', type=int, default=18345)
+        return parser
+
+    def test_standalone_options_bind_only_after_preflight(self):
+        environment = {}
+        with patch.object(http.os, 'environ', environment), \
+                patch('sys.argv', ['tool', '--capture-pid', '123',
+                                   '--capture-session-id', 'owned']), \
+                patch.object(http, 'check_context') as check:
+            args = http.parse_capture_args(self.parser())
+            self.assertEqual(args.capture_pid, 123)
+            self.assertEqual(json.loads(environment[http.CONTEXT])['session_id'], 'owned')
+            check.assert_called_once_with('http://127.0.0.1:18345/screenshot',
+                                          environment[http.CONTEXT])
+
+    def test_missing_standalone_options_stop_before_preflight(self):
+        for options in [[], ['--capture-pid', '123'], ['--capture-session-id', 'owned']]:
+            with self.subTest(options=options), patch.object(http.os, 'environ', {}), \
+                    patch('sys.argv', ['tool', *options]), patch('sys.stderr', io.StringIO()), \
+                    patch.object(http, 'check_context') as check:
+                with self.assertRaises(SystemExit):
+                    http.parse_capture_args(self.parser())
+                check.assert_not_called()
+
+    def test_inherited_context_preserved_and_checked(self):
+        environment = self.binding()
+        with patch.object(http.os, 'environ', environment), patch('sys.argv', ['tool']), \
+                patch.object(http, 'check_context') as check:
+            http.parse_capture_args(self.parser())
+            self.assertEqual(environment, self.binding())
+            check.assert_called_once()
+
+    def test_explicit_options_cannot_replace_inherited_context(self):
+        with patch.object(http.os, 'environ', self.binding()), \
+                patch('sys.argv', ['tool', '--capture-pid', '456']), \
+                patch('sys.stderr', io.StringIO()), patch.object(http, 'check_context') as check:
+            with self.assertRaises(SystemExit):
+                http.parse_capture_args(self.parser())
+            check.assert_not_called()
+
+    def test_failed_preflight_does_not_install_context(self):
+        environment = {}
+        with patch.object(http.os, 'environ', environment), \
+                patch('sys.argv', ['tool', '--capture-pid', '123',
+                                   '--capture-session-id', 'foreign']), \
+                patch.object(http, 'check_context', side_effect=CaptureWindowError('foreign', {})):
+            with self.assertRaises(CaptureWindowError):
+                http.parse_capture_args(self.parser())
+            self.assertNotIn(http.CONTEXT, environment)
 
     def test_inventory_uses_shared_transport_and_raw_diagnosis_does_not(self):
         root = Path(__file__).resolve().parents[1]
         for name in json.loads((root / 'docs/images/lot119/inventory.json').read_text()):
             source = (root / 'tools' / name).read_text(encoding='utf-8')
-            self.assertIn('capture_http import urlopen', source, name)
+            self.assertIn('capture_http import parse_capture_args, urlopen', source, name)
+            self.assertIn('args = parse_capture_args(', source, name)
             self.assertNotIn('urllib.request import urlopen', source, name)
         self.assertIn('urllib.request import urlopen',
                       (root / 'tools/capture_diagnosis.py').read_text(encoding='utf-8'))
+        for name in ('glass_bench', 'reference_bench', 'tire_bench',
+                     'wingtip_bench', 'rolling_bench', 'slope_bench'):
+            source = (root / 'tools' / f'{name}.py').read_text(encoding='utf-8')
+            self.assertIn('parse_capture_args(', source, name)
 
 
 if __name__ == '__main__':
