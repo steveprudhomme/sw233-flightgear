@@ -1,0 +1,30 @@
+{
+  "version": "2024.1.7",
+  "aircraft": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "views": [
+    {
+      "side": -1,
+      "heading": 270,
+      "pitch": 0,
+      "roll": 0,
+      "camera": [
+        -9.007,
+        0.65,
+        2.5
+      ],
+      "field_of_view": 50
+    },
+    {
+      "side": 1,
+      "heading": 90,
+      "pitch": 0,
+      "roll": 0,
+      "camera": [
+        9.007,
+        0.65,
+        2.5
+      ],
+      "field_of_view": 50
+    }
+  ]
+}

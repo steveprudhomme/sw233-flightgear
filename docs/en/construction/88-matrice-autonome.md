@@ -123,5 +123,5 @@ Side view of the main tyre after rolling measurements.
 
 Main tyre view near an artificial ramp.
 
-Wing-tip wheel framing needs correction. Contact images remain insufficient for overall physical validation.
+Wing-tip wheel framing is corrected in [workshop 89](89-cadrage-roues-aile.md). Contact images remain insufficient for overall physical validation.
 Shadows, perspective and artificial ramps limit their interpretation.

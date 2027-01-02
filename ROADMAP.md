@@ -2206,15 +2206,6 @@ The three verification checkboxes above remain open. Attribution of earlier reje
 Aucun nouvel essai FlightGear pour cette fusion. Version de l’appareil inchangée : **0.1.0-alpha.33**.
 No new FlightGear test for this merge. Aircraft version unchanged: **0.1.0-alpha.33**.
 
-### VIS-81.17 — Cadrer les deux roues d’aile / Frame both wing-tip wheels
-
-- [ ] A — Relever les positions des roues et les paramètres de caméra ; conserver les images précédentes. / Check wheel positions and camera settings; retain previous images.
-- [ ] B — Ajuster les deux vues pour montrer chaque roue et son support avec une marge. / Adjust both views to show each wheel and its support with a margin.
-- [ ] C — Exécuter la commande autonome dans FlightGear ; examiner les deux images et fermer les séances créées. / Run the standalone command in FlightGear; review both images and close created sessions.
-- [ ] D — Documenter la comparaison FR/EN, mettre à jour les vérifications et publier sur GitHub. / Document the FR/EN comparison, update checks and publish on GitHub.
-
-Cette correction porte sur la caméra. Les dimensions et les contacts physiques des roues restent hors de cette validation.
-This correction concerns the camera. Wheel dimensions and physical contact remain outside this validation.
 
 ### VIS-81.16 — Vérifier les 30 commandes autonomes / Verify 30 standalone commands
 
@@ -2237,7 +2228,7 @@ Préparation sur ancien paquet interrompue et archivée ; paquet courant reconst
 Preparation with an older package interrupted and archived; current package rebuilt at commit 4f81a16, 66 files checked.
 Voir [l’atelier 88](docs/construction/88-matrice-autonome.md) / See [workshop 88](docs/en/construction/88-matrice-autonome.md).
 
-- [ ] Reprendre le cadrage de la roue d’aile coupée au bas de l’image dans wingtip_bench. / Correct the wing-tip wheel framing cropped at the bottom in wingtip_bench.
+- [x] Reprendre le cadrage de la roue d’aile coupée au bas de l’image dans wingtip_bench. / Correct the wing-tip wheel framing cropped at the bottom in wingtip_bench.
 - [ ] Vérifier la disponibilité du réglage vsync de glass_bench sur les autres installations. / Check glass_bench vsync setting availability on other installations.
 - [ ] Vérifier les variantes restantes, les autres postes et plateformes ; expliquer les réductions et les anciens refus. / Check remaining variants, other computers and platforms; explain minimization and earlier rejections.
 - [ ] Effectuer la revue vidéo complète, l’essai débutant et les validations physiques. / Complete full video review, beginner testing and physical validation.
@@ -2254,3 +2245,24 @@ Les quatre cases de vérification ci-dessus restent ouvertes. Les échecs archiv
 The four verification checkboxes above remain open. Archived failures remain retained.
 Aucun nouvel essai FlightGear pour cette fusion. Version de l’appareil inchangée : **0.1.0-alpha.33**.
 No new FlightGear test for this merge. Aircraft version unchanged: **0.1.0-alpha.33**.
+
+### VIS-81.17 — Cadrer les deux roues d’aile / Frame both wing-tip wheels
+
+- [x] A — Relever les positions des roues et les paramètres de caméra ; conserver les images précédentes. / Check wheel positions and camera settings; retain previous images.
+- [x] B — Ajuster les deux vues pour montrer chaque roue et son support avec une marge. / Adjust both views to show each wheel and its support with a margin.
+- [x] C — Exécuter la commande autonome dans FlightGear ; examiner les deux images et fermer les séances créées. / Run the standalone command in FlightGear; review both images and close created sessions.
+- [x] D — Documenter la comparaison FR/EN, mettre à jour les vérifications et publier sur GitHub. / Document the FR/EN comparison, update checks and publish on GitHub.
+
+Cette correction porte sur la caméra. Les dimensions et les contacts physiques des roues restent hors de cette validation.
+This correction concerns the camera. Wheel dimensions and physical contact remain outside this validation.
+
+Bilan : deux roues et leurs supports entièrement cadrés dans FlightGear 2024.1.7, à 1280 × 720 pixels. Une séance créée et fermée.
+Results: both wheels and brackets fully framed in FlightGear 2024.1.7 at 1280 × 720 pixels. One session created and closed.
+Quatre images avant/après contrôlées ; 25 tests ciblés réussis. Aucune géométrie modifiée ; alpha.33 inchangée.
+Four before/after images checked; 25 targeted tests passed. No geometry changed; alpha.33 unchanged.
+Voir [l’atelier 89](docs/construction/89-cadrage-roues-aile.md) / See [workshop 89](docs/en/construction/89-cadrage-roues-aile.md).
+
+- [ ] Vérifier les autres formats d’écran et plateformes. / Check other screen formats and platforms.
+- [ ] Poursuivre séparément les validations dimensionnelles et physiques. / Continue dimensional and physical validation separately.
+
+Les autres vérifications ouvertes de VIS-81.16 restent à faire. / Other open VIS-81.16 checks remain outstanding.

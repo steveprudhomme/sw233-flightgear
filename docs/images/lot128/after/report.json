@@ -1,0 +1,112 @@
+{
+  "tool": "wingtip_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/roue--1.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8ffec533b5e314197a8ca7628797e64e11b69348bbbdcfd8574f9c95b614b680"
+    },
+    {
+      "file": "captures/roue-1.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "089940535ad4a13f93b7aa98dfdfb0166705965c806f355f400c2c5fce2fa73c"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 47788,
+    "windows": [
+      {
+        "handle": 48244844,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 41755764,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 24586378,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 46868054,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 43262820,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 27470558,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 58271388,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 49228772,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.wingtip_bench",
+    "--output",
+    "D:\\SW233-work\\vis128\\attempt1\\wingtip_bench\\captures",
+    "--port",
+    "18367",
+    "--capture-pid",
+    "47788",
+    "--capture-session-id",
+    "1557d0d14db649c195b385d64428b640",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis128\\attempt1\\wingtip_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 47788,
+    "port": 18367,
+    "session_id": "1557d0d14db649c195b385d64428b640",
+    "rejections": "D:\\SW233-work\\vis128\\attempt1\\wingtip_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 19.38
+}

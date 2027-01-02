@@ -123,5 +123,5 @@ Vue latérale du pneu principal après le relevé de roulage.
 
 Vue du pneu principal près d’une rampe artificielle.
 
-Le cadrage de la roue d’aile doit être repris. Les images de contact restent insuffisantes pour une validation physique globale.
+Le cadrage de la roue d’aile est corrigé dans [l’atelier 89](89-cadrage-roues-aile.md). Les images de contact restent insuffisantes pour une validation physique globale.
 Les ombres, la perspective et les rampes artificielles limitent leur interprétation.

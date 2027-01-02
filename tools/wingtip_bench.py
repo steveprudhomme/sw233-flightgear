@@ -1,4 +1,4 @@
-"""FR : Photographier les deux roues d'aile dans une sÃ©ance immobile dÃ©diÃ©e.
+"""FR : Photographier les deux roues d'aile dans une séance immobile dédiée.
 EN: Capture both wing-tip wheels in a dedicated static session.
 """
 
@@ -11,9 +11,14 @@ from tools.capture_http import parse_capture_args
 from tools.flightgear import execute
 from tools.glass_bench import Session
 
+# FR : Centrer roue et support entre 0,407 et 0,897 m ; garder une marge verticale.
+# EN: Center wheel and bracket between 0.407 and 0.897 m; retain vertical margin.
+CAMERA = (9.007, 0.65, 2.50)
+FIELD_OF_VIEW = 50
+
 
 def capture(port, output):
-    """FR : Utiliser le modÃ¨le de vol nul pour sÃ©parer dessin et contact physique.
+    """FR : Utiliser le modèle de vol nul pour séparer dessin et contact physique.
     EN: Use null FDM to separate visual geometry from physical contact.
     """
     session = Session(port)
@@ -28,20 +33,21 @@ def capture(port, output):
     )
     rows = []
     for side in (-1, 1):
-        # FR : Viser la piÃ¨ce, en axes de vue droite/haut/arriÃ¨re.
+        # FR : Viser la pièce, en axes de vue droite/haut/arrière.
         # EN: Place the camera near the component, using view axes right/up/aft.
         execute('setprop("/sim/current-view/view-number",0);', port)
-        session.put("/sim/current-view/x-offset-m", side * 8.507)
-        session.put("/sim/current-view/y-offset-m", 0.73)
-        session.put("/sim/current-view/z-offset-m", 2.50)
+        camera = [side * CAMERA[0], CAMERA[1], CAMERA[2]]
+        for axis, value in zip('xyz', camera):
+            session.put(f"/sim/current-view/{axis}-offset-m", value)
         heading = 270 if side < 0 else 90
         session.put("/sim/current-view/heading-offset-deg", heading)
         session.put("/sim/current-view/pitch-offset-deg", 0)
-        session.put("/sim/current-view/field-of-view", 60)
+        session.put("/sim/current-view/roll-offset-deg", 0)
+        session.put("/sim/current-view/field-of-view", FIELD_OF_VIEW)
         time.sleep(2)
         (output / f"roue-{side}.jpg").write_bytes(session.screenshot())
-        rows.append(dict(side=side, heading=heading,
-                         camera=[side * 8.507, 0.73, 2.5], field_of_view=60))
+        rows.append(dict(side=side, heading=heading, pitch=0, roll=0,
+                         camera=camera, field_of_view=FIELD_OF_VIEW))
     (output / "views.json").write_text(
         json.dumps(
             dict(
