@@ -4,6 +4,14 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #47](https://github.com/steveprudhomme/sw233-flightgear/pull/47) le 2 janvier 2027 (`97bec84`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #47](https://github.com/steveprudhomme/sw233-flightgear/pull/47) on 2 January 2027 (`97bec84`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Intégrer la prévention VIS-81.12. Garder ouverts l’origine des réductions, les autres postes et plateformes, et les requêtes directes des anciens outils.
+- EN: Integrate VIS-81.12 prevention. Keep minimization causes, other computers and platforms, and direct legacy-tool requests open.
+- FR : Conserver les validations physiques, la revue vidéo complète et l’essai débutant ouverts. Version 0.1.0-alpha.33 inchangée.
+- EN: Keep physical validation, full video review and beginner testing open. Version 0.1.0-alpha.33 unchanged.
+
+
 - FR : Ajouter VIS-81.12 : quatre lanceurs refusent une fenêtre Windows réduite, absente, ambiguë ou trop petite avant de lancer les captures.
 - EN: Add VIS-81.12: four launchers reject minimized, missing, ambiguous or undersized Windows windows before starting captures.
 - FR : Contrôler aussi chaque capture des séances liées à leur processus. Attendre l’initialisation du roulement et protéger sa capture finale.

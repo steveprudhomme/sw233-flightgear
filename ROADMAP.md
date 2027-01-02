@@ -2084,3 +2084,15 @@ See workshop 84 and its English version for evidence and scope.
 
 - [ ] Étendre le contrôle de fenêtre à chaque requête directe des anciens outils ; le contrôle actuel précède leur lancement. / Extend window checks to each direct legacy-tool request; the current check precedes their launch.
 - [ ] Vérifier les autres plateformes ; conserver la validation d’image quand le contrôle Windows est indisponible. / Check other platforms; retain image validation when Windows checks are unavailable.
+
+#### Fusion de VIS-81.12 / VIS-81.12 merge
+
+- [x] Fusionner la [PR #47](https://github.com/steveprudhomme/sw233-flightgear/pull/47) après les quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #47 after all four GitHub checks pass with Python 3.11 and 3.13.
+
+Fusion du 2 janvier 2027 : `97bec84`. Les sous-étapes A à F sont intégrées. Aucun nouveau test FlightGear n’est revendiqué pour cette fusion.
+Merge on 2 January 2027: `97bec84`. Steps A through F are integrated. No new FlightGear test is claimed for this merge.
+Les cases ouvertes ci-dessus restent ouvertes : origine des réductions, autre poste, autres plateformes et contrôle des requêtes directes des anciens outils.
+Open items above remain open: minimization causes, another computer, other platforms and direct legacy-tool request checks.
+L’attribution des anciens refus, les validations physiques, la revue vidéo complète et l’essai débutant restent à faire.
+Attribution of earlier rejections, physical validation, full video review and beginner testing remain outstanding.
+Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unchanged: **0.1.0-alpha.33**.
