@@ -2058,3 +2058,17 @@ Full video review, physical validations and beginner reader testing also remain 
 - [ ] Ajouter un contrôle explicite de la fenêtre propre aux lanceurs ; refuser avec un message utile sans masquer un échec. / Add an explicit owned-window check to launchers; reject with a useful message without hiding a failure.
 - [ ] Tester les fenêtres normales, réduites et ambiguës ; préserver les séances étrangères. / Test normal, minimized and ambiguous windows; preserve unrelated sessions.
 - [ ] Reproduire sur un autre poste ; ne pas attribuer les anciens refus sans preuve d’état de fenêtre. / Reproduce on another computer; do not attribute earlier rejections without window-state evidence.
+
+#### VIS-81.12 — Sous-étapes de réalisation / Implementation steps
+
+- [ ] A — Inventorier les lanceurs qui créent FlightGear et leurs réglages de fenêtre ; distinguer les faits des causes encore inconnues. / Inventory launchers that create FlightGear and their window settings; distinguish facts from unknown causes.
+- [ ] B — Partager un contrôle Windows en lecture seule, limité au processus créé ; refuser une fenêtre réduite, absente, ambiguë ou trop petite. / Share a read-only Windows check scoped to the created process; reject minimized, missing, ambiguous or undersized windows.
+- [ ] C — Contrôler la fenêtre avant de lancer les outils natifs ; vérifier aussi les captures des séances qui connaissent leur processus. / Check the window before launching native tools; also check captures in sessions that know their process.
+- [ ] D — Tester les refus avant requête, les états ambigus et la fermeture ; conserver le contrôle des images et les protections de séance étrangère. / Test rejection before requests, ambiguous states and shutdown; retain image validation and foreign-session protections.
+- [ ] E — Rejouer les états normal, réduit et restauré dans FlightGear ; vérifier le refus du lanceur et fermer les séances créées. / Replay normal, minimized and restored states in FlightGear; check launcher rejection and close owned sessions.
+- [ ] F — Publier le bilan, les limites et le tutoriel FR/EN ; mettre à jour GitHub. / Publish findings, limits and the FR/EN workshop; update GitHub.
+
+Aucune restauration automatique après un refus, aucune reprise silencieuse. Le diagnostic VIS-81.11 garde son accès brut pour reproduire les défauts.
+No automatic restoration after rejection and no silent retries. VIS-81.11 diagnostics retain raw access to reproduce failures.
+La reproduction sur un autre poste et l’origine exacte des réductions au lancement restent ouvertes sans preuve nouvelle.
+Reproduction on another computer and the exact origin of startup minimization remain open without new evidence.
