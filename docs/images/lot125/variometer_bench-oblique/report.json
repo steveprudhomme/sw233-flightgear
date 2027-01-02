@@ -1,0 +1,132 @@
+{
+  "tool": "variometer_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/vario--1000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "beb70cdc33eebba3906f9ca817947dbd9afb03efabae695eabf6d272446256ae"
+    },
+    {
+      "file": "captures/vario--2000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c7554657627e6f97230aac74962a1e16c97e9c1bc59126e0135481b9ecfbd55a"
+    },
+    {
+      "file": "captures/vario--500.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ba7adaecf318860d4ff9495d94b0d1adb99e6e6bc631c5d39836587c5a65ce09"
+    },
+    {
+      "file": "captures/vario-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fa9deb0ca5f594a44688e81e77504c5e33bab07f03eb8a634d0ab4d3332cad38"
+    },
+    {
+      "file": "captures/vario-1000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "21b3b4bf77e353098b91339b92d9df29ee2524671467acde0ac0f48a103650cd"
+    },
+    {
+      "file": "captures/vario-2000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3f4c58235563310314869985198159fbe194a2d0e59b50cb1470dd3ee5ef9317"
+    },
+    {
+      "file": "captures/vario-500.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5b870e774ded194b4710b74577fd4947b6148851bf3bfe3758c372474ae7f33a"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 101528,
+    "windows": [
+      {
+        "handle": 49027590,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 55190230,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 63446334,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 22881754,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 1714708,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 15533478,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 13902984,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 15605504,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\variometer_bench.py",
+    "D:\\SW233-work\\vis125\\native\\variometer_bench-oblique\\captures",
+    "--port",
+    "18346",
+    "--oblique"
+  ],
+  "capture_context": {
+    "pid": 101528,
+    "port": 18346,
+    "session_id": "99e8a8c99dbb46ec89f52ce256aa7a12",
+    "rejections": "D:\\SW233-work\\vis125\\native\\variometer_bench-oblique\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 19.75
+}

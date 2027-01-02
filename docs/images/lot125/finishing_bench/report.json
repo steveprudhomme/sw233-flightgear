@@ -1,0 +1,126 @@
+{
+  "tool": "finishing_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/cockpit.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7f71e6eca7d8459f75f6d3217fcc64b6915ab369e599b7b825e06ccae429099c"
+    },
+    {
+      "file": "captures/exterieur/cadres.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "45a7d8a2be6609a05bff02f6bff79c86c66197a95c3fe7ddadd6710723484995"
+    },
+    {
+      "file": "captures/exterieur/coque-sans-livree.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fe0dc0d333d447cb2ea18ce41efae8e4121ddf639da25dd9f89c735788e1de1b"
+    },
+    {
+      "file": "captures/exterieur/grille.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f8153584bcd65ebb9175850bfdb9be6177b066e5ea191f2505fc2faaf484e6e1"
+    },
+    {
+      "file": "captures/exterieur/lumiere-a.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4db7a60828520d014463d285d9f703ffb4b7ea7d1603ef94c120572deb54550a"
+    },
+    {
+      "file": "captures/exterieur/lumiere-b.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b794fc9a1f16a3fb66eb90129459d1b963989b8c9977644fc422496cce807052"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 77876,
+    "windows": [
+      {
+        "handle": 24518762,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 21636888,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 33629766,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 24585050,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 14419366,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 28124214,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 15280206,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 27731660,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.finishing_bench",
+    "D:\\SW233-work\\vis125\\native\\finishing_bench\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 77876,
+    "port": 18346,
+    "session_id": "7f3a0272c40646cca3775835d04f7b43",
+    "rejections": "D:\\SW233-work\\vis125\\native\\finishing_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 53.8
+}

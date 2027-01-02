@@ -1,0 +1,113 @@
+{
+  "tool": "radio_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/biais-10.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "96b906a24df14e796f39a70fdd7cf1cbcc6c8c6f2e0906208a72fa34476b8535"
+    },
+    {
+      "file": "captures/biais-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "505004c647f1beeb8a32e136162101be3b289d3c9d2cb0f32e25818c80fe5edc"
+    },
+    {
+      "file": "captures/face-10.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1a0155dea31200e117b8146697926edb32a8929ea45e3e73061aa21eb1d6cf3f"
+    },
+    {
+      "file": "captures/face-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "510c10c0f160a4dbf9a084341a1f2d0424de312d85868a65145929ce3761e46f"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 97004,
+    "windows": [
+      {
+        "handle": 26748266,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 19474254,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 28059340,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 48503302,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 54600406,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 63642600,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 1190420,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 21702362,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\radio_bench.py",
+    "D:\\SW233-work\\vis125\\native\\radio_bench\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 97004,
+    "port": 18346,
+    "session_id": "a1d0382bf7a74524b523622eb8229567",
+    "rejections": "D:\\SW233-work\\vis125\\native\\radio_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 23.27
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "case": "airframe_bench",
+    "file": "airframe_bench/captures/crew-far.png",
+    "sha256": "462af0dbcc223317f84881460f9be5c73249b65bb40470ae69918dbefa8779b6",
+    "visually_reviewed": true
+  },
+  {
+    "case": "altimeter_bench",
+    "file": "altimeter_bench/captures/alt-0.jpg",
+    "sha256": "db35b0ea57a5bbe9c09b79b4a0fb62c6b02f4948823832079fe93114ad7672bb",
+    "visually_reviewed": true
+  },
+  {
+    "case": "balance_native",
+    "file": "balance_native/captures/chargement-140-220.jpg",
+    "sha256": "1f78837ab48173318668777916b8491845e907b5a4da83a22597d253091ffb1a",
+    "visually_reviewed": true
+  },
+  {
+    "case": "canopy_bench",
+    "file": "canopy_bench/captures/cockpit-equipage-0-000.jpg",
+    "sha256": "759df35f64d836feba260fe4380424ec0496b5330c7d4640521f20e32af7b029",
+    "visually_reviewed": true
+  },
+  {
+    "case": "capture_preview",
+    "file": "capture_preview/captures/exterior.jpg",
+    "sha256": "51b062f89b533c42dd0dbf74c092da90958d6304cc0e6f294b4659fbb673153f",
+    "visually_reviewed": true
+  },
+  {
+    "case": "checklist_bench",
+    "file": "checklist_bench/captures/bascule-ouverte-en.jpg",
+    "sha256": "809aa9f190cdfa1a37fdd30d4ce735d8f68f0c1fb0d5ede923faee9245a4e7da",
+    "visually_reviewed": true
+  },
+  {
+    "case": "compass_bench",
+    "file": "compass_bench/captures/biais-000.jpg",
+    "sha256": "5cb0c3ced55f2b107f5804759ea0df70823bbcffe3e50f3822c5332f2b1bd301",
+    "visually_reviewed": true
+  },
+  {
+    "case": "elevator_bench",
+    "file": "elevator_bench/captures/bas.jpg",
+    "sha256": "63d38d288ca5f8132c290682baa840d1ff2aff67e18de97da3c6309f3d62b4da",
+    "visually_reviewed": true
+  },
+  {
+    "case": "enclosure_bench",
+    "file": "enclosure_bench/captures/cockpit.jpg",
+    "sha256": "128f8ca6a2a4bd081cf42136f098a014f4f753a6421b58c4957267e2cbc9f6bc",
+    "visually_reviewed": true
+  },
+  {
+    "case": "finishing_bench",
+    "file": "finishing_bench/captures/cockpit.png",
+    "sha256": "7f71e6eca7d8459f75f6d3217fcc64b6915ab369e599b7b825e06ccae429099c",
+    "visually_reviewed": true
+  },
+  {
+    "case": "installation_bench",
+    "file": "installation_bench/captures/cockpit.jpg",
+    "sha256": "4b18fbc9c5d63c804b6967786a93557077f343abcd4cb955b651460987822dca",
+    "visually_reviewed": true
+  },
+  {
+    "case": "occupants_bench",
+    "file": "occupants_bench/captures/arriere-moins.jpg",
+    "sha256": "f4e29ba54072ca3ee3fd43a26e006c8f44b7b6a906d577248ae6a563dc449c02",
+    "visually_reviewed": true
+  },
+  {
+    "case": "panel_bench",
+    "file": "panel_bench/captures/heading-010.jpg",
+    "sha256": "40196df3e856a1b72a66300f1426943c9936e12ba3799c40cdb400a2fb8c19c7",
+    "visually_reviewed": true
+  },
+  {
+    "case": "placard_bench",
+    "file": "placard_bench/captures/en-biais.jpg",
+    "sha256": "298a8ea05fbade1f4f290a778011126022503f6a8feb4af6f80143b3397c780b",
+    "visually_reviewed": true
+  },
+  {
+    "case": "pressure_window_bench",
+    "file": "pressure_window_bench/captures/pression-28.00.jpg",
+    "sha256": "73f12cac241b320de89339136b3111ff3397b2f297fe54d69dd0ad60fab1cb8d",
+    "visually_reviewed": true
+  },
+  {
+    "case": "radio_bench",
+    "file": "radio_bench/captures/biais-10.jpg",
+    "sha256": "96b906a24df14e796f39a70fdd7cf1cbcc6c8c6f2e0906208a72fa34476b8535",
+    "visually_reviewed": true
+  },
+  {
+    "case": "radio_tuning_bench",
+    "file": "radio_tuning_bench/captures/borrow.jpg",
+    "sha256": "445be0b8c7d4eac3246a497d17868a8a354ae52db192b931ac7dc03b62f8efcc",
+    "visually_reviewed": true
+  },
+  {
+    "case": "record_compass",
+    "file": "record_compass/captures/0000.jpg",
+    "sha256": "28b0c90703edb86f6d53c3ae6ad3422ef7f07c9f1cea8ca4ac6fa35c538f10c0",
+    "visually_reviewed": true
+  },
+  {
+    "case": "record_variometer",
+    "file": "record_variometer/captures/0000.jpg",
+    "sha256": "b0c573b4aa7062f5399cc1797d8418c6b9816ce0a5e07ca160ef9f659b128c56",
+    "visually_reviewed": true
+  },
+  {
+    "case": "variometer_bench",
+    "file": "variometer_bench/captures/vario--1000.jpg",
+    "sha256": "78629335b5d41ff27778d24b7ac2ecc6ac689bfc691c826882c807f107dad7e4",
+    "visually_reviewed": true
+  },
+  {
+    "case": "visual_demo",
+    "file": "visual_demo/captures/0000.jpg",
+    "sha256": "1cb35b165c425b42431d6a1ad033419c560abf22a2260c03277d28025aa60389",
+    "visually_reviewed": true
+  },
+  {
+    "case": "visuals_bench",
+    "file": "visuals_bench/captures/both.jpg",
+    "sha256": "8751350ae43a90976714faac2781f7c6e269ca10cea6c4afdbe84e4347e7c455",
+    "visually_reviewed": true
+  },
+  {
+    "case": "pressure_window_bench-oblique",
+    "file": "pressure_window_bench-oblique/captures/pression-28.00.jpg",
+    "sha256": "6b1a9feec33be491bd02a2eb702c53afdb79f1cab29557fed87d7e36ebbc26ea",
+    "visually_reviewed": true
+  },
+  {
+    "case": "variometer_bench-oblique",
+    "file": "variometer_bench-oblique/captures/vario--1000.jpg",
+    "sha256": "beb70cdc33eebba3906f9ca817947dbd9afb03efabae695eabf6d272446256ae",
+    "visually_reviewed": true
+  }
+]

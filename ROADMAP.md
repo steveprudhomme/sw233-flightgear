@@ -21,8 +21,8 @@ PR #40 fusionnée après quatre contrôles réussis. / PR #40 merged after four 
 | Formes / Shapes | Reprises nez, coque, ailes et empennages avec superpositions / Nose, shell, wing and tail revisions with overlays | Fidélité globale, dessous constructeur, cotes inconnues / Overall fidelity, manufacturer underside view, unknown dimensions |
 | Cockpit | Moulage accepté ; coussins, harnais portés, verrière et porte mobiles / Accepted moulding; cushions, worn harnesses, moving canopy and door | Dimensions du moulage, harnais au repos, mécanismes réels / Moulding dimensions, resting harnesses, real mechanisms |
 | Largage / Release | Deux commandes fonctionnelles, crochet simplifié et câble aligné / Two working controls, simplified hook and aligned cable | Touche physique o, mécanisme détaillé, lancement en vol / Physical o key, detailed mechanism, airborne launch |
-| Validation | 218 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 218 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
-| Documentation | 69 paires FR/EN ; chaîne DITA quatre formats / 69 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
+| Validation | 218 tests ; 24 scénarios natifs exécutés (VIS-81.14) / 218 tests; 24 native scenarios executed (VIS-81.14) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
+| Documentation | 70 paires FR/EN ; chaîne DITA quatre formats / 70 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
 | Livrée / Livery | Jaune/bleu C-FYLP provisoire / Provisional yellow/blue C-FYLP | Références propres à chaque appareil / Aircraft-specific references |
 
 Une case cochée confirme son travail précis, pas toutes les dimensions ni la fidélité globale.
@@ -2116,7 +2116,7 @@ All 25 written images are valid; two are visually reviewed and published in [wor
 L’intégration couvre 24 outils ; deux outils ont été rejoués dans ce lot. Les preuves des lots précédents ne deviennent pas de nouveaux essais.
 Integration covers 24 tools; two tools were replayed in this batch. Earlier evidence does not become new testing.
 
-- [ ] Rejouer les autres scénarios natifs avec ce nouveau contrôle par requête. / Replay the other native scenarios with the new per-request check.
+- [x] Rejouer les autres scénarios natifs avec ce nouveau contrôle par requête (VIS-81.14). / Replay the other native scenarios with the new per-request check (VIS-81.14).
 - [ ] Définir un raccord explicite pour les outils lancés seuls sans contexte ; ils conservent la validation d’image. / Define explicit binding for tools started alone without context; they retain image validation.
 
 #### Fusion de VIS-81.13 / VIS-81.13 merge
@@ -2133,13 +2133,22 @@ Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unch
 
 ### VIS-81.14 — Rejouer les autres scénarios natifs / Replay remaining native scenarios
 
-- [ ] A — Recenser les 22 outils restants et les deux variantes obliques ; exclure les deux outils déjà vérifiés dans VIS-81.13. / List the 22 remaining tools and two oblique variants; exclude the two tools already checked in VIS-81.13.
-- [ ] B — Préparer des séances isolées avec le contexte par capture ; consigner toute restauration initiale du banc. / Prepare isolated sessions with per-capture context; record any initial fixture restoration.
-- [ ] C — Exécuter les 24 scénarios, conserver chaque refus et fermer chaque processus créé. / Run the 24 scenarios, retain every rejection and close every created process.
-- [ ] D — Contrôler les rapports et les images ; examiner un échantillon visuel identifié, sans prétendre revoir toutes les vidéos. / Check reports and images; review an identified visual sample without claiming full video review.
-- [ ] E — Documenter le bilan FR/EN avec images, mettre à jour les cases selon les preuves et publier sur GitHub. / Document FR/EN results with images, update checkboxes from evidence and publish on GitHub.
+- [x] A — Recenser les 22 outils restants et les deux variantes obliques ; exclure les deux outils déjà vérifiés dans VIS-81.13. / List the 22 remaining tools and two oblique variants; exclude the two tools already checked in VIS-81.13.
+- [x] B — Préparer des séances isolées avec le contexte par capture ; consigner toute restauration initiale du banc. / Prepare isolated sessions with per-capture context; record any initial fixture restoration.
+- [x] C — Exécuter les 24 scénarios, conserver chaque refus et fermer chaque processus créé. / Run the 24 scenarios, retain every rejection and close every created process.
+- [x] D — Contrôler les rapports et les images ; examiner un échantillon visuel identifié, sans prétendre revoir toutes les vidéos. / Check reports and images; review an identified visual sample without claiming full video review.
+- [x] E — Documenter le bilan FR/EN avec images, mettre à jour les cases selon les preuves et publier sur GitHub. / Document FR/EN results with images, update checkboxes from evidence and publish on GitHub.
 
 Aucune reprise silencieuse. Toute nouvelle tentative doit avoir son propre dossier et conserver le premier résultat.
 No silent retry. Each new attempt must have its own folder and retain the first result.
 Les outils sans contexte, les autres postes, les causes des réductions et les validations physiques restent ouverts.
 Tools without context, other computers, minimization causes and physical validation remain open.
+
+Bilan : 24 scénarios réussis dès la première tentative ; 24 séances fermées ; 1 322 images vérifiées automatiquement et par empreinte.
+Results: 24 scenarios passed on the first attempt; 24 sessions closed; 1,322 images checked automatically and by hash.
+Un échantillon de 24 images est examiné visuellement et publié dans [l’atelier 86](docs/construction/86-scenarios-par-capture.md).
+A sample of 24 images is visually reviewed and published in [workshop 86](docs/en/construction/86-scenarios-par-capture.md).
+Aucun refus de fenêtre observé ; préparation initiale explicite du banc, sans reprise après échec. Modèle alpha.33 inchangé.
+No window rejection observed; explicit initial fixture preparation, without retry after failure. Alpha.33 model unchanged.
+La revue complète des vidéos, les validations physiques, l’essai débutant et les vérifications ouvertes de VIS-81.13 restent à faire.
+Full video review, physical validation, beginner testing and the remaining open VIS-81.13 checks are still outstanding.

@@ -1,0 +1,14 @@
+{
+  "plan_commit": "92b01fd",
+  "code_commit": "a685b86",
+  "sessions_created": 24,
+  "sessions_closed": 24,
+  "scenarios_passed": 24,
+  "images_checked": 1322,
+  "images_published": 24,
+  "images_visually_reviewed": 24,
+  "retries": 0,
+  "window_rejections": 0,
+  "scope_fr": "Contrôle technique des captures ; aucune nouvelle validation physique ni revue complète des vidéos. Préparation explicite de la fenêtre avant chaque essai.",
+  "scope_en": "Technical capture checks; no new physical validation or full video review. Explicit window preparation before each test."
+}

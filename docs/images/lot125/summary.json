@@ -1,0 +1,1730 @@
+[
+  {
+    "case": "airframe_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 10,
+    "seconds": 67.36,
+    "report": "airframe_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 16656,
+        "before": [
+          {
+            "handle": 9832672,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 64426358,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 25764556,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 7413838,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 11084644,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 28582862,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 19998496,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 70655230,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "altimeter_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 8,
+    "seconds": 21.24,
+    "report": "altimeter_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 94628,
+        "before": [
+          {
+            "handle": 74325654,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 57941214,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 27142108,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 19933202,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 54469428,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 14559310,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 14098176,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 14361676,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "balance_native",
+    "passed": true,
+    "session_closed": true,
+    "images": 3,
+    "seconds": 15.69,
+    "report": "balance_native/report.json",
+    "fixture_events": [
+      {
+        "pid": 41616,
+        "before": [
+          {
+            "handle": 74391190,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 58006750,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 27272908,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 22095092,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 19998738,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 14163712,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 17704836,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 17180312,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "canopy_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 30,
+    "seconds": 40.29,
+    "report": "canopy_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 88076,
+        "before": [
+          {
+            "handle": 41885716,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 20064274,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 14492748,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 68361610,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 16262720,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 74456726,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 33236550,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 27273180,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "capture_preview",
+    "passed": true,
+    "session_closed": true,
+    "images": 1,
+    "seconds": 15.41,
+    "report": "capture_preview/report.json",
+    "fixture_events": [
+      {
+        "pid": 99848,
+        "before": [
+          {
+            "handle": 27730998,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 47585798,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 20326176,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 27403980,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 24257370,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 11412324,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 54797108,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 17835908,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "checklist_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 10,
+    "seconds": 37.15,
+    "report": "checklist_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 99348,
+        "before": [
+          {
+            "handle": 24322906,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 13444910,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 27469516,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 29172686,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 74587798,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 17901444,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 20391712,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 54862644,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "compass_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 24,
+    "seconds": 36.55,
+    "report": "compass_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 92496,
+        "before": [
+          {
+            "handle": 67380030,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 20586244,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 24256618,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 27862070,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 33367622,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 16524864,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 21440280,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 27403132,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "elevator_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 3,
+    "seconds": 17.41,
+    "report": "elevator_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 100724,
+        "before": [
+          {
+            "handle": 47782406,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 11608932,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 18884430,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 33433158,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 24453978,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 27600588,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 18032516,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 20260882,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "enclosure_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 5,
+    "seconds": 18.12,
+    "report": "enclosure_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 62528,
+        "before": [
+          {
+            "handle": 16655936,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 20326418,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 13707054,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 24519514,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 7938126,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 24453226,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 18098052,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 18949966,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "finishing_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 6,
+    "seconds": 53.8,
+    "report": "finishing_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 77876,
+        "before": [
+          {
+            "handle": 24518762,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 21636888,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 33629766,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 24585050,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 14419366,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 28124214,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15280206,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 27731660,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "installation_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 2,
+    "seconds": 16.25,
+    "report": "installation_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 84356,
+        "before": [
+          {
+            "handle": 28255100,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 4860184,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 15083506,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 20523026,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 16983010,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 21702424,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 60431334,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 26813352,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "occupants_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 8,
+    "seconds": 23.94,
+    "report": "occupants_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 97492,
+        "before": [
+          {
+            "handle": 63380456,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 14747046,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 48110086,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 13182088,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 65016182,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 52369634,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 9250602,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 27862732,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "panel_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 2,
+    "seconds": 17.69,
+    "report": "panel_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 101592,
+        "before": [
+          {
+            "handle": 50273712,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 26486122,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 54403798,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 52435170,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 993812,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 65081718,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 13707730,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 13247624,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "placard_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 6,
+    "seconds": 20.34,
+    "report": "placard_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 102068,
+        "before": [
+          {
+            "handle": 62659902,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 9381674,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 65147254,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 14878118,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 48306694,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 52500706,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 19277646,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 42934292,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "pressure_window_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 8,
+    "seconds": 24.43,
+    "report": "pressure_window_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 96104,
+        "before": [
+          {
+            "handle": 52566242,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 26617194,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 50470320,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 14943654,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 21636826,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 63577064,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 13838802,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 13378696,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "radio_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 4,
+    "seconds": 23.27,
+    "report": "radio_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 97004,
+        "before": [
+          {
+            "handle": 26748266,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 19474254,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 28059340,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 48503302,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 54600406,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 63642600,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 1190420,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 21702362,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "radio_tuning_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 13,
+    "seconds": 27.89,
+    "report": "radio_tuning_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 100172,
+        "before": [
+          {
+            "handle": 62856510,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 63708136,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 43261972,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 15074726,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 9840426,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 52697314,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 54665942,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 26813802,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "record_compass",
+    "passed": true,
+    "session_closed": true,
+    "images": 495,
+    "seconds": 151.27,
+    "report": "record_compass/report.json",
+    "fixture_events": [
+      {
+        "pid": 92216,
+        "before": [
+          {
+            "handle": 62922046,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 21833434,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 15212288,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 54731478,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 1321492,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15140262,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 9905962,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 28190412,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "record_variometer",
+    "passed": true,
+    "session_closed": true,
+    "images": 432,
+    "seconds": 135.03,
+    "report": "record_variometer/report.json",
+    "fixture_events": [
+      {
+        "pid": 96740,
+        "before": [
+          {
+            "handle": 14100946,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 13575304,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 15205798,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 48699910,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 1387028,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 26944874,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 21898970,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 63839208,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "variometer_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 7,
+    "seconds": 20.37,
+    "report": "variometer_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 79244,
+        "before": [
+          {
+            "handle": 48765446,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 54928086,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 63053118,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 1452564,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 22554074,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15271334,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 28321484,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15343360,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "visual_demo",
+    "passed": true,
+    "session_closed": true,
+    "images": 224,
+    "seconds": 83.6,
+    "report": "visual_demo/report.json",
+    "fixture_events": [
+      {
+        "pid": 94764,
+        "before": [
+          {
+            "handle": 13706376,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 14232018,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 22619610,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 48830982,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 28387020,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15336870,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 1518100,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 22030042,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "visuals_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 6,
+    "seconds": 75.63,
+    "report": "visuals_bench/report.json",
+    "fixture_events": [
+      {
+        "pid": 100408,
+        "before": [
+          {
+            "handle": 64101352,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 13771912,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 15474432,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 1583636,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 28452556,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 53090530,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15402406,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 55059158,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "pressure_window_bench-oblique",
+    "passed": true,
+    "session_closed": true,
+    "images": 8,
+    "seconds": 23.26,
+    "report": "pressure_window_bench-oblique/report.json",
+    "fixture_events": [
+      {
+        "pid": 65792,
+        "before": [
+          {
+            "handle": 53156066,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 28518092,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 27272554,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 55124694,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 1649172,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 48962054,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 22161114,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 22816218,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  },
+  {
+    "case": "variometer_bench-oblique",
+    "passed": true,
+    "session_closed": true,
+    "images": 7,
+    "seconds": 19.75,
+    "report": "variometer_bench-oblique/report.json",
+    "fixture_events": [
+      {
+        "pid": 101528,
+        "before": [
+          {
+            "handle": 49027590,
+            "visible": true,
+            "minimized": false,
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "handle": 55190230,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 63446334,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 22881754,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 1714708,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15533478,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 13902984,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 15605504,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "action": "explicit initial fixture restore"
+      }
+    ]
+  }
+]
