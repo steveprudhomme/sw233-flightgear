@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "b810bde0c5f73142e19474ddef772a5818a1106dc4b162373f03d69e8e73ef79"
+      "source_sha256": "23cee442708d5aa5c97f3279e4ad3e2fc6c46821c38c6b33cc177ddb28b4440e"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -354,7 +354,12 @@
     {
       "source": "docs/construction/87-captures-autonomes.md",
       "translation": "docs/en/construction/87-captures-autonomes.md",
-      "source_sha256": "b8719e6125eae3c11ef3dde113d1e041bd2e8d3ff1e7a242724de4ec3491db51"
+      "source_sha256": "2cb02e24d35ba568b518b4447d15caed44a17b73924e0b4934bf772322a66ef4"
+    },
+    {
+      "source": "docs/construction/88-matrice-autonome.md",
+      "translation": "docs/en/construction/88-matrice-autonome.md",
+      "source_sha256": "4a32057365506e5d86e8f97de6a84f17647b6ab1eee9a2144d56e1b1ff273cd5"
     }
   ]
 }

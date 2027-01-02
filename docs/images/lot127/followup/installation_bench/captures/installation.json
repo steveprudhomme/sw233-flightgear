@@ -1,0 +1,26 @@
+{
+  "loaded": "D:\\SW233-work\\vis127\\package\\Aircraft\\SW233",
+  "controls": [
+    {
+      "command": 1,
+      "radians": 0.401426,
+      "speedbrake": 1
+    },
+    {
+      "command": -1,
+      "radians": -0.401426,
+      "speedbrake": 0
+    },
+    {
+      "command": 0,
+      "radians": 0,
+      "speedbrake": 0
+    }
+  ],
+  "instruments": {
+    "airspeed-indicator/indicated-speed-kt": 1.373989,
+    "altimeter/indicated-altitude-ft": 83.893739,
+    "vertical-speed-indicator/indicated-speed-fpm": -11.922609
+  },
+  "weight_lbs": 970
+}

@@ -1,0 +1,117 @@
+{
+  "tool": "elevator_bench",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/bas.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e74ceec64f7ceae2e82fa221d88db5903bfa4cc96e8f0d799fb3241efb7b4e70"
+    },
+    {
+      "file": "captures/haut.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "94911f487b64dd43d38736a05430bfb6e18d9a08d08dcb9bb856bcba67590bb8"
+    },
+    {
+      "file": "captures/neutre.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ba147c070e7478f15b1f19443b841aa7f2e958d000c244055a5fc8d5100e11c1"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 51132,
+    "windows": [
+      {
+        "handle": 60171228,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 37103260,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 73204662,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 41887308,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 27601270,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 13182312,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 37037864,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 27010426,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.elevator_bench",
+    "D:\\SW233-work\\vis127\\current\\elevator_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "51132",
+    "--capture-session-id",
+    "7face54a6a9648658766c8e937ca658c",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\elevator_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 51132,
+    "port": 18357,
+    "session_id": "7face54a6a9648658766c8e937ca658c",
+    "rejections": "D:\\SW233-work\\vis127\\current\\elevator_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 17.86
+}

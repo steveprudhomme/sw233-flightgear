@@ -1,0 +1,242 @@
+[
+  {
+    "tool": "airframe_bench",
+    "passed": true,
+    "images": 10,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "airspeed_bench",
+    "passed": true,
+    "images": 4,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "altimeter_bench",
+    "passed": true,
+    "images": 8,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "balance_native",
+    "passed": true,
+    "images": 3,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "canopy_bench",
+    "passed": true,
+    "images": 30,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "capture_preview",
+    "passed": true,
+    "images": 1,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "checklist_bench",
+    "passed": true,
+    "images": 10,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "compass_bench",
+    "passed": true,
+    "images": 24,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "elevator_bench",
+    "passed": true,
+    "images": 3,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "enclosure_bench",
+    "passed": true,
+    "images": 5,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "finishing_bench",
+    "passed": true,
+    "images": 6,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "installation_bench",
+    "passed": false,
+    "images": 0,
+    "session_closed": true,
+    "error": "Échec de l’outil / Tool failed; see tool.log",
+    "numeric_cases": null
+  },
+  {
+    "tool": "occupants_bench",
+    "passed": true,
+    "images": 8,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "panel_bench",
+    "passed": true,
+    "images": 2,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "placard_bench",
+    "passed": true,
+    "images": 6,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "pressure_window_bench",
+    "passed": true,
+    "images": 8,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "radio_bench",
+    "passed": true,
+    "images": 4,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "radio_tuning_bench",
+    "passed": true,
+    "images": 13,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "record_compass",
+    "passed": true,
+    "images": 495,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "record_variometer",
+    "passed": true,
+    "images": 431,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "root_junction_bench",
+    "passed": true,
+    "images": 20,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "variometer_bench",
+    "passed": true,
+    "images": 7,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "visual_demo",
+    "passed": true,
+    "images": 224,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "visuals_bench",
+    "passed": true,
+    "images": 6,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "glass_bench",
+    "passed": false,
+    "images": 0,
+    "session_closed": true,
+    "error": "Échec de l’outil / Tool failed; see tool.log",
+    "numeric_cases": null
+  },
+  {
+    "tool": "reference_bench",
+    "passed": true,
+    "images": 9,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "tire_bench",
+    "passed": true,
+    "images": 0,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": 24
+  },
+  {
+    "tool": "wingtip_bench",
+    "passed": true,
+    "images": 2,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "rolling_bench",
+    "passed": true,
+    "images": 1,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  },
+  {
+    "tool": "slope_bench",
+    "passed": true,
+    "images": 6,
+    "session_closed": true,
+    "error": null,
+    "numeric_cases": null
+  }
+]

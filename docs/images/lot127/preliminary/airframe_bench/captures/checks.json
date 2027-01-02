@@ -1,0 +1,132 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis116/package/Aircraft/SW233",
+  "purpose": "Native geometry and texture inspection; no automatic LOD visibility or aerodynamic validation",
+  "distance_note": "Negative current-view z offset is a camera setting, not distance to each drawable bounding sphere. LOD threshold is 60 m.",
+  "original_view": 0,
+  "initial_properties": {
+    "/sim/sw233/visuals/livery": true,
+    "/sim/sw233/visuals/uv-grid": false,
+    "/sim/sw233/visuals/crew": true,
+    "/sim/sw233/visuals/wings": false,
+    "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+    "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+    "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+    "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+    "/sim/menubar/visibility": true,
+    "/sim/freeze/master": true,
+    "/orientation/heading-deg": 270.01
+  },
+  "frames": [
+    {
+      "image": "grid-top.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "65af98ba6243a75d5b48157cc2045f8d0827c31c28ad0be3f8d0636b6522abf9",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": true,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 80,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 621
+      }
+    },
+    {
+      "image": "grid-bottom.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "916434741402b78c7a6013b18aef5f327168ab8591c2cfb5bd6a03140cd00d64",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": true,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": -65,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 988
+      }
+    },
+    {
+      "image": "paint-top.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "994ab97008e06a2766fc692dd2fb14f9ab0aa13e6e5227abd49f29cdd2e19c2c",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 80,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 1256
+      }
+    }
+  ],
+  "error": "Fen\u00eatre r\u00e9duite / Minimized window \u2014 Nouvel essai : garder une seule fen\u00eatre visible et non r\u00e9duite. / New test: keep one visible, non-minimized window.",
+  "saved_cameras": {
+    "0": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": -18,
+      "/sim/current-view/field-of-view": 80,
+      "/sim/current-view/z-offset-m": 1.65
+    },
+    "1": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": 0,
+      "/sim/current-view/field-of-view": 55,
+      "/sim/current-view/z-offset-m": -25
+    }
+  },
+  "restored": true,
+  "restoration_errors": []
+}

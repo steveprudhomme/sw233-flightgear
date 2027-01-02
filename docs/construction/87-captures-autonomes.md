@@ -94,6 +94,7 @@ Les scripts de banc archivés contiennent les chemins du poste d’essai ; ce ne
 Le contrôle natif de fenêtre concerne Windows. Sur les autres plateformes, cette vérification reste indisponible.
 La fenêtre peut changer après son contrôle ; le contenu reçu reste donc vérifié séparément.
 Le PID et l’identifiant sont des garde-fous de test, pas une authentification de sécurité.
-La matrice complète des 30 commandes autonomes, les autres postes et l’essai débutant restent à réaliser.
+La matrice des 30 commandes est maintenant vérifiée dans [l’atelier 88](88-matrice-autonome.md).
+Les autres postes et l’essai débutant restent à vérifier.
 Les dimensions, le comportement de vol et la conformité globale aux normes ne sont pas validés par cet essai.
 

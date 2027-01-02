@@ -1,0 +1,10 @@
+{
+  "settings": {
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/menubar/visibility": false
+  },
+  "sha256": "ffb3f01fc7de379361c21feca370bb3fe7c7d03199f0b548a4c63750d9e4a20c",
+  "purpose": "Static instrument visibility, not flight validation"
+}

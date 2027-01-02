@@ -4,6 +4,17 @@
 
 ### Corrigé / Fixed
 
+- FR : VIS-81.16 — Exécuter les 30 commandes autonomes sans contexte hérité : 28 réussites initiales et deux nouveaux essais réussis.
+- EN: VIS-81.16 — Run all 30 standalone commands without inherited context: 28 initial passes and two successful new tests.
+- FR : Fermer les 32 séances du paquet courant ; contrôler 1366 images, six vues visuelles et 24 comparaisons numériques du pneu.
+- EN: Close all 32 current-package sessions; check 1366 images, six visual samples and 24 numeric tyre comparisons.
+- FR : Conserver les deux échecs et la préparation interrompue sur ancien paquet. Documenter le réglage explicite vsync du nouvel essai.
+- EN: Retain both failures and interrupted preparation with an older package. Document the new test's explicit vsync setting.
+- FR : Ajouter l’atelier 88 FR/EN. Garder ouverts le cadrage de roue d’aile, les autres plateformes, les causes des réductions et les validations restantes.
+- EN: Add FR/EN workshop 88. Keep wing-tip wheel framing, other platforms, minimization causes and outstanding validation open.
+- FR : Aucun code de production modifié ; version alpha.33 inchangée.
+- EN: No production code modified; alpha.33 unchanged.
+
 - FR : Fusionner la [PR #50](https://github.com/steveprudhomme/sw233-flightgear/pull/50) le 2 janvier 2027 (`de34c6b`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #50](https://github.com/steveprudhomme/sw233-flightgear/pull/50) on 2 January 2027 (`de34c6b`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Intégrer VIS-81.15. Garder ouverts la matrice complète des 30 commandes autonomes, les autres postes et plateformes, et les causes des réductions.

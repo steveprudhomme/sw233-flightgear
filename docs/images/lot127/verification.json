@@ -1,0 +1,11 @@
+{
+  "runs": 32,
+  "distinct_successful_commands": 30,
+  "all_sessions_closed": true,
+  "all_tools_preserved_simulator": true,
+  "all_commands_without_inherited_context": true,
+  "package_files_checked": 66,
+  "images_checked": 1366,
+  "visual_sample_count": 6,
+  "production_code_changed": false
+}

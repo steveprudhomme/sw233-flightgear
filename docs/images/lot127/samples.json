@@ -1,0 +1,32 @@
+[
+  {
+    "tool": "airframe_bench",
+    "source": "airframe_bench/captures/grid-top.png",
+    "published": "samples/airframe_bench.png"
+  },
+  {
+    "tool": "canopy_bench",
+    "source": "canopy_bench/captures/dessus-equipage-1-000.jpg",
+    "published": "samples/canopy_bench.jpg"
+  },
+  {
+    "tool": "root_junction_bench",
+    "source": "root_junction_bench/captures/oblique-equipage-1-ouvert-0.png",
+    "published": "samples/root_junction_bench.png"
+  },
+  {
+    "tool": "wingtip_bench",
+    "source": "wingtip_bench/captures/roue-1.jpg",
+    "published": "samples/wingtip_bench.jpg"
+  },
+  {
+    "tool": "rolling_bench",
+    "source": "rolling_bench/captures/fin.jpg",
+    "published": "samples/rolling_bench.jpg"
+  },
+  {
+    "tool": "slope_bench",
+    "source": "slope_bench/captures/pente-3-avant.jpg",
+    "published": "samples/slope_bench.jpg"
+  }
+]

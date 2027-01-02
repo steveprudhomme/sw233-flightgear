@@ -1,0 +1,159 @@
+{
+  "tool": "airframe_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/crew-far.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6bf9a12df890bb616bc314441f3c8f0f3d76406b1356229c7dcd2f725f82e883"
+    },
+    {
+      "file": "captures/crew-near.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d20ac59a005839b14718fe09ae1150f19b2a2a7dedca400cc2816d76ef9b8fec"
+    },
+    {
+      "file": "captures/elevator-down.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5c79e6dfd2d0ac47e6d9cf9fb52f0e17c9be67359543b254e7165a5ad389c32b"
+    },
+    {
+      "file": "captures/elevator-up.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a23fb465cf436ad538cbac9584434bf4808dde81c748cf3b264894b5018d1e0e"
+    },
+    {
+      "file": "captures/grid-bottom.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e4919937c2e1cb4f2d46c25eeb61c8cd158770a1327e0dee9768c1113827a0fe"
+    },
+    {
+      "file": "captures/grid-top.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "aa9795c6cce9b0e310b53836de07f23089516d3bff2f1e5b3418012c6d2c0fc8"
+    },
+    {
+      "file": "captures/paint-bottom.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c5b8244379bde0dd004f6c8e956b4a2225d138c5fc8593b6205db0f28218095d"
+    },
+    {
+      "file": "captures/paint-top.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1046b40549e7821080a3601beeb88f519b64b3d9cec2ec0710cd1b025079b2c5"
+    },
+    {
+      "file": "captures/spoilers-in.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "498b8c8fa022ac3711b1b220e4bda8a42f28dc7b7ad98f32a67d50b16a87b7b1"
+    },
+    {
+      "file": "captures/spoilers-out.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f98edc338f094fdd194bb80865c8266644319112b8a03181c6295c9e30c49d39"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 36252,
+    "windows": [
+      {
+        "handle": 76812140,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 17378492,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 61545666,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 30482916,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 119544322,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 43389656,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 21506272,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 36578408,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.airframe_bench",
+    "D:\\SW233-work\\vis127\\current\\airframe_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "36252",
+    "--capture-session-id",
+    "4e9ca04704be4cc3a7a2020facc4ec13",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\airframe_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 36252,
+    "port": 18357,
+    "session_id": "4e9ca04704be4cc3a7a2020facc4ec13",
+    "rejections": "D:\\SW233-work\\vis127\\current\\airframe_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 69.8
+}

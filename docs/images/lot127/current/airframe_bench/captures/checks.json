@@ -1,0 +1,348 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "purpose": "Native geometry and texture inspection; no automatic LOD visibility or aerodynamic validation",
+  "distance_note": "Negative current-view z offset is a camera setting, not distance to each drawable bounding sphere. LOD threshold is 60 m.",
+  "original_view": 0,
+  "initial_properties": {
+    "/sim/sw233/visuals/livery": true,
+    "/sim/sw233/visuals/uv-grid": false,
+    "/sim/sw233/visuals/crew": true,
+    "/sim/sw233/visuals/wings": false,
+    "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+    "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+    "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+    "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+    "/sim/menubar/visibility": true,
+    "/sim/freeze/master": true,
+    "/orientation/heading-deg": 270.01
+  },
+  "frames": [
+    {
+      "image": "grid-top.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "aa9795c6cce9b0e310b53836de07f23089516d3bff2f1e5b3418012c6d2c0fc8",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": true,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 80,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 675
+      }
+    },
+    {
+      "image": "grid-bottom.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "e4919937c2e1cb4f2d46c25eeb61c8cd158770a1327e0dee9768c1113827a0fe",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": true,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": -65,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 1046
+      }
+    },
+    {
+      "image": "paint-top.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "1046b40549e7821080a3601beeb88f519b64b3d9cec2ec0710cd1b025079b2c5",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 80,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 1316
+      }
+    },
+    {
+      "image": "paint-bottom.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "c5b8244379bde0dd004f6c8e956b4a2225d138c5fc8593b6205db0f28218095d",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": -65,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 1684
+      }
+    },
+    {
+      "image": "spoilers-out.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "f98edc338f094fdd194bb80865c8266644319112b8a03181c6295c9e30c49d39",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 1,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 65,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 1949
+      }
+    },
+    {
+      "image": "spoilers-in.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "498b8c8fa022ac3711b1b220e4bda8a42f28dc7b7ad98f32a67d50b16a87b7b1",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 65,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 2212
+      }
+    },
+    {
+      "image": "crew-near.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "d20ac59a005839b14718fe09ae1150f19b2a2a7dedca400cc2816d76ef9b8fec",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 120,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 2467
+      }
+    },
+    {
+      "image": "crew-far.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "6bf9a12df890bb616bc314441f3c8f0f3d76406b1356229c7dcd2f725f82e883",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0,
+        "/sim/current-view/z-offset-m": -100,
+        "/sim/current-view/heading-offset-deg": 120,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 10
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -100,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 2764
+      }
+    },
+    {
+      "image": "elevator-up.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "a23fb465cf436ad538cbac9584434bf4808dde81c748cf3b264894b5018d1e0e",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": -0.35,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 90,
+        "/sim/current-view/pitch-offset-deg": 5,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 3120
+      }
+    },
+    {
+      "image": "elevator-down.png",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "sha256": "5c79e6dfd2d0ac47e6d9cf9fb52f0e17c9be67359543b254e7165a5ad389c32b",
+      "settings": {
+        "/sim/sw233/visuals/livery": true,
+        "/sim/sw233/visuals/uv-grid": false,
+        "/sim/sw233/visuals/crew": true,
+        "/sim/sw233/visuals/wings": false,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs": 180,
+        "/fdm/jsbsim/inertia/pointmass-weight-lbs[1]": 180,
+        "/fdm/jsbsim/fcs/speedbrake-pos-norm": 0,
+        "/fdm/jsbsim/fcs/elevator-pos-rad": 0.35,
+        "/sim/current-view/z-offset-m": -25,
+        "/sim/current-view/heading-offset-deg": 90,
+        "/sim/current-view/pitch-offset-deg": 5,
+        "/sim/current-view/field-of-view": 40
+      },
+      "runtime": {
+        "/sim/current-view/view-number": 1,
+        "/sim/current-view/x-offset-m": 0,
+        "/sim/current-view/y-offset-m": 0,
+        "/sim/current-view/z-offset-m": -25,
+        "/orientation/heading-deg": 270.01,
+        "/position/altitude-ft": 6000.0,
+        "/sim/frame-number": 3470
+      }
+    }
+  ],
+  "saved_cameras": {
+    "0": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": -18,
+      "/sim/current-view/field-of-view": 80,
+      "/sim/current-view/z-offset-m": 1.65
+    },
+    "1": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": 0,
+      "/sim/current-view/field-of-view": 55,
+      "/sim/current-view/z-offset-m": -25
+    }
+  },
+  "restored": true,
+  "restoration_errors": []
+}

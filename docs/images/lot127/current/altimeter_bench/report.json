@@ -1,0 +1,147 @@
+{
+  "tool": "altimeter_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/alt-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5a1688ec821138f1dbe60a42e7d74f6f6944df97fc2dd4b5e9393df1170beb77"
+    },
+    {
+      "file": "captures/alt-1000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3fa6d29bf0387de9eadb6b84798e2b4d4c75f89c6b7b9479ac7b0fffbe77b813"
+    },
+    {
+      "file": "captures/alt-1050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1bea30bad8b0f99faf9d3284ff6af120ea22e33433ca548b92b64ad5bb10d575"
+    },
+    {
+      "file": "captures/alt-2500.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "253126279d02ad2f49e2173dd3abb2bc68c9ded0647c948b397991d39927900d"
+    },
+    {
+      "file": "captures/alt-950.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ac2be0f9b33c201457f1792f706cfc72c0a3e3efa9ec0243a87b0371ff9edcb6"
+    },
+    {
+      "file": "captures/pression-28.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4d58e5625e4111efca6930f64d802acdcfda086fcd8576a35a36f3ba14eaef42"
+    },
+    {
+      "file": "captures/pression-29.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b49090995a29ea4b7804517a069dded64975f4314aca1d3d5009001366bb3641"
+    },
+    {
+      "file": "captures/pression-30.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9d8ba5daa66e220d6eb59292f483f1ce2c809ad3d69d39c865586c2257c65501"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 102832,
+    "windows": [
+      {
+        "handle": 72555836,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 86515438,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 122952194,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 25701148,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 27599470,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 30616670,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 143336274,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 43191310,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\altimeter_bench.py",
+    "D:\\SW233-work\\vis127\\current\\altimeter_bench\\captures",
+    "--port",
+    "18357",
+    "--pressure",
+    "--capture-pid",
+    "102832",
+    "--capture-session-id",
+    "fb7c81c771f842e6bd849fd7637580a9",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\altimeter_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 102832,
+    "port": 18357,
+    "session_id": "fb7c81c771f842e6bd849fd7637580a9",
+    "rejections": "D:\\SW233-work\\vis127\\current\\altimeter_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 21.46
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "expression": "sw233_gear.terrain_offset([0,0.0,0.0],1)",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,0.4663076581549986,0.0],1)",
+    "actual": 0.023313,
+    "expected": 0.023312287568282505
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,-0.4663076581549986,0.0],1)",
+    "actual": 0.023313,
+    "expected": 0.023316018029547643
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,0.0,0.4663076581549986],1)",
+    "actual": 0.034973,
+    "expected": 0.03497307436162489
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,0.0,-0.4663076581549986],1)",
+    "actual": 0.034973,
+    "expected": 0.03497307436162489
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,0.36397023426620234,0.36397023426620234],1)",
+    "actual": 0.042862,
+    "expected": 0.042862498125322446
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,-0.36397023426620234,-0.36397023426620234],1)",
+    "actual": 0.042862,
+    "expected": 0.0428654098871965
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,0.36397023426620234,-0.36397023426620234],1)",
+    "actual": 0.042862,
+    "expected": 0.042862498125322446
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0,-0.36397023426620234,0.36397023426620234],1)",
+    "actual": 0.042862,
+    "expected": 0.0428654098871965
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,0.0,0.0],1)",
+    "actual": 0.03,
+    "expected": 0.03
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,0.4663076581549986,0.0],1)",
+    "actual": 0.053313,
+    "expected": 0.053312287568282504
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,-0.4663076581549986,0.0],1)",
+    "actual": 0.053313,
+    "expected": 0.053316018029547635
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,0.0,0.4663076581549986],1)",
+    "actual": 0.064973,
+    "expected": 0.06497307436162489
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,0.0,-0.4663076581549986],1)",
+    "actual": 0.064973,
+    "expected": 0.06497307436162489
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,0.36397023426620234,0.36397023426620234],1)",
+    "actual": 0.072862,
+    "expected": 0.07286249812532244
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,-0.36397023426620234,-0.36397023426620234],1)",
+    "actual": 0.072862,
+    "expected": 0.07286540988719649
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,0.36397023426620234,-0.36397023426620234],1)",
+    "actual": 0.072862,
+    "expected": 0.07286249812532244
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.03,-0.36397023426620234,0.36397023426620234],1)",
+    "actual": 0.072862,
+    "expected": 0.07286540988719649
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,0.0,0.0],1)",
+    "actual": 0.1,
+    "expected": 0.1
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,0.4663076581549986,0.0],1)",
+    "actual": 0.123313,
+    "expected": 0.1233122875682825
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,-0.4663076581549986,0.0],1)",
+    "actual": 0.123313,
+    "expected": 0.12331601802954764
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,0.0,0.4663076581549986],1)",
+    "actual": 0.134973,
+    "expected": 0.1349730743616249
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,0.0,-0.4663076581549986],1)",
+    "actual": 0.134973,
+    "expected": 0.1349730743616249
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,0.36397023426620234,0.36397023426620234],1)",
+    "actual": 0.142862,
+    "expected": 0.14286249812532245
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,-0.36397023426620234,-0.36397023426620234],1)",
+    "actual": 0.142862,
+    "expected": 0.1428654098871965
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,0.36397023426620234,-0.36397023426620234],1)",
+    "actual": 0.142862,
+    "expected": 0.14286249812532245
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([0.1,-0.36397023426620234,0.36397023426620234],1)",
+    "actual": 0.142862,
+    "expected": 0.1428654098871965
+  },
+  {
+    "expression": "sw233_gear.terrain_offset([.1,.4,.4],0)",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "expression": "sw233_gear.terrain_offset(nil,1)",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "expression": "sw233_gear.plane(0,nil,0,0,0)==nil",
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "expression": "sw233_gear.plane(0,.1,.1,0,0)==nil",
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "expression": "sw233_gear.plane(0,0,0,.1,.1)==nil",
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "expression": "sw233_gear.plane(0,.6,0,0,0)==nil",
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "expression": "sw233_gear.plane(0,.1,-.1,.1,-.1)!=nil",
+    "actual": 1,
+    "expected": 1
+  }
+]

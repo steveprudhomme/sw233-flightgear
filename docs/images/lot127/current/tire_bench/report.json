@@ -1,0 +1,100 @@
+{
+  "tool": "tire_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 87568,
+    "windows": [
+      {
+        "handle": 47325986,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 44705386,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 66527524,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 15542498,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 48245092,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 51517046,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 95430440,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 80881210,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.tire_bench",
+    "--output",
+    "D:\\SW233-work\\vis127\\current\\tire_bench\\results.json",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "87568",
+    "--capture-session-id",
+    "a71304cd16194a7888f75d3303a66598",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\tire_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 87568,
+    "port": 18357,
+    "session_id": "a71304cd16194a7888f75d3303a66598",
+    "rejections": "D:\\SW233-work\\vis127\\current\\tire_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "numeric_cases": 24,
+  "session_closed": true,
+  "seconds": 13.18
+}

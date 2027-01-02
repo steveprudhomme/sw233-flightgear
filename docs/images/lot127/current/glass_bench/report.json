@@ -1,0 +1,99 @@
+{
+  "tool": "glass_bench",
+  "passed": false,
+  "flight_model": "null",
+  "images": [],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 2024,
+    "windows": [
+      {
+        "handle": 43916560,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 38742012,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 80750138,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 15411426,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 48114020,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 51385974,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 38217774,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 44574314,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.glass_bench",
+    "D:\\SW233-work\\vis127\\current\\glass_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "2024",
+    "--capture-session-id",
+    "1df218ae72b746978d83ad4517ecef18",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\glass_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 2024,
+    "port": 18357,
+    "session_id": "1df218ae72b746978d83ad4517ecef18",
+    "rejections": "D:\\SW233-work\\vis127\\current\\glass_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 1,
+  "simulator_preserved": true,
+  "error": "Échec de l’outil / Tool failed; see tool.log",
+  "session_closed": true,
+  "seconds": 13.51
+}

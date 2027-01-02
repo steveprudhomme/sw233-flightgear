@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\SW233-work\vis107\repo\tools\installation_bench.py", line 75, in <module>
+    check(args.package.resolve(), args.output, args.port)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\installation_bench.py", line 42, in check
+    capture('cockpit.jpg')
+    ~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\installation_bench.py", line 31, in capture
+    with urlopen(base + '/screenshot?type=jpg', timeout=20) as response:
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\capture_http.py", line 62, in urlopen
+    check_context(url, context)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\SW233-work\vis107\repo\tools\capture_http.py", line 37, in check_context
+    state = check_capture_window(pid)
+  File "D:\SW233-work\vis107\repo\tools\capture_window.py", line 78, in check_capture_window
+    raise CaptureWindowError('Fenêtre réduite / Minimized window', report)
+tools.capture_window.CaptureWindowError: Fenêtre réduite / Minimized window — Nouvel essai : garder une seule fenêtre visible et non réduite. / New test: keep one visible, non-minimized window.

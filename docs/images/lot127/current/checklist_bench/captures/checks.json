@@ -1,0 +1,404 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "legacy_ascii": false,
+  "lists": [
+    {
+      "language": "fr",
+      "index": 0,
+      "file": "fr-liste-0.jpg",
+      "title": "BCISTRSC - Décollage",
+      "items": [
+        [
+          "B - Lest, masse et centrage",
+          "Scénario, masses et centrage vérifiés"
+        ],
+        [
+          "C - Commandes de vol",
+          "Course et sens vérifiés"
+        ],
+        [
+          "I - Instruments et radio",
+          "Unités, calage altimétrique et fréquence relus"
+        ],
+        [
+          "S - Déporteurs",
+          "Course et position vérifiées"
+        ],
+        [
+          "T - Compensateur",
+          "Position revue pour le scénario"
+        ],
+        [
+          "R - Mécanisme de largage",
+          "Essayer les deux poignées ; vérifier les crochets ouverts"
+        ],
+        [
+          "S - Sangles et harnais",
+          "Revue visuelle simulée des deux places"
+        ],
+        [
+          "C - Verrière et porte",
+          "Revue visuelle simulée"
+        ]
+      ]
+    },
+    {
+      "language": "fr",
+      "index": 1,
+      "file": "fr-liste-1.jpg",
+      "title": "AAAT - Largage",
+      "items": [
+        [
+          "A - Zone de largage",
+          "Zone prévue repérée"
+        ],
+        [
+          "A - Altitude prévue",
+          "Altitude du scénario revue"
+        ],
+        [
+          "A - Assiette et position derrière le remorqueur",
+          "Assiette et position revues ; remorquage expérimental"
+        ],
+        [
+          "T - Circulation aérienne",
+          "Trafic environnant repéré"
+        ]
+      ]
+    },
+    {
+      "language": "fr",
+      "index": 2,
+      "file": "fr-liste-2.jpg",
+      "title": "SWARTSC - Atterrissage",
+      "items": [
+        [
+          "S - Déporteurs",
+          "Disponibilité et position vérifiées"
+        ],
+        [
+          "W - Vent",
+          "Vent du scénario revu"
+        ],
+        [
+          "A - Vitesse d’approche",
+          "Vitesse adaptée au scénario, lue en mph"
+        ],
+        [
+          "R - Communication radio",
+          "Appel répété verbalement ; fonctionnement audio non validé"
+        ],
+        [
+          "T - Compensateur et trafic",
+          "Position du compensateur et trafic revus"
+        ],
+        [
+          "S - Sangles et harnais",
+          "Revue visuelle simulée des deux places"
+        ],
+        [
+          "C - Verrière",
+          "Revue visuelle simulée"
+        ]
+      ]
+    },
+    {
+      "language": "fr",
+      "index": 3,
+      "file": "fr-liste-3.jpg",
+      "title": "ASCOT - Sécurité",
+      "items": [
+        [
+          "A - Altitude de sécurité",
+          "Marges du scénario revues ; vrille non validée"
+        ],
+        [
+          "S - Harnais serrés",
+          "Revue visuelle simulée des deux places"
+        ],
+        [
+          "C - Verrière verrouillée",
+          "Revue visuelle simulée"
+        ],
+        [
+          "O - Objets libres",
+          "Revue verbale des objets non arrimés"
+        ],
+        [
+          "T - Circulation aérienne et terrain",
+          "Trafic et terrain du scénario revus"
+        ]
+      ]
+    },
+    {
+      "language": "en",
+      "index": 0,
+      "file": "en-liste-0.jpg",
+      "title": "BCISTRSC - Take-off",
+      "items": [
+        [
+          "Ballast",
+          "Scenario loading and balance reviewed"
+        ],
+        [
+          "Controls",
+          "Movement and direction checked"
+        ],
+        [
+          "Instruments",
+          "Units, altimeter setting and radio frequency reviewed"
+        ],
+        [
+          "Spoilers",
+          "Travel checked; position reviewed"
+        ],
+        [
+          "Trim",
+          "Position reviewed for the scenario"
+        ],
+        [
+          "Release",
+          "Test both handles; check that hitches are open"
+        ],
+        [
+          "Straps",
+          "Simulated visual review, both seats"
+        ],
+        [
+          "Canopy/Door",
+          "Simulated visual review"
+        ]
+      ]
+    },
+    {
+      "language": "en",
+      "index": 1,
+      "file": "en-liste-1.jpg",
+      "title": "AAAT - Release",
+      "items": [
+        [
+          "Area",
+          "Release area identified in the scenario"
+        ],
+        [
+          "Altitude",
+          "Scenario altitude reviewed"
+        ],
+        [
+          "Attitude/Position",
+          "Attitude and position reviewed; experimental towing"
+        ],
+        [
+          "Traffic",
+          "Surrounding traffic reviewed"
+        ]
+      ]
+    },
+    {
+      "language": "en",
+      "index": 2,
+      "file": "en-liste-2.jpg",
+      "title": "SWARTSC - Landing",
+      "items": [
+        [
+          "Spoilers",
+          "Availability and position checked"
+        ],
+        [
+          "Wind",
+          "Scenario wind reviewed"
+        ],
+        [
+          "Airspeed",
+          "Scenario approach speed reviewed in mph"
+        ],
+        [
+          "Radio",
+          "Call rehearsed; audio operation not validated"
+        ],
+        [
+          "Trim/Traffic",
+          "Trim position and surrounding traffic reviewed"
+        ],
+        [
+          "Straps",
+          "Simulated visual review, both seats"
+        ],
+        [
+          "Canopy",
+          "Simulated visual review"
+        ]
+      ]
+    },
+    {
+      "language": "en",
+      "index": 3,
+      "file": "en-liste-3.jpg",
+      "title": "ASCOT - Safety",
+      "items": [
+        [
+          "Altitude",
+          "Scenario margins reviewed; spin behaviour not validated"
+        ],
+        [
+          "Straps",
+          "Simulated visual review, both seats"
+        ],
+        [
+          "Canopy",
+          "Simulated visual review"
+        ],
+        [
+          "Objects",
+          "Loose items reviewed verbally"
+        ],
+        [
+          "Traffic/Terrain",
+          "Traffic and terrain reviewed in the scenario"
+        ]
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "open": true,
+      "language": "fr",
+      "selection": "BCISTRSC - Décollage"
+    },
+    {
+      "open": true,
+      "language": "en",
+      "selection": "BCISTRSC - Take-off"
+    },
+    {
+      "open": true,
+      "language": "fr",
+      "selection": "BCISTRSC - Décollage"
+    },
+    {
+      "open": true,
+      "language": "en",
+      "selection": "BCISTRSC - Take-off"
+    },
+    {
+      "open": true,
+      "language": "fr",
+      "selection": "BCISTRSC - Décollage"
+    },
+    {
+      "open": true,
+      "language": "en",
+      "selection": "BCISTRSC - Take-off"
+    },
+    {
+      "open": true,
+      "language": "fr",
+      "selection": "BCISTRSC - Décollage"
+    },
+    {
+      "open": true,
+      "language": "en",
+      "selection": "BCISTRSC - Take-off"
+    },
+    {
+      "open": true,
+      "language": "fr",
+      "selection": "BCISTRSC - Décollage"
+    },
+    {
+      "open": true,
+      "language": "en",
+      "selection": "BCISTRSC - Take-off"
+    },
+    {
+      "open": true,
+      "language": "fr",
+      "selection": "BCISTRSC - Décollage"
+    },
+    {
+      "open": true,
+      "language": "en",
+      "selection": "BCISTRSC - Take-off"
+    },
+    {
+      "open": false,
+      "language": "fr",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "en",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "fr",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "en",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "fr",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "en",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "fr",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "en",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "fr",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "en",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "fr",
+      "selection": null
+    },
+    {
+      "open": false,
+      "language": "en",
+      "selection": null
+    }
+  ],
+  "scope": "Native display and script tests, not physical keyboard or flight tests",
+  "invalid_language_falls_back_to_fr": true,
+  "invalid_choose_ignored": true,
+  "controls_before": {
+    "/controls/flight/aileron": 0,
+    "/controls/flight/elevator": 0,
+    "/controls/flight/rudder": 0,
+    "/controls/flight/elevator-trim": 0,
+    "/controls/flight/speedbrake": 0
+  },
+  "controls_after": {
+    "/controls/flight/aileron": 0,
+    "/controls/flight/elevator": 0,
+    "/controls/flight/rudder": 0,
+    "/controls/flight/elevator-trim": 0,
+    "/controls/flight/speedbrake": 0
+  },
+  "restoration_verified": true,
+  "utf8_originals_preserved": true
+}

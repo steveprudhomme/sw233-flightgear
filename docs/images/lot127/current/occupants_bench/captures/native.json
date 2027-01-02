@@ -1,0 +1,130 @@
+[
+  {
+    "case": "solo",
+    "values": [
+      180,
+      0,
+      790,
+      89.483544
+    ],
+    "expected": [
+      180,
+      0,
+      790,
+      89.48354430379747
+    ],
+    "message": "Applique. CG historique : enveloppe reelle non validee."
+  },
+  {
+    "case": "biplace",
+    "values": [
+      180,
+      180,
+      970,
+      88.651546
+    ],
+    "expected": [
+      180,
+      180,
+      970,
+      88.65154639175258
+    ],
+    "message": "Applique. CG historique : enveloppe reelle non validee."
+  },
+  {
+    "case": "avant-plus",
+    "values": [
+      185,
+      180,
+      975,
+      88.417436
+    ],
+    "expected": [
+      185,
+      180,
+      975,
+      88.4174358974359
+    ],
+    "message": "Applique. CG historique : enveloppe reelle non validee."
+  },
+  {
+    "case": "arriere-moins",
+    "values": [
+      185,
+      175,
+      970,
+      88.435052
+    ],
+    "expected": [
+      185,
+      175,
+      970,
+      88.43505154639175
+    ],
+    "message": "Applique. CG historique : enveloppe reelle non validee."
+  },
+  {
+    "case": "personnalise",
+    "values": [
+      220,
+      140,
+      970,
+      86.919588
+    ],
+    "expected": [
+      220,
+      140,
+      970,
+      86.91958762886598
+    ],
+    "message": "Applique. CG historique : enveloppe reelle non validee."
+  },
+  {
+    "case": "refus",
+    "values": [
+      220,
+      140,
+      970,
+      86.919588
+    ],
+    "expected": [
+      220,
+      140,
+      970,
+      86.91958762886598
+    ],
+    "message": "Refus : saisir deux nombres entre 0 et 300 lb."
+  },
+  {
+    "case": "texte",
+    "values": [
+      220,
+      140,
+      970,
+      86.919588
+    ],
+    "expected": [
+      220,
+      140,
+      970,
+      86.91958762886598
+    ],
+    "message": "Refus : saisir deux nombres entre 0 et 300 lb."
+  },
+  {
+    "case": "restaure",
+    "values": [
+      180,
+      180,
+      970,
+      88.651546
+    ],
+    "expected": [
+      180,
+      180,
+      970,
+      88.65154639175258
+    ],
+    "message": "Applique. CG historique : enveloppe reelle non validee."
+  }
+]

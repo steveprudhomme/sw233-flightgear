@@ -1,0 +1,1338 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "skydome_shader": true,
+  "vsync_enable": false,
+  "scope": "Static fair-sky cubemap; heading 010/190, not measured sun azimuth",
+  "fps_method": "Frame counter difference / monotonic elapsed seconds; paired repetitions with alternating state order, not GPU timing",
+  "interval_seconds": 1.0,
+  "repeats": 3,
+  "samples": [
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "sans",
+      "repeat": 0,
+      "fps": 60.0368283040177,
+      "frames": 63,
+      "elapsed_seconds": 1.0493559000315145,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      },
+      "screenshot": "h010-pilote-sans.jpg",
+      "sha256": "5a1e76b9954fd135dc70538f123b9591470c64543eff911da039822012f7cfb7"
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "fort",
+      "repeat": 0,
+      "fps": 59.96338806959417,
+      "frames": 63,
+      "elapsed_seconds": 1.0506410999805667,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      },
+      "screenshot": "h010-pilote-fort.jpg",
+      "sha256": "7a0aefc3421dcf5794f4a0c8651432cbbd3c00f59a60a03b0479158ed4e364bd"
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "regle",
+      "repeat": 0,
+      "fps": 60.062264549558215,
+      "frames": 63,
+      "elapsed_seconds": 1.0489114999654703,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      },
+      "screenshot": "h010-pilote-regle.jpg",
+      "sha256": "03899d8debdc2c3f5e36ada20efea65e11f4ad6959e9e2fc215e54caae72393f"
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "regle",
+      "repeat": 1,
+      "fps": 60.024369895355306,
+      "frames": 62,
+      "elapsed_seconds": 1.032913799979724,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "fort",
+      "repeat": 1,
+      "fps": 59.976706189241575,
+      "frames": 63,
+      "elapsed_seconds": 1.0504078000085428,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "sans",
+      "repeat": 1,
+      "fps": 59.977317150707236,
+      "frames": 63,
+      "elapsed_seconds": 1.0503970999852754,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "sans",
+      "repeat": 2,
+      "fps": 60.09253105063322,
+      "frames": 63,
+      "elapsed_seconds": 1.0483832000172697,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "fort",
+      "repeat": 2,
+      "fps": 60.093482565700064,
+      "frames": 63,
+      "elapsed_seconds": 1.0483666000072844,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 10,
+      "view": "pilote",
+      "state": "regle",
+      "repeat": 2,
+      "fps": 60.0475347720693,
+      "frames": 63,
+      "elapsed_seconds": 1.0491688000038266,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "sans",
+      "repeat": 0,
+      "fps": 59.95329637929771,
+      "frames": 62,
+      "elapsed_seconds": 1.034138300048653,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      },
+      "screenshot": "h010-oblique-sans.jpg",
+      "sha256": "1e09dac25987ea483a85f55987fc6dd29ddcde4d495cec8dfe67a18cfd649c7a"
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "fort",
+      "repeat": 0,
+      "fps": 59.96795997836884,
+      "frames": 63,
+      "elapsed_seconds": 1.0505609999527223,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      },
+      "screenshot": "h010-oblique-fort.jpg",
+      "sha256": "e68483bd10af2426a35fbd4e1521a3c701ff53f19a17a5d0a03577f5997d6acf"
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "regle",
+      "repeat": 0,
+      "fps": 60.03445978010991,
+      "frames": 62,
+      "elapsed_seconds": 1.0327401999966241,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      },
+      "screenshot": "h010-oblique-regle.jpg",
+      "sha256": "5b31ae0914695f98ef26316fdaad411724420b025fb1bb438489cd5ad35ff204"
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "regle",
+      "repeat": 1,
+      "fps": 60.03614175696758,
+      "frames": 63,
+      "elapsed_seconds": 1.049367900006473,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "fort",
+      "repeat": 1,
+      "fps": 59.90858520656891,
+      "frames": 63,
+      "elapsed_seconds": 1.051602199964691,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "sans",
+      "repeat": 1,
+      "fps": 60.038058412025286,
+      "frames": 63,
+      "elapsed_seconds": 1.0493343999842182,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "sans",
+      "repeat": 2,
+      "fps": 59.93552097999371,
+      "frames": 62,
+      "elapsed_seconds": 1.034444999997504,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "fort",
+      "repeat": 2,
+      "fps": 59.9841242046078,
+      "frames": 63,
+      "elapsed_seconds": 1.0502778999507427,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "state": "regle",
+      "repeat": 2,
+      "fps": 59.96620761356533,
+      "frames": 63,
+      "elapsed_seconds": 1.0505917000118643,
+      "frame_rate_property": 59,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "sans",
+      "repeat": 0,
+      "fps": 59.9780822950895,
+      "frames": 63,
+      "elapsed_seconds": 1.0503836999996565,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      },
+      "screenshot": "h010-exterieur-sans.jpg",
+      "sha256": "67b7f865adbc050f7a87f006fd827e13c9e29f9b5946766523b54efeea44a436"
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "fort",
+      "repeat": 0,
+      "fps": 60.00678362311002,
+      "frames": 63,
+      "elapsed_seconds": 1.0498813000158407,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      },
+      "screenshot": "h010-exterieur-fort.jpg",
+      "sha256": "d5176ffbd428e6bfda6d9399bb11b2cd8065b0c7d5c6a8dfcb93ee4b5a139699"
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "regle",
+      "repeat": 0,
+      "fps": 60.043883499769976,
+      "frames": 63,
+      "elapsed_seconds": 1.04923260002397,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      },
+      "screenshot": "h010-exterieur-regle.jpg",
+      "sha256": "051757dd2eb589b81d2de1227fb56cd18452c79a907026bb6831bfca37f8704a"
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "regle",
+      "repeat": 1,
+      "fps": 59.98821945708208,
+      "frames": 63,
+      "elapsed_seconds": 1.0502061999868602,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "fort",
+      "repeat": 1,
+      "fps": 59.99622309342163,
+      "frames": 63,
+      "elapsed_seconds": 1.0500661000260152,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "sans",
+      "repeat": 1,
+      "fps": 60.02610849862333,
+      "frames": 63,
+      "elapsed_seconds": 1.049543300003279,
+      "frame_rate_property": 59,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "sans",
+      "repeat": 2,
+      "fps": 59.976660510131275,
+      "frames": 63,
+      "elapsed_seconds": 1.0504086000146344,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "fort",
+      "repeat": 2,
+      "fps": 60.00180576974104,
+      "frames": 63,
+      "elapsed_seconds": 1.0499683999805711,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "state": "regle",
+      "repeat": 2,
+      "fps": 59.9869913938118,
+      "frames": 63,
+      "elapsed_seconds": 1.0502276999759488,
+      "frame_rate_property": 59,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 10,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "sans",
+      "repeat": 0,
+      "fps": 60.05685954755223,
+      "frames": 63,
+      "elapsed_seconds": 1.0490058999857865,
+      "frame_rate_property": 59,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      },
+      "screenshot": "h190-pilote-sans.jpg",
+      "sha256": "b6f2add03b2bf016bff3a4c75492a26810892688366db660c7ff52c813c7f910"
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "fort",
+      "repeat": 0,
+      "fps": 60.02203666079861,
+      "frames": 63,
+      "elapsed_seconds": 1.049614500021562,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      },
+      "screenshot": "h190-pilote-fort.jpg",
+      "sha256": "1de3f8fc9baa1c9989f3b7f7165246f4ec933650691ac248479f99a4b64a0973"
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "regle",
+      "repeat": 0,
+      "fps": 60.0668343644772,
+      "frames": 63,
+      "elapsed_seconds": 1.048831699998118,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      },
+      "screenshot": "h190-pilote-regle.jpg",
+      "sha256": "454e34ca3d1985d391e8aac1da9d828a4e478f3631221d90fe08731ebec5c9a6"
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "regle",
+      "repeat": 1,
+      "fps": 60.053813937647035,
+      "frames": 63,
+      "elapsed_seconds": 1.049059099983424,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "fort",
+      "repeat": 1,
+      "fps": 59.997531531956405,
+      "frames": 63,
+      "elapsed_seconds": 1.0500431999680586,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "sans",
+      "repeat": 1,
+      "fps": 60.04068471251054,
+      "frames": 63,
+      "elapsed_seconds": 1.049288499983959,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "sans",
+      "repeat": 2,
+      "fps": 59.93503042803015,
+      "frames": 63,
+      "elapsed_seconds": 1.0511381999822333,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "fort",
+      "repeat": 2,
+      "fps": 60.04297361566514,
+      "frames": 63,
+      "elapsed_seconds": 1.0492484999704175,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "state": "regle",
+      "repeat": 2,
+      "fps": 60.05369372162002,
+      "frames": 63,
+      "elapsed_seconds": 1.0490611999994144,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 0,
+        "/sim/current-view/pitch-offset-deg": -18,
+        "/sim/current-view/field-of-view": 65
+      }
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "sans",
+      "repeat": 0,
+      "fps": 60.00951579458377,
+      "frames": 63,
+      "elapsed_seconds": 1.0498335000011139,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      },
+      "screenshot": "h190-oblique-sans.jpg",
+      "sha256": "2b2a968cc59b8dcaf00765d46f2c0c6575e151ed2e38c1456c3c6ed1d04091ea"
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "fort",
+      "repeat": 0,
+      "fps": 60.09645767518605,
+      "frames": 63,
+      "elapsed_seconds": 1.0483147000195459,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      },
+      "screenshot": "h190-oblique-fort.jpg",
+      "sha256": "f25cf39fc0d5475295af42f83726731eac495f20991c21473904439273849635"
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "regle",
+      "repeat": 0,
+      "fps": 60.03070141402969,
+      "frames": 63,
+      "elapsed_seconds": 1.0494630000321195,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      },
+      "screenshot": "h190-oblique-regle.jpg",
+      "sha256": "b67c73f0df1e22858f13c5f9de4b359502a74437b660b43393d40ab3c1d0bb50"
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "regle",
+      "repeat": 1,
+      "fps": 59.981405762947915,
+      "frames": 63,
+      "elapsed_seconds": 1.0503255000221543,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "fort",
+      "repeat": 1,
+      "fps": 59.92908961706977,
+      "frames": 63,
+      "elapsed_seconds": 1.051242400018964,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "sans",
+      "repeat": 1,
+      "fps": 59.984803847706516,
+      "frames": 63,
+      "elapsed_seconds": 1.0502660000347532,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "sans",
+      "repeat": 2,
+      "fps": 60.001342888109946,
+      "frames": 63,
+      "elapsed_seconds": 1.0499764999840409,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "fort",
+      "repeat": 2,
+      "fps": 59.94254079149179,
+      "frames": 63,
+      "elapsed_seconds": 1.0510065000271425,
+      "frame_rate_property": 59,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "state": "regle",
+      "repeat": 2,
+      "fps": 60.01788533026869,
+      "frames": 63,
+      "elapsed_seconds": 1.0496870999922976,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 70,
+        "/sim/current-view/pitch-offset-deg": 0,
+        "/sim/current-view/field-of-view": 75
+      }
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "sans",
+      "repeat": 0,
+      "fps": 60.01123638932304,
+      "frames": 63,
+      "elapsed_seconds": 1.0498034000047483,
+      "frame_rate_property": 59,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      },
+      "screenshot": "h190-exterieur-sans.jpg",
+      "sha256": "bc3862b8d4a708b5d211b3b2fb208618bea476d354ddd3a521dd03312ed923a9"
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "fort",
+      "repeat": 0,
+      "fps": 59.98126299358804,
+      "frames": 63,
+      "elapsed_seconds": 1.0503280000411905,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      },
+      "screenshot": "h190-exterieur-fort.jpg",
+      "sha256": "83c18edd69215b023e190ae1d055fbd3be8476abf96c5570e74b737689721199"
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "regle",
+      "repeat": 0,
+      "fps": 60.02362072140266,
+      "frames": 63,
+      "elapsed_seconds": 1.0495868000434712,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      },
+      "screenshot": "h190-exterieur-regle.jpg",
+      "sha256": "e00c5d64378caaa0150240d0440136ae1574d60218b3676e8399139822bc45df"
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "regle",
+      "repeat": 1,
+      "fps": 60.0290941001827,
+      "frames": 63,
+      "elapsed_seconds": 1.049491100013256,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "fort",
+      "repeat": 1,
+      "fps": 59.968005640904586,
+      "frames": 63,
+      "elapsed_seconds": 1.0505602000048384,
+      "frame_rate_property": 59,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "sans",
+      "repeat": 1,
+      "fps": 59.99008735058161,
+      "frames": 63,
+      "elapsed_seconds": 1.0501735000289045,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "sans",
+      "repeat": 2,
+      "fps": 59.95816633201545,
+      "frames": 63,
+      "elapsed_seconds": 1.0507325999788009,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0,
+        "/sim/sw233/visuals/instrument-reflection": 0,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "fort",
+      "repeat": 2,
+      "fps": 60.00706940221547,
+      "frames": 63,
+      "elapsed_seconds": 1.0498763000359759,
+      "frame_rate_property": 61,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 1,
+        "/sim/sw233/visuals/instrument-reflection": 1,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "state": "regle",
+      "repeat": 2,
+      "fps": 59.97253258104397,
+      "frames": 63,
+      "elapsed_seconds": 1.0504808999830857,
+      "frame_rate_property": 60,
+      "settings": {
+        "/sim/sw233/visuals/canopy-reflection": 0.25,
+        "/sim/sw233/visuals/instrument-reflection": 0.12,
+        "/orientation/heading-deg": 190,
+        "/sim/current-view/heading-offset-deg": 140,
+        "/sim/current-view/pitch-offset-deg": 15,
+        "/sim/current-view/field-of-view": 25
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "heading": 10,
+      "view": "pilote",
+      "camera": [
+        0,
+        0,
+        -18,
+        65
+      ],
+      "paired_rates": [
+        {
+          "repeat": 0,
+          "fps": {
+            "sans": 60.0368283040177,
+            "fort": 59.96338806959417,
+            "regle": 60.062264549558215
+          },
+          "strong_minus_off": -0.07344023442353631,
+          "tuned_minus_off": 0.025436245540511493
+        },
+        {
+          "repeat": 1,
+          "fps": {
+            "regle": 60.024369895355306,
+            "fort": 59.976706189241575,
+            "sans": 59.977317150707236
+          },
+          "strong_minus_off": -0.0006109614656608642,
+          "tuned_minus_off": 0.04705274464807019
+        },
+        {
+          "repeat": 2,
+          "fps": {
+            "sans": 60.09253105063322,
+            "fort": 60.093482565700064,
+            "regle": 60.0475347720693
+          },
+          "strong_minus_off": 0.0009515150668448769,
+          "tuned_minus_off": -0.04499627856392152
+        }
+      ],
+      "median_strong_minus_off": -0.0006109614656608642,
+      "median_tuned_minus_off": 0.025436245540511493,
+      "mean_rgb_difference_0_to_1": [
+        1.9538791232638888,
+        1.9841775173611111,
+        1.8949251302083334
+      ]
+    },
+    {
+      "heading": 10,
+      "view": "oblique",
+      "camera": [
+        0,
+        70,
+        0,
+        75
+      ],
+      "paired_rates": [
+        {
+          "repeat": 0,
+          "fps": {
+            "sans": 59.95329637929771,
+            "fort": 59.96795997836884,
+            "regle": 60.03445978010991
+          },
+          "strong_minus_off": 0.014663599071127464,
+          "tuned_minus_off": 0.0811634008122013
+        },
+        {
+          "repeat": 1,
+          "fps": {
+            "regle": 60.03614175696758,
+            "fort": 59.90858520656891,
+            "sans": 60.038058412025286
+          },
+          "strong_minus_off": -0.12947320545637808,
+          "tuned_minus_off": -0.0019166550577054409
+        },
+        {
+          "repeat": 2,
+          "fps": {
+            "sans": 59.93552097999371,
+            "fort": 59.9841242046078,
+            "regle": 59.96620761356533
+          },
+          "strong_minus_off": 0.048603224614090834,
+          "tuned_minus_off": 0.03068663357161938
+        }
+      ],
+      "median_strong_minus_off": 0.014663599071127464,
+      "median_tuned_minus_off": 0.03068663357161938,
+      "mean_rgb_difference_0_to_1": [
+        4.322342664930556,
+        4.320558810763889,
+        3.853728298611111
+      ]
+    },
+    {
+      "heading": 10,
+      "view": "exterieur",
+      "camera": [
+        1,
+        140,
+        15,
+        25
+      ],
+      "paired_rates": [
+        {
+          "repeat": 0,
+          "fps": {
+            "sans": 59.9780822950895,
+            "fort": 60.00678362311002,
+            "regle": 60.043883499769976
+          },
+          "strong_minus_off": 0.02870132802051728,
+          "tuned_minus_off": 0.06580120468047568
+        },
+        {
+          "repeat": 1,
+          "fps": {
+            "regle": 59.98821945708208,
+            "fort": 59.99622309342163,
+            "sans": 60.02610849862333
+          },
+          "strong_minus_off": -0.029885405201703463,
+          "tuned_minus_off": -0.0378890415412485
+        },
+        {
+          "repeat": 2,
+          "fps": {
+            "sans": 59.976660510131275,
+            "fort": 60.00180576974104,
+            "regle": 59.9869913938118
+          },
+          "strong_minus_off": 0.02514525960976499,
+          "tuned_minus_off": 0.010330883680524039
+        }
+      ],
+      "median_strong_minus_off": 0.02514525960976499,
+      "median_tuned_minus_off": 0.010330883680524039,
+      "mean_rgb_difference_0_to_1": [
+        0.08086046006944445,
+        0.09306315104166667,
+        0.16248372395833333
+      ]
+    },
+    {
+      "heading": 190,
+      "view": "pilote",
+      "camera": [
+        0,
+        0,
+        -18,
+        65
+      ],
+      "paired_rates": [
+        {
+          "repeat": 0,
+          "fps": {
+            "sans": 60.05685954755223,
+            "fort": 60.02203666079861,
+            "regle": 60.0668343644772
+          },
+          "strong_minus_off": -0.034822886753616444,
+          "tuned_minus_off": 0.009974816924973595
+        },
+        {
+          "repeat": 1,
+          "fps": {
+            "regle": 60.053813937647035,
+            "fort": 59.997531531956405,
+            "sans": 60.04068471251054
+          },
+          "strong_minus_off": -0.04315318055413542,
+          "tuned_minus_off": 0.013129225136495393
+        },
+        {
+          "repeat": 2,
+          "fps": {
+            "sans": 59.93503042803015,
+            "fort": 60.04297361566514,
+            "regle": 60.05369372162002
+          },
+          "strong_minus_off": 0.10794318763498723,
+          "tuned_minus_off": 0.1186632935898686
+        }
+      ],
+      "median_strong_minus_off": -0.034822886753616444,
+      "median_tuned_minus_off": 0.013129225136495393,
+      "mean_rgb_difference_0_to_1": [
+        2.3860123697916666,
+        2.467970920138889,
+        2.319194878472222
+      ]
+    },
+    {
+      "heading": 190,
+      "view": "oblique",
+      "camera": [
+        0,
+        70,
+        0,
+        75
+      ],
+      "paired_rates": [
+        {
+          "repeat": 0,
+          "fps": {
+            "sans": 60.00951579458377,
+            "fort": 60.09645767518605,
+            "regle": 60.03070141402969
+          },
+          "strong_minus_off": 0.08694188060228214,
+          "tuned_minus_off": 0.02118561944592301
+        },
+        {
+          "repeat": 1,
+          "fps": {
+            "regle": 59.981405762947915,
+            "fort": 59.92908961706977,
+            "sans": 59.984803847706516
+          },
+          "strong_minus_off": -0.0557142306367453,
+          "tuned_minus_off": -0.0033980847586008167
+        },
+        {
+          "repeat": 2,
+          "fps": {
+            "sans": 60.001342888109946,
+            "fort": 59.94254079149179,
+            "regle": 60.01788533026869
+          },
+          "strong_minus_off": -0.05880209661815883,
+          "tuned_minus_off": 0.016542442158744564
+        }
+      ],
+      "median_strong_minus_off": -0.0557142306367453,
+      "median_tuned_minus_off": 0.016542442158744564,
+      "mean_rgb_difference_0_to_1": [
+        5.717360026041667,
+        5.702836371527778,
+        5.142044270833333
+      ]
+    },
+    {
+      "heading": 190,
+      "view": "exterieur",
+      "camera": [
+        1,
+        140,
+        15,
+        25
+      ],
+      "paired_rates": [
+        {
+          "repeat": 0,
+          "fps": {
+            "sans": 60.01123638932304,
+            "fort": 59.98126299358804,
+            "regle": 60.02362072140266
+          },
+          "strong_minus_off": -0.029973395734998576,
+          "tuned_minus_off": 0.012384332079619753
+        },
+        {
+          "repeat": 1,
+          "fps": {
+            "regle": 60.0290941001827,
+            "fort": 59.968005640904586,
+            "sans": 59.99008735058161
+          },
+          "strong_minus_off": -0.02208170967702472,
+          "tuned_minus_off": 0.039006749601085744
+        },
+        {
+          "repeat": 2,
+          "fps": {
+            "sans": 59.95816633201545,
+            "fort": 60.00706940221547,
+            "regle": 59.97253258104397
+          },
+          "strong_minus_off": 0.04890307020001927,
+          "tuned_minus_off": 0.014366249028519462
+        }
+      ],
+      "median_strong_minus_off": -0.02208170967702472,
+      "median_tuned_minus_off": 0.014366249028519462,
+      "mean_rgb_difference_0_to_1": [
+        0.0767947048611111,
+        0.09576063368055555,
+        0.1716037326388889
+      ]
+    }
+  ],
+  "initial_properties": {
+    "/sim/sw233/visuals/canopy-reflection": 0.25,
+    "/sim/sw233/visuals/instrument-reflection": 0.12,
+    "/sim/menubar/visibility": true,
+    "/sim/freeze/master": true,
+    "/orientation/heading-deg": 270.01
+  },
+  "original_view": 0,
+  "saved_cameras": {
+    "0": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": -18,
+      "/sim/current-view/field-of-view": 80
+    },
+    "1": {
+      "/sim/current-view/heading-offset-deg": 0,
+      "/sim/current-view/pitch-offset-deg": 0,
+      "/sim/current-view/field-of-view": 55
+    }
+  },
+  "restoration_errors": [],
+  "restored": true
+}
