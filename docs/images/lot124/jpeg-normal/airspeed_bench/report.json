@@ -1,0 +1,113 @@
+{
+  "tool": "airspeed_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/ias-120.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b61faa243d907ba82622d21ec190015179ff6dae6a5607ff7dd76978b38ec26e"
+    },
+    {
+      "file": "captures/ias-40.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "184d14f5007103130b5556a843fff582e6dbfecd331eccc8d1e084df0c1abfe8"
+    },
+    {
+      "file": "captures/ias-60.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2c75051985d087653c12bc24323a337aad582c1278eff59224a1221e5ae59226"
+    },
+    {
+      "file": "captures/ias-85.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f89fd57c2cc5e5435e8ca2f8097a6246e28170a87b23d4e481213152ec535d22"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 86424,
+    "windows": [
+      {
+        "handle": 12002868,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 21898572,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 5187942,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 14033578,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 15213882,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 20652396,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 28713138,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 23733226,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\airspeed_bench.py",
+    "D:\\SW233-work\\vis124\\native\\jpeg-normal\\airspeed_bench\\captures",
+    "--port",
+    "18345"
+  ],
+  "capture_context": {
+    "pid": 86424,
+    "port": 18345,
+    "session_id": "38b39674b957488ca780e05df2be146a",
+    "rejections": "D:\\SW233-work\\vis124\\native\\jpeg-normal\\airspeed_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 26.07
+}

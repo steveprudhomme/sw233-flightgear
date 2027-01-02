@@ -189,3 +189,5 @@ Each task states its goal, actions, images and expected result.
 - [83 — Diagnose 1 × 1 pixel captures](83-diagnostic-captures.md)
 
 - [84 — Prevent minimized-window captures](84-fenetre-capture.md)
+
+- [85 — Check every legacy capture](85-captures-repetees.md)

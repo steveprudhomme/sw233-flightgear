@@ -5,7 +5,10 @@ EN: Reject capture when the test process window is unusable.
 import ctypes
 import subprocess
 
-from tools.capture_validation import MIN_SIZE, CaptureError
+if __package__:
+    from .capture_validation import MIN_SIZE, CaptureError
+else:
+    from capture_validation import MIN_SIZE, CaptureError
 
 
 def window_state(pid):

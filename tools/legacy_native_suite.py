@@ -5,6 +5,7 @@ EN: Replay legacy tools in isolated FlightGear sessions.
 import argparse
 import hashlib
 import json
+import os
 import socket
 import subprocess
 import sys
@@ -13,6 +14,7 @@ from pathlib import Path
 from uuid import uuid4
 
 from tools.airframe_bench import BASE
+from tools.capture_http import CONTEXT
 from tools.capture_validation import validate_capture
 from tools.capture_window import capture_startupinfo, check_capture_window
 from tools.flightgear import execute
@@ -89,8 +91,14 @@ def run_case(args, name, suffix='', extra=()):
             tool += [str(output / 'captures'), '--port', str(args.port),
                      *OPTIONS.get(name, []), *extra]
             report['command'] = tool
+            # FR : Limiter le contexte à l’enfant ; ne pas toucher à os.environ.
+            # EN: Scope context to the child; do not change os.environ.
+            context = {'pid': process.pid, 'port': args.port, 'session_id': sid,
+                       'rejections': str((output / 'window-rejections.jsonl').resolve())}
+            environment = {**os.environ, CONTEXT: json.dumps(context)}
+            report['capture_context'] = context
             with (output / 'tool.log').open('w', encoding='utf-8') as log:
-                child = subprocess.Popen(tool, cwd=ROOT, stdout=log, stderr=log)
+                child = subprocess.Popen(tool, cwd=ROOT, stdout=log, stderr=log, env=environment)
                 code = child.wait(timeout=600)
                 report['exit_code'] = code
                 if code:

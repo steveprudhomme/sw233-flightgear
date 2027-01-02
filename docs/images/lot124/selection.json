@@ -1,0 +1,10 @@
+[
+  {
+    "file": "jpeg-midtest-minimized/airspeed_bench/captures/ias-40.jpg",
+    "sha256": "af348768930355a435c6f53cc31dfc02ecfa3216f0f7fc8239a789189cd53281"
+  },
+  {
+    "file": "png-normal/root_junction_bench/captures/racine-gauche-equipage-0-ouvert-0.png",
+    "sha256": "cfa5281a85a007f021dbfafab7ba8bd1d3a73c86a49f528beff1baf89747cd35"
+  }
+]

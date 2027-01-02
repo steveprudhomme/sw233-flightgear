@@ -3,6 +3,7 @@ EN: Check native runner isolation and shutdown.
 """
 
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -27,6 +28,7 @@ class NativeSuiteTests(unittest.TestCase):
                                    fg_root=Path('data'), scenery=Path('scenery'),
                                    package=Path('package'))
             fg_process = MagicMock()
+            fg_process.pid = 123
             fg_process.poll.return_value = None
             child = MagicMock()
             child.wait.side_effect = subprocess.TimeoutExpired('tool', 600)
@@ -39,7 +41,8 @@ class NativeSuiteTests(unittest.TestCase):
 
             with patch.object(suite, 'Session', return_value=session), \
                     patch.object(suite, 'uuid4', return_value=SimpleNamespace(hex='owned')), \
-                    patch.object(suite.subprocess, 'Popen', side_effect=[fg_process, child]), \
+                    patch.object(suite.subprocess, 'Popen',
+                                 side_effect=[fg_process, child]) as launch, \
                     patch.object(suite, 'execute'), patch.object(suite.time, 'sleep'), \
                     patch.object(suite, 'check_capture_window', return_value={'status': 'ready'},
                                  side_effect=CaptureWindowError('Minimized window', {'pid': 123})
@@ -48,6 +51,13 @@ class NativeSuiteTests(unittest.TestCase):
                 result = suite.run_case(args, 'airspeed_bench')
                 if foreign:
                     guard.assert_not_called()
+                if not foreign and not window_failure:
+                    child_env = launch.call_args.kwargs['env']
+                    binding = json.loads(child_env[suite.CONTEXT])
+                    self.assertEqual(binding['pid'], 123)
+                    self.assertEqual(binding['session_id'], 'owned')
+                    self.assertIsNot(child_env, os.environ)
+                    self.assertEqual(child_env.get('PATH'), os.environ.get('PATH'))
             self.assertFalse(result['passed'])
             self.assertTrue(result['session_closed'])
             report = json.loads(

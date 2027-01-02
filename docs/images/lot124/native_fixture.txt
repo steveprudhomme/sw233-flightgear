@@ -1,0 +1,46 @@
+import sys,time,json,threading
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+sys.path.insert(0,'D:/SW233-work/vis107/repo')
+from tools import legacy_native_suite as suite
+from tools.capture_window import check_capture_window
+from tools.capture_diagnosis import set_window_state
+
+root=Path('D:/SW233-work/vis124/native')
+args=SimpleNamespace(fgfs=Path('C:/Program Files/FlightGear 2024.1/bin/fgfs.exe'),
+ fg_root=Path('C:/Users/steve/FlightGear/Downloads/fgdata_2024_1'),
+ package=Path('D:/SW233-work/vis116/package'),
+ scenery=Path('C:/Users/steve/FlightGear/Downloads/TerraSync'),port=18345,output=root)
+results=[]
+for label,name,minimize in [('jpeg-normal','airspeed_bench',False),
+                           ('jpeg-midtest-minimized','airspeed_bench',True),
+                           ('png-normal','root_junction_bench',False)]:
+ args.output=root/label
+ stop=threading.Event(); threads=[]; events=[]
+ def fixture(pid):
+  # Explicit initial test condition; production never restores a window.
+  set_window_state(pid,False);time.sleep(1)
+  state=check_capture_window(pid)
+  if minimize:
+   def watch():
+    folder=args.output/name/'captures'
+    while not stop.wait(.02):
+     if list(folder.glob('*.jpg')):
+      events.append({'event':'first_image_written','files':[p.name for p in folder.glob('*.jpg')]})
+      set_window_state(pid,True)
+      events.append({'event':'minimized','pid':pid})
+      return
+   t=threading.Thread(target=watch);t.start();threads.append(t)
+  return state
+ try:
+  with patch.object(suite,'check_capture_window',side_effect=fixture):
+   result=suite.run_case(args,name)
+ finally:
+  stop.set()
+  for t in threads:t.join(2)
+ result['fixture_events']=events
+ result['actual_images']=[p.name for p in (args.output/name/'captures').glob('*') if p.suffix in ('.png','.jpg')]
+ results.append(result)
+ (root/'summary.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ print(label,result['passed'],result['session_closed'],result['actual_images'],flush=True)

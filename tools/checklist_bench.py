@@ -7,10 +7,10 @@ import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_http import urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.package import ROOT

@@ -1,0 +1,459 @@
+[
+  {
+    "tool": "airspeed_bench",
+    "passed": true,
+    "flight_model": "null",
+    "images": [
+      {
+        "file": "captures/ias-120.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "b61faa243d907ba82622d21ec190015179ff6dae6a5607ff7dd76978b38ec26e"
+      },
+      {
+        "file": "captures/ias-40.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "184d14f5007103130b5556a843fff582e6dbfecd331eccc8d1e084df0c1abfe8"
+      },
+      {
+        "file": "captures/ias-60.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "2c75051985d087653c12bc24323a337aad582c1278eff59224a1221e5ae59226"
+      },
+      {
+        "file": "captures/ias-85.jpg",
+        "width": 1280,
+        "height": 720,
+        "sha256": "f89fd57c2cc5e5435e8ca2f8097a6246e28170a87b23d4e481213152ec535d22"
+      }
+    ],
+    "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+    "scope_en": "Native tool execution; model fidelity not certified.",
+    "flightgear_version": "2024.1.7",
+    "aircraft_version": "0.1.0-alpha.33",
+    "window_preflight": {
+      "pid": 86424,
+      "windows": [
+        {
+          "handle": 12002868,
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "handle": 21898572,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 5187942,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 14033578,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 15213882,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 20652396,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 28713138,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 23733226,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": "ready"
+    },
+    "command": [
+      "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+      "D:\\SW233-work\\vis107\\repo\\tools\\airspeed_bench.py",
+      "D:\\SW233-work\\vis124\\native\\jpeg-normal\\airspeed_bench\\captures",
+      "--port",
+      "18345"
+    ],
+    "capture_context": {
+      "pid": 86424,
+      "port": 18345,
+      "session_id": "38b39674b957488ca780e05df2be146a",
+      "rejections": "D:\\SW233-work\\vis124\\native\\jpeg-normal\\airspeed_bench\\window-rejections.jsonl"
+    },
+    "exit_code": 0,
+    "session_closed": true,
+    "seconds": 26.07,
+    "fixture_events": [],
+    "actual_images": [
+      "ias-120.jpg",
+      "ias-40.jpg",
+      "ias-60.jpg",
+      "ias-85.jpg"
+    ]
+  },
+  {
+    "tool": "airspeed_bench",
+    "passed": false,
+    "flight_model": "null",
+    "images": [],
+    "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+    "scope_en": "Native tool execution; model fidelity not certified.",
+    "flightgear_version": "2024.1.7",
+    "aircraft_version": "0.1.0-alpha.33",
+    "window_preflight": {
+      "pid": 90200,
+      "windows": [
+        {
+          "handle": 21308136,
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "handle": 13051840,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 52561976,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 43130594,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 4524856,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 18883356,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 40641732,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 19276368,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": "ready"
+    },
+    "command": [
+      "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+      "D:\\SW233-work\\vis107\\repo\\tools\\airspeed_bench.py",
+      "D:\\SW233-work\\vis124\\native\\jpeg-midtest-minimized\\airspeed_bench\\captures",
+      "--port",
+      "18345"
+    ],
+    "capture_context": {
+      "pid": 90200,
+      "port": 18345,
+      "session_id": "2b4157ff6f464fde8e0985305f612d69",
+      "rejections": "D:\\SW233-work\\vis124\\native\\jpeg-midtest-minimized\\airspeed_bench\\window-rejections.jsonl"
+    },
+    "exit_code": 1,
+    "error": "Échec de l’outil / Tool failed; see tool.log",
+    "session_closed": true,
+    "seconds": 14.67,
+    "fixture_events": [
+      {
+        "event": "first_image_written",
+        "files": [
+          "ias-40.jpg"
+        ]
+      },
+      {
+        "event": "minimized",
+        "pid": 90200
+      }
+    ],
+    "actual_images": [
+      "ias-40.jpg"
+    ]
+  },
+  {
+    "tool": "root_junction_bench",
+    "passed": true,
+    "flight_model": "null",
+    "images": [
+      {
+        "file": "captures/dessus-equipage-0-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "7bed6fcfa8623aeb920d48f4ea76045e54efb21e15ede21f78ed05e4f5ccbf63"
+      },
+      {
+        "file": "captures/dessus-equipage-0-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "f02c59fe32ade521f1cf7e3abee240b3643ff2390a48b4833946906a28d9a40e"
+      },
+      {
+        "file": "captures/dessus-equipage-1-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "32f356b5dc386b67bc3517173f84d2925eabb08312f91a3ec3e08ce927e5e48d"
+      },
+      {
+        "file": "captures/dessus-equipage-1-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "07be56f788f2aa6e6e013b834b1e6175d85266415eac60a50d05af9e39e7644c"
+      },
+      {
+        "file": "captures/dossier-equipage-0-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "596563609c1873a68cb34fc6b2fbbb19da56eef910773d1c9be7c22f39adbb2c"
+      },
+      {
+        "file": "captures/dossier-equipage-0-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "c2238320617760719fc6552198a339a1b72b6e0fe4a8c2349a51cb2999381cc1"
+      },
+      {
+        "file": "captures/dossier-equipage-1-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "37f2daa8b2af15c8bfa5dba3e0b8a023ba3fd536ae99ad6a3970731351cb5525"
+      },
+      {
+        "file": "captures/dossier-equipage-1-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "6388ba7341f13488a65c75831e297fa53d36bbe8d5d3528f065b17b5a46a8814"
+      },
+      {
+        "file": "captures/oblique-equipage-0-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "7b5e6ad45c5eaa082f2251160cef6a74bcafab84d6f3cfeb6bff2b00fafe00e2"
+      },
+      {
+        "file": "captures/oblique-equipage-0-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "48bb519db5fb0268493d2909378e6845cf6b0e954e32c1952d9fd24f755cd43b"
+      },
+      {
+        "file": "captures/oblique-equipage-1-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "6bb151c0cf74e28229e94539f4616b5d47b7a236a2ae6c4e418429377d17958e"
+      },
+      {
+        "file": "captures/oblique-equipage-1-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "18691d4a6a001a14bcb676c926659643c7ddd49badeff41e7085f3870cde948a"
+      },
+      {
+        "file": "captures/racine-droite-equipage-0-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "8e428d30fd83333f046426e9c1808a005e4dbe26009265b7ea21bea186450ebb"
+      },
+      {
+        "file": "captures/racine-droite-equipage-0-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "636350498f486f5aa0cc39c2be0262618a37c19323e5ff86f16057867302e91a"
+      },
+      {
+        "file": "captures/racine-droite-equipage-1-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "b676a8a2cfd61c23b029aef63f028aa108dd3af75f2aa3258bdbbf357289359e"
+      },
+      {
+        "file": "captures/racine-droite-equipage-1-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "2531b2cccb30464775def0c4f5ef859f7281ea076f3f441ab72c6b5445733612"
+      },
+      {
+        "file": "captures/racine-gauche-equipage-0-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "cfa5281a85a007f021dbfafab7ba8bd1d3a73c86a49f528beff1baf89747cd35"
+      },
+      {
+        "file": "captures/racine-gauche-equipage-0-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "e90b71e3d7b04c79aa18efc35e4e1a2e85ba3cd3d490a0af04dd406c379c3ea0"
+      },
+      {
+        "file": "captures/racine-gauche-equipage-1-ouvert-0.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "1c8a9d7f6f83e30aef58152380e8f090a4c3ba92e6e8d8834f746ea9988a2351"
+      },
+      {
+        "file": "captures/racine-gauche-equipage-1-ouvert-1.png",
+        "width": 1280,
+        "height": 720,
+        "sha256": "86d786dd6c66bc9949975632d2c3e49bfe058f4ec16064c60803c421f6fe88ed"
+      }
+    ],
+    "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+    "scope_en": "Native tool execution; model fidelity not certified.",
+    "flightgear_version": "2024.1.7",
+    "aircraft_version": "0.1.0-alpha.33",
+    "window_preflight": {
+      "pid": 77248,
+      "windows": [
+        {
+          "handle": 20521770,
+          "visible": true,
+          "minimized": false,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "handle": 23930386,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 17638080,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 9381350,
+          "visible": false,
+          "minimized": false,
+          "width": 1184,
+          "height": 579
+        },
+        {
+          "handle": 17965464,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 29887158,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 28058838,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "handle": 91233962,
+          "visible": false,
+          "minimized": false,
+          "width": 0,
+          "height": 0
+        }
+      ],
+      "status": "ready"
+    },
+    "command": [
+      "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+      "-m",
+      "tools.root_junction_bench",
+      "D:\\SW233-work\\vis124\\native\\png-normal\\root_junction_bench\\captures",
+      "--port",
+      "18345"
+    ],
+    "capture_context": {
+      "pid": 77248,
+      "port": 18345,
+      "session_id": "c481c20f45674a049cf2be0a15a7b8e1",
+      "rejections": "D:\\SW233-work\\vis124\\native\\png-normal\\root_junction_bench\\window-rejections.jsonl"
+    },
+    "exit_code": 0,
+    "session_closed": true,
+    "seconds": 86.36,
+    "fixture_events": [],
+    "actual_images": [
+      "dessus-equipage-0-ouvert-0.png",
+      "dessus-equipage-0-ouvert-1.png",
+      "dessus-equipage-1-ouvert-0.png",
+      "dessus-equipage-1-ouvert-1.png",
+      "dossier-equipage-0-ouvert-0.png",
+      "dossier-equipage-0-ouvert-1.png",
+      "dossier-equipage-1-ouvert-0.png",
+      "dossier-equipage-1-ouvert-1.png",
+      "oblique-equipage-0-ouvert-0.png",
+      "oblique-equipage-0-ouvert-1.png",
+      "oblique-equipage-1-ouvert-0.png",
+      "oblique-equipage-1-ouvert-1.png",
+      "racine-droite-equipage-0-ouvert-0.png",
+      "racine-droite-equipage-0-ouvert-1.png",
+      "racine-droite-equipage-1-ouvert-0.png",
+      "racine-droite-equipage-1-ouvert-1.png",
+      "racine-gauche-equipage-0-ouvert-0.png",
+      "racine-gauche-equipage-0-ouvert-1.png",
+      "racine-gauche-equipage-1-ouvert-0.png",
+      "racine-gauche-equipage-1-ouvert-1.png"
+    ]
+  }
+]
