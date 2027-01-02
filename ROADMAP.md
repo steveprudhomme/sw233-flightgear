@@ -2206,6 +2206,16 @@ The three verification checkboxes above remain open. Attribution of earlier reje
 Aucun nouvel essai FlightGear pour cette fusion. Version de l’appareil inchangée : **0.1.0-alpha.33**.
 No new FlightGear test for this merge. Aircraft version unchanged: **0.1.0-alpha.33**.
 
+### VIS-81.17 — Cadrer les deux roues d’aile / Frame both wing-tip wheels
+
+- [ ] A — Relever les positions des roues et les paramètres de caméra ; conserver les images précédentes. / Check wheel positions and camera settings; retain previous images.
+- [ ] B — Ajuster les deux vues pour montrer chaque roue et son support avec une marge. / Adjust both views to show each wheel and its support with a margin.
+- [ ] C — Exécuter la commande autonome dans FlightGear ; examiner les deux images et fermer les séances créées. / Run the standalone command in FlightGear; review both images and close created sessions.
+- [ ] D — Documenter la comparaison FR/EN, mettre à jour les vérifications et publier sur GitHub. / Document the FR/EN comparison, update checks and publish on GitHub.
+
+Cette correction porte sur la caméra. Les dimensions et les contacts physiques des roues restent hors de cette validation.
+This correction concerns the camera. Wheel dimensions and physical contact remain outside this validation.
+
 ### VIS-81.16 — Vérifier les 30 commandes autonomes / Verify 30 standalone commands
 
 - [x] A — Préparer la matrice des 30 commandes et leurs paramètres ; distinguer images, rapports numériques et essais de pente. / Prepare the 30-command matrix and arguments; distinguish images, numeric reports and slope tests.
