@@ -195,3 +195,5 @@ Each task states its goal, actions, images and expected result.
 - [86 — Check the other per-capture scenarios](86-scenarios-par-capture.md)
 
 - [87 — Protect a capture without the launcher](87-captures-autonomes.md)
+
+- [88 — Check the 30 standalone commands](88-matrice-autonome.md)

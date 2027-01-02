@@ -1,0 +1,64 @@
+{
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "version": "2024.1.7",
+  "scope": "Static visual inspection only; radio is not functional",
+  "settings": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 20,
+    "/sim/current-view/x-offset-m": -0.141,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.7,
+    "/sim/menubar/visibility": 0,
+    "/orientation/heading-deg": 10
+  },
+  "frames": [
+    {
+      "image": "face-10.jpg",
+      "heading": 10,
+      "x": -0.141,
+      "azimuth": 0
+    },
+    {
+      "image": "biais-10.jpg",
+      "heading": 10,
+      "x": -0.221,
+      "azimuth": -5
+    },
+    {
+      "image": "face-100.jpg",
+      "heading": 100,
+      "x": -0.141,
+      "azimuth": 0
+    },
+    {
+      "image": "biais-100.jpg",
+      "heading": 100,
+      "x": -0.221,
+      "azimuth": -5
+    }
+  ],
+  "saved": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.65,
+    "/sim/menubar/visibility": true,
+    "/orientation/heading-deg": 270.01
+  },
+  "restored": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.65,
+    "/sim/menubar/visibility": true,
+    "/orientation/heading-deg": 270.01
+  }
+}

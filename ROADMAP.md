@@ -2188,7 +2188,7 @@ Le travail « outils sans contexte » des bilans précédents est couvert par ce
 The earlier “tools without context” work is covered by this batch: binding is now required.
 Voir [l’atelier 87](docs/construction/87-captures-autonomes.md) / See [workshop 87](docs/en/construction/87-captures-autonomes.md).
 
-- [ ] Vérifier toute la matrice des 30 commandes autonomes dans FlightGear. / Check the full 30-command standalone matrix in FlightGear.
+- [x] Vérifier toute la matrice des 30 commandes autonomes dans FlightGear. / Check the full 30-command standalone matrix in FlightGear.
 - [ ] Vérifier d’autres postes et plateformes ; expliquer les réductions non provoquées. / Check other computers and platforms; explain unprompted minimization.
 - [ ] Effectuer l’essai débutant, la revue vidéo complète et les validations physiques encore ouvertes. / Complete beginner testing, full video review and outstanding physical validation.
 
@@ -2208,13 +2208,28 @@ No new FlightGear test for this merge. Aircraft version unchanged: **0.1.0-alpha
 
 ### VIS-81.16 — Vérifier les 30 commandes autonomes / Verify 30 standalone commands
 
-- [ ] A — Préparer la matrice des 30 commandes et leurs paramètres ; distinguer images, rapports numériques et essais de pente. / Prepare the 30-command matrix and arguments; distinguish images, numeric reports and slope tests.
-- [ ] B — Créer des séances isolées avec PID, port et identifiant explicites ; retirer le contexte hérité des commandes. / Create isolated sessions with explicit PID, port and identifier; remove inherited context from commands.
-- [ ] C — Exécuter les commandes, conserver chaque tentative et chaque refus, puis fermer tous les processus créés. / Run commands, retain every attempt and rejection, then close all created processes.
-- [ ] D — Contrôler les rapports et les images ; publier un échantillon visuel identifié sans prétendre revoir toutes les vidéos. / Check reports and images; publish an identified visual sample without claiming full video review.
-- [ ] E — Documenter le bilan FR/EN, mettre à jour les cases selon les preuves et publier sur GitHub. / Document FR/EN results, update checkboxes from evidence and publish on GitHub.
+- [x] A — Préparer la matrice des 30 commandes et leurs paramètres ; distinguer images, rapports numériques et essais de pente. / Prepare the 30-command matrix and arguments; distinguish images, numeric reports and slope tests.
+- [x] B — Créer des séances isolées avec PID, port et identifiant explicites ; retirer le contexte hérité des commandes. / Create isolated sessions with explicit PID, port and identifier; remove inherited context from commands.
+- [x] C — Exécuter les commandes, conserver chaque tentative et chaque refus, puis fermer tous les processus créés. / Run commands, retain every attempt and rejection, then close all created processes.
+- [x] D — Contrôler les rapports et les images ; publier un échantillon visuel identifié sans prétendre revoir toutes les vidéos. / Check reports and images; publish an identified visual sample without claiming full video review.
+- [x] E — Documenter le bilan FR/EN, mettre à jour les cases selon les preuves et publier sur GitHub. / Document FR/EN results, update checkboxes from evidence and publish on GitHub.
 
 Le banc prépare explicitement sa fenêtre avant chaque commande. Aucune restauration automatique pendant une commande ; aucune reprise silencieuse.
 The fixture explicitly prepares its window before each command. No automatic restoration during a command; no silent retry.
 Les autres plateformes, les causes des réductions, l’essai débutant et les validations physiques restent ouverts.
 Other platforms, minimization causes, beginner testing and physical validation remain open.
+
+Bilan : 30 commandes exécutées ; 28 réussites initiales et deux nouveaux essais réussis. Les deux échecs restent conservés.
+Results: 30 commands executed; 28 initial passes and two successful new tests. Both failures remain retained.
+Les 32 séances du paquet courant sont fermées. 1366 images contrôlées, six examinées visuellement ; 24 comparaisons numériques du pneu réussies.
+All 32 current-package sessions are closed. 1366 images checked, six visually reviewed; 24 tyre numeric comparisons passed.
+Préparation sur ancien paquet interrompue et archivée ; paquet courant reconstruit au commit 4f81a16, 66 fichiers vérifiés.
+Preparation with an older package interrupted and archived; current package rebuilt at commit 4f81a16, 66 files checked.
+Voir [l’atelier 88](docs/construction/88-matrice-autonome.md) / See [workshop 88](docs/en/construction/88-matrice-autonome.md).
+
+- [ ] Reprendre le cadrage de la roue d’aile coupée au bas de l’image dans wingtip_bench. / Correct the wing-tip wheel framing cropped at the bottom in wingtip_bench.
+- [ ] Vérifier la disponibilité du réglage vsync de glass_bench sur les autres installations. / Check glass_bench vsync setting availability on other installations.
+- [ ] Vérifier les variantes restantes, les autres postes et plateformes ; expliquer les réductions et les anciens refus. / Check remaining variants, other computers and platforms; explain minimization and earlier rejections.
+- [ ] Effectuer la revue vidéo complète, l’essai débutant et les validations physiques. / Complete full video review, beginner testing and physical validation.
+
+Version alpha.33 inchangée ; aucun code de production modifié. / Alpha.33 unchanged; no production code modified.

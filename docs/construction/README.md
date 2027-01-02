@@ -184,3 +184,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [86 — Vérifier les autres scénarios par capture](86-scenarios-par-capture.md)
 
 - [87 — Protéger une capture sans lanceur](87-captures-autonomes.md)
+
+- [88 — Vérifier les 30 commandes autonomes](88-matrice-autonome.md)

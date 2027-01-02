@@ -1,0 +1,14 @@
+{
+  "camera": {
+    "/sim/current-view/view-number": 1,
+    "/sim/current-view/heading-offset-deg": 140,
+    "/sim/current-view/pitch-offset-deg": 20,
+    "/sim/current-view/field-of-view": 45,
+    "/sim/menubar/visibility": 0
+  },
+  "altitude_ft": 6000.0,
+  "scene": "CYJN, paused presentation; not flight validation",
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "fg_version": "2024.1.7",
+  "sha256": "7d8db27527780bd02ae57bd87a6794f854eab417cbd367005d5233fb79021301"
+}

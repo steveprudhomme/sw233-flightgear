@@ -1,0 +1,105 @@
+{
+  "tool": "capture_preview",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/exterior.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7d8db27527780bd02ae57bd87a6794f854eab417cbd367005d5233fb79021301"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 102356,
+    "windows": [
+      {
+        "handle": 40902516,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 55386886,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 46533646,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 135731714,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 117975740,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 386146026,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 27992686,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 91102958,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.capture_preview",
+    "D:\\SW233-work\\vis127\\current\\capture_preview\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "102356",
+    "--capture-session-id",
+    "4e1ac0ae765043579b839055375069cc",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\capture_preview\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 102356,
+    "port": 18357,
+    "session_id": "4e1ac0ae765043579b839055375069cc",
+    "rejections": "D:\\SW233-work\\vis127\\current\\capture_preview\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 14.46
+}

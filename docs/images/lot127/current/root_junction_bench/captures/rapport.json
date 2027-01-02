@@ -1,0 +1,263 @@
+{
+  "aircraft": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "version": "2024.1.7",
+  "method": "Static native comparisons; no photographic dimensions claimed",
+  "frames": [
+    {
+      "image": "dessus-equipage-0-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 75,
+        "field-of-view": 13
+      },
+      "crew": 0,
+      "opened": 0,
+      "sha256": "b8aba098a420341ae7bcedaef19622ae1c83c585d934dd2a727d57f4c2eae2b0"
+    },
+    {
+      "image": "dessus-equipage-0-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 75,
+        "field-of-view": 13
+      },
+      "crew": 0,
+      "opened": 1,
+      "sha256": "f0ade1c99974dfae669f7c05f1b3dbdf07f922514ca5901f736eff059c435973"
+    },
+    {
+      "image": "dessus-equipage-1-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 75,
+        "field-of-view": 13
+      },
+      "crew": 1,
+      "opened": 0,
+      "sha256": "ca95c85f744db85e97eaaf75241949e6ac4393fca42abfcf2b9ac88303579488"
+    },
+    {
+      "image": "dessus-equipage-1-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": 75,
+        "field-of-view": 13
+      },
+      "crew": 1,
+      "opened": 1,
+      "sha256": "213ce341ed8187e8763bab105c4b963ec0d670ab661ab23cf5effe4170565cde"
+    },
+    {
+      "image": "oblique-equipage-0-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 140,
+        "pitch-offset-deg": 25,
+        "field-of-view": 13
+      },
+      "crew": 0,
+      "opened": 0,
+      "sha256": "112c5c0a5f5212458545211e33747c742986ca123aca42f91461aa6326a8f7c0"
+    },
+    {
+      "image": "oblique-equipage-0-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 140,
+        "pitch-offset-deg": 25,
+        "field-of-view": 13
+      },
+      "crew": 0,
+      "opened": 1,
+      "sha256": "a43670b23739879aeaec8b7f09774c31201e704f9c0c1485e7e682bad8a55f42"
+    },
+    {
+      "image": "oblique-equipage-1-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 140,
+        "pitch-offset-deg": 25,
+        "field-of-view": 13
+      },
+      "crew": 1,
+      "opened": 0,
+      "sha256": "714eabc5f466e75f3e6114e557ab05c171664dd801da58476eec1b3198972565"
+    },
+    {
+      "image": "oblique-equipage-1-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 140,
+        "pitch-offset-deg": 25,
+        "field-of-view": 13
+      },
+      "crew": 1,
+      "opened": 1,
+      "sha256": "703e0d208254f2d3e3c987c4924a9b6799ab67e54f785cbc02aee10854a11260"
+    },
+    {
+      "image": "dossier-equipage-0-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85,
+        "x-offset-m": 0,
+        "y-offset-m": 0.5,
+        "z-offset-m": 1.65
+      },
+      "crew": 0,
+      "opened": 0,
+      "sha256": "d63f7938f4d91e3fa81d74e4c842a5918ee11ce73db164814a7c465d269bf2fe"
+    },
+    {
+      "image": "dossier-equipage-0-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85,
+        "x-offset-m": 0,
+        "y-offset-m": 0.5,
+        "z-offset-m": 1.65
+      },
+      "crew": 0,
+      "opened": 1,
+      "sha256": "7c12282f5d9a3908984b2299512ca3905d5dd23a020c58fb3aa43e9cd9be979a"
+    },
+    {
+      "image": "dossier-equipage-1-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85,
+        "x-offset-m": 0,
+        "y-offset-m": 0.5,
+        "z-offset-m": 1.65
+      },
+      "crew": 1,
+      "opened": 0,
+      "sha256": "865bd8e34df3eb487ff1764003c8b71008c29e3aa7e6cd288013217608cf5062"
+    },
+    {
+      "image": "dossier-equipage-1-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 180,
+        "pitch-offset-deg": -15,
+        "field-of-view": 85,
+        "x-offset-m": 0,
+        "y-offset-m": 0.5,
+        "z-offset-m": 1.65
+      },
+      "crew": 1,
+      "opened": 1,
+      "sha256": "5d82ed76c3065cb541e8acdde8d8c7762b8f4493f6706ed4544f2b8d23444701"
+    },
+    {
+      "image": "racine-gauche-equipage-0-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 0,
+      "opened": 0,
+      "sha256": "71276f494007a0f807971b23e57a3645a935c46ddb30fd5b6bd3b3c2df69963c"
+    },
+    {
+      "image": "racine-gauche-equipage-0-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 0,
+      "opened": 1,
+      "sha256": "7d3d876a9049ef7f1236c35dd3c2cbfe0e92b874755006c84c405970ad02859c"
+    },
+    {
+      "image": "racine-gauche-equipage-1-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": 65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 1,
+      "opened": 0,
+      "sha256": "831c819e056e20cf26fc22eac46744bd35ef996fbccacf65e7b6ff9a984e3d1c"
+    },
+    {
+      "image": "racine-gauche-equipage-1-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": 65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 1,
+      "opened": 1,
+      "sha256": "2a806c67c6884d1a27032e72b55ee7294b2224cb41e3e9f0e867bfc8d30dfb6d"
+    },
+    {
+      "image": "racine-droite-equipage-0-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": -65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 0,
+      "opened": 0,
+      "sha256": "1cb2e866ec9a4f2e197ac8b98237acb1156692d02241f72f6641bd09d4aad95b"
+    },
+    {
+      "image": "racine-droite-equipage-0-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": -65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 0,
+      "opened": 1,
+      "sha256": "5262ccbbe1bc614a85f276b5330e39f38c17e8bf7ae4a2259ea75c10cd634b77"
+    },
+    {
+      "image": "racine-droite-equipage-1-ouvert-0.png",
+      "view": {
+        "heading-offset-deg": -65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 1,
+      "opened": 0,
+      "sha256": "4cc9bda4ced043bf2c2163af9c8d5d7bb017321a841465cf7d3a7bb15d129223"
+    },
+    {
+      "image": "racine-droite-equipage-1-ouvert-1.png",
+      "view": {
+        "heading-offset-deg": -65,
+        "pitch-offset-deg": 22,
+        "field-of-view": 60,
+        "x-offset-m": 0,
+        "y-offset-m": 0.58,
+        "z-offset-m": 2.39
+      },
+      "crew": 1,
+      "opened": 1,
+      "sha256": "d366ee13a03298f92e36c652ef893ae0670ed7f43d389693844009ec0ec324be"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "ramp": {
+      "index": 0,
+      "latitude": 45.29824484774862,
+      "longitude": -73.275838,
+      "elevation_m": 60,
+      "slope_x": 0.0,
+      "slope_y": 0.0,
+      "angle_x": 0,
+      "angle_y": 0
+    },
+    "properties": {
+      "terrain-valid": 1,
+      "terrain-height-m": 0.03,
+      "terrain-slope-x": -2.496842e-07,
+      "terrain-slope-y": 2.317386e-07,
+      "main-offset-m": 0.03,
+      "mode": "terrain"
+    },
+    "expected_m": 0.030000017381393736,
+    "error_m": -1.7381393737497808e-08
+  },
+  {
+    "ramp": {
+      "index": 1,
+      "latitude": 45.29824484774862,
+      "longitude": -73.27468669380282,
+      "elevation_m": 60,
+      "slope_x": 0.4663076581549986,
+      "slope_y": 0.0,
+      "angle_x": 25,
+      "angle_y": 0
+    },
+    "properties": {
+      "terrain-valid": 1,
+      "terrain-height-m": 0.03,
+      "terrain-slope-x": 0.466308,
+      "terrain-slope-y": 9.52157e-07,
+      "main-offset-m": 0.053313,
+      "mode": "terrain"
+    },
+    "expected_m": 0.05331238485977517,
+    "error_m": 6.151402248272264e-07
+  },
+  {
+    "ramp": {
+      "index": 2,
+      "latitude": 45.29824484774862,
+      "longitude": -73.27353538760565,
+      "elevation_m": 60,
+      "slope_x": -0.4663076581549986,
+      "slope_y": 0.0,
+      "angle_x": -25,
+      "angle_y": 0
+    },
+    "properties": {
+      "terrain-valid": 1,
+      "terrain-height-m": 0.03,
+      "terrain-slope-x": -0.466307,
+      "terrain-slope-y": -1e-06,
+      "main-offset-m": 0.053312,
+      "mode": "terrain"
+    },
+    "expected_m": 0.05331604319800008,
+    "error_m": -4.043198000083792e-06
+  },
+  {
+    "ramp": {
+      "index": 3,
+      "latitude": 45.29905469549725,
+      "longitude": -73.275838,
+      "elevation_m": 60,
+      "slope_x": 0.0,
+      "slope_y": 0.4663076581549986,
+      "angle_x": 0,
+      "angle_y": 25
+    },
+    "properties": {
+      "terrain-valid": 1,
+      "terrain-height-m": 0.03,
+      "terrain-slope-x": -1e-05,
+      "terrain-slope-y": 0.466309,
+      "main-offset-m": 0.064973,
+      "mode": "terrain"
+    },
+    "expected_m": 0.06497317504,
+    "error_m": -1.7503999999446407e-07
+  },
+  {
+    "ramp": {
+      "index": 4,
+      "latitude": 45.29905469549725,
+      "longitude": -73.27468667735903,
+      "elevation_m": 60,
+      "slope_x": 0.0,
+      "slope_y": -0.4663076581549986,
+      "angle_x": 0,
+      "angle_y": -25
+    },
+    "properties": {
+      "terrain-valid": 1,
+      "terrain-height-m": 0.03,
+      "terrain-slope-x": -2.7e-05,
+      "terrain-slope-y": -0.466307,
+      "main-offset-m": 0.064973,
+      "mode": "terrain"
+    },
+    "expected_m": 0.064973025108,
+    "error_m": -2.510799999855262e-08
+  },
+  {
+    "ramp": {
+      "index": 5,
+      "latitude": 45.29905469549725,
+      "longitude": -73.27353535471805,
+      "elevation_m": 60,
+      "slope_x": 0.36397023426620234,
+      "slope_y": 0.36397023426620234,
+      "angle_x": 20,
+      "angle_y": 20
+    },
+    "properties": {
+      "terrain-valid": 1,
+      "terrain-height-m": 0.03,
+      "terrain-slope-x": 0.363989,
+      "terrain-slope-y": 0.363972,
+      "main-offset-m": 0.072864,
+      "mode": "terrain"
+    },
+    "expected_m": 0.07286405123400015,
+    "error_m": -5.123400015349944e-08
+  },
+  {
+    "ramp": {
+      "index": 6,
+      "latitude": 45.29986454324587,
+      "longitude": -73.275838,
+      "elevation_m": 60,
+      "slope_x": -0.36397023426620234,
+      "slope_y": -0.36397023426620234,
+      "angle_x": -20,
+      "angle_y": -20
+    },
+    "properties": {
+      "terrain-valid": 1,
+      "terrain-height-m": 0.03,
+      "terrain-slope-x": -0.363963,
+      "terrain-slope-y": -0.363971,
+      "main-offset-m": 0.072862,
+      "mode": "terrain"
+    },
+    "expected_m": 0.07286491958200007,
+    "error_m": -2.9195820000771366e-06
+  }
+]

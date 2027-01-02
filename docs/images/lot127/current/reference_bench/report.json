@@ -1,0 +1,153 @@
+{
+  "tool": "reference_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/details/nez-oblique.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0a82b54d1fdd9f56d2da556fa212a7c0814d0ed806cdc98778bd9c45603e2d96"
+    },
+    {
+      "file": "captures/details/nez-profil.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "cb660c3f3efff7be85496b58e384a16fd0248b377662daeef6e9351cbe5f6f07"
+    },
+    {
+      "file": "captures/details/verriere-dessus.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "297f2798fd9fa0e0976b74e77462e472eddafff37ad68f3b40aa53924cb392b7"
+    },
+    {
+      "file": "captures/general/arriere.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2d2c2aac911247b009ed596a7cd60a7bb9e0b10461c13e3355307d0598f9be73"
+    },
+    {
+      "file": "captures/general/avant.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f5311047ef3a0ae2278e5eafc90ceb188b3643327c211d3242a1d7def62e7d8e"
+    },
+    {
+      "file": "captures/general/dessous.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "cf00d55fc161420e9e9589315fa39f89e43c1827ce1f1bca7813662a0f2d731a"
+    },
+    {
+      "file": "captures/general/dessus.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a1e097c6803188bb07c995a48cca5fe0d5ac231c6922e3390d114871cf838c26"
+    },
+    {
+      "file": "captures/general/profil-a.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4716c6008e4645ea714d024089d792feb34a76b7b5dca82fe00f88364bdfa6aa"
+    },
+    {
+      "file": "captures/general/profil-b.png",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f14ca087acaae18ed667a43941126d60f6d164066702adea8e98c47219939b0e"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 79008,
+    "windows": [
+      {
+        "handle": 47260450,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 25634986,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 56895436,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 61021182,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 66461988,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 43982096,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 15476962,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 31008898,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.reference_bench",
+    "D:\\SW233-work\\vis127\\current\\reference_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "79008",
+    "--capture-session-id",
+    "4d1ccd6656ea46f0bf7fe9db6c0f667d",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\reference_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 79008,
+    "port": 18357,
+    "session_id": "4d1ccd6656ea46f0bf7fe9db6c0f667d",
+    "rejections": "D:\\SW233-work\\vis127\\current\\reference_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 70.44
+}

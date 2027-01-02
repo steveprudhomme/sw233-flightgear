@@ -1,0 +1,106 @@
+{
+  "tool": "rolling_bench",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/fin.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2fffb95dcac52d8eb0dd1d250ecde30d107a799745ab4219e5103702b024506b"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 100164,
+    "windows": [
+      {
+        "handle": 47457058,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 95561512,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 81012282,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 51713654,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 71050934,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 44244240,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 15673570,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 44836458,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.rolling_bench",
+    "--output",
+    "D:\\SW233-work\\vis127\\current\\rolling_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "100164",
+    "--capture-session-id",
+    "11b5a8b291ba49308f3f204c2fbd4fc4",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\rolling_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 100164,
+    "port": 18357,
+    "session_id": "11b5a8b291ba49308f3f204c2fbd4fc4",
+    "rejections": "D:\\SW233-work\\vis127\\current\\rolling_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 80.39
+}

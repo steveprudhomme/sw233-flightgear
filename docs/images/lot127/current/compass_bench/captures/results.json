@@ -1,0 +1,188 @@
+{
+  "version": "2024.1.7",
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "records": [
+    {
+      "view": "face",
+      "requested": 0,
+      "before": 0,
+      "after": 0,
+      "image": "face-000.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 45,
+      "before": 45,
+      "after": 45,
+      "image": "face-045.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 90,
+      "before": 90,
+      "after": 90,
+      "image": "face-090.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 135,
+      "before": 135,
+      "after": 135,
+      "image": "face-135.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 180,
+      "before": 180,
+      "after": 180,
+      "image": "face-180.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 225,
+      "before": 225,
+      "after": 225,
+      "image": "face-225.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 270,
+      "before": 270,
+      "after": 270,
+      "image": "face-270.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 359,
+      "before": 359,
+      "after": 359,
+      "image": "face-359.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 1,
+      "before": 1,
+      "after": 1,
+      "image": "face-001.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 179,
+      "before": 179,
+      "after": 179,
+      "image": "face-179.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 181,
+      "before": 181,
+      "after": 181,
+      "image": "face-181.jpg"
+    },
+    {
+      "view": "face",
+      "requested": 315,
+      "before": 315,
+      "after": 315,
+      "image": "face-315.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 0,
+      "before": 0,
+      "after": 0,
+      "image": "biais-000.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 45,
+      "before": 45,
+      "after": 45,
+      "image": "biais-045.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 90,
+      "before": 90,
+      "after": 90,
+      "image": "biais-090.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 135,
+      "before": 135,
+      "after": 135,
+      "image": "biais-135.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 180,
+      "before": 180,
+      "after": 180,
+      "image": "biais-180.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 225,
+      "before": 225,
+      "after": 225,
+      "image": "biais-225.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 270,
+      "before": 270,
+      "after": 270,
+      "image": "biais-270.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 359,
+      "before": 359,
+      "after": 359,
+      "image": "biais-359.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 1,
+      "before": 1,
+      "after": 1,
+      "image": "biais-001.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 179,
+      "before": 179,
+      "after": 179,
+      "image": "biais-179.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 181,
+      "before": 181,
+      "after": 181,
+      "image": "biais-181.jpg"
+    },
+    {
+      "view": "biais",
+      "requested": 315,
+      "before": 315,
+      "after": 315,
+      "image": "biais-315.jpg"
+    }
+  ],
+  "scope": "Display checks only; inspect images to assess readability",
+  "saved": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.65,
+    "/sim/menubar/visibility": true,
+    "/instrumentation/magnetic-compass/serviceable": true,
+    "/instrumentation/magnetic-compass/indicated-heading-deg": 246.060921
+  },
+  "restored_serviceable": true
+}

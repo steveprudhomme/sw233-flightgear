@@ -1,0 +1,279 @@
+{
+  "tool": "canopy_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/cockpit-equipage-0-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c40c5e53b303d06cc5447183e21de4db887abbeb77563249b3da6df0bf8e9586"
+    },
+    {
+      "file": "captures/cockpit-equipage-0-025.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "dd99277df3ffef74f7d207bc0e2320d31be7a4dca29db5279dcd7ee98d179555"
+    },
+    {
+      "file": "captures/cockpit-equipage-0-050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "38800652f8054c55e55c9a451c753e6a4ebb093b2784cadeda4ff491c3a38e73"
+    },
+    {
+      "file": "captures/cockpit-equipage-0-075.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a15a2d337b995ca89a09d283c42df3e2a5159965c86463d465001c3b15756028"
+    },
+    {
+      "file": "captures/cockpit-equipage-0-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4c9872c510c9533a35f559b9839ed8bed0e1605f51f90c8f686a334b33b08bb3"
+    },
+    {
+      "file": "captures/cockpit-equipage-1-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0700a90574c76bcfeeb8669bec893e299a4811c057b6802f7ed336876b68eef2"
+    },
+    {
+      "file": "captures/cockpit-equipage-1-025.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8a5fe4911589c4213982339fb3d1c36fc5fc65ff827530b45696b5fb8a421432"
+    },
+    {
+      "file": "captures/cockpit-equipage-1-050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ad94fefa3c2a5af6d6575f7e7e01de162fa3dd781b062c9cd6edda2c407863ca"
+    },
+    {
+      "file": "captures/cockpit-equipage-1-075.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "fefabed8871db150961ba3d9eab1879b57a9c9dabce9cd60be9127812e758977"
+    },
+    {
+      "file": "captures/cockpit-equipage-1-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1a01db2f9a738292c444ad92579625265b24b2cbbbacff57b34876eb2f73564c"
+    },
+    {
+      "file": "captures/dessus-equipage-0-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e4ad1689a34ffab0c882c9c78c184c3774222545c68172fb66c50b07bdc23b52"
+    },
+    {
+      "file": "captures/dessus-equipage-0-025.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "574b42423a4fbfd24da56eedf2cf587e65a78ae816da65a2b440a6376869f4ea"
+    },
+    {
+      "file": "captures/dessus-equipage-0-050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "726d715729a4b896d914389eac690c0d955ec00e123882e49d84f7815fbef42c"
+    },
+    {
+      "file": "captures/dessus-equipage-0-075.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "df5df74b97e54c66986a5e16776068e2d5d60e8659cbf16a09eb265ef04e2702"
+    },
+    {
+      "file": "captures/dessus-equipage-0-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0459bf1e5b15f860f47c8d3afc20c4423716e683b0405df3a15c4425ce4ebe2a"
+    },
+    {
+      "file": "captures/dessus-equipage-1-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6c11dabac83a1581d5e4b9ce4461375b50c835c9a957dbb176481314c2c8b0c3"
+    },
+    {
+      "file": "captures/dessus-equipage-1-025.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4d0f407828cdde30397efa34a945259adb028f4b7105aaaf2c09c8e4669b34f5"
+    },
+    {
+      "file": "captures/dessus-equipage-1-050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8b7ab63e379d84a65a435f4bd20ad2cb9087c4b4b447d08f972721c87f67f211"
+    },
+    {
+      "file": "captures/dessus-equipage-1-075.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "61562d02b4dede68760e34950904395870cbde014bb0bea0d057f30b65cfad91"
+    },
+    {
+      "file": "captures/dessus-equipage-1-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0e3aa950a53cec3ee04f91e6773a0bc6cbec5a017274bc772723a13c59121f96"
+    },
+    {
+      "file": "captures/exterieur-equipage-0-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7e74b862ec77602d3e5b109a48b1fa9595528cfe3e68001bbc66ff948b7cd330"
+    },
+    {
+      "file": "captures/exterieur-equipage-0-025.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d6f4e331265eb049cba38a56d50173fcabaf2593fc24a8a64b542230767ff403"
+    },
+    {
+      "file": "captures/exterieur-equipage-0-050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "59f4588c9ceab8a2fe8e289560abcc46d88c32c7eff34dd620ae5b10b32f37fd"
+    },
+    {
+      "file": "captures/exterieur-equipage-0-075.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "de549c3b17b09c739802bd1f915fb36c1cca440e5fbb322e3c26e92ecbe30329"
+    },
+    {
+      "file": "captures/exterieur-equipage-0-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9e583602049617af66dfca1bf1acad496d8ab0e23c85040a2d4d191221931991"
+    },
+    {
+      "file": "captures/exterieur-equipage-1-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9166f76ab6609744e79ab747cef17a9d341e2d9cd9aad178a73ee5c9a7ba74db"
+    },
+    {
+      "file": "captures/exterieur-equipage-1-025.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "380a0f62114f2384fd0b28a9219b6840604ce68f4f058d2633932fc464ad6ecd"
+    },
+    {
+      "file": "captures/exterieur-equipage-1-050.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "c09a8a924d95d93bf836c126f3b63791ad195e081eee44c2bbc856cff94b99e0"
+    },
+    {
+      "file": "captures/exterieur-equipage-1-075.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "014b06f11912e8df3fd39d3961416b01f7b47f0e0f889c77a5725e789747752b"
+    },
+    {
+      "file": "captures/exterieur-equipage-1-100.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3fd9ada2d7ad1d5f343c3b819e23bad868ab8115e7e5f51783c3a9a58d021e08"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 95876,
+    "windows": [
+      {
+        "handle": 386080490,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 143532882,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 82579308,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 29633308,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 27927150,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 55321350,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 52962408,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 65868504,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.canopy_bench",
+    "D:\\SW233-work\\vis127\\current\\canopy_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "95876",
+    "--capture-session-id",
+    "c8c73e49ee854257bb9a6c2789ea663d",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\canopy_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 95876,
+    "port": 18357,
+    "session_id": "c8c73e49ee854257bb9a6c2789ea663d",
+    "rejections": "D:\\SW233-work\\vis127\\current\\canopy_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 39.62
+}

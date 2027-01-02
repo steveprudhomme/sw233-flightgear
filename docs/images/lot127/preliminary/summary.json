@@ -1,0 +1,20 @@
+[
+  {
+    "tool": "airframe_bench",
+    "passed": false,
+    "session_closed": true,
+    "images": 0
+  },
+  {
+    "tool": "airspeed_bench",
+    "passed": false,
+    "session_closed": true,
+    "images": 0
+  },
+  {
+    "tool": "altimeter_bench",
+    "passed": true,
+    "session_closed": true,
+    "images": 8
+  }
+]

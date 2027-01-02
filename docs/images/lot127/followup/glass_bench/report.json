@@ -1,0 +1,207 @@
+{
+  "tool": "glass_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/h010-exterieur-fort.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d5176ffbd428e6bfda6d9399bb11b2cd8065b0c7d5c6a8dfcb93ee4b5a139699"
+    },
+    {
+      "file": "captures/h010-exterieur-regle.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "051757dd2eb589b81d2de1227fb56cd18452c79a907026bb6831bfca37f8704a"
+    },
+    {
+      "file": "captures/h010-exterieur-sans.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "67b7f865adbc050f7a87f006fd827e13c9e29f9b5946766523b54efeea44a436"
+    },
+    {
+      "file": "captures/h010-oblique-fort.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e68483bd10af2426a35fbd4e1521a3c701ff53f19a17a5d0a03577f5997d6acf"
+    },
+    {
+      "file": "captures/h010-oblique-regle.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5b31ae0914695f98ef26316fdaad411724420b025fb1bb438489cd5ad35ff204"
+    },
+    {
+      "file": "captures/h010-oblique-sans.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1e09dac25987ea483a85f55987fc6dd29ddcde4d495cec8dfe67a18cfd649c7a"
+    },
+    {
+      "file": "captures/h010-pilote-fort.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7a0aefc3421dcf5794f4a0c8651432cbbd3c00f59a60a03b0479158ed4e364bd"
+    },
+    {
+      "file": "captures/h010-pilote-regle.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "03899d8debdc2c3f5e36ada20efea65e11f4ad6959e9e2fc215e54caae72393f"
+    },
+    {
+      "file": "captures/h010-pilote-sans.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5a1e76b9954fd135dc70538f123b9591470c64543eff911da039822012f7cfb7"
+    },
+    {
+      "file": "captures/h190-exterieur-fort.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "83c18edd69215b023e190ae1d055fbd3be8476abf96c5570e74b737689721199"
+    },
+    {
+      "file": "captures/h190-exterieur-regle.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e00c5d64378caaa0150240d0440136ae1574d60218b3676e8399139822bc45df"
+    },
+    {
+      "file": "captures/h190-exterieur-sans.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "bc3862b8d4a708b5d211b3b2fb208618bea476d354ddd3a521dd03312ed923a9"
+    },
+    {
+      "file": "captures/h190-oblique-fort.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f25cf39fc0d5475295af42f83726731eac495f20991c21473904439273849635"
+    },
+    {
+      "file": "captures/h190-oblique-regle.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b67c73f0df1e22858f13c5f9de4b359502a74437b660b43393d40ab3c1d0bb50"
+    },
+    {
+      "file": "captures/h190-oblique-sans.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "2b2a968cc59b8dcaf00765d46f2c0c6575e151ed2e38c1456c3c6ed1d04091ea"
+    },
+    {
+      "file": "captures/h190-pilote-fort.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1de3f8fc9baa1c9989f3b7f7165246f4ec933650691ac248479f99a4b64a0973"
+    },
+    {
+      "file": "captures/h190-pilote-regle.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "454e34ca3d1985d391e8aac1da9d828a4e478f3631221d90fe08731ebec5c9a6"
+    },
+    {
+      "file": "captures/h190-pilote-sans.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b6f2add03b2bf016bff3a4c75492a26810892688366db660c7ff52c813c7f910"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 71992,
+    "windows": [
+      {
+        "handle": 49292196,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 33956564,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 58402250,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 52106870,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 37759746,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 68295414,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 5188592,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 16657080,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.glass_bench",
+    "D:\\SW233-work\\vis127\\followup\\glass_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "71992",
+    "--capture-session-id",
+    "3cb5a0b43e3740db9688da73aaea2324",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\followup\\glass_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 71992,
+    "port": 18357,
+    "session_id": "3cb5a0b43e3740db9688da73aaea2324",
+    "rejections": "D:\\SW233-work\\vis127\\followup\\glass_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 135.86
+}

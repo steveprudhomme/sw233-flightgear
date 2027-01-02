@@ -1,0 +1,37 @@
+{
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "version": "2024.1.7",
+  "altitude_ft": 6000.0,
+  "views": {
+    "profil-gauche": [
+      1,
+      90,
+      0,
+      25
+    ],
+    "profil-droit": [
+      1,
+      270,
+      0,
+      25
+    ],
+    "trois-quarts": [
+      1,
+      140,
+      15,
+      25
+    ],
+    "dessus": [
+      1,
+      180,
+      80,
+      45
+    ],
+    "cockpit": [
+      0,
+      0,
+      -18,
+      80
+    ]
+  }
+}

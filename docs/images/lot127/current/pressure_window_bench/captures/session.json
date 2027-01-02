@@ -1,0 +1,40 @@
+{
+  "aircraft_dir": "D:/SW233-work/vis127/package/Aircraft/SW233",
+  "version": "2024.1.7",
+  "scope": "Static display test; inspect the screenshots, not an OCR assertion",
+  "test_settings": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -25,
+    "/sim/current-view/field-of-view": 24,
+    "/sim/current-view/x-offset-m": -0.22,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.7,
+    "/sim/menubar/visibility": 0,
+    "/instrumentation/altimeter/serviceable": 1
+  },
+  "saved": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.65,
+    "/sim/menubar/visibility": true,
+    "/instrumentation/altimeter/serviceable": true,
+    "/instrumentation/altimeter/setting-inhg": 29.92
+  },
+  "restored": {
+    "/sim/current-view/view-number": 0,
+    "/sim/current-view/heading-offset-deg": 0,
+    "/sim/current-view/pitch-offset-deg": -18,
+    "/sim/current-view/field-of-view": 80,
+    "/sim/current-view/x-offset-m": 0,
+    "/sim/current-view/y-offset-m": 0.5,
+    "/sim/current-view/z-offset-m": 1.65,
+    "/sim/menubar/visibility": true,
+    "/instrumentation/altimeter/serviceable": true,
+    "/instrumentation/altimeter/setting-inhg": 29.92
+  }
+}

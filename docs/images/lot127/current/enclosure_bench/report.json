@@ -1,0 +1,129 @@
+{
+  "tool": "enclosure_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/cockpit.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6523c03df571f28b7d72cb99623610a95683336be61916c31daf3402c9e616d4"
+    },
+    {
+      "file": "captures/dessus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9443de8b2ffffe2c085911bb943504d3108c6c9ad14547b914bb1d177d3e54f8"
+    },
+    {
+      "file": "captures/profil-droit.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "da4ed6fc576d48b5016ce32fe2ab6cf4527e77e62528f1e916ee7b34ed8084e1"
+    },
+    {
+      "file": "captures/profil-gauche.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b98047bd051e9e45671c874a8ae68aa3f49eec5816691fa4775349bfc2b6fd54"
+    },
+    {
+      "file": "captures/trois-quarts.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "aa386fe102af62291667404f05c4a854d0b75647417c60d3f3858600eda34c00"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 94592,
+    "windows": [
+      {
+        "handle": 16067760,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 30223148,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 86707232,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 33170562,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 142681562,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 45882672,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 63707912,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 16394326,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.enclosure_bench",
+    "D:\\SW233-work\\vis127\\current\\enclosure_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "94592",
+    "--capture-session-id",
+    "246a01cebad1475f9bf0710196d830ac",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\enclosure_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 94592,
+    "port": 18357,
+    "session_id": "246a01cebad1475f9bf0710196d830ac",
+    "rejections": "D:\\SW233-work\\vis127\\current\\enclosure_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 18.37
+}

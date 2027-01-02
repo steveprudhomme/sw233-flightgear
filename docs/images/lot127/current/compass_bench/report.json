@@ -1,0 +1,243 @@
+{
+  "tool": "compass_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/biais-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "672393406aed101cdd44aa25c460e4967f648ec8106e3e61410292419740537d"
+    },
+    {
+      "file": "captures/biais-001.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7fe7535d18829d54d60080cc342b75048a30ef38e5fce79b1f2757cf7451a52c"
+    },
+    {
+      "file": "captures/biais-045.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f47349eb02a7ccec5b57ed0aa34f0d5d209cc2d7e5d3da632408d3e58854f4ac"
+    },
+    {
+      "file": "captures/biais-090.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1d6f9aaea03c7607bf82e154d46eb85ff46826e6f53c47e44d3f4e010f5a0a36"
+    },
+    {
+      "file": "captures/biais-135.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6b79bc4c05d10500646f95bde8d849433e697d1d6d2cb39876d4581ca95846fa"
+    },
+    {
+      "file": "captures/biais-179.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "95e2b209fc07ef032f4714b28996c05e6147b0f279ad15f4dbe9c1730c6a3ae5"
+    },
+    {
+      "file": "captures/biais-180.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d12d401b32e8751ce0ac1dfd498d3d63796158b9732d789475ab3063746c98eb"
+    },
+    {
+      "file": "captures/biais-181.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d114b8b24ae217ee53c5b684cec7b06d162da9d3ec1da7a3fdaeb4be0ed8afe6"
+    },
+    {
+      "file": "captures/biais-225.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9a79e51275f056d4be615fbf5ff8fcf27e23c4d93594d8f247fcfe6ae4235eef"
+    },
+    {
+      "file": "captures/biais-270.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "26778870960409c592a2930da163b43ad88b82f3feebadcbe7396577276b7854"
+    },
+    {
+      "file": "captures/biais-315.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b02000add1d36aa86f02d22a51f0e98ac737c8b0d31b2bb82717c47040fb3467"
+    },
+    {
+      "file": "captures/biais-359.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0553efa72c8952aa67465c9e0d06ddea8bab66e485ecdb492fe619337bacbba6"
+    },
+    {
+      "file": "captures/face-000.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7d02ab02ee57e18cc3c96e4168082234c9e231ea63a1fbf83d1d82baf8ebfb3e"
+    },
+    {
+      "file": "captures/face-001.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f4eddbf7fbc37a95c35429c516862603938ba5fb7b9672641a33cb2c7977f367"
+    },
+    {
+      "file": "captures/face-045.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5df37e100336aa2616bf2ab332bb455ad3e9c0458da78f1ac5d4ab557332ac54"
+    },
+    {
+      "file": "captures/face-090.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b1b5904c4fdc0174199415b8602c5b321289c72c325da7542b9e33b2de0d6d58"
+    },
+    {
+      "file": "captures/face-135.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "b1e73aef232f2324a1cf2c68701f72a45c73ddaa6da659c3ca8f6e8b1dd83cbb"
+    },
+    {
+      "file": "captures/face-179.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d7622fe4762c28229f8c58764ad31a714c4e818e88ba4531975ce2969ef58b2e"
+    },
+    {
+      "file": "captures/face-180.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7d79a99d4213a301c087e8c98d5f5bbf6fc5104c8996598f0e552765928a4f7e"
+    },
+    {
+      "file": "captures/face-181.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0956d781c5211d7d4baaff840d0693e739588e2a0a84a6d0ed5daf4a760ae128"
+    },
+    {
+      "file": "captures/face-225.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3c4657fce3ed84c46a4a548634640b9366cbc657e0c6181887e073fa4854596a"
+    },
+    {
+      "file": "captures/face-270.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "63cf4ea8b689874bd7bdf85834e49d7b4531acbadadeffd1110e482944e4929e"
+    },
+    {
+      "file": "captures/face-315.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5112168fcc44901b7a8e6ffbf63929785fe2ee8bfc56e5e2eb6959c104e84980"
+    },
+    {
+      "file": "captures/face-359.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ed79ae448316daa5686b1f73f72bd3ff71ebe05aa0f32f0be528a2b1ca793e0e"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 101160,
+    "windows": [
+      {
+        "handle": 83365740,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 386408170,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 25372738,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 18229458,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 33236546,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 37103606,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 23471836,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 27993506,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\compass_bench.py",
+    "D:\\SW233-work\\vis127\\current\\compass_bench\\captures",
+    "--port",
+    "18357",
+    "--seams",
+    "--capture-pid",
+    "101160",
+    "--capture-session-id",
+    "28c5a063896a4594a88a2aa331ddb36f",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\compass_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 101160,
+    "port": 18357,
+    "session_id": "28c5a063896a4594a88a2aa331ddb36f",
+    "rejections": "D:\\SW233-work\\vis127\\current\\compass_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 36.62
+}

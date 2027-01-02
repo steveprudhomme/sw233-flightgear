@@ -1,0 +1,10 @@
+{
+  "status": "interrupted",
+  "reason_fr": "Paquet antérieur à la correction du crochet ; essais exclus de la matrice courante.",
+  "reason_en": "Package predates the hitch correction; tests excluded from the current matrix.",
+  "completed_tools": ["airframe_bench", "airspeed_bench", "altimeter_bench"],
+  "interrupted_tool": "balance_native",
+  "cleanup": "Owned fixture process tree 83108 stopped; no fgfs process remained before restarting.",
+  "replacement_package": "D:/SW233-work/vis127/package",
+  "replacement_output": "D:/SW233-work/vis127/current"
+}

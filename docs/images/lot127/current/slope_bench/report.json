@@ -1,0 +1,138 @@
+{
+  "tool": "slope_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/pente-1-apres.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5a1a243208a3069563cd3e765a14cee1d99a3138736a464d3e9e432edc111f43"
+    },
+    {
+      "file": "captures/pente-1-avant.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "dd7fa46fd57dcde986b31041615e0ddc47e67157b0824eaf5dc2f506560439b7"
+    },
+    {
+      "file": "captures/pente-3-apres.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "98ceecf08c7808cfc44aeda9a1956acdb9e5368c7c10c02644d4798a5d95f2cc"
+    },
+    {
+      "file": "captures/pente-3-avant.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3738fae6e095e839595d22b1a3bb4c24d614e40f066e1b9730311180cfce8af0"
+    },
+    {
+      "file": "captures/pente-5-apres.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "561242c5fb454692614435e44262adde79f8a0741c4c126031e7ca1576472d7f"
+    },
+    {
+      "file": "captures/pente-5-avant.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7013417c58e6bd4df73ba50507624ffd0a30a148d65d87836910e056a287b0db"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 104188,
+    "windows": [
+      {
+        "handle": 66724132,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 38545454,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 44309776,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 15739106,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 48441700,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 51779190,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 31271042,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 71116470,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.slope_bench",
+    "--output",
+    "D:\\SW233-work\\vis127\\current\\slope_bench\\captures",
+    "--scenery",
+    "D:/SW233-work/slope-54/scenery",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "104188",
+    "--capture-session-id",
+    "f261daf68387489a899970ee21483c4c",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\current\\slope_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 104188,
+    "port": 18357,
+    "session_id": "f261daf68387489a899970ee21483c4c",
+    "rejections": "D:\\SW233-work\\vis127\\current\\slope_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "simulator_preserved": true,
+  "session_closed": true,
+  "seconds": 61.57
+}

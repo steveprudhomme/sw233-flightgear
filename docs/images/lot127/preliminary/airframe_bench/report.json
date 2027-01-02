@@ -1,0 +1,99 @@
+{
+  "tool": "airframe_bench",
+  "passed": false,
+  "flight_model": "null",
+  "images": [],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "fixture_initial_restore": true,
+  "window_preflight": {
+    "pid": 72804,
+    "windows": [
+      {
+        "handle": 18687066,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 27336874,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 11807484,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 54862652,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 19541172,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 43262930,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 54077362,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 129442742,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.airframe_bench",
+    "D:\\SW233-work\\vis127\\native\\airframe_bench\\captures",
+    "--port",
+    "18357",
+    "--capture-pid",
+    "72804",
+    "--capture-session-id",
+    "037ad45692db4d4682a2dc776b0f5544",
+    "--capture-rejections",
+    "D:\\SW233-work\\vis127\\native\\airframe_bench\\window-rejections.jsonl"
+  ],
+  "inherited_context_absent": true,
+  "capture_context": {
+    "pid": 72804,
+    "port": 18357,
+    "session_id": "037ad45692db4d4682a2dc776b0f5544",
+    "rejections": "D:\\SW233-work\\vis127\\native\\airframe_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 1,
+  "simulator_preserved": true,
+  "error": "Échec de l’outil / Tool failed; see tool.log",
+  "session_closed": true,
+  "seconds": 34.07
+}

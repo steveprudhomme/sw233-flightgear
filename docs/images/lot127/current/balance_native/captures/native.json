@@ -1,0 +1,26 @@
+[
+  {
+    "front_lbs": 180,
+    "rear_lbs": 180,
+    "weight_lbs": 970,
+    "cg_x_in": 88.651546,
+    "expected_cg_x_in": 88.65154639175258,
+    "capture": "chargement-180-180.jpg"
+  },
+  {
+    "front_lbs": 180,
+    "rear_lbs": 0,
+    "weight_lbs": 790,
+    "cg_x_in": 89.483544,
+    "expected_cg_x_in": 89.48354430379747,
+    "capture": "chargement-180-0.jpg"
+  },
+  {
+    "front_lbs": 140,
+    "rear_lbs": 220,
+    "weight_lbs": 970,
+    "cg_x_in": 90.383505,
+    "expected_cg_x_in": 90.38350515463918,
+    "capture": "chargement-140-220.jpg"
+  }
+]

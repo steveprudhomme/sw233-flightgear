@@ -94,6 +94,7 @@ Archived fixture scripts contain test-computer paths; they are not portable comm
 Native window checks cover Windows. This check remains unavailable on other platforms.
 The window can change after its check, so the received image content is checked separately.
 The PID and identifier are test safeguards, not security authentication.
-The full 30-command standalone matrix, other computers and beginner testing remain outstanding.
+The 30-command matrix is now checked in [workshop 88](88-matrice-autonome.md).
+Other computers and beginner testing remain outstanding.
 This test does not validate dimensions, flight behavior or overall compliance with standards.
 
