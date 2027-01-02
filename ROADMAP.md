@@ -21,8 +21,8 @@ PR #40 fusionnée après quatre contrôles réussis. / PR #40 merged after four 
 | Formes / Shapes | Reprises nez, coque, ailes et empennages avec superpositions / Nose, shell, wing and tail revisions with overlays | Fidélité globale, dessous constructeur, cotes inconnues / Overall fidelity, manufacturer underside view, unknown dimensions |
 | Cockpit | Moulage accepté ; coussins, harnais portés, verrière et porte mobiles / Accepted moulding; cushions, worn harnesses, moving canopy and door | Dimensions du moulage, harnais au repos, mécanismes réels / Moulding dimensions, resting harnesses, real mechanisms |
 | Largage / Release | Deux commandes fonctionnelles, crochet simplifié et câble aligné / Two working controls, simplified hook and aligned cable | Touche physique o, mécanisme détaillé, lancement en vol / Physical o key, detailed mechanism, airborne launch |
-| Validation | 212 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 212 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
-| Documentation | 68 paires FR/EN ; chaîne DITA quatre formats / 68 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
+| Validation | 218 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 218 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
+| Documentation | 69 paires FR/EN ; chaîne DITA quatre formats / 69 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
 | Livrée / Livery | Jaune/bleu C-FYLP provisoire / Provisional yellow/blue C-FYLP | Références propres à chaque appareil / Aircraft-specific references |
 
 Une case cochée confirme son travail précis, pas toutes les dimensions ni la fidélité globale.
@@ -2082,7 +2082,7 @@ Rejections remain recorded. Explicit restoration belongs only to test fixtures; 
 Voir [l’atelier 84](docs/construction/84-fenetre-capture.md) et [sa version anglaise](docs/en/construction/84-fenetre-capture.md).
 See workshop 84 and its English version for evidence and scope.
 
-- [ ] Étendre le contrôle de fenêtre à chaque requête directe des anciens outils ; le contrôle actuel précède leur lancement. / Extend window checks to each direct legacy-tool request; the current check precedes their launch.
+- [x] Étendre le contrôle à chaque requête des anciens outils liés au lanceur (VIS-81.13). / Extend checks to each request from launcher-bound legacy tools (VIS-81.13).
 - [ ] Vérifier les autres plateformes ; conserver la validation d’image quand le contrôle Windows est indisponible. / Check other platforms; retain image validation when Windows checks are unavailable.
 
 #### Fusion de VIS-81.12 / VIS-81.12 merge
@@ -2096,3 +2096,25 @@ Open items above remain open: minimization causes, another computer, other platf
 L’attribution des anciens refus, les validations physiques, la revue vidéo complète et l’essai débutant restent à faire.
 Attribution of earlier rejections, physical validation, full video review and beginner testing remain outstanding.
 Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unchanged: **0.1.0-alpha.33**.
+
+### VIS-81.13 — Contrôler chaque capture ancienne / Check every legacy capture
+
+- [x] A — Inventorier les requêtes JPEG et PNG ; isoler le diagnostic brut. / Inventory JPEG and PNG requests; isolate raw diagnostics.
+- [x] B — Transmettre le processus et le port du simulateur aux outils enfants, sans modifier l’environnement global. / Pass the simulator process and port to child tools without changing the global environment.
+- [x] C — Contrôler chaque requête avant HTTP ; conserver le refus et la validation des images. / Check each request before HTTP; retain rejection and image validation.
+- [x] D — Tester les captures répétées, la réduction en cours de test et les protections de séance étrangère. / Test repeated captures, minimization during testing and foreign-session protections.
+- [x] E — Vérifier dans FlightGear, conserver les preuves et fermer les séances créées. / Check in FlightGear, retain evidence and close owned sessions.
+- [x] F — Documenter en français et en anglais, puis publier les changements sur GitHub. / Document in French and English, then publish changes on GitHub.
+
+Aucune restauration automatique. L’origine des réductions et les essais sur d’autres postes restent ouverts.
+No automatic restoration. Minimization causes and testing on other computers remain open.
+
+Bilan : 218 tests réussis, 69 paires FR/EN vérifiées. Trois séances natives fermées : JPEG normal, réduction après une image, PNG normal.
+Results: 218 tests passed, 69 FR/EN pairs checked. Three native sessions closed: normal JPEG, minimization after one image, normal PNG.
+Les 25 images écrites sont valides ; deux sont examinées visuellement et publiées dans [l’atelier 85](docs/construction/85-captures-repetees.md).
+All 25 written images are valid; two are visually reviewed and published in [workshop 85](docs/en/construction/85-captures-repetees.md).
+L’intégration couvre 24 outils ; deux outils ont été rejoués dans ce lot. Les preuves des lots précédents ne deviennent pas de nouveaux essais.
+Integration covers 24 tools; two tools were replayed in this batch. Earlier evidence does not become new testing.
+
+- [ ] Rejouer les autres scénarios natifs avec ce nouveau contrôle par requête. / Replay the other native scenarios with the new per-request check.
+- [ ] Définir un raccord explicite pour les outils lancés seuls sans contexte ; ils conservent la validation d’image. / Define explicit binding for tools started alone without context; they retain image validation.

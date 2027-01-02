@@ -5,8 +5,8 @@ import csv
 import json
 import time
 from pathlib import Path
-from urllib.request import urlopen
 
+from capture_http import urlopen
 from capture_validation import validate_capture
 from flightgear import execute
 

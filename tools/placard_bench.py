@@ -5,10 +5,10 @@ import io
 import json
 import time
 from pathlib import Path
-from urllib.request import urlopen
 
 from PIL import Image
 
+from tools.capture_http import urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 

@@ -4,8 +4,8 @@ import hashlib
 import json
 import time
 from pathlib import Path
-from urllib.request import urlopen
 
+from tools.capture_http import urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 from tools.glass_bench import VIEW, Session

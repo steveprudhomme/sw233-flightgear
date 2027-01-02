@@ -6,10 +6,10 @@ import json
 import statistics
 import time
 from pathlib import Path
-from urllib.request import urlopen
 
 from PIL import Image, ImageChops, ImageStat
 
+from tools.capture_http import urlopen
 from tools.capture_validation import validate_capture
 from tools.capture_window import check_capture_window
 from tools.flightgear import execute

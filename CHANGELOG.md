@@ -4,6 +4,15 @@
 
 ### Corrigé / Fixed
 
+- FR : Étendre VIS-81.13 aux 24 anciens outils : vérifier fenêtre, port et identifiant de séance avant chaque image liée au lanceur.
+- EN: Extend VIS-81.13 to 24 legacy tools: check window, port and session identifier before each launcher-bound image.
+- FR : Transmettre le contexte uniquement à l’enfant et conserver les refus. Aucun rétablissement automatique ; diagnostic brut préservé.
+- EN: Pass context only to the child and retain rejections. No automatic restoration; raw diagnostics preserved.
+- FR : Vérifier 218 tests, 69 paires FR/EN et trois séances FlightGear fermées. Conserver 25 images valides, dont deux publiées dans l’atelier 85.
+- EN: Verify 218 tests, 69 FR/EN pairs and three closed FlightGear sessions. Retain 25 valid images, including two published in workshop 85.
+- FR : Garder ouverts les autres scénarios natifs, les outils sans contexte, les autres postes et les causes des réductions. Alpha.33 inchangée.
+- EN: Keep other native scenarios, tools without context, other computers and minimization causes open. Alpha.33 unchanged.
+
 - FR : Fusionner la [PR #47](https://github.com/steveprudhomme/sw233-flightgear/pull/47) le 2 janvier 2027 (`97bec84`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #47](https://github.com/steveprudhomme/sw233-flightgear/pull/47) on 2 January 2027 (`97bec84`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Intégrer la prévention VIS-81.12. Garder ouverts l’origine des réductions, les autres postes et plateformes, et les requêtes directes des anciens outils.
