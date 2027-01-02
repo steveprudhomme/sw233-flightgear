@@ -2130,3 +2130,16 @@ Other native scenarios and binding for tools without context remain open, togeth
 L’origine des réductions, l’attribution des anciens refus, les validations physiques, la revue vidéo complète et l’essai débutant restent à faire.
 Minimization causes, attribution of earlier rejections, physical validation, full video review and beginner testing remain outstanding.
 Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unchanged: **0.1.0-alpha.33**.
+
+### VIS-81.14 — Rejouer les autres scénarios natifs / Replay remaining native scenarios
+
+- [ ] A — Recenser les 22 outils restants et les deux variantes obliques ; exclure les deux outils déjà vérifiés dans VIS-81.13. / List the 22 remaining tools and two oblique variants; exclude the two tools already checked in VIS-81.13.
+- [ ] B — Préparer des séances isolées avec le contexte par capture ; consigner toute restauration initiale du banc. / Prepare isolated sessions with per-capture context; record any initial fixture restoration.
+- [ ] C — Exécuter les 24 scénarios, conserver chaque refus et fermer chaque processus créé. / Run the 24 scenarios, retain every rejection and close every created process.
+- [ ] D — Contrôler les rapports et les images ; examiner un échantillon visuel identifié, sans prétendre revoir toutes les vidéos. / Check reports and images; review an identified visual sample without claiming full video review.
+- [ ] E — Documenter le bilan FR/EN avec images, mettre à jour les cases selon les preuves et publier sur GitHub. / Document FR/EN results with images, update checkboxes from evidence and publish on GitHub.
+
+Aucune reprise silencieuse. Toute nouvelle tentative doit avoir son propre dossier et conserver le premier résultat.
+No silent retry. Each new attempt must have its own folder and retain the first result.
+Les outils sans contexte, les autres postes, les causes des réductions et les validations physiques restent ouverts.
+Tools without context, other computers, minimization causes and physical validation remain open.
