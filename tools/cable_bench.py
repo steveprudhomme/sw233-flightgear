@@ -11,6 +11,7 @@ import time
 from pathlib import Path
 from uuid import uuid4
 
+from tools.capture_window import capture_startupinfo, check_capture_window
 from tools.flightgear import execute
 from tools.glass_bench import VIEW, Session
 from tools.rolling_session import SESSION_ID, stop_owned
@@ -60,15 +61,10 @@ def run(executable, fg_root, aircraft, scenery, output, port=18334, nose_view=Fa
         'scope_en': 'Native ground winch cable; no injected force; no flight qualification.',
         'cases': [], 'frames': [], 'passed': False,
     }
-    startup = None
-    if hasattr(subprocess, 'STARTUPINFO'):
-        startup = subprocess.STARTUPINFO()
-        startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
-        startup.wShowWindow = 1
     with (output / 'flightgear.log').open('w', encoding='utf-8') as log:
-        process = subprocess.Popen(args, stdout=log, stderr=log, startupinfo=startup)
+        process = subprocess.Popen(args, stdout=log, stderr=log, startupinfo=capture_startupinfo())
         try:
-            fg = Session(port)
+            fg = Session(port, capture_pid=process.pid)
 
             def command(code):
                 execute(code, port)
@@ -93,6 +89,7 @@ def run(executable, fg_root, aircraft, scenery, output, port=18334, nose_view=Fa
             else:
                 raise RuntimeError('Délai de lancement dépassé / Startup timed out')
             time.sleep(2)
+            report['window_preflight'] = check_capture_window(process.pid)
             report['flightgear_version'] = fg.get('/sim/version/flightgear')
             report['aircraft_version'] = fg.get('/sim/aircraft-version')
             require(fg.get('/sim/aircraft') == 'sw233', 'Appareil inattendu / Unexpected aircraft')
@@ -167,6 +164,8 @@ def run(executable, fg_root, aircraft, scenery, output, port=18334, nose_view=Fa
             report['passed'] = True
         except Exception as error:
             report['error'] = str(error)
+            if hasattr(error, 'report'):
+                report['window_preflight'] = error.report
             raise
         finally:
             stop_owned(process)

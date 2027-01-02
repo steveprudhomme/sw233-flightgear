@@ -176,3 +176,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [82 — Cadrer le poste arrière et les spoilers](82-cadrages-demo.md)
 
 - [83 — Diagnostiquer les captures de 1 × 1 pixel](83-diagnostic-captures.md)
+
+- [84 — Prévenir les captures de fenêtres réduites](84-fenetre-capture.md)

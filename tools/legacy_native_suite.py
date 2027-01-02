@@ -14,6 +14,7 @@ from uuid import uuid4
 
 from tools.airframe_bench import BASE
 from tools.capture_validation import validate_capture
+from tools.capture_window import capture_startupinfo, check_capture_window
 from tools.flightgear import execute
 from tools.glass_bench import Session
 from tools.rolling_session import SESSION_ID, stop_owned
@@ -56,7 +57,8 @@ def run_case(args, name, suffix='', extra=()):
     print('START ' + name + suffix, flush=True)
     try:
         with (output / 'flightgear.log').open('w', encoding='utf-8') as fglog:
-            process = subprocess.Popen(command, stdout=fglog, stderr=fglog)
+            process = subprocess.Popen(command, stdout=fglog, stderr=fglog,
+                                       startupinfo=capture_startupinfo())
             fg = Session(args.port)
             for _ in range(90):
                 if process.poll() is not None:
@@ -79,6 +81,7 @@ def run_case(args, name, suffix='', extra=()):
                 execute(''.join(f'setprop("{p}",{float(v)});' for p, v in BASE.items())
                         + 'setprop("/sim/freeze/master",1);', args.port)
             time.sleep(3)
+            report['window_preflight'] = check_capture_window(process.pid)
             tool = ([sys.executable, str(ROOT / 'tools' / (name + '.py'))]
                     if name in DIRECT else [sys.executable, '-m', 'tools.' + name])
             if name == 'installation_bench':
@@ -104,6 +107,8 @@ def run_case(args, name, suffix='', extra=()):
             report['passed'] = True
     except Exception as error:
         report['error'] = str(error)
+        if hasattr(error, 'report'):
+            report['window_preflight'] = error.report
     finally:
         if child is not None:
             stop_owned(child)

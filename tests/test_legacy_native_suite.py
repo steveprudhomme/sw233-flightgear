@@ -11,6 +11,7 @@ from types import SimpleNamespace
 from unittest.mock import MagicMock, patch
 
 from tools import legacy_native_suite as suite
+from tools.capture_window import CaptureWindowError
 
 
 class NativeSuiteTests(unittest.TestCase):
@@ -20,7 +21,7 @@ class NativeSuiteTests(unittest.TestCase):
         self.assertNotIn('airframe_bench', suite.TOOLS)
         self.assertNotIn('capture_preview', suite.TOOLS)
 
-    def run_failure(self, foreign=False):
+    def run_failure(self, foreign=False, window_failure=False):
         with tempfile.TemporaryDirectory() as tmp:
             args = SimpleNamespace(output=Path(tmp), port=0, fgfs=Path('fgfs'),
                                    fg_root=Path('data'), scenery=Path('scenery'),
@@ -40,8 +41,13 @@ class NativeSuiteTests(unittest.TestCase):
                     patch.object(suite, 'uuid4', return_value=SimpleNamespace(hex='owned')), \
                     patch.object(suite.subprocess, 'Popen', side_effect=[fg_process, child]), \
                     patch.object(suite, 'execute'), patch.object(suite.time, 'sleep'), \
+                    patch.object(suite, 'check_capture_window', return_value={'status': 'ready'},
+                                 side_effect=CaptureWindowError('Minimized window', {'pid': 123})
+                                 if window_failure else None) as guard, \
                     patch.object(suite, 'stop_owned', side_effect=stop) as close:
                 result = suite.run_case(args, 'airspeed_bench')
+                if foreign:
+                    guard.assert_not_called()
             self.assertFalse(result['passed'])
             self.assertTrue(result['session_closed'])
             report = json.loads(
@@ -59,6 +65,13 @@ class NativeSuiteTests(unittest.TestCase):
         result, closed = self.run_failure()
         self.assertIn('timed out', result['error'])
         self.assertEqual(closed, 2)
+
+    def test_window_rejection_closes_simulator_before_tool_launch(self):
+        result, closed = self.run_failure(window_failure=True)
+        self.assertEqual(result['window_preflight']['status'], 'rejected')
+        self.assertIn('Minimized window', result['error'])
+        self.assertNotIn('command', result)
+        self.assertEqual(closed, 1)
 
 
 if __name__ == '__main__':

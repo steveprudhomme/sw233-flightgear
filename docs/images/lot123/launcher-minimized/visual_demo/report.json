@@ -1,0 +1,76 @@
+{
+  "tool": "visual_demo",
+  "passed": false,
+  "flight_model": "null",
+  "images": [],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "error": "Fenêtre réduite / Minimized window — Restaurer la fenêtre puis lancer un nouvel essai. / Restore the window, then start a new test.",
+  "window_preflight": {
+    "pid": 91864,
+    "windows": [
+      {
+        "handle": 271190,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 206036,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 1385054,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 271364,
+        "visible": true,
+        "minimized": true,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 271244,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 467710,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 271206,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 337078,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "rejected",
+    "reason": "Fenêtre réduite / Minimized window"
+  },
+  "session_closed": true,
+  "seconds": 12.13
+}

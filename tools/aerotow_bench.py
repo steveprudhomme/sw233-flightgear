@@ -13,6 +13,7 @@ from pathlib import Path
 from uuid import uuid4
 
 from tools.cable_bench import require
+from tools.capture_window import capture_startupinfo, check_capture_window
 from tools.flightgear import execute
 from tools.glass_bench import VIEW, Session
 from tools.rolling_session import SESSION_ID, stop_owned
@@ -54,9 +55,10 @@ def run(executable, fg_root, aircraft, scenery, output, port=18335):
         'physical_keyboard_tested': False, 'cases': [], 'frames': [], 'passed': False,
     }
     with (output / 'flightgear.log').open('w', encoding='utf-8') as log:
-        process = subprocess.Popen(args, stdout=log, stderr=log)
+        process = subprocess.Popen(args, stdout=log, stderr=log,
+                                   startupinfo=capture_startupinfo())
         try:
-            fg = Session(port)
+            fg = Session(port, capture_pid=process.pid)
 
             def command(code):
                 execute(code, port)
@@ -93,6 +95,7 @@ def run(executable, fg_root, aircraft, scenery, output, port=18335):
             else:
                 raise RuntimeError('Délai dépassé / Startup timeout')
             time.sleep(2)
+            report['window_preflight'] = check_capture_window(process.pid)
             report['flightgear_version'] = fg.get('/sim/version/flightgear')
             report['aircraft_version'] = fg.get('/sim/aircraft-version')
             report['native_module_sha256'] = hashlib.sha256(
@@ -174,6 +177,8 @@ def run(executable, fg_root, aircraft, scenery, output, port=18335):
             report['passed'] = True
         except Exception as error:
             report['error'] = str(error)
+            if hasattr(error, 'report'):
+                report['window_preflight'] = error.report
             raise
         finally:
             stop_owned(process)

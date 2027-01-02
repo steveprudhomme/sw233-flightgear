@@ -1,0 +1,30 @@
+[
+  {
+    "file": "window-cycle/normal.jpg",
+    "sha256": "4c05ab7bbf4dc9d2feddeeabdf634e7fc69d78209c6add1285e239f1fdaf9ec4"
+  },
+  {
+    "file": "window-cycle/restored.jpg",
+    "sha256": "304da8481d82c6304ff97b9570801c08a43a056ed0df713fc390a40beb284083"
+  },
+  {
+    "file": "launcher-restored/visual_demo/captures/0144.jpg",
+    "sha256": "9e05125b9cc87382c1be5b6d5e7b44546713ae6ed66890281d898f3fe11b587c"
+  },
+  {
+    "file": "launcher-restored/visual_demo/captures/0176.jpg",
+    "sha256": "86c89918ff6419bc76ca1bf542cee2cc8e4c71db2878a4e2aaceabc3befd7e00"
+  },
+  {
+    "file": "cable/rear-attached.jpg",
+    "sha256": "639b77cbaa56a606cd870a46e310cce3809037863e725f7c8bc814f24e2b913c"
+  },
+  {
+    "file": "aerotow/rear-attached.jpg",
+    "sha256": "8c0fbf113473fe15ebe40ca9ca2b45c76476f3fa1298d8520c9d78d7ff978430"
+  },
+  {
+    "file": "rolling-ready/measure/fin.jpg",
+    "sha256": "eabc96205c9aed50f1a2e434891458c4bdd4c4ef862248e1afe6c7fa072fa3ff"
+  }
+]

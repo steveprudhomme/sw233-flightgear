@@ -48,6 +48,7 @@ class SessionLifetimeTests(unittest.TestCase):
                 session = MagicMock()
                 session.get.side_effect = lambda path: {
                     "/sim/sceneryloaded": True,
+                    "/sim/initialized": True,
                     "/sim/flight-model": "jsb",
                     "/sim/sw233/test-session-id": "owned-session",
                 }[path]
@@ -56,6 +57,8 @@ class SessionLifetimeTests(unittest.TestCase):
                     patch("tools.rolling_session.subprocess.Popen", return_value=process),
                     patch("tools.rolling_session.Session", return_value=session),
                     patch("tools.rolling_session.time.sleep"),
+                    patch("tools.rolling_session.check_capture_window",
+                          return_value={"status": "ready"}),
                     patch("tools.rolling_session.socket.socket"),
                     patch("tools.rolling_session.uuid4",
                           return_value=MagicMock(hex="owned-session")),
@@ -120,6 +123,7 @@ class SessionProtectionTests(unittest.TestCase):
             session = MagicMock()
             session.get.side_effect = lambda path: {
                 "/sim/sceneryloaded": True,
+                "/sim/initialized": True,
                 "/sim/flight-model": "jsb",
                 "/sim/sw233/test-session-id": "foreign-session",
             }[path]

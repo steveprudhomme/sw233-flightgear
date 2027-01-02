@@ -10,6 +10,7 @@ import time
 from pathlib import Path
 from uuid import uuid4
 
+from tools.capture_window import CaptureWindowError, capture_startupinfo, check_capture_window
 from tools.flightgear import execute
 from tools.glass_bench import Session
 from tools.rolling_bench import record
@@ -86,17 +87,10 @@ def run(executable, fg_root, aircraft, scenery, terrain, case, output, port=1820
         "--ignore-autosave",
         f"--httpd={port}",
     ]
-    # FR : Masquer la fenêtre au lancement ; les captures passent par le serveur local.
-    # EN: Start hidden; screenshots are obtained through the local server.
-    startup = None
-    if hasattr(subprocess, "STARTUPINFO"):
-        startup = subprocess.STARTUPINFO()
-        startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
-        startup.wShowWindow = 0
     with (output / "flightgear.log").open("w", encoding="utf-8") as log:
-        process = subprocess.Popen(args, stdout=log, stderr=log, startupinfo=startup)
+        process = subprocess.Popen(args, stdout=log, stderr=log, startupinfo=capture_startupinfo())
         try:
-            session = Session(port)
+            session = Session(port, capture_pid=process.pid)
             # FR : Le délai utilise une horloge monotone, insensible aux changements d’heure.
             # EN: Use a monotonic deadline, unaffected by wall-clock adjustments.
             deadline = time.monotonic() + 90
@@ -105,6 +99,7 @@ def run(executable, fg_root, aircraft, scenery, terrain, case, output, port=1820
                     raise RuntimeError("FlightGear stopped during loading")
                 try:
                     ready = session.get("/sim/sceneryloaded")
+                    ready = ready and session.get("/sim/initialized")
                     ready = ready and session.get("/sim/flight-model") == "jsb"
                     if ready:
                         # FR : Le port peut être repris après notre contrôle initial.
@@ -117,6 +112,17 @@ def run(executable, fg_root, aircraft, scenery, terrain, case, output, port=1820
                 if time.monotonic() > deadline:
                     raise TimeoutError("FlightGear loading exceeded 90 seconds")
                 time.sleep(1)
+            # FR : Refuser avant la première image ; conserver le constat même en échec.
+            # EN: Reject before the first image; preserve findings even after failure.
+            try:
+                window = check_capture_window(process.pid)
+            except Exception as error:
+                window = getattr(error, 'report', {'error': str(error)})
+                (output / 'window-preflight.json').write_text(
+                    json.dumps(window, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+                raise
+            (output / 'window-preflight.json').write_text(
+                json.dumps(window, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
             execute(
                 'setprop("/sim/current-view/view-number",1);setprop("/sim/menubar/visibility",0);',
                 port,
@@ -128,9 +134,14 @@ def run(executable, fg_root, aircraft, scenery, terrain, case, output, port=1820
             time.sleep(1)
             # FR : 8,4 pieds/seconde est une impulsion d’essai, pas une cote constructeur.
             # EN: 8.4 feet/second is a test impulse, not a manufacturer dimension.
-            summary = record(port, output / "measure", seconds=3, speed_fps=8.4)
+            summary = record(port, output / "measure", seconds=3, speed_fps=8.4,
+                             capture_pid=process.pid)
             (output / "case.json").write_text(json.dumps(ramp, indent=2) + "\n", encoding="utf-8")
             return summary
+        except CaptureWindowError as error:
+            (output / 'window-rejection.json').write_text(
+                json.dumps(error.report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            raise
         finally:
             # FR : Arrêter seulement le processus créé ici, jamais toutes les fenêtres.
             # EN: Stop only the process created here, never every FlightGear window.
