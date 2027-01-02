@@ -4,6 +4,15 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #50](https://github.com/steveprudhomme/sw233-flightgear/pull/50) le 2 janvier 2027 (`de34c6b`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #50](https://github.com/steveprudhomme/sw233-flightgear/pull/50) on 2 January 2027 (`de34c6b`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Intégrer VIS-81.15. Garder ouverts la matrice complète des 30 commandes autonomes, les autres postes et plateformes, et les causes des réductions.
+- EN: Integrate VIS-81.15. Keep the full 30-command standalone matrix, other computers and platforms, and minimization causes open.
+- FR : Conserver ouverts l’attribution des anciens refus, l’essai débutant, la revue vidéo complète et les validations physiques. Aucun nouvel essai FlightGear pour cette fusion.
+- EN: Keep attribution of earlier rejections, beginner testing, full video review and physical validation open. No new FlightGear test for this merge.
+- FR : Version de l’appareil inchangée : 0.1.0-alpha.33. Aucune nouvelle publication.
+- EN: Aircraft version unchanged: 0.1.0-alpha.33. No new release.
+
 - FR : VIS-81.15 — Protéger 30 commandes de capture autonomes. Exiger `--capture-pid` et `--capture-session-id` sans contexte hérité.
 - EN: VIS-81.15 — Protect 30 standalone capture commands. Require `--capture-pid` and `--capture-session-id` without inherited context.
 - FR : Vérifier le raccord avant les réglages et chaque image ; conserver les refus dans un journal facultatif. Les anciennes commandes doivent ajouter ces options.

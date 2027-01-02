@@ -2194,3 +2194,14 @@ Voir [l’atelier 87](docs/construction/87-captures-autonomes.md) / See [worksho
 
 Modèle et version de l’appareil inchangés : 0.1.0-alpha.33. Aucune nouvelle publication de l’appareil dans ce lot.
 Aircraft model and version unchanged: 0.1.0-alpha.33. No new aircraft release in this batch.
+
+#### Fusion de VIS-81.15 / VIS-81.15 merge
+
+- [x] Fusionner la [PR #50](https://github.com/steveprudhomme/sw233-flightgear/pull/50) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #50 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 2 janvier 2027 : `de34c6b`. La protection des 30 commandes autonomes est intégrée.
+Merge on 2 January 2027: `de34c6b`. Protection for the 30 standalone commands is integrated.
+Les trois cases de vérification ci-dessus restent ouvertes. L’attribution des anciens refus reste aussi à établir.
+The three verification checkboxes above remain open. Attribution of earlier rejections also remains outstanding.
+Aucun nouvel essai FlightGear pour cette fusion. Version de l’appareil inchangée : **0.1.0-alpha.33**.
+No new FlightGear test for this merge. Aircraft version unchanged: **0.1.0-alpha.33**.
