@@ -7,7 +7,7 @@ import time
 from pathlib import Path
 
 from tools import airframe_bench as bench
-from tools.capture_http import urlopen
+from tools.capture_http import parse_capture_args, urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
@@ -90,5 +90,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--port", type=int, required=True)
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     capture(args.output, args.port)

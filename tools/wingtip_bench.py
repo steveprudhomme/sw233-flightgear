@@ -7,6 +7,7 @@ import json
 import time
 from pathlib import Path
 
+from tools.capture_http import parse_capture_args
 from tools.flightgear import execute
 from tools.glass_bench import Session
 
@@ -59,5 +60,5 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     capture(args.port, args.output)

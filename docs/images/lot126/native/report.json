@@ -1,0 +1,118 @@
+{
+  "cases": [
+    {
+      "case": "missing",
+      "command": [
+        "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+        "tools/airspeed_bench.py",
+        "D:\\SW233-work\\vis126\\native\\missing\\captures",
+        "--port",
+        "18347"
+      ],
+      "exit_code": 2,
+      "images": [],
+      "simulator_preserved": true,
+      "view_before": 0,
+      "view_after": 0
+    },
+    {
+      "case": "foreign",
+      "command": [
+        "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+        "tools/airspeed_bench.py",
+        "D:\\SW233-work\\vis126\\native\\foreign\\captures",
+        "--port",
+        "18347",
+        "--capture-pid",
+        "89316",
+        "--capture-session-id",
+        "foreign",
+        "--capture-rejections",
+        "D:\\SW233-work\\vis126\\native\\foreign\\rejections.jsonl"
+      ],
+      "exit_code": 1,
+      "images": [],
+      "simulator_preserved": true,
+      "view_before": 0,
+      "view_after": 0
+    },
+    {
+      "case": "wrong-pid",
+      "command": [
+        "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+        "tools/airspeed_bench.py",
+        "D:\\SW233-work\\vis126\\native\\wrong-pid\\captures",
+        "--port",
+        "18347",
+        "--capture-pid",
+        "2147483647",
+        "--capture-session-id",
+        "vis126-standalone",
+        "--capture-rejections",
+        "D:\\SW233-work\\vis126\\native\\wrong-pid\\rejections.jsonl"
+      ],
+      "exit_code": 1,
+      "images": [],
+      "simulator_preserved": true,
+      "view_before": 0,
+      "view_after": 0
+    },
+    {
+      "case": "jpeg",
+      "command": [
+        "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+        "tools/airspeed_bench.py",
+        "D:\\SW233-work\\vis126\\native\\jpeg\\captures",
+        "--port",
+        "18347",
+        "--capture-pid",
+        "89316",
+        "--capture-session-id",
+        "vis126-standalone",
+        "--capture-rejections",
+        "D:\\SW233-work\\vis126\\native\\jpeg\\rejections.jsonl"
+      ],
+      "exit_code": 0,
+      "images": [
+        "ias-120.jpg",
+        "ias-40.jpg",
+        "ias-60.jpg",
+        "ias-85.jpg"
+      ],
+      "simulator_preserved": true,
+      "view_before": 0,
+      "view_after": 0
+    },
+    {
+      "case": "png",
+      "command": [
+        "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+        "-m",
+        "tools.root_junction_bench",
+        "D:\\SW233-work\\vis126\\native\\png\\captures",
+        "--port",
+        "18347",
+        "--capture-pid",
+        "89316",
+        "--capture-session-id",
+        "vis126-standalone",
+        "--capture-rejections",
+        "D:\\SW233-work\\vis126\\native\\png\\rejections.jsonl"
+      ],
+      "exit_code": 1,
+      "images": [
+        "dessus-equipage-0-ouvert-0.png",
+        "dessus-equipage-0-ouvert-1.png",
+        "dessus-equipage-1-ouvert-0.png",
+        "dessus-equipage-1-ouvert-1.png",
+        "oblique-equipage-0-ouvert-0.png",
+        "oblique-equipage-0-ouvert-1.png",
+        "oblique-equipage-1-ouvert-0.png"
+      ],
+      "simulator_preserved": true,
+      "view_before": 0,
+      "view_after": 0
+    }
+  ],
+  "session_closed": true
+}

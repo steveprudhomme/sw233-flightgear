@@ -6,7 +6,7 @@ import math
 import time
 from pathlib import Path
 
-from tools.capture_http import urlopen
+from tools.capture_http import parse_capture_args, urlopen
 from tools.capture_validation import validate_capture
 from tools.flightgear import execute
 
@@ -66,6 +66,6 @@ if __name__ == '__main__':
     parser.add_argument('folder', type=Path)
     parser.add_argument('--port', type=int, default=18097)
     parser.add_argument('--limit-deg', type=float, default=23)
-    args = parser.parse_args()
+    args = parse_capture_args(parser)
     capture(args.folder, args.port, args.limit_deg)
 

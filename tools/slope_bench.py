@@ -6,6 +6,7 @@ import math
 import time
 from pathlib import Path
 
+from tools.capture_http import parse_capture_args
 from tools.flightgear import execute
 from tools.glass_bench import VIEW, Session
 from tools.parts_atlas import read_mesh
@@ -165,5 +166,5 @@ if __name__ == "__main__":
     p.add_argument("--port", type=int, required=True)
     p.add_argument("--scenery", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
-    a = p.parse_args()
+    a = parse_capture_args(p)
     print(json.dumps(run(a.port, a.scenery, a.output), indent=2))

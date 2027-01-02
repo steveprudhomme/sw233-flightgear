@@ -10,6 +10,7 @@ import math
 import time
 from pathlib import Path
 
+from tools.capture_http import parse_capture_args
 from tools.flightgear import execute
 from tools.glass_bench import Session
 from tools.slope_bench import mesh_lift
@@ -164,5 +165,5 @@ if __name__ == "__main__":
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--seconds", type=float, default=15)
     p.add_argument("--speed-fps", type=float, default=8.4)
-    a = p.parse_args()
+    a = parse_capture_args(p)
     print(json.dumps(record(a.port, a.output, a.seconds, a.speed_fps), indent=2))

@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "case": "png",
+      "command": [
+        "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+        "-m",
+        "tools.root_junction_bench",
+        "D:\\SW233-work\\vis126\\native-followup\\png\\captures",
+        "--port",
+        "18347",
+        "--capture-pid",
+        "86380",
+        "--capture-session-id",
+        "vis126-standalone",
+        "--capture-rejections",
+        "D:\\SW233-work\\vis126\\native-followup\\png\\rejections.jsonl"
+      ],
+      "exit_code": 0,
+      "images": [
+        "dessus-equipage-0-ouvert-0.png",
+        "dessus-equipage-0-ouvert-1.png",
+        "dessus-equipage-1-ouvert-0.png",
+        "dessus-equipage-1-ouvert-1.png",
+        "dossier-equipage-0-ouvert-0.png",
+        "dossier-equipage-0-ouvert-1.png",
+        "dossier-equipage-1-ouvert-0.png",
+        "dossier-equipage-1-ouvert-1.png",
+        "oblique-equipage-0-ouvert-0.png",
+        "oblique-equipage-0-ouvert-1.png",
+        "oblique-equipage-1-ouvert-0.png",
+        "oblique-equipage-1-ouvert-1.png",
+        "racine-droite-equipage-0-ouvert-0.png",
+        "racine-droite-equipage-0-ouvert-1.png",
+        "racine-droite-equipage-1-ouvert-0.png",
+        "racine-droite-equipage-1-ouvert-1.png",
+        "racine-gauche-equipage-0-ouvert-0.png",
+        "racine-gauche-equipage-0-ouvert-1.png",
+        "racine-gauche-equipage-1-ouvert-0.png",
+        "racine-gauche-equipage-1-ouvert-1.png"
+      ],
+      "simulator_preserved": true,
+      "view_before": 0,
+      "view_after": 0
+    },
+    {
+      "case": "midtest",
+      "command": [
+        "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+        "tools/airspeed_bench.py",
+        "D:\\SW233-work\\vis126\\native-followup\\midtest\\captures",
+        "--port",
+        "18347",
+        "--capture-pid",
+        "86380",
+        "--capture-session-id",
+        "vis126-standalone",
+        "--capture-rejections",
+        "D:\\SW233-work\\vis126\\native-followup\\midtest\\rejections.jsonl"
+      ],
+      "exit_code": 1,
+      "images": [
+        "ias-40.jpg"
+      ],
+      "simulator_preserved": true,
+      "view_before": 0,
+      "view_after": 0
+    }
+  ],
+  "session_closed": true
+}

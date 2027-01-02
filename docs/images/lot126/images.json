@@ -1,0 +1,218 @@
+[
+  {
+    "file": "native/png/captures/dessus-equipage-0-ouvert-0.png",
+    "sha256": "65c89c698579817f384118dbe25df2c695a0c0b7a9a611be755646e2429753c8",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/png/captures/dessus-equipage-0-ouvert-1.png",
+    "sha256": "eeecf09f548ca85400c1d3db2ad89b11daf0bb713ec3a33fa41def261246922b",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/png/captures/dessus-equipage-1-ouvert-0.png",
+    "sha256": "940dbf4bebfa0b6a170b976ae42d86e56307dfd9d78502593e4b3ba1df68c59b",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/png/captures/dessus-equipage-1-ouvert-1.png",
+    "sha256": "61d7e4437ac5cb8c778d1c833621e3fad2bd2da6a45c4647fb7f58eccca51cd9",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/png/captures/oblique-equipage-0-ouvert-0.png",
+    "sha256": "8010c36a6afa36e5b2ace67a8d42ffc43011d97854eb72825be8da3331273845",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/png/captures/oblique-equipage-0-ouvert-1.png",
+    "sha256": "2de302acae971ea6bc7970d3ef6a7a164064100d6ee2e0d307121894f29c5803",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/png/captures/oblique-equipage-1-ouvert-0.png",
+    "sha256": "f043ee4c5a54a0616010c09ffe15653885165c1580d58c3e0d0aa38c122722a0",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/jpeg/captures/ias-120.jpg",
+    "sha256": "20378d962c5a018d7611015b1fde93834f819aa71dc8dc0a0ef9d46dc928382e",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/jpeg/captures/ias-40.jpg",
+    "sha256": "8707a1d5d68ebea345449deb63638a893648d88521c7ccf32fa7fef2abc1642a",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/jpeg/captures/ias-60.jpg",
+    "sha256": "6d6d7be73a6e3a79af0a9a7a59d59212f6fb5a111d84a92138a5606567009804",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native/jpeg/captures/ias-85.jpg",
+    "sha256": "d22e4eb123f1b80749f8c320ee77de2cfec1963928db780f673066187566bf70",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dessus-equipage-0-ouvert-0.png",
+    "sha256": "879ab30b339fe78d0f7cfffc41bf9ee5235590e9b2561a27d623605845a2162d",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dessus-equipage-0-ouvert-1.png",
+    "sha256": "056de5d841a03d4da833e08014d7691612e4a216d89c9c2f6d8d8ee501bb0047",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dessus-equipage-1-ouvert-0.png",
+    "sha256": "9b81f3b8d304fbae34ae9d5acf8508f39d8c596a30ac90b768b2cb6acc8d23b3",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dessus-equipage-1-ouvert-1.png",
+    "sha256": "e1fe35b6f7c94a9cfd04f3503fce5d2a2589524e5ed6d67b1eb6366aea112eff",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dossier-equipage-0-ouvert-0.png",
+    "sha256": "5f1540dc0d0a1edfa7e4871fb967b7c5ced2d7b3fff0454155c0cf543cc35fb0",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dossier-equipage-0-ouvert-1.png",
+    "sha256": "c0d2e77f50f7362dae5702e68817617317ba7b87da674028ba4062556a094b01",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dossier-equipage-1-ouvert-0.png",
+    "sha256": "4ef16d3d778298218ce5a4cf0497eea4c370ddc8187f86e875513ed4008c8bc7",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/dossier-equipage-1-ouvert-1.png",
+    "sha256": "4bab140e92f459e300e9f95c9141d88950db554b095562410a41549f49e4bc3a",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/oblique-equipage-0-ouvert-0.png",
+    "sha256": "d5810aa484a2e8982758ed980c6a8cc653dbb380701578e9411f2c1c30dc9fa1",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/oblique-equipage-0-ouvert-1.png",
+    "sha256": "3d3c05e9520d9dd410946d78a7b56d9905d0c10ee51f04ad6a6be1a3aa7656e7",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/oblique-equipage-1-ouvert-0.png",
+    "sha256": "f02ab3d37d6d8233343b8848a249ab46195664749a3c421257c9519376ece7bf",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/oblique-equipage-1-ouvert-1.png",
+    "sha256": "8a71f8af2538494eca829bb92d8a7565b9d1878370e9d394131220920b7109d3",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-droite-equipage-0-ouvert-0.png",
+    "sha256": "97a49ef62bdc9d4107e16b0d28e3013dcc0dc470910c6660d3fa7fdbf5be7e7f",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-droite-equipage-0-ouvert-1.png",
+    "sha256": "bef8d12c280fc453aa5258bebe992c0da7d97a8de5da31f1acd0030ae39c9482",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-droite-equipage-1-ouvert-0.png",
+    "sha256": "c0f8fb2bd955125090477af664a34840e0953a71b62bda43a753092c0617dc80",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-droite-equipage-1-ouvert-1.png",
+    "sha256": "4f804eeea4dc6398b0b194e0d4c373b25d407cb2a3cf50db66ac0edbeb509929",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-gauche-equipage-0-ouvert-0.png",
+    "sha256": "aaadab12b40f2f779295d2c2f2ad2a2129a3ec9cdc84d139f701dfd4869192eb",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-gauche-equipage-0-ouvert-1.png",
+    "sha256": "c02d1e5ede8a03cb3f8f57ccea19e8cb4a6d14260776ea9634eff4304eb12848",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-gauche-equipage-1-ouvert-0.png",
+    "sha256": "5cdce446f63720f64b0561e67544d4dc8c791087d08b5ef4078dbb82118ab429",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/png/captures/racine-gauche-equipage-1-ouvert-1.png",
+    "sha256": "bd886e5d0ca9c7eec0202b7fa3d3723179d546939223d94b8addc70ada2f1ebe",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/midtest/captures/ias-40.jpg",
+    "sha256": "2c0b1f555583d3806f3722fe847529ad356d8d6be09f0da1597aef592c5e5851",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/inherited/airspeed_bench/captures/ias-120.jpg",
+    "sha256": "596d548dd563327e010fe65124f974b1e5d7d2aaa7da8e1090ff9129f0a92c40",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/inherited/airspeed_bench/captures/ias-40.jpg",
+    "sha256": "3d6e8b3bf079982b0317d3a8c1d057a2209126fa40902cf68366a5021e1814ac",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/inherited/airspeed_bench/captures/ias-60.jpg",
+    "sha256": "5bc8948e57aff19433e45ac9bb188185c34bba7a49de18dd8ae81ed26a68e2e4",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "file": "native-followup/inherited/airspeed_bench/captures/ias-85.jpg",
+    "sha256": "9391c988659088c4b8c1a8d9a2dd8dc0f84ce2b2a0eabba6c5abaa1798bd09b4",
+    "width": 1280,
+    "height": 720
+  }
+]
