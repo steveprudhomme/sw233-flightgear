@@ -4,6 +4,15 @@
 
 ### Corrigé / Fixed
 
+- FR : VIS-81.17 — Recentrer et éloigner les caméras de wingtip_bench pour garder les deux pneus, supports et ressorts dans le cadre.
+- EN: VIS-81.17 — Recenter and move wingtip_bench cameras outward to keep both tyres, brackets and springs inside the frame.
+- FR : Consigner les nouveaux réglages, imposer une inclinaison latérale nulle et corriger les accents des commentaires français.
+- EN: Record new settings, force zero camera roll and correct accents in French comments.
+- FR : Vérifier deux captures natives à 1280 × 720 ; fermer la séance. Documenter quatre images avant/après dans l’atelier 89 FR/EN.
+- EN: Verify two native captures at 1280 × 720; close the session. Document four before/after images in FR/EN workshop 89.
+- FR : Réussir 25 tests ciblés. Garder ouverts les autres écrans, plateformes et validations physiques. Modèle alpha.33 inchangé.
+- EN: Pass 25 targeted tests. Keep other screens, platforms and physical validation open. Alpha.33 model unchanged.
+
 - FR : Fusionner la [PR #51](https://github.com/steveprudhomme/sw233-flightgear/pull/51) le 2 janvier 2027 (`9c90d8c`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #51](https://github.com/steveprudhomme/sw233-flightgear/pull/51) on 2 January 2027 (`9c90d8c`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Intégrer le bilan VIS-81.16 et conserver les échecs archivés. Garder ouverts le cadrage de roue d’aile et la disponibilité du réglage vsync.

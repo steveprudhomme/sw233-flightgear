@@ -1,0 +1,26 @@
+[
+  {
+    "file": "before/roue--1.jpg",
+    "width": 1280,
+    "height": 720,
+    "sha256": "e6ad11f865026aacb038820d088dceaa33580f351fd7bde322543b563f99f333"
+  },
+  {
+    "file": "before/roue-1.jpg",
+    "width": 1280,
+    "height": 720,
+    "sha256": "5100232257d30bf9f8664109aac1341fbb3d1b56c041327f6c305c11845c9516"
+  },
+  {
+    "file": "after/roue--1.jpg",
+    "width": 1280,
+    "height": 720,
+    "sha256": "8ffec533b5e314197a8ca7628797e64e11b69348bbbdcfd8574f9c95b614b680"
+  },
+  {
+    "file": "after/roue-1.jpg",
+    "width": 1280,
+    "height": 720,
+    "sha256": "089940535ad4a13f93b7aa98dfdfb0166705965c806f355f400c2c5fce2fa73c"
+  }
+]

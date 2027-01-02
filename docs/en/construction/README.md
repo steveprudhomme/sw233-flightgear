@@ -197,3 +197,5 @@ Each task states its goal, actions, images and expected result.
 - [87 — Protect a capture without the launcher](87-captures-autonomes.md)
 
 - [88 — Check the 30 standalone commands](88-matrice-autonome.md)
+
+- [89 — Frame both wing-tip wheels](89-cadrage-roues-aile.md)

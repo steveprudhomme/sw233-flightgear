@@ -59,7 +59,7 @@
     {
       "source": "docs/construction/README.md",
       "translation": "docs/en/construction/README.md",
-      "source_sha256": "23cee442708d5aa5c97f3279e4ad3e2fc6c46821c38c6b33cc177ddb28b4440e"
+      "source_sha256": "98a1f6c251d48b8e943b61374f284394f8189b6ff49c292ea4f1459f7bfef0a9"
     },
     {
       "source": "docs/construction/36-comparaison-a12.md",
@@ -359,7 +359,12 @@
     {
       "source": "docs/construction/88-matrice-autonome.md",
       "translation": "docs/en/construction/88-matrice-autonome.md",
-      "source_sha256": "4a32057365506e5d86e8f97de6a84f17647b6ab1eee9a2144d56e1b1ff273cd5"
+      "source_sha256": "5b36bb272c6e93531e1c64a0149e41e7e685183601651723ee99b386766764cf"
+    },
+    {
+      "source": "docs/construction/89-cadrage-roues-aile.md",
+      "translation": "docs/en/construction/89-cadrage-roues-aile.md",
+      "source_sha256": "c8a8db9f7fcfaa2a0eb1c8847f052a24113d8867a4aea7ddc91d8cad61b1ab3d"
     }
   ]
 }

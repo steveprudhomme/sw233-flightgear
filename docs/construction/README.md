@@ -186,3 +186,5 @@ Chaque tâche présente son but, ses actions, ses images et son résultat attend
 - [87 — Protéger une capture sans lanceur](87-captures-autonomes.md)
 
 - [88 — Vérifier les 30 commandes autonomes](88-matrice-autonome.md)
+
+- [89 — Cadrer les deux roues d’aile](89-cadrage-roues-aile.md)
