@@ -4,6 +4,13 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #49](https://github.com/steveprudhomme/sw233-flightgear/pull/49) le 2 janvier 2027 (`629710b`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #49](https://github.com/steveprudhomme/sw233-flightgear/pull/49) on 2 January 2027 (`629710b`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Intégrer le bilan VIS-81.14. Garder ouverts les outils sans contexte, les autres postes et plateformes, et les causes des réductions.
+- EN: Integrate VIS-81.14 results. Keep tools without context, other computers and platforms, and minimization causes open.
+- FR : Conserver ouverts l’attribution des anciens refus, les validations physiques, la revue vidéo complète et l’essai débutant. Version 0.1.0-alpha.33 inchangée.
+- EN: Keep attribution of earlier rejections, physical validation, full video review and beginner testing open. Version 0.1.0-alpha.33 unchanged.
+
 - FR : Vérifier VIS-81.14 : 22 autres outils et deux variantes obliques, soit 24 scénarios natifs réussis dès la première tentative.
 - EN: Verify VIS-81.14: 22 other tools and two oblique variants, totaling 24 native scenarios passed on the first attempt.
 - FR : Fermer les 24 séances ; vérifier 1 322 images et leurs empreintes, puis examiner et publier un échantillon de 24 images.

@@ -2152,3 +2152,15 @@ Aucun refus de fenêtre observé ; préparation initiale explicite du banc, sans
 No window rejection observed; explicit initial fixture preparation, without retry after failure. Alpha.33 model unchanged.
 La revue complète des vidéos, les validations physiques, l’essai débutant et les vérifications ouvertes de VIS-81.13 restent à faire.
 Full video review, physical validation, beginner testing and the remaining open VIS-81.13 checks are still outstanding.
+
+#### Fusion de VIS-81.14 / VIS-81.14 merge
+
+- [x] Fusionner la [PR #49](https://github.com/steveprudhomme/sw233-flightgear/pull/49) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #49 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 2 janvier 2027 : `629710b`. Le bilan des 24 scénarios est intégré. Aucun nouvel essai FlightGear n’est revendiqué pour cette fusion.
+Merge on 2 January 2027: `629710b`. The 24-scenario results are integrated. No new FlightGear test is claimed for this merge.
+Les outils sans contexte, les autres postes et plateformes, les causes des réductions et l’attribution des anciens refus restent ouverts.
+Tools without context, other computers and platforms, minimization causes and attribution of earlier rejections remain open.
+La revue vidéo complète, les validations physiques et l’essai débutant restent à faire.
+Full video review, physical validation and beginner testing remain outstanding.
+Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unchanged: **0.1.0-alpha.33**.
