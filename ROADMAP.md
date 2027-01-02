@@ -2205,3 +2205,16 @@ Les trois cases de vérification ci-dessus restent ouvertes. L’attribution des
 The three verification checkboxes above remain open. Attribution of earlier rejections also remains outstanding.
 Aucun nouvel essai FlightGear pour cette fusion. Version de l’appareil inchangée : **0.1.0-alpha.33**.
 No new FlightGear test for this merge. Aircraft version unchanged: **0.1.0-alpha.33**.
+
+### VIS-81.16 — Vérifier les 30 commandes autonomes / Verify 30 standalone commands
+
+- [ ] A — Préparer la matrice des 30 commandes et leurs paramètres ; distinguer images, rapports numériques et essais de pente. / Prepare the 30-command matrix and arguments; distinguish images, numeric reports and slope tests.
+- [ ] B — Créer des séances isolées avec PID, port et identifiant explicites ; retirer le contexte hérité des commandes. / Create isolated sessions with explicit PID, port and identifier; remove inherited context from commands.
+- [ ] C — Exécuter les commandes, conserver chaque tentative et chaque refus, puis fermer tous les processus créés. / Run commands, retain every attempt and rejection, then close all created processes.
+- [ ] D — Contrôler les rapports et les images ; publier un échantillon visuel identifié sans prétendre revoir toutes les vidéos. / Check reports and images; publish an identified visual sample without claiming full video review.
+- [ ] E — Documenter le bilan FR/EN, mettre à jour les cases selon les preuves et publier sur GitHub. / Document FR/EN results, update checkboxes from evidence and publish on GitHub.
+
+Le banc prépare explicitement sa fenêtre avant chaque commande. Aucune restauration automatique pendant une commande ; aucune reprise silencieuse.
+The fixture explicitly prepares its window before each command. No automatic restoration during a command; no silent retry.
+Les autres plateformes, les causes des réductions, l’essai débutant et les validations physiques restent ouverts.
+Other platforms, minimization causes, beginner testing and physical validation remain open.
