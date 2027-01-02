@@ -2096,3 +2096,15 @@ Open items above remain open: minimization causes, another computer, other platf
 L’attribution des anciens refus, les validations physiques, la revue vidéo complète et l’essai débutant restent à faire.
 Attribution of earlier rejections, physical validation, full video review and beginner testing remain outstanding.
 Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unchanged: **0.1.0-alpha.33**.
+
+### VIS-81.13 — Contrôler chaque capture ancienne / Check every legacy capture
+
+- [ ] A — Inventorier les requêtes JPEG et PNG ; isoler le diagnostic brut. / Inventory JPEG and PNG requests; isolate raw diagnostics.
+- [ ] B — Transmettre le processus et le port du simulateur aux outils enfants, sans modifier l’environnement global. / Pass the simulator process and port to child tools without changing the global environment.
+- [ ] C — Contrôler chaque requête avant HTTP ; conserver le refus et la validation des images. / Check each request before HTTP; retain rejection and image validation.
+- [ ] D — Tester les captures répétées, la réduction en cours de test et les protections de séance étrangère. / Test repeated captures, minimization during testing and foreign-session protections.
+- [ ] E — Vérifier dans FlightGear, conserver les preuves et fermer les séances créées. / Check in FlightGear, retain evidence and close owned sessions.
+- [ ] F — Documenter en français et en anglais, puis publier les changements sur GitHub. / Document in French and English, then publish changes on GitHub.
+
+Aucune restauration automatique. L’origine des réductions et les essais sur d’autres postes restent ouverts.
+No automatic restoration. Minimization causes and testing on other computers remain open.
