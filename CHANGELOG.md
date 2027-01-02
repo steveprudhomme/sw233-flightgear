@@ -4,6 +4,17 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #51](https://github.com/steveprudhomme/sw233-flightgear/pull/51) le 2 janvier 2027 (`9c90d8c`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #51](https://github.com/steveprudhomme/sw233-flightgear/pull/51) on 2 January 2027 (`9c90d8c`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Intégrer le bilan VIS-81.16 et conserver les échecs archivés. Garder ouverts le cadrage de roue d’aile et la disponibilité du réglage vsync.
+- EN: Integrate VIS-81.16 results and retain archived failures. Keep wing-tip wheel framing and vsync setting availability open.
+- FR : Conserver ouverts les variantes restantes, les autres postes et plateformes, les causes des réductions et l’attribution des anciens refus.
+- EN: Keep remaining variants, other computers and platforms, minimization causes and attribution of earlier rejections open.
+- FR : La revue vidéo complète, l’essai débutant et les validations physiques restent à faire. Aucun nouvel essai FlightGear pour cette fusion.
+- EN: Full video review, beginner testing and physical validation remain outstanding. No new FlightGear test for this merge.
+- FR : Version de l’appareil inchangée : 0.1.0-alpha.33. Aucune nouvelle publication.
+- EN: Aircraft version unchanged: 0.1.0-alpha.33. No new release.
+
 - FR : VIS-81.16 — Exécuter les 30 commandes autonomes sans contexte hérité : 28 réussites initiales et deux nouveaux essais réussis.
 - EN: VIS-81.16 — Run all 30 standalone commands without inherited context: 28 initial passes and two successful new tests.
 - FR : Fermer les 32 séances du paquet courant ; contrôler 1366 images, six vues visuelles et 24 comparaisons numériques du pneu.

@@ -2233,3 +2233,14 @@ Voir [l’atelier 88](docs/construction/88-matrice-autonome.md) / See [workshop 
 - [ ] Effectuer la revue vidéo complète, l’essai débutant et les validations physiques. / Complete full video review, beginner testing and physical validation.
 
 Version alpha.33 inchangée ; aucun code de production modifié. / Alpha.33 unchanged; no production code modified.
+
+#### Fusion de VIS-81.16 / VIS-81.16 merge
+
+- [x] Fusionner la [PR #51](https://github.com/steveprudhomme/sw233-flightgear/pull/51) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #51 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 2 janvier 2027 : `9c90d8c`. Le bilan des 30 commandes autonomes est intégré.
+Merge on 2 January 2027: `9c90d8c`. Results for the 30 standalone commands are integrated.
+Les quatre cases de vérification ci-dessus restent ouvertes. Les échecs archivés restent conservés.
+The four verification checkboxes above remain open. Archived failures remain retained.
+Aucun nouvel essai FlightGear pour cette fusion. Version de l’appareil inchangée : **0.1.0-alpha.33**.
+No new FlightGear test for this merge. Aircraft version unchanged: **0.1.0-alpha.33**.
