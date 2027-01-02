@@ -4,6 +4,13 @@
 
 ### Corrigé / Fixed
 
+- FR : Fusionner la [PR #48](https://github.com/steveprudhomme/sw233-flightgear/pull/48) le 2 janvier 2027 (`119fb59`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
+- EN: Merge [PR #48](https://github.com/steveprudhomme/sw233-flightgear/pull/48) on 2 January 2027 (`119fb59`), after four successful GitHub checks with Python 3.11 and 3.13.
+- FR : Intégrer VIS-81.13. Garder ouverts les autres scénarios natifs, les outils sans contexte, les autres postes et plateformes, et les causes des réductions.
+- EN: Integrate VIS-81.13. Keep other native scenarios, tools without context, other computers and platforms, and minimization causes open.
+- FR : Conserver les validations physiques, la revue vidéo complète et l’essai débutant ouverts. Version 0.1.0-alpha.33 inchangée.
+- EN: Keep physical validation, full video review and beginner testing open. Version 0.1.0-alpha.33 unchanged.
+
 - FR : Étendre VIS-81.13 aux 24 anciens outils : vérifier fenêtre, port et identifiant de séance avant chaque image liée au lanceur.
 - EN: Extend VIS-81.13 to 24 legacy tools: check window, port and session identifier before each launcher-bound image.
 - FR : Transmettre le contexte uniquement à l’enfant et conserver les refus. Aucun rétablissement automatique ; diagnostic brut préservé.

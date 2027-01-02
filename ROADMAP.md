@@ -2118,3 +2118,15 @@ Integration covers 24 tools; two tools were replayed in this batch. Earlier evid
 
 - [ ] Rejouer les autres scénarios natifs avec ce nouveau contrôle par requête. / Replay the other native scenarios with the new per-request check.
 - [ ] Définir un raccord explicite pour les outils lancés seuls sans contexte ; ils conservent la validation d’image. / Define explicit binding for tools started alone without context; they retain image validation.
+
+#### Fusion de VIS-81.13 / VIS-81.13 merge
+
+- [x] Fusionner la [PR #48](https://github.com/steveprudhomme/sw233-flightgear/pull/48) après quatre contrôles GitHub réussis sous Python 3.11 et 3.13. / Merge PR #48 after four successful GitHub checks with Python 3.11 and 3.13.
+
+Fusion du 2 janvier 2027 : `119fb59`. Les sous-étapes A à F sont intégrées. Aucun nouvel essai FlightGear n’est revendiqué pour cette fusion.
+Merge on 2 January 2027: `119fb59`. Steps A through F are integrated. No new FlightGear test is claimed for this merge.
+Les autres scénarios natifs et le raccord des outils sans contexte restent ouverts, ainsi que les autres postes et plateformes.
+Other native scenarios and binding for tools without context remain open, together with other computers and platforms.
+L’origine des réductions, l’attribution des anciens refus, les validations physiques, la revue vidéo complète et l’essai débutant restent à faire.
+Minimization causes, attribution of earlier rejections, physical validation, full video review and beginner testing remain outstanding.
+Version de l’appareil inchangée : **0.1.0-alpha.33**. / Aircraft version unchanged: **0.1.0-alpha.33**.
