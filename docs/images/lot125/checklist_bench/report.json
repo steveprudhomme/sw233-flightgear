@@ -1,0 +1,150 @@
+{
+  "tool": "checklist_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/bascule-ouverte-en.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "809aa9f190cdfa1a37fdd30d4ce735d8f68f0c1fb0d5ede923faee9245a4e7da"
+    },
+    {
+      "file": "captures/bascule-ouverte-fr.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0465e62806ae29541c200c966d3abec4f32e01aef8d96496246e7f5734e0fd90"
+    },
+    {
+      "file": "captures/en-liste-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "599529aa5c8fcb5aec99814f532ba75b765fa976bb597a788433810de397e418"
+    },
+    {
+      "file": "captures/en-liste-1.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8dddd674fb54460034cfa42af6b3c4f2737951c1527f02c3c87ba2af82d15a51"
+    },
+    {
+      "file": "captures/en-liste-2.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "6262ee0f0a9f84468d80ff210060aec59bc81049e8e0d8afee7a125c5dd53515"
+    },
+    {
+      "file": "captures/en-liste-3.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9d0d6bb266ebcf6cfb7537328607425d2468eb312d0eb6b1030e0e0667a615ed"
+    },
+    {
+      "file": "captures/fr-liste-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4f479c1894eb6adbb2eb7b21c0391290b2b181f75045ad4971e0cb276686eb53"
+    },
+    {
+      "file": "captures/fr-liste-1.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4398889eaccca6ce2b42aaa31d2038c8ceb728753b13c939f1c521920c03ec62"
+    },
+    {
+      "file": "captures/fr-liste-2.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "645635842ace49f300f63faf404c25f19207e9b05466f6127a151e90d2d637d1"
+    },
+    {
+      "file": "captures/fr-liste-3.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3cdeeb22152f7c94b990d6d3a1998c06e306d338d1d01792636fa8e5e09b8d0b"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 99348,
+    "windows": [
+      {
+        "handle": 24322906,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 13444910,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 27469516,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 29172686,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 74587798,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 17901444,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 20391712,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 54862644,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.checklist_bench",
+    "D:\\SW233-work\\vis125\\native\\checklist_bench\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 99348,
+    "port": 18346,
+    "session_id": "3e29393dfc91411b91b1aeeaf8209119",
+    "rejections": "D:\\SW233-work\\vis125\\native\\checklist_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 37.15
+}

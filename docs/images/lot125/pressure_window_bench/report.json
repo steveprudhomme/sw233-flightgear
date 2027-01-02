@@ -1,0 +1,137 @@
+{
+  "tool": "pressure_window_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/pression-28.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "73f12cac241b320de89339136b3111ff3397b2f297fe54d69dd0ad60fab1cb8d"
+    },
+    {
+      "file": "captures/pression-28.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "5897ce8c29a9aadd154817e12db7e6a8944f6aabbc885ac457a75dbe5afc8300"
+    },
+    {
+      "file": "captures/pression-29.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d5beb86c7c45ed59a4ea04146f62599e2271ec9154dc40de030ed84c3333e1b8"
+    },
+    {
+      "file": "captures/pression-29.99.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "313c9237b6c613d71a2960f14b688baf53ca3f06b1bb2b65c31f419d677f4ba8"
+    },
+    {
+      "file": "captures/pression-30.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "14a3729d6353af38ccfd65810e1edaaf399bedb6dcfbb15563e943a43a781dcf"
+    },
+    {
+      "file": "captures/pression-30.01.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "94cacde1004444db6e2ce235ab5e0c1cb6f1314856a2681e2d003ffc8fa91439"
+    },
+    {
+      "file": "captures/pression-30.92.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0f36f4b76ae7e215c9cbce82be749c537d95ce0313c01c087815dca223ad102b"
+    },
+    {
+      "file": "captures/pression-31.00.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0a5815c593f8703e0d51666dd491667ee1813ef3fc04eee0fd4589f92363ae66"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 96104,
+    "windows": [
+      {
+        "handle": 52566242,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 26617194,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 50470320,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 14943654,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 21636826,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 63577064,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 13838802,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 13378696,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "D:\\SW233-work\\vis107\\repo\\tools\\pressure_window_bench.py",
+    "D:\\SW233-work\\vis125\\native\\pressure_window_bench\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 96104,
+    "port": 18346,
+    "session_id": "fe3820e1b6e64c83b45f5a6a79ee83eb",
+    "rejections": "D:\\SW233-work\\vis125\\native\\pressure_window_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 24.43
+}

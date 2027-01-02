@@ -1,0 +1,96 @@
+{
+  "tool": "capture_preview",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/exterior.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "51b062f89b533c42dd0dbf74c092da90958d6304cc0e6f294b4659fbb673153f"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 99848,
+    "windows": [
+      {
+        "handle": 27730998,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 47585798,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 20326176,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 27403980,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 24257370,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 11412324,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 54797108,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 17835908,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.capture_preview",
+    "D:\\SW233-work\\vis125\\native\\capture_preview\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 99848,
+    "port": 18346,
+    "session_id": "c9ba22c604a245ad8b71b888bb117e53",
+    "rejections": "D:\\SW233-work\\vis125\\native\\capture_preview\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 15.41
+}

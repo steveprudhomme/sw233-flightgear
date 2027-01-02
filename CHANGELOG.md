@@ -4,6 +4,15 @@
 
 ### Corrigé / Fixed
 
+- FR : Vérifier VIS-81.14 : 22 autres outils et deux variantes obliques, soit 24 scénarios natifs réussis dès la première tentative.
+- EN: Verify VIS-81.14: 22 other tools and two oblique variants, totaling 24 native scenarios passed on the first attempt.
+- FR : Fermer les 24 séances ; vérifier 1 322 images et leurs empreintes, puis examiner et publier un échantillon de 24 images.
+- EN: Close all 24 sessions; verify 1,322 images and their hashes, then review and publish a sample of 24 images.
+- FR : Ajouter l’atelier 86 bilingue et vérifier 70 paires FR/EN. Préparation initiale des fenêtres consignée ; aucune reprise ni modification du modèle.
+- EN: Add bilingual workshop 86 and check 70 FR/EN pairs. Initial window preparation recorded; no retries or model changes.
+- FR : Garder ouverts les outils sans contexte, les autres postes et plateformes, les causes des réductions et les validations restantes. Alpha.33 inchangée.
+- EN: Keep tools without context, other computers and platforms, minimization causes and outstanding validations open. Alpha.33 unchanged.
+
 - FR : Fusionner la [PR #48](https://github.com/steveprudhomme/sw233-flightgear/pull/48) le 2 janvier 2027 (`119fb59`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #48](https://github.com/steveprudhomme/sw233-flightgear/pull/48) on 2 January 2027 (`119fb59`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Intégrer VIS-81.13. Garder ouverts les autres scénarios natifs, les outils sans contexte, les autres postes et plateformes, et les causes des réductions.

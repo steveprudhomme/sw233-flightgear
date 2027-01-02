@@ -1,0 +1,108 @@
+{
+  "tool": "balance_native",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/chargement-140-220.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1f78837ab48173318668777916b8491845e907b5a4da83a22597d253091ffb1a"
+    },
+    {
+      "file": "captures/chargement-180-0.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "70cfa9ef5e75831b74344d96f6b5dab2006a7888f593e1b1ae395de5b1761b13"
+    },
+    {
+      "file": "captures/chargement-180-180.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "3728c0bb4f445f91a5502e694511d8e511f095ce08df780076c38f4e75e7a366"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 41616,
+    "windows": [
+      {
+        "handle": 74391190,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 58006750,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 27272908,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 22095092,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 19998738,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 14163712,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 17704836,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 17180312,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.balance_native",
+    "D:\\SW233-work\\vis125\\native\\balance_native\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 41616,
+    "port": 18346,
+    "session_id": "b41ef3613d7841a8b8c1aed962e04b25",
+    "rejections": "D:\\SW233-work\\vis125\\native\\balance_native\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 15.69
+}

@@ -1,0 +1,126 @@
+{
+  "tool": "placard_bench",
+  "passed": true,
+  "flight_model": "null",
+  "images": [
+    {
+      "file": "captures/en-biais.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "298a8ea05fbade1f4f290a778011126022503f6a8feb4af6f80143b3397c780b"
+    },
+    {
+      "file": "captures/en-compare.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "db744eabcb5c77210b311cf5fccb1eec2c856f4f8bf3f8c96da6b5c0786e922d"
+    },
+    {
+      "file": "captures/en-pilote.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8be886dcd6f53869106c0c862e21e667f048de03fb91753c614ddd47519d3057"
+    },
+    {
+      "file": "captures/fr-biais.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "35da89a5a9244c2fdceffc1fa02cccc6780894045a9341deaf5bc012969e7c08"
+    },
+    {
+      "file": "captures/fr-compare.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "94917928b83df1908320dbd355e98a846b85a4f9a3a4484cd29121b7d6049291"
+    },
+    {
+      "file": "captures/fr-pilote.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "9ec6a062640a58a0b851cbe491bb8ed489a6efe6548fc3d2d5586af4b689b857"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 102068,
+    "windows": [
+      {
+        "handle": 62659902,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 9381674,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 65147254,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 14878118,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 48306694,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 52500706,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 19277646,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 42934292,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.placard_bench",
+    "D:\\SW233-work\\vis125\\native\\placard_bench\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 102068,
+    "port": 18346,
+    "session_id": "be9f00abaa7c49fea8986c4f1289aa65",
+    "rejections": "D:\\SW233-work\\vis125\\native\\placard_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 20.34
+}

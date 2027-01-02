@@ -1,0 +1,33 @@
+import sys,time,json
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+sys.path.insert(0,'D:/SW233-work/vis107/repo')
+from tools import legacy_native_suite as suite
+from tools.capture_window import check_capture_window,window_state
+from tools.capture_diagnosis import set_window_state
+
+root=Path('D:/SW233-work/vis125/native')
+root.mkdir(parents=True,exist_ok=False)
+args=SimpleNamespace(fgfs=Path('C:/Program Files/FlightGear 2024.1/bin/fgfs.exe'),
+ fg_root=Path('C:/Users/steve/FlightGear/Downloads/fgdata_2024_1'),
+ package=Path('D:/SW233-work/vis116/package'),
+ scenery=Path('C:/Users/steve/FlightGear/Downloads/TerraSync'),port=18346,output=root)
+names=[Path(n).stem for n in json.loads(Path('D:/SW233-work/vis107/repo/docs/images/lot119/inventory.json').read_text()) if n not in ('airspeed_bench.py','root_junction_bench.py')]
+cases=[(n,'',[]) for n in names]+[(n,'-oblique',['--oblique']) for n in ('pressure_window_bench','variometer_bench')]
+(root/'inventory.json').write_text(json.dumps(cases,indent=2)+'\n')
+results=[]
+for name,suffix,extra in cases:
+ events=[]
+ def fixture(pid):
+  events.append({'pid':pid,'before':window_state(pid),'action':'explicit initial fixture restore'})
+  set_window_state(pid,False);time.sleep(1)
+  return check_capture_window(pid)
+ with patch.object(suite,'check_capture_window',side_effect=fixture):
+  result=suite.run_case(args,name,suffix,extra)
+ result['case']=name+suffix
+ result['fixture_events']=events
+ results.append(result)
+ (root/'summary.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ print('PROGRESS',len(results),len(cases),'passed',sum(r['passed'] for r in results),flush=True)
+ if not result['session_closed']:raise RuntimeError('Session still open; stop sweep')

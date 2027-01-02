@@ -1,0 +1,103 @@
+{
+  "tool": "installation_bench",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/cockpit.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "4b18fbc9c5d63c804b6967786a93557077f343abcd4cb955b651460987822dca"
+    },
+    {
+      "file": "captures/occupants.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "42af41543cbdfb546a7acec6c40841dff3541e3713b13f1df1cc678cda9fd76e"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 84356,
+    "windows": [
+      {
+        "handle": 28255100,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 4860184,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 15083506,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 20523026,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 16983010,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 21702424,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 60431334,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 26813352,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.installation_bench",
+    "D:\\SW233-work\\vis116\\package",
+    "D:\\SW233-work\\vis125\\native\\installation_bench\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 84356,
+    "port": 18346,
+    "session_id": "7c36e157b00c483e85d9c5dc79256a1b",
+    "rejections": "D:\\SW233-work\\vis125\\native\\installation_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 16.25
+}

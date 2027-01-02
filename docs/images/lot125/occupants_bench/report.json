@@ -1,0 +1,138 @@
+{
+  "tool": "occupants_bench",
+  "passed": true,
+  "flight_model": "jsb",
+  "images": [
+    {
+      "file": "captures/arriere-moins.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "f4e29ba54072ca3ee3fd43a26e006c8f44b7b6a906d577248ae6a563dc449c02"
+    },
+    {
+      "file": "captures/avant-plus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "65da0b08f1e01438d304412316de473b8c4bceae5d96260c742beec27d13e3fc"
+    },
+    {
+      "file": "captures/biplace.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "624c42a388b20dfdefd7e510ea96e8348d2ee5f922bb48f1eab30157b54741ea"
+    },
+    {
+      "file": "captures/personnalise.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "26438f04ae1f47b2aad4a23e3015f1943c094aadec11b299aa9e4b3b61cb95bd"
+    },
+    {
+      "file": "captures/refus.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8513e911da24d370f1916962d0fb659825ffd08ffc336c999966bb7dcfd728f6"
+    },
+    {
+      "file": "captures/restaure.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "8f3a37f2f40f89e78f208be3f26677ad8848fcc26c8ddcfd074902a6821c79b8"
+    },
+    {
+      "file": "captures/solo.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "d1656c89dd4a311ede2fb0ce9b21c39fabf721d23280961c015fbef4e17506d9"
+    },
+    {
+      "file": "captures/texte.jpg",
+      "width": 1280,
+      "height": 720,
+      "sha256": "369fb672ec67cdd23b4bc7d57a659ef139a0e40007870fe6e19ac55a6654c2eb"
+    }
+  ],
+  "scope_fr": "Exécution native de l’outil ; fidélité du modèle non certifiée.",
+  "scope_en": "Native tool execution; model fidelity not certified.",
+  "flightgear_version": "2024.1.7",
+  "aircraft_version": "0.1.0-alpha.33",
+  "window_preflight": {
+    "pid": 97492,
+    "windows": [
+      {
+        "handle": 63380456,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 14747046,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 48110086,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 13182088,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 65016182,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 52369634,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 9250602,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 27862732,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "command": [
+    "C:\\Users\\steve\\Downloads\\Projet Modele SW233\\work\\venv\\Scripts\\python.exe",
+    "-m",
+    "tools.occupants_bench",
+    "D:\\SW233-work\\vis125\\native\\occupants_bench\\captures",
+    "--port",
+    "18346"
+  ],
+  "capture_context": {
+    "pid": 97492,
+    "port": 18346,
+    "session_id": "e4aa30b1642b4f5c9e7218ef8580447c",
+    "rejections": "D:\\SW233-work\\vis125\\native\\occupants_bench\\window-rejections.jsonl"
+  },
+  "exit_code": 0,
+  "session_closed": true,
+  "seconds": 23.94
+}
