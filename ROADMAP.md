@@ -21,8 +21,8 @@ PR #40 fusionnée après quatre contrôles réussis. / PR #40 merged after four 
 | Formes / Shapes | Reprises nez, coque, ailes et empennages avec superpositions / Nose, shell, wing and tail revisions with overlays | Fidélité globale, dessous constructeur, cotes inconnues / Overall fidelity, manufacturer underside view, unknown dimensions |
 | Cockpit | Moulage accepté ; coussins, harnais portés, verrière et porte mobiles / Accepted moulding; cushions, worn harnesses, moving canopy and door | Dimensions du moulage, harnais au repos, mécanismes réels / Moulding dimensions, resting harnesses, real mechanisms |
 | Largage / Release | Deux commandes fonctionnelles, crochet simplifié et câble aligné / Two working controls, simplified hook and aligned cable | Touche physique o, mécanisme détaillé, lancement en vol / Physical o key, detailed mechanism, airborne launch |
-| Validation | 205 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 205 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
-| Documentation | 67 paires FR/EN ; chaîne DITA quatre formats / 67 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
+| Validation | 212 tests ; 24 scénarios natifs exécutés (VIS-81.9) / 212 tests; 24 native scenarios executed (VIS-81.9) | Performances réelles, Linux et parcours débutant / Real performance, Linux and beginner workflow |
+| Documentation | 68 paires FR/EN ; chaîne DITA quatre formats / 68 FR/EN pairs; four-format DITA pipeline | Traduction intégrale, extension du manuel et accessibilité / Full translation, manual expansion and accessibility |
 | Livrée / Livery | Jaune/bleu C-FYLP provisoire / Provisional yellow/blue C-FYLP | Références propres à chaque appareil / Aircraft-specific references |
 
 Une case cochée confirme son travail précis, pas toutes les dimensions ni la fidélité globale.
@@ -2047,28 +2047,40 @@ Fusion du 1 janvier 2027 : `d8a1648`. Le diagnostic et ses preuves sont intégr�
 Merged on 1 January 2027: `d8a1648`. Diagnostics and their evidence are integrated. Alpha.33 remains unchanged.
 La réduction de la fenêtre est une cause reproduite. L’origine des réductions au lancement et l’attribution des anciens refus restent ouvertes.
 Window minimization is a reproduced cause. Startup minimization origin and attribution of earlier rejections remain open.
-VIS-81.12 reste entièrement ouvert : prévention dans les lanceurs, essais des états de fenêtre et reproduction sur un autre poste.
-VIS-81.12 remains entirely open: launcher prevention, window-state tests and reproduction on another computer.
+À cette fusion, VIS-81.12 restait entièrement ouvert : prévention dans les lanceurs, essais des états de fenêtre et reproduction sur un autre poste.
+At that merge, VIS-81.12 remained entirely open: launcher prevention, window-state tests and reproduction on another computer.
 La revue vidéo complète, les validations physiques et l’essai avec un lecteur débutant restent également ouverts.
 Full video review, physical validations and beginner reader testing also remain open.
 
 ### VIS-81.12 — Prévenir les captures d’une fenêtre réduite / Prevent minimized-window captures
 
 - [ ] Déterminer pourquoi certaines fenêtres démarrent réduites sur ce poste. / Determine why some windows start minimized on this computer.
-- [ ] Ajouter un contrôle explicite de la fenêtre propre aux lanceurs ; refuser avec un message utile sans masquer un échec. / Add an explicit owned-window check to launchers; reject with a useful message without hiding a failure.
-- [ ] Tester les fenêtres normales, réduites et ambiguës ; préserver les séances étrangères. / Test normal, minimized and ambiguous windows; preserve unrelated sessions.
+- [x] Ajouter un contrôle explicite de la fenêtre propre aux lanceurs ; refuser avec un message utile sans masquer un échec. / Add an explicit owned-window check to launchers; reject with a useful message without hiding a failure.
+- [x] Tester les fenêtres normales, réduites et ambiguës ; préserver les séances étrangères. / Test normal, minimized and ambiguous windows; preserve unrelated sessions.
 - [ ] Reproduire sur un autre poste ; ne pas attribuer les anciens refus sans preuve d’état de fenêtre. / Reproduce on another computer; do not attribute earlier rejections without window-state evidence.
 
 #### VIS-81.12 — Sous-étapes de réalisation / Implementation steps
 
-- [ ] A — Inventorier les lanceurs qui créent FlightGear et leurs réglages de fenêtre ; distinguer les faits des causes encore inconnues. / Inventory launchers that create FlightGear and their window settings; distinguish facts from unknown causes.
-- [ ] B — Partager un contrôle Windows en lecture seule, limité au processus créé ; refuser une fenêtre réduite, absente, ambiguë ou trop petite. / Share a read-only Windows check scoped to the created process; reject minimized, missing, ambiguous or undersized windows.
-- [ ] C — Contrôler la fenêtre avant de lancer les outils natifs ; vérifier aussi les captures des séances qui connaissent leur processus. / Check the window before launching native tools; also check captures in sessions that know their process.
-- [ ] D — Tester les refus avant requête, les états ambigus et la fermeture ; conserver le contrôle des images et les protections de séance étrangère. / Test rejection before requests, ambiguous states and shutdown; retain image validation and foreign-session protections.
-- [ ] E — Rejouer les états normal, réduit et restauré dans FlightGear ; vérifier le refus du lanceur et fermer les séances créées. / Replay normal, minimized and restored states in FlightGear; check launcher rejection and close owned sessions.
-- [ ] F — Publier le bilan, les limites et le tutoriel FR/EN ; mettre à jour GitHub. / Publish findings, limits and the FR/EN workshop; update GitHub.
+- [x] A — Inventorier les lanceurs qui créent FlightGear et leurs réglages de fenêtre ; distinguer les faits des causes encore inconnues. / Inventory launchers that create FlightGear and their window settings; distinguish facts from unknown causes.
+- [x] B — Partager un contrôle Windows en lecture seule, limité au processus créé ; refuser une fenêtre réduite, absente, ambiguë ou trop petite. / Share a read-only Windows check scoped to the created process; reject minimized, missing, ambiguous or undersized windows.
+- [x] C — Contrôler la fenêtre avant de lancer les outils natifs ; vérifier aussi les captures des séances qui connaissent leur processus. / Check the window before launching native tools; also check captures in sessions that know their process.
+- [x] D — Tester les refus avant requête, les états ambigus et la fermeture ; conserver le contrôle des images et les protections de séance étrangère. / Test rejection before requests, ambiguous states and shutdown; retain image validation and foreign-session protections.
+- [x] E — Rejouer les états normal, réduit et restauré dans FlightGear ; vérifier le refus du lanceur et fermer les séances créées. / Replay normal, minimized and restored states in FlightGear; check launcher rejection and close owned sessions.
+- [x] F — Publier le bilan, les limites et le tutoriel FR/EN ; mettre à jour GitHub. / Publish findings, limits and the FR/EN workshop; update GitHub.
 
 Aucune restauration automatique après un refus, aucune reprise silencieuse. Le diagnostic VIS-81.11 garde son accès brut pour reproduire les défauts.
 No automatic restoration after rejection and no silent retries. VIS-81.11 diagnostics retain raw access to reproduce failures.
 La reproduction sur un autre poste et l’origine exacte des réductions au lancement restent ouvertes sans preuve nouvelle.
 Reproduction on another computer and the exact origin of startup minimization remain open without new evidence.
+
+Bilan : 212 tests réussis et 68 paires FR/EN vérifiées. Huit séances FlightGear fermées ; 238 images acceptées et sept examinées visuellement.
+Results: 212 tests passed and 68 FR/EN pairs checked. Eight FlightGear sessions closed; 238 images accepted and seven visually reviewed.
+Les états normal, réduit et restauré sont vérifiés dans FlightGear. Les fenêtres ambiguës et les protections des séances étrangères sont testées par simulation.
+Normal, minimized and restored states are checked in FlightGear. Ambiguous windows and foreign-session protections are tested with mocks.
+Les refus restent conservés. Les restaurations explicites appartiennent uniquement aux essais ; aucun rétablissement automatique dans les lanceurs.
+Rejections remain recorded. Explicit restoration belongs only to test fixtures; launchers never restore automatically.
+Voir [l’atelier 84](docs/construction/84-fenetre-capture.md) et [sa version anglaise](docs/en/construction/84-fenetre-capture.md).
+See workshop 84 and its English version for evidence and scope.
+
+- [ ] Étendre le contrôle de fenêtre à chaque requête directe des anciens outils ; le contrôle actuel précède leur lancement. / Extend window checks to each direct legacy-tool request; the current check precedes their launch.
+- [ ] Vérifier les autres plateformes ; conserver la validation d’image quand le contrôle Windows est indisponible. / Check other platforms; retain image validation when Windows checks are unavailable.

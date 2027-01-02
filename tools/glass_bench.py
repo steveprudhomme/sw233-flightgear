@@ -11,6 +11,7 @@ from urllib.request import urlopen
 from PIL import Image, ImageChops, ImageStat
 
 from tools.capture_validation import validate_capture
+from tools.capture_window import check_capture_window
 from tools.flightgear import execute
 
 VIEW = '/sim/current-view/'
@@ -25,8 +26,9 @@ OPTIONS = (VISUAL + 'canopy-reflection', VISUAL + 'instrument-reflection',
 
 
 class Session:
-    def __init__(self, port):
+    def __init__(self, port, capture_pid=None):
         self.port = port
+        self.capture_pid = capture_pid
         self.base = f'http://127.0.0.1:{port}'
 
     def get(self, path):
@@ -38,6 +40,8 @@ class Session:
         execute(f'setprop({json.dumps(path)},{json.dumps(value)});', self.port)
 
     def screenshot(self):
+        if self.capture_pid is not None:
+            check_capture_window(self.capture_pid)
         with urlopen(self.base + '/screenshot?type=jpg', timeout=30) as response:
             data = response.read()
         # FR : Échouer avant que l'appelant enregistre une preuve vide ; aucune reprise.

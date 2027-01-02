@@ -1,0 +1,14 @@
+{
+  "pid": 95532,
+  "session_closed": true,
+  "result": {
+    "samples": 180,
+    "measured_contact_samples": 116,
+    "airborne_samples": 64,
+    "fallback_samples": 0,
+    "max_speed_kt": 4.985672031934034,
+    "min_residual_m": -6.108347914393804e-07,
+    "max_residual_m": -1.9514542121124023e-08
+  },
+  "completed": true
+}

@@ -4,6 +4,18 @@
 
 ### Corrigé / Fixed
 
+- FR : Ajouter VIS-81.12 : quatre lanceurs refusent une fenêtre Windows réduite, absente, ambiguë ou trop petite avant de lancer les captures.
+- EN: Add VIS-81.12: four launchers reject minimized, missing, ambiguous or undersized Windows windows before starting captures.
+- FR : Contrôler aussi chaque capture des séances liées à leur processus. Attendre l’initialisation du roulement et protéger sa capture finale.
+- EN: Also check each capture in process-bound sessions. Wait for rolling initialization and protect its final capture.
+- FR : Conserver les refus sans restauration automatique. Vérifier 212 tests, 68 paires bilingues et huit séances FlightGear, toutes fermées.
+- EN: Retain rejections without automatic restoration. Check 212 tests, 68 bilingual pairs and eight FlightGear sessions, all closed.
+- FR : Publier l’atelier 84 illustré : 238 images acceptées automatiquement, sept examinées visuellement. Alpha.33 inchangée.
+- EN: Publish illustrated workshop 84: 238 automatically accepted images, seven visually reviewed. Alpha.33 unchanged.
+- FR : Garder ouverts l’origine des réductions, les autres postes et le contrôle de chaque requête directe des anciens outils.
+- EN: Keep minimization causes, other computers and checks for every direct legacy-tool request open.
+
+
 - FR : Fusionner la [PR #46](https://github.com/steveprudhomme/sw233-flightgear/pull/46) le 1 janvier 2027 (`d8a1648`), après quatre contrôles GitHub réussis sous Python 3.11 et 3.13.
 - EN: Merge [PR #46](https://github.com/steveprudhomme/sw233-flightgear/pull/46) on 1 January 2027 (`d8a1648`), after four successful GitHub checks with Python 3.11 and 3.13.
 - FR : Intégrer le diagnostic VIS-81.11. Garder VIS-81.12 ouvert, ainsi que l’attribution des anciens refus et les validations non réalisées.

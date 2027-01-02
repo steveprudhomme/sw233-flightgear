@@ -1,0 +1,22 @@
+[
+  {
+    "case": "visual_demo",
+    "passed": true,
+    "closed": true
+  },
+  {
+    "case": "cable",
+    "passed": true,
+    "closed": true
+  },
+  {
+    "case": "aerotow",
+    "passed": true,
+    "closed": true
+  },
+  {
+    "case": "rolling",
+    "completed": false,
+    "error": "Fen\u00eatre r\u00e9duite / Minimized window \u2014 Restaurer la fen\u00eatre puis lancer un nouvel essai. / Restore the window, then start a new test."
+  }
+]

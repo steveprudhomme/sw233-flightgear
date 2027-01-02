@@ -104,12 +104,12 @@ def summarize(rows):
     )
 
 
-def record(port, output, seconds=15, speed_fps=8.4):
+def record(port, output, seconds=15, speed_fps=8.4, capture_pid=None):
     """FR : Utiliser une session JSBSim dédiée ; laisser la scène en pause à la fin.
     EN: Use a dedicated JSBSim session; leave the scene paused when finished.
     """
     native_script = script(seconds, speed_fps)
-    s = Session(port)
+    s = Session(port, capture_pid=capture_pid)
     if s.get("/sim/flight-model") != "jsb":
         raise ValueError("A dedicated JSBSim session is required")
     output.mkdir(parents=True, exist_ok=False)

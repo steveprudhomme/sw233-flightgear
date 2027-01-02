@@ -1,0 +1,167 @@
+{
+  "cases": [
+    {
+      "name": "normal",
+      "accepted": true,
+      "sha256": "4c05ab7bbf4dc9d2feddeeabdf634e7fc69d78209c6add1285e239f1fdaf9ec4",
+      "http_requests": 1
+    },
+    {
+      "name": "minimized",
+      "accepted": false,
+      "error": "Fenêtre réduite / Minimized window — Restaurer la fenêtre puis lancer un nouvel essai. / Restore the window, then start a new test.",
+      "window": {
+        "pid": 79092,
+        "windows": [
+          {
+            "handle": 205994,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 140492,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 467576,
+            "visible": false,
+            "minimized": false,
+            "width": 1184,
+            "height": 579
+          },
+          {
+            "handle": 206034,
+            "visible": true,
+            "minimized": true,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 205976,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 140490,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 74964,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "handle": 1319092,
+            "visible": false,
+            "minimized": false,
+            "width": 0,
+            "height": 0
+          }
+        ],
+        "status": "rejected",
+        "reason": "Fenêtre réduite / Minimized window"
+      },
+      "http_requests": 0
+    },
+    {
+      "name": "restored",
+      "accepted": true,
+      "sha256": "304da8481d82c6304ff97b9570801c08a43a056ed0df713fc390a40beb284083",
+      "http_requests": 1
+    }
+  ],
+  "command": [
+    "C:/Program Files/FlightGear 2024.1/bin/fgfs.exe",
+    "--fg-root=C:/Users/steve/FlightGear/Downloads/fgdata_2024_1",
+    "--fg-aircraft=D:/SW233-work/vis116/package/Aircraft",
+    "--fg-scenery=C:/Users/steve/FlightGear/Downloads/TerraSync",
+    "--aircraft=sw233",
+    "--fdm=null",
+    "--in-air",
+    "--altitude=6000",
+    "--vc=60",
+    "--geometry=1280x720",
+    "--disable-sound",
+    "--disable-real-weather-fetch",
+    "--disable-terrasync",
+    "--read-only",
+    "--ignore-autosave",
+    "--httpd=18341",
+    "--start-date-gmt=2026:06:21:16:45:00"
+  ],
+  "startup": {
+    "pid": 79092,
+    "windows": [
+      {
+        "handle": 206034,
+        "visible": true,
+        "minimized": false,
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "handle": 205994,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 140492,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 467576,
+        "visible": false,
+        "minimized": false,
+        "width": 1184,
+        "height": 579
+      },
+      {
+        "handle": 74964,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 1319092,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 205976,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      },
+      {
+        "handle": 140490,
+        "visible": false,
+        "minimized": false,
+        "width": 0,
+        "height": 0
+      }
+    ],
+    "status": "ready"
+  },
+  "session_closed": true
+}

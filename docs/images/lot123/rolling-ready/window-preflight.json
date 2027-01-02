@@ -1,0 +1,62 @@
+{
+  "pid": 95532,
+  "windows": [
+    {
+      "handle": 992346,
+      "visible": true,
+      "minimized": false,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "handle": 795106,
+      "visible": false,
+      "minimized": false,
+      "width": 1184,
+      "height": 579
+    },
+    {
+      "handle": 926848,
+      "visible": false,
+      "minimized": false,
+      "width": 1184,
+      "height": 579
+    },
+    {
+      "handle": 468158,
+      "visible": false,
+      "minimized": false,
+      "width": 1184,
+      "height": 579
+    },
+    {
+      "handle": 1385632,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "handle": 47126884,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "handle": 29040010,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "handle": 663842,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "status": "ready"
+}

@@ -187,3 +187,5 @@ Each task states its goal, actions, images and expected result.
 - [82 — Frame the rear seat and spoilers](82-cadrages-demo.md)
 
 - [83 — Diagnose 1 × 1 pixel captures](83-diagnostic-captures.md)
+
+- [84 — Prevent minimized-window captures](84-fenetre-capture.md)

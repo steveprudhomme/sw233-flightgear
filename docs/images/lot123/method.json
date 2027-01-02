@@ -1,0 +1,29 @@
+{
+  "scope_fr": "Essais de prévention, pas une qualification physique. Les quatre scénarios positifs utilisent une restauration explicite comme précondition du banc, jamais une reprise de production.",
+  "scope_en": "Prevention tests, not physical qualification. The four positive scenarios use explicit restoration as a test precondition, never a production retry.",
+  "sessions_created": 8,
+  "all_sessions_closed": true,
+  "closed_verification_fr": "Rapports de fermeture et absence de processus fgfs après les essais. Le roulement initial a levé une exception ; son finally ferme son processus.",
+  "closed_verification_en": "Closure reports and no fgfs processes after testing. Initial rolling raised an exception; its finally closes its process.",
+  "production_retries": 0,
+  "window_cycle": {
+    "normal_http_requests": 1,
+    "minimized_http_requests": 0,
+    "restored_http_requests": 1
+  },
+  "preflight_rejections": [
+    "launcher-minimized",
+    "launcher-normal",
+    "rolling"
+  ],
+  "positive_scenarios": [
+    "launcher-restored/visual_demo",
+    "cable",
+    "aerotow",
+    "rolling-ready"
+  ],
+  "ambiguity": "Unit-tested, not natively reproduced / Test unitaire, pas de reproduction native",
+  "accepted_images_total": 238,
+  "published_images": 7,
+  "source_plan_commit": "347a130"
+}

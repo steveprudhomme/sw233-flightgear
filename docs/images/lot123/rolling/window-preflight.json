@@ -1,0 +1,63 @@
+{
+  "pid": 91404,
+  "windows": [
+    {
+      "handle": 31985862,
+      "visible": false,
+      "minimized": false,
+      "width": 1184,
+      "height": 579
+    },
+    {
+      "handle": 9051980,
+      "visible": false,
+      "minimized": false,
+      "width": 1184,
+      "height": 579
+    },
+    {
+      "handle": 1057952,
+      "visible": false,
+      "minimized": false,
+      "width": 1184,
+      "height": 579
+    },
+    {
+      "handle": 992434,
+      "visible": true,
+      "minimized": true,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "handle": 1123530,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "handle": 926924,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "handle": 1516618,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    },
+    {
+      "handle": 56368602,
+      "visible": false,
+      "minimized": false,
+      "width": 0,
+      "height": 0
+    }
+  ],
+  "status": "rejected",
+  "reason": "Fenêtre réduite / Minimized window"
+}

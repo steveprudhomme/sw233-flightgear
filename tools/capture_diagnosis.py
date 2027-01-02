@@ -18,6 +18,7 @@ from PIL import Image
 
 from tools.airframe_bench import BASE
 from tools.capture_validation import CaptureError, validate_capture
+from tools.capture_window import window_state
 from tools.flightgear import execute
 from tools.glass_bench import Session
 from tools.rolling_session import SESSION_ID, stop_owned
@@ -38,33 +39,6 @@ def snapshot(fg):
         except (OSError, ValueError) as error:
             result[path] = {'unavailable': str(error)}
     return result
-
-
-def window_state(pid):
-    """FR : Lire les fenêtres du processus testé sans les déplacer ni les activer.
-    EN: Read test-process windows without moving or activating them.
-    """
-    if not hasattr(ctypes, 'windll'):
-        return {'unavailable': 'Windows only / Windows seulement'}
-    from ctypes import wintypes
-    user = ctypes.windll.user32
-    windows = []
-    callback_type = ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
-
-    @callback_type
-    def visit(handle, _):
-        owner = wintypes.DWORD()
-        user.GetWindowThreadProcessId(handle, ctypes.byref(owner))
-        if owner.value == pid:
-            rect = wintypes.RECT()
-            user.GetClientRect(handle, ctypes.byref(rect))
-            windows.append({'handle': handle, 'visible': bool(user.IsWindowVisible(handle)),
-                            'minimized': bool(user.IsIconic(handle)),
-                            'width': rect.right - rect.left, 'height': rect.bottom - rect.top})
-        return True
-
-    user.EnumWindows(visit, 0)
-    return windows
 
 
 def set_window_state(pid, minimize):
